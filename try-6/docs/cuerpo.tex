@@ -1,0 +1,180 @@
+\begin{frame}{Contenido}
+  \tableofcontents
+\end{frame}
+
+% ================= IDEA =================
+\section{La idea}
+\begin{frame}{La pista: las 6 categorías locales de Huánuco}
+  \centering
+  \fig{0.95}{huanuco_zona}
+  \vspace{0.3cm}
+
+  \small
+  \begin{itemize}
+    \item Las 6 categorías ocupan \textbf{dos grupos seguidos}: G3 y G4 (la línea roja es el hueco del cordel).
+    \item El \textbf{color} separa las categorías: \textbf{2 tramos} en G3 y \textbf{4 tramos} en G4.
+    \item Alejo Rojas: ``si identifican ese patrón de seis categorías, tienen resuelto medio problema''.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{La regla en una frase}
+  \begin{alertblock}{Firma ``2 + 4''}
+    \large Buscar \textbf{dos grupos seguidos}: en el primero el color forma \textbf{2 tramos} y en el siguiente \textbf{4 tramos}. Y que eso pase \textbf{una sola vez} en el quipu.
+  \end{alertblock}
+  \vspace{0.3cm}
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \textbf{Qué SÍ importa}
+    \begin{itemize}\small
+      \item Dónde están los \textbf{huecos} (grupos).
+      \item \textbf{Dónde cambia} el color.
+    \end{itemize}
+    \column{0.5\textwidth}
+    \textbf{Qué NO importa}
+    \begin{itemize}\small
+      \item \textbf{Qué colores} son (AB, W, DB\ldots).
+      \item Los valores (se miran después, para comparar).
+    \end{itemize}
+  \end{columns}
+  \vspace{0.2cm}
+  \small Orden de prioridad pedido por el jurado: \textbf{posición $>$ valor $>$ color}.
+\end{frame}
+
+% ================= MÉTODO =================
+\section{El método en 4 pasos}
+\begin{frame}{Paso 1: cortar en grupos (los huecos del cordel)}
+  \centering
+  \fig{0.42}{huanuco_completo}
+  \vspace{0.2cm}
+
+  \small
+  \begin{itemize}
+    \item Se recorren las cuerdas en orden; cada vez que cambia \texttt{okr\_group\_id} empieza un \textbf{grupo} nuevo (recuadro).
+    \item Huánuco tiene 7 grupos. El número debajo de cada recuadro es su cantidad de \textbf{tramos de color} (paso 2). En rojo, G3 y G4.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Paso 2: contar los TRAMOS de color de cada grupo}
+  \begin{columns}[T]
+    \column{0.56\textwidth}
+    Dentro del grupo, \textbf{cada vez que el color cambia respecto de la cuerda anterior, empieza un tramo}.
+    \vspace{0.3cm}
+
+    \begin{tikzpicture}[x=0.55cm,y=0.6cm,font=\footnotesize]
+      \foreach \c/\x/\f in {AB/1/verde1,AB/2/verde1,AB/3/verde1,AB/4/verde1,W/5/verde4,W/6/verde4}
+        \node[draw=verdeosc,fill=\f,minimum size=0.5cm] at (\x,0) {\c};
+      \draw[malo,very thick] (4.5,-0.6) -- (4.5,0.6);
+      \node[anchor=west] at (6.6,0) {G3 $\Rightarrow$ \textbf{2 tramos}};
+      \foreach \c/\x/\f in {AB/1/verde1,W/2/verde4,W/3/verde4,W/4/verde4,W/5/verde4,AB/6/verde1,W/7/verde4,W/8/verde4,W/9/verde4}
+        \node[draw=verdeosc,fill=\f,minimum size=0.5cm] at (\x,-2) {\c};
+      \foreach \x in {1.5,5.5,6.5} \draw[malo,very thick] (\x,-2.6) -- (\x,-1.4);
+      \node[anchor=west] at (9.6,-2) {G4 $\Rightarrow$ \textbf{4 tramos}};
+      \node[malo] at (4,-3.1) {3 cambios de color};
+    \end{tikzpicture}
+    \column{0.42\textwidth}
+    \begin{block}{Ojo: tramos $\neq$ colores}
+      G4 tiene solo \textbf{2 colores distintos} (AB y W), pero forma \textbf{4 tramos} porque el AB vuelve a aparecer.
+    \end{block}
+    \begin{block}{Vacío $\neq$ color}
+      Si a una cuerda le falta el color, ese par de grupos \textbf{no se evalúa}.
+    \end{block}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Paso 3: revisar los pares de grupos seguidos}
+  \centering
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{cccc}
+    \toprule
+    Par & Tramos del 1.º & Tramos del 2.º & ¿Es 2 + 4? \\
+    \midrule
+    G1 $\to$ G2 & 2 & 2 & \no \\
+    G2 $\to$ G3 & 2 & 2 & \no \\
+    \rowcolor{verde4} G3 $\to$ G4 & \textbf{2} & \textbf{4} & \si \\
+    G4 $\to$ G5 & 4 & 2 & \no \\
+    G5 $\to$ G6 & 2 & 1 & \no \\
+    G6 $\to$ G7 & 1 & 1 & \no \\
+    \bottomrule
+  \end{tabular}
+  \vspace{0.4cm}
+
+  \texttt{if tramos(G$_j$) == 2 and tramos(G$_{j+1}$) == 4: hallazgo}
+\end{frame}
+
+\begin{frame}{Paso 4: que aparezca UNA sola vez}
+  \small En Huánuco las 6 categorías se registran \textbf{una vez}. Si el 2 + 4 se repite, es un \textbf{formato de tabla} (por ejemplo, un bloque por pueblo o por año) y se descarta.
+  \vspace{0.3cm}
+
+  \centering
+  \textbf{QU0009: el mismo bloque, dos veces} \\[0.2cm]
+  \fig{0.6}{QU0009_0}\hspace{0.8cm}\fig{0.6}{QU0009_1}
+  \vspace{0.2cm}
+
+  \small Mismos tamaños y mismos colores $\Rightarrow$ {\color{malo}\textbf{descartado}}.
+\end{frame}
+
+% ================= RESULTADOS =================
+\section{Resultados}
+\begin{frame}{El embudo sobre el corpus}
+  \centering
+  \begin{tikzpicture}[font=\small]
+    \node[fill=verde5,draw=verdeosc,minimum width=11cm,minimum height=0.85cm,rounded corners=3pt] at (0,0) {\textbf{587 fichas del corpus Medium}};
+    \node[fill=verde4,draw=verdeosc,minimum width=8.5cm,minimum height=0.85cm,rounded corners=3pt] at (0,-1.1) {\textbf{31 tienen un par 2 + 4}};
+    \node[fill=verde3,draw=verdeosc,minimum width=7cm,minimum height=0.85cm,rounded corners=3pt] at (0,-2.2) {\textbf{27 lo tienen una sola vez (seleccionados)}};
+    \node[fill=verde1,draw=verdeosc,minimum width=5cm,minimum height=0.85cm,rounded corners=3pt] at (0,-3.3) {\textbf{11 sin valores faltantes}};
+  \end{tikzpicture}
+  \vspace{0.3cm}
+
+  \small Huánuco (control) cumple la regla en G3 $\to$ G4 y en ningún otro par.
+\end{frame}
+
+
+\begin{frame}{Huánuco vs.\ QU0136 (el más cercano)}
+  \centering
+  \begin{tabular}{cc}
+    \textbf{Huánuco} & \textbf{QU0136} \\[0.1cm]
+    \fig{0.72}{huanuco_zona} & \fig{0.72}{QU0136_0} \\
+  \end{tabular}
+  \vspace{0.3cm}
+
+  \small
+  \begin{itemize}
+    \item Mismo esquema: \textbf{2 tramos $|$ 4 tramos}, con el último tramo largo (como los artesanos).
+    \item Valores grandes y redondos: 300, 600, 1200 (= 2 $\times$ 600).
+    \item También fue el \textbf{1.º en el análisis topológico} (try-4): dos métodos distintos coinciden.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Otros candidatos seleccionados}
+  \centering
+  \begin{tabular}{ccc}
+    \textbf{QU0101} & \textbf{QU0226} & \textbf{QU0552} \\[0.1cm]
+    \fig{0.66}{QU0101_0} & \fig{0.66}{QU0226_0} & \fig{0.66}{QU0552_0} \\
+  \end{tabular}
+  \vspace{0.3cm}
+
+  \footnotesize
+  \begin{tabular}{lll}
+    \toprule
+    Quipu & Lo que se parece & Lo que no \\
+    \midrule
+    QU0101 & Tamaños 3-2-1-1-1-2 (el más cercano a 4-2-1-4-1-3) & Valores chicos (3--8) \\
+    QU0226 & Tramos largos al inicio y al final & Valores chicos \\
+    QU0552 & Serie \textbf{40 40 40 40} y unidad 133 & Cada 40 en un tramo distinto \\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+\section{Límites}
+\begin{frame}{Límites}
+  \begin{itemize}
+    \item La firma 2 + 4 es un \textbf{filtro estructural} (determinista, sin azar): selecciona quipus organizados como Huánuco; el parecido se juzga después con los \textbf{valores}.
+    \item 16 de los 27 seleccionados tienen \textbf{valores faltantes} en la zona: no se imputan (vacío $\neq$ 0).
+    \item Los grupos dependen de \texttt{okr\_group\_id}; el espaciado de QU1001 es \emph{ilustrativo}.
+    \item Compatible $\neq$ traducción: solo decimos que la \textbf{organización} es la misma.
+  \end{itemize}
+  \vspace{0.3cm}
+  \begin{block}{Siguiente paso}
+    Ordenar los 27 por parecido de \textbf{tamaños} (4-2-1-4-1-3), \textbf{proporciones de las sumas} y \textbf{repetición interna} (ABAB, AAA).
+  \end{block}
+\end{frame}

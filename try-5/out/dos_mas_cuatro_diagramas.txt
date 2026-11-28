@@ -1,0 +1,220 @@
+Huánuco: ['G3+G4']
+
+### QU1001 Huánuco (G3 ┊ G4)
+cuerda:   7   8    9  10 |   11  12 ┊   13 |  14  15  16  17 |  18 |  19  20  21
+valor : 120  60  120  60 |  400  40 ┊  240 |  40  40  40  60 |  40 |  40  40  40
+color :  AB  AB   AB  AB |    W   W ┊   AB |   W   W   W   W |  AB |   W   W   W
+        └───────T1──────┘   └──T2──┘   └T3┘   └──────T4─────┘    T5   └────T6───┘
+
+quipus que cumplen: 31 | hallazgos: 35
+azar: media 45.0 (rango 32-60), p = 1.000
+
+### QU0005 (G3 ┊ G4)
+cuerda: 9 |   10 ┊   11 |  12 |   13 |   14
+valor : ? |    5 ┊    1 |   1 |    8 |    1
+color : W |  MBW ┊  LBW |  LB |  LBW |  MBW
+        T1   └T2┘   └T3┘    T4   └T5┘   └T6┘
+
+### QU0009 (G1 ┊ G2)
+cuerda:   1 |    2    3    4    5 ┊    6 |    7 |    8 |    9   10   11
+valor :  71 |   60    ?    ?    7 ┊    ? |    1 |    ? |    ?    ?   40
+color : LBW |  MBW  MBW  MBW  MBW ┊  LBW |  MBW |  LBW |  MBW  MBW  MBW
+        └T1┘   └────────T2───────┘   └T3┘   └T4┘   └T5┘   └─────T6─────┘
+
+### QU0009 (G3 ┊ G4)
+cuerda:  12 |   13   14   15   16 ┊   17 |   18 |   19 |   20   21   22   23
+valor :  90 |   60    ?    ?    ? ┊    ? |    ? |   80 |    ?    ?   40   10
+color : LBW |  MBW  MBW  MBW  MBW ┊  LBW |  MBW |  LBW |  MBW  MBW  MBW  MBW
+        └T1┘   └────────T2───────┘   └T3┘   └T4┘   └T5┘   └────────T6───────┘
+
+### QU0051 (G3 ┊ G4)
+cuerda:  9 |  10 ┊  11 |  12 |  13 |    14
+valor :  1 |  70 ┊   9 |   4 |   8 |    70
+color : LD |  RL ┊  LD |  RL |  MB |  LD:W
+         T1    T2    T3    T4    T5   └─T6┘
+
+### QU0101 (G5 ┊ G6)
+cuerda:  18  19  20 |  21  22 ┊  23 |  24 |  25 |  26  27
+valor : 110   4   4 |   3   4 ┊   7 |   8 |   8 |   6   8
+color :   W   W   W |  KB  KB ┊  KB |   W |  KB |   W   W
+        └────T1────┘   └──T2─┘    T3    T4    T5   └──T6─┘
+
+### QU0118 (G1 ┊ G2)
+cuerda:  1 |   2 ┊   3 |   4 |   5   6 |   7
+valor : 30 |  40 ┊   ? |   ? |  28  57 |   ?
+color : LB |  YB ┊  LB |  YB |  LB  LB |  YB
+         T1    T2    T3    T4   └──T5─┘    T6
+
+### QU0120 (G51 ┊ G52)
+cuerda:    227 |  228 ┊  229 |  230 |     231 |  232
+valor :    150 |  140 ┊   60 |  200 |     100 |  150
+color : DB -CB |   DB ┊   YG |   DB |  DB -CB |   YG
+        └──T1─┘   └T2┘   └T3┘   └T4┘   └──T5─┘   └T6┘
+
+### QU0136 (G2 ┊ G3)
+cuerda:  12 |   13 ┊    14 |   15   16 |   17 |   18   19    20   21
+valor : 980 |  838 ┊  2800 |  400  530 |  447 |  300  600  1200  300
+color :  DB |   YG ┊     W |   DB   DB |   YG |   DB   DB    DB   DB
+        └T1┘   └T2┘   └─T3┘   └───T4──┘   └T5┘   └────────T6────────┘
+
+### QU0193 (G16 ┊ G17)
+cuerda: 32 |  33 ┊  34  35  36  37 |  38 |  39  40 |    41
+valor : 24 |   ? ┊  19   6   1   3 |   4 |   1   2 |     2
+color : YB |  AB ┊  MB  MB  MB  MB |  AB |  MB  MB |  MB:W
+         T1    T2   └──────T3─────┘    T4   └──T5─┘   └─T6┘
+
+### QU0226 (G1 ┊ G2)
+cuerda:  1 |   2   3   4 ┊   5 |     6 |  7 |  8  9  10
+valor : 29 |  33  15  11 ┊  18 |     9 |  3 |  7  4   5
+color :  G |   B   B   B ┊   W |  CB:B |  G |  B  B   B
+         T1   └────T2───┘    T3   └─T4┘   T5   └───T6──┘
+
+### QU0228 (G1 ┊ G2)
+cuerda:  1 |   2 ┊      3 |   4 |     5 |  6  7  8
+valor : 30 |  13 ┊     10 |  16 |     4 |  5  5  3
+color : LB |   W ┊  LB:TG |  LB |  LB:W |  W  W  W
+         T1    T2   └─T3─┘    T4   └─T5┘   └──T6──┘
+
+### QU0239 (G4 ┊ G5)
+cuerda: 10 |  11  12 ┊  13  14 |    15 |  16 |  17  18
+valor : 28 |   7  11 ┊   2   2 |    11 |   9 |   4  12
+color : AB |   W   W ┊   W   W |  W:MB |  MB |   W   W
+         T1   └──T2─┘   └──T3─┘   └─T4┘    T5   └──T6─┘
+
+### QU0260 (G33 ┊ G34)
+cuerda: 64 |  65 ┊  66 |    67 |  68 |  69
+valor :  4 |   3 ┊   5 |     6 |   2 |  11
+color : AB |  MB ┊  RL |  0B:W |  LA |   W
+         T1    T2    T3   └─T4┘    T5    T6
+
+### QU0294 (G1 ┊ G2)
+cuerda:     1 |     2 ┊   3 |  4 |      5 |   6
+valor :     ? |     ? ┊   ? |  ? |      ? |   ?
+color : MB:CB |  AB:W ┊  AB |  W |  AB:MB |  AB
+        └─T1─┘   └─T2┘    T3   T4   └─T5─┘    T6
+
+### QU0296 (G14 ┊ G15)
+cuerda: 56 |  57 ┊  58 |  59 |  60 |    61
+valor :  7 |   2 ┊   5 |   ? |   3 |     1
+color : YB |  RL ┊  YB |  RL |   W |  KB:W
+         T1    T2    T3    T4    T5   └─T6┘
+
+### QU0317 (G3 ┊ G4)
+cuerda:   5 |     6 ┊     7 |   8 |    9 |   10
+valor : 153 |  1261 ┊  1389 |  40 |  484 |  677
+color :   W |    RL ┊     W |  KB |    W |   RL
+        └T1┘   └─T2┘   └─T3┘    T4   └T5┘   └T6┘
+
+### QU0398 (G1 ┊ G2)
+cuerda:    1 |   2 ┊     3 |   4 |             5 |     6
+valor :    4 |  26 ┊     ? |  26 |             2 |     9
+color : AB:W |   W ┊  AB:W |  MB |  HB | HB:W:KB |  AB:W
+        └─T1┘    T2   └─T3┘    T4   └─────T5────┘   └─T6┘
+
+### QU0405 (G1 ┊ G2)
+cuerda:   1 |    2 ┊   3    4 |     5 |     6 |   7
+valor : 100 |  108 ┊   ?  100 |     ? |   301 |   ?
+color :   W |   AB ┊  AB   AB |  KB:W |  AB:W |  BG
+        └T1┘   └T2┘   └──T3──┘   └─T4┘   └─T5┘    T6
+
+### QU0418 (G14 ┊ G15)
+cuerda: 41 |    42 ┊    43 |  44 |  45 |  46
+valor : 32 |    15 ┊     ? |   ? |   5 |  20
+color :  W |  GG:W ┊  MB:W |  KB |  LG |   W
+         T1   └─T2┘   └─T3┘    T4    T5    T6
+
+### QU0418 (G28 ┊ G29)
+cuerda: 94 |  95 ┊  96 |  97 |  98 |  99
+valor :  5 |   6 ┊   5 |   3 |   6 |   2
+color : MB |   W ┊  MB |   W |  MB |   W
+         T1    T2    T3    T4    T5    T6
+
+### QU0421 (G37 ┊ G38)
+cuerda:  234 |    235    236    237    238    239 ┊    240 |    241    242 |  243 |    244    245
+valor :    1 |      4      4     26      4      3 ┊      1 |      3      3 |   16 |      3      2
+color : AB-W |  MB-AB  MB-AB  MB-AB  MB-AB  MB-AB ┊  AB-HB |  HB-AB  HB-AB |   AB |  HB-AB  HB-AB
+        └─T1┘   └───────────────T2───────────────┘   └─T3─┘   └─────T4────┘   └T5┘   └─────T6────┘
+
+### QU0421 (G39 ┊ G40)
+cuerda:   246    247    248    249    250 |    251 ┊  252  253 |    254 |  255 |    256    257
+valor :     1      5      3     20      2 |      1 ┊    1    2 |      2 |   30 |      ?      1
+color : HB-AB  HB-AB  HB-AB  HB-AB  HB-AB |  MB-AB ┊   AB   AB |  MB:AB |   AB |  HB:AB  HB:AB
+        └───────────────T1───────────────┘   └─T2─┘   └───T3──┘   └─T4─┘   └T5┘   └─────T6────┘
+
+### QU0428 (G7 ┊ G8)
+cuerda: 14 |    15 ┊  16 |    17 |  18 |  19
+valor : 10 |    12 ┊  13 |    10 |  21 |  11
+color :  W |  HB:W ┊  G0 |  RL:W |  HB |   W
+         T1   └─T2┘    T3   └─T4┘    T5    T6
+
+### QU0434 (G10 ┊ G11)
+cuerda: 50 |  51 ┊     52 |     53 |     54     55 |     56     57     58
+valor :  ? |   ? ┊      ? |     10 |      ?     10 |     10      ?     10
+color : KB |  MB ┊  GG:MB |  BG:MB |  GG:AB  GG:AB |  GG:MB  GG:MB  GG:MB
+         T1    T2   └─T3─┘   └─T4─┘   └─────T5────┘   └────────T6────────┘
+
+### QU0473 (G5 ┊ G6)
+cuerda: 33  34  35  36  37  38 |      39      40      41      42      43      44 ┊    45    46    47    48    49    50    51    52    53    54 |    55 |    56 |  57  58  59  60  61  62
+valor :  1   1   1   5   2   ? |       1       5       2       5       1       2 ┊     1     6     1     9     2     3     1     8     1   102 |     2 |     3 |   ?   ?   ?   ?   ?   ?
+color : AB  AB  AB  AB  AB  AB |  KB | W  KB | W  KB | W  KB | W  KB | W  KB | W ┊  AB:W  AB:W  AB:W  AB:W  AB:W  AB:W  AB:W  AB:W  AB:W  AB:W |  MB:W |  AB:W |  KB  KB  KB  KB  KB  KB
+        └──────────T1─────────┘   └──────────────────────T2─────────────────────┘   └────────────────────────────T3───────────────────────────┘   └─T4┘   └─T5┘   └──────────T6─────────┘
+
+### QU0485 (G2 ┊ G3)
+cuerda:  3   4   5 |      6 ┊   7 |   8 |   9  10  11 |     12
+valor :  ?   ?   ? |      ? ┊   ? |   ? |   ?  50   ? |      ?
+color : AB  AB  AB |  BL:AB ┊  KB |  MB |  AB  AB  AB |  BL:AB
+        └────T1───┘   └─T2─┘    T3    T4   └────T5───┘   └─T6─┘
+
+### QU0485 (G41 ┊ G42)
+cuerda: 203 |  204  205 ┊  206 |  207  208 |  209 |  210
+valor :   ? |    ?    ? ┊    8 |    ?    ? |    7 |    4
+color :   W |   AB   AB ┊   AB |    W    W |   AB |    W
+        └T1┘   └───T2──┘   └T3┘   └───T4──┘   └T5┘   └T6┘
+
+### QU0497 (G1 ┊ G2)
+cuerda:   1 |   2 ┊  3 |   4 |   5 |   6
+valor : 280 |  30 ┊  ? |   ? |  30 |   ?
+color :   W |  AB ┊  W |  NB |  AB |  KB
+        └T1┘    T2   T3    T4    T5    T6
+
+### QU0499 (G25 ┊ G26)
+cuerda:  106 |  107   108 ┊  109 |  110 |  111 |  112
+valor : 1907 |   47  1860 ┊    ? |    ? |    ? |    ?
+color :    W |   NB    NB ┊    W |   NB |    W |   NB
+        └─T1┘   └───T2───┘   └T3┘   └T4┘   └T5┘   └T6┘
+
+### QU0504 (G4 ┊ G5)
+cuerda:   15 |   16  17 ┊  18   19   20  21 |   22   23   24 |  25 |  26   27
+valor :    ? |  185   ? ┊  14  147  150  10 |  280  150  101 |  20 |  50  110
+color : W:MB |   AB  AB ┊  AB   AB   AB  AB |   NB   NB   NB |   W |  AB   AB
+        └─T1┘   └──T2──┘   └───────T3──────┘   └─────T4─────┘    T5   └──T6──┘
+
+### QU0506 (G13 ┊ G14)
+cuerda: 157  158 |  159  160 ┊   161 |  162 |  163 |  164
+valor :  90    4 |    ?   17 ┊    40 |   40 |   80 |   20
+color :  MB   MB |   BG   BG ┊  W:MB |   MB |   BG |    W
+        └───T1──┘   └───T2──┘   └─T3┘   └T4┘   └T5┘   └T6┘
+
+### QU0542 (G8 ┊ G9)
+cuerda:   37 |    38 ┊    39 |  40 |  41 |     42
+valor :    ? |     ? ┊     ? |   ? |   ? |      ?
+color : AB%W |  MB:W ┊  MB%W |   W |  MB |  RB%AB
+        └─T1┘   └─T2┘   └─T3┘    T4    T5   └─T6─┘
+
+### QU0552 (G3 ┊ G4)
+cuerda:  7 |     8 ┊   9 |  10 |  11 |    12
+valor : 20 |   133 ┊  40 |  40 |  40 |    40
+color : MB |  W:MB ┊  R0 |  RL |  BG |  W:RM
+         T1   └─T2┘    T3    T4    T5   └─T6┘
+
+### QU0560 (G9 ┊ G10)
+cuerda: 47 |  48  49 ┊  50 |  51  52 |  53 |  54
+valor :  ? |   ?   ? ┊   ? |   ?   ? |   ? |   ?
+color : MB |   W   W ┊  MB |   W   W |  MB |   W
+         T1   └──T2─┘    T3   └──T4─┘    T5    T6
+
+### QU0572 (G12 ┊ G13)
+cuerda: 88 |  89  90 ┊  91  92  93  94  95 |    96 |    97 |  98
+valor :  ? |   5  57 ┊   2  10  19   2   4 |     8 |     6 |   4
+color : KB |   W   W ┊  AB  AB  AB  AB  AB |  W:KB |  W:TG |  AB
+         T1   └──T2─┘   └────────T3───────┘   └─T4┘   └─T5┘    T6

@@ -1,0 +1,5 @@
+nivel,real,azar_media,azar_max,p
+N1 5-7 tramos alternantes en 1-2 grupos,46,80.4,97,1.0
+N2 exactamente 6 tramos,19,29.0,41,0.995
+N3 no es tabla repetida,11,20.1,33,0.995
+"N4 + repetición interna (AA/AAA/ABAB, >=10)",0,0.7,4,1.0
