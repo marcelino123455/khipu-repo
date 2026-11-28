@@ -1,0 +1,3656 @@
+[00:00:02] Hola, ¿cómo están? Bienvenidos a la Hagatón Global del Kipu.
+[00:00:26] Primero me gustaría escucharlos. ¿Cómo están? ¿Qué tal? ¿Qué tal están?
+[00:00:30] Estamos un viernes en la noche. Pues no todos están programando ni tampoco están esperando.
+[00:00:37] Mejor dicho, lo normal sería pasar un viernes descansando. Estamos acá a punto de programar.
+[00:00:43] ¿Cómo se sienten? Bien. Más fuerte. Bien. Está muy bajito.
+[00:00:52] ¿Cómo se sienten? Bien. Súper. Ok. Vale. Pues nada, muchas gracias de hecho por haber asistido a este magno evento.
+[00:01:03] La idea es poder nosotros, como ya mencionaron y probablemente ya saben un poco acerca de cómo hemos estado viendo alrededor de este lugar,
+[00:01:12] pues estamos aquí para no solamente aprender mucho más acerca del Kipu, sino también para poder comenzar a construir soluciones en base a ello.
+[00:01:19] Entonces, es por eso que les presentamos la Hagatón del Kipu, que es este 27 al 29 de noviembre.
+[00:01:24] Datos curiosos. Es que tenemos gente participando en muchas partes del mundo, así que ya saben, vamos a poder estar viendo no solamente personas dentro del instituto,
+[00:01:35] sino también están participando personas dentro de Chile, Colombia, etcétera.
+[00:01:42] Entonces, ¿cómo nació esto? Pues la idea es un proyecto bastante interesante, la verdad.
+[00:01:49] Estamos hablando no solamente del instituto, tiene el nombre del Kipu como tal, sino que este es un instrumento de cuerdas que comunicaba información acerca de nudos, colores, etcétera.
+[00:02:03] Y en base a eso es que vamos a estar construyendo herramientas para ello.
+[00:02:07] Y bueno, antes de yo también poder pasarme a hablar mucho más acerca de todo lo que vamos a estar viviendo en la Hagatón,
+[00:02:13] me gustaría primero darle el pase al ingeniero Julio, el profesor Julio, que es no solamente el jefe de la División de Sistemas,
+[00:02:22] sino que también ha sido una persona que nos está apoyando en la dirección de este evento.
+[00:02:26] Así que, puertas palmas al profesor Julio.
+[00:02:32] Gracias. Muy buenas tardes a todos.
+[00:02:38] Sí, chicos, qué gusto verlos. Gracias también por asistir.
+[00:02:42] Quiero saludar primeramente a quienes han sido los creadores de esta idea,
+[00:02:49] al señor Roberto Portugal, nuestro gerente general y fundador de nuestra corporación Kipu,
+[00:02:55] a la doctora Rudy Félix Quillama, nuestra directora general,
+[00:02:59] estimados también representantes del proyecto Kipu e Inca Lab,
+[00:03:04] que es el Laboratorio de Innovación y Calidad.
+[00:03:06] Quiero saludar también a los representantes de la Hagatón,
+[00:03:10] al arqueólogo Alejo Rojas.
+[00:03:13] Quiero también hacer extensivo este saludo a los jurados, a los mentores
+[00:03:19] y sobre todo, queridos jóvenes e investigadores, programadores y participantes
+[00:03:25] que hoy nos acompañan aquí, en nuestra sede desde San Sebastián,
+[00:03:30] en el corazón del Cusco,
+[00:03:33] y desde distintos rincones del mundo a través de la virtualidad.
+[00:03:36] Sean todos bienvenidos a la Hagatón Internacional 2026,
+[00:03:41] que tiene como título Descifrando el Kipu con la Inteligencia Artificial.
+[00:03:48] No es casualidad que nuestra institución lleve con profundo orgullo el nombre de Kipu.
+[00:03:55] Siglos atrás, nuestros ancestros incas crearon en los Andes
+[00:03:59] es el primer gran sistema de almacenamiento, codificación y transmisión de datos
+[00:04:04] de nuestra historia, cuerdas y nudos cargados de sabiduría, memoria y ciencia.
+[00:04:11] Hoy, en pleno siglo XXI, en un mundo vertiginoso y profundamente tecnológico,
+[00:04:16] en la Corporación Kipu, asumimos una misión sagrada,
+[00:04:21] ser guardianes y transmisores de nuestro legado ancestral,
+[00:04:25] proyectándolo con visión de futuro hacia las fronteras,
+[00:04:29] que en este caso viene a ser la Inteligencia Artificial.
+[00:04:33] Desde la visión funcional de nuestro gerente fundador, el señor Roberto Portugal,
+[00:04:39] pasando por el liderazgo cercano y transformador de nuestra querida directora general,
+[00:04:44] la doctora Rudy Félix Quillama, hasta cada miembro de nuestra plana administrativa
+[00:04:49] y cada docente en nuestras aulas, vivimos la convicción
+[00:04:53] de que la verdadera innovación tecnológica no olvida sus raíces,
+[00:05:00] por el contrario, se nutre de ellas.
+[00:05:03] Por eso, la formación de nuestros estudiantes no sólo se mide
+[00:05:07] en una formación profesional de clase mundial,
+[00:05:09] ni en las líneas de códigos o algoritmos para los jóvenes
+[00:05:13] del programa de desarrollo de sistemas de información,
+[00:05:16] sino en los cinco pilares milenarios que nuestra lengua madre,
+[00:05:21] el quechua, nos han guiado en cada paso de nuestra comunidad educativa
+[00:05:26] y que hoy cobran vida en esta maratón tecnológica.
+[00:05:31] Quiero leer justamente estos cinco valores que enmarcan
+[00:05:34] a nuestra institución, a la corporación Kipu.
+[00:05:38] Y en este caso, vamos a hablar primero del Kausai,
+[00:05:42] que porque cada solución que desarrollen en estos tres días,
+[00:05:46] el 27, 28 y 29 de noviembre,
+[00:05:49] busque esforzar el buen vivir y dar forma a un futuro mejor
+[00:05:54] para la humanidad.
+[00:05:56] El Munaí, porque la ciencia y la tecnología
+[00:06:00] sólo tienen sentido cuando nacen del amor profundo
+[00:06:04] por nuestra cultura, por la naturaleza,
+[00:06:07] por uno mismo y por el prójimo.
+[00:06:10] El Aini, porque esta jacatón no es una competencia aislada,
+[00:06:16] sino una fiesta de reciprocidad
+[00:06:18] donde equipos formados por cuatro talentos
+[00:06:22] se unen para potenciar la inteligencia colectiva.
+[00:06:26] El Yachai, porque aquí vivimos y venimos
+[00:06:30] con una mente abierta
+[00:06:31] y la humildad del eterno aprendiz,
+[00:06:35] dispuestos no sólo a aprender, desaprender
+[00:06:38] y reaprender frente al misterio fascinante
+[00:06:41] que son los Kipus.
+[00:06:43] Y el Yankai, porque durante estas jornadas
+[00:06:47] pondremos el corazón, la disciplina y la mente entera
+[00:06:51] en el trabajo que transforma ideas en realidades.
+[00:06:56] Queridos participantes y público en general,
+[00:06:59] el desafío que tienen frente a ustedes es histórico.
+[00:07:03] Analizar, modelar y aplicar inteligencia artificial
+[00:07:06] para descifrar el Kipu significa atender un puente vivo
+[00:07:11] entre la sabiduría de los Kipu Kamayoh del Tahuantinsuyo
+[00:07:16] y los científicos de datos del mañana.
+[00:07:20] Con este encuentro internacional,
+[00:07:22] la Corporación Kipu reafirma su compromiso
+[00:07:25] de seguir aportando al estudio
+[00:07:27] y perseverancia y perseveración también del patrimonio andino
+[00:07:32] usando las herramientas más avanzadas de nuestro tiempo.
+[00:07:36] A nombre de toda la familia Kipu,
+[00:07:38] les deseo unas jornadas llenas de creatividad,
+[00:07:42] compañerismo y descubrimiento.
+[00:07:45] Que la sabiduría de nuestros ancestros
+[00:07:47] ilumine sus algoritmos
+[00:07:49] y que el AINI guíe cada uno de sus proyectos.
+[00:07:53] Con mucha emoción y orgullo,
+[00:07:56] declaro oficialmente inaugurado
+[00:07:58] la Jacatón Internacional 2026
+[00:08:01] Descifrando el Kipu con la Inteligencia Artificial.
+[00:08:05] ¡Causach un Kipu!
+[00:08:08] ¡Causach un Cusco!
+[00:08:10] Muchos éxitos a todos. Gracias.
+[00:08:55] Bueno, entonces,
+[00:08:57] bajo esas gratas palabras del profesor Julio,
+[00:08:59] creo que ya podemos dar inaugurada la Jacatón.
+[00:09:02] Este espacio, más que nada,
+[00:09:03] es para poder comentarles un poco más acerca de las bases
+[00:09:05] cómo van a ser calificados,
+[00:09:06] de qué se va a tratar esta Jacatón,
+[00:09:08] cuál es el motivo que nos reúne a todos el día de hoy.
+[00:09:12] Ya hemos hablado un poco acerca del Kipu,
+[00:09:13] así que me voy a saltar esta parte.
+[00:09:15] La idea de todo esto es que
+[00:09:17] los incas nos han dejado un gran elemento
+[00:09:19] que, más allá de tener un montón de categorías,
+[00:09:22] es un elemento completamente programable.
+[00:09:23] Y es por eso que juntamos
+[00:09:24] a los mejores programadores, historiadores, arqueólogos,
+[00:09:27] entre otras profesiones,
+[00:09:28] a que puedan desarrollar soluciones en base a ello.
+[00:09:33] El problema, de hecho, nació mucho antes.
+[00:09:35] Hay muchas fuentes de datos sobre los Kipus.
+[00:09:40] El problema principal es que estas bases de datos
+[00:09:44] a veces tienen datos mezclados.
+[00:09:46] Pueden no solamente a veces haber Kipus falsos,
+[00:09:48] sino que también a veces hay datos
+[00:09:50] que tal vez no son tan relevantes
+[00:09:52] para su clasificación, entre otros.
+[00:09:53] Nos hemos dado la tarea.
+[00:09:56] De hecho, quiero dar más bien un reconocimiento
+[00:09:59] a Alejo, a María, a Anthony, a David, a Martín,
+[00:10:03] porque nos han estado ayudando
+[00:10:04] no solamente a poder pulir esta base de datos,
+[00:10:07] sino que también sea una fuente exacta
+[00:10:09] para que todos ustedes puedan estar
+[00:10:10] creando soluciones el día de hoy.
+[00:10:12] Así que es un fuerte aplauso
+[00:10:13] a todas las personas que nos están ayudando para esto.
+[00:10:16] Entonces, bueno, como mencionaba,
+[00:10:23] ya hay una base de datos lista.
+[00:10:26] Y la idea, más que nada, bueno,
+[00:10:29] antes de eso, pues hablar un poco acerca
+[00:10:30] de los organizadores,
+[00:10:32] las entidades que están detrás de este evento,
+[00:10:35] no solamente Sin Calab,
+[00:10:36] el proyecto Kipu,
+[00:10:37] organizado por, bueno,
+[00:10:39] la institución como tal
+[00:10:40] que nos está reuniendo ahora.
+[00:10:42] Pero la idea de todo esto
+[00:10:43] es que estamos aquí,
+[00:10:44] no solamente reunidos
+[00:10:45] para poder construir,
+[00:10:47] sino también aprender.
+[00:10:48] De hecho, en estos días
+[00:10:49] he estado aprendiendo un montón
+[00:10:50] acerca de Kipus
+[00:10:51] y pues me gustaría que ustedes
+[00:10:52] también puedan tener
+[00:10:53] la misma experiencia
+[00:10:54] que hemos tenido con estos datos.
+[00:10:59] Entonces, bueno, ahora sí.
+[00:11:00] ¿Qué construir?
+[00:11:01] Creo que podemos pasar a la página web.
+[00:11:03] Ahí está muchísimo más claro.
+[00:11:06] Tenemos una base de datos,
+[00:11:07] como mencionaba,
+[00:11:08] bastante filtrada.
+[00:11:09] Tiene más o menos aproximadamente
+[00:11:11] como 600 Kipus.
+[00:11:15] Sí, creo que es la segunda.
+[00:11:18] Sí, es una base de datos
+[00:11:21] de más o menos unos 600 Kipus.
+[00:11:23] La idea es que nosotros
+[00:11:24] podamos agruparnos
+[00:11:25] de grupos de dos a cuatro personas
+[00:11:27] y podamos comenzar
+[00:11:27] a construir herramientas
+[00:11:29] que puedan ayudarnos a entender
+[00:11:30] qué significan
+[00:11:31] todos estos datos en sí.
+[00:11:33] Siguiente, por favor.
+[00:11:35] Vamos a estar compitiendo.
+[00:11:37] Tenemos tres tipos de premios.
+[00:11:38] El primero son 2.500 soles,
+[00:11:41] más un regalo,
+[00:11:43] es una réplica de equipo
+[00:11:45] y una publicación.
+[00:11:46] En segundo lugar,
+[00:11:47] tenemos 1.500 soles,
+[00:11:49] también una réplica
+[00:11:49] y una publicación
+[00:11:50] y para el tercer lugar,
+[00:11:51] 800 soles.
+[00:11:53] La idea de aquí
+[00:11:53] es que nosotros podamos,
+[00:11:55] no solamente,
+[00:11:56] como mencionaba,
+[00:11:57] tenemos tres preguntas principales
+[00:11:59] para poder responder.
+[00:12:00] La idea es que entre los grupos
+[00:12:01] puedan elegir
+[00:12:02] cuál es la pregunta
+[00:12:02] que mejor se adapte
+[00:12:03] o la solución
+[00:12:04] que mejor se adapte
+[00:12:05] a esas tres preguntas
+[00:12:06] y poder presentarla
+[00:12:07] en el día final.
+[00:12:09] ¿Podemos ir a las tres preguntas?
+[00:12:10] Creo que está en la parte de arriba.
+[00:12:15] Sí.
+[00:12:16] Entonces, tenemos tres preguntas
+[00:12:17] para poder resolver.
+[00:12:18] La primera es la pregunta
+[00:12:19] sobre patrones.
+[00:12:20] ¿Qué equipos del corpus,
+[00:12:22] el corpus es lo que les vamos
+[00:12:23] a estar presentando
+[00:12:24] el día de hoy,
+[00:12:25] presentan patrones estructurales
+[00:12:27] o numéricos,
+[00:12:28] cromáticos,
+[00:12:29] compatibles
+[00:12:29] con el modelo etnohistórico?
+[00:12:31] La segunda pregunta
+[00:12:32] es que esperamos nosotros
+[00:12:33] que puedan seleccionar
+[00:12:34] cinco equipos
+[00:12:35] de la base de 600
+[00:12:36] que tenemos.
+[00:12:37] ¿Cuáles son esos cinco equipos
+[00:12:38] arqueológicos del corpus
+[00:12:40] que mejor representan
+[00:12:41] el género
+[00:12:41] del modelo etnohistórico
+[00:12:43] y qué evidencias
+[00:12:43] pueden respaldar ello?
+[00:12:45] Y por último
+[00:12:46] es la evidencia.
+[00:12:47] ¿Cómo demostrar
+[00:12:48] que las correspondencias
+[00:12:48] identificadas
+[00:12:49] responden a una regularidad
+[00:12:50] verificable
+[00:12:51] y no a una coincidencia?
+[00:12:53] De todas maneras,
+[00:12:53] si tienen alguna duda
+[00:12:54] extra sobre estas
+[00:12:55] tres preguntas,
+[00:12:56] de hecho,
+[00:12:57] vamos a tener a continuación
+[00:12:58] una charla,
+[00:12:59] una ponencia
+[00:13:00] que nos va a poder
+[00:13:00] ahondar
+[00:13:01] entre estas tres preguntas
+[00:13:03] y responder
+[00:13:03] que sobre todo
+[00:13:04] nos va a solucionar
+[00:13:05] un poco
+[00:13:05] cómo es que vamos
+[00:13:06] a estar solucionando
+[00:13:07] mejor dicho
+[00:13:09] lo que vamos a estar
+[00:13:11] trabajando
+[00:13:11] en estos días.
+[00:13:13] Eso es un poco
+[00:13:14] para poder comentarles
+[00:13:15] más bien
+[00:13:15] algo extra
+[00:13:16] es que
+[00:13:17] junto con Antonio
+[00:13:18] hemos participado
+[00:13:19] en muchos jocatones
+[00:13:19] anteriormente
+[00:13:20] y de hecho
+[00:13:21] creo que esta es
+[00:13:22] una de las pocas jocatones
+[00:13:23] que hemos visto
+[00:13:24] que hay perfiles variados,
+[00:13:25] hay perfiles
+[00:13:26] de historia,
+[00:13:27] arqueólogos como tal
+[00:13:28] y también programadores.
+[00:13:30] Es muy difícil
+[00:13:30] poder juntar
+[00:13:31] a personas
+[00:13:31] con pacros
+[00:13:33] tan diferentes
+[00:13:34] y de hecho
+[00:13:35] es algo muy grato
+[00:13:37] ver que la institución
+[00:13:38] esté apostando
+[00:13:39] bastante por esto
+[00:13:40] el desarrollo
+[00:13:41] de herramientas
+[00:13:41] con inteligencia artificial
+[00:13:42] y sobre todo
+[00:13:44] poder ver
+[00:13:44] a todos ustedes
+[00:13:45] que estén muy entusiasmados
+[00:13:46] de querer participar
+[00:13:47] en ello.
+[00:13:48] De hecho
+[00:13:48] y creo realmente
+[00:13:49] que lo que vamos a tener
+[00:13:51] el tipo de soluciones
+[00:13:51] que vamos a estar teniendo
+[00:13:52] en esta jocatón
+[00:13:54] van a ayudar
+[00:13:54] no solamente
+[00:13:55] a nosotros
+[00:13:56] a querer aprender
+[00:13:56] mucho más
+[00:13:57] sino que van a ayudar
+[00:13:57] a las personas
+[00:13:59] a los arqueólogos
+[00:13:59] como tal
+[00:14:00] a las personas
+[00:14:00] que están el día
+[00:14:01] en el campo
+[00:14:02] trabajando con estas herramientas
+[00:14:03] a poder llegar
+[00:14:04] mucho más lejos
+[00:14:05] en sus publicaciones
+[00:14:07] en sus trabajos
+[00:14:09] como tal
+[00:14:09] y no solamente eso
+[00:14:10] sino que vamos a poder
+[00:14:11] llegar a entender
+[00:14:11] mucho mejor la historia
+[00:14:12] y bueno
+[00:14:14] eso es un poco
+[00:14:15] acerca de lo que les quería
+[00:14:16] comentar
+[00:14:17] a todos ustedes
+[00:14:18] y ahora sí creo
+[00:14:19] que podemos pasar
+[00:14:20] a poder explicar
+[00:14:22] mucho mejor
+[00:14:23] las tres preguntas
+[00:14:24] que vamos a estar
+[00:14:25] solucionando
+[00:14:26] para eso
+[00:14:27] quiero presentar
+[00:14:28] al arqueólogo
+[00:14:29] Alejo Rojas
+[00:14:30] pues una breve intro
+[00:14:32] sobre Alejo
+[00:14:33] es que
+[00:14:34] Alejo es
+[00:14:36] no solamente
+[00:14:36] el principal organizador
+[00:14:38] y la persona
+[00:14:39] que está detrás
+[00:14:40] de todo este movimiento
+[00:14:41] sino también
+[00:14:42] es
+[00:14:43] el principal apoyo
+[00:14:46] del organizador
+[00:14:46] del proyecto
+[00:14:47] y hasta jacatón
+[00:14:48] Kipu como tal
+[00:14:49] y bueno
+[00:14:50] gracias a él
+[00:14:50] es que vamos a poder
+[00:14:51] estar
+[00:14:51] no solamente
+[00:14:52] teniendo como datos
+[00:14:53] de acceso
+[00:14:54] la base de datos
+[00:14:55] que tenemos
+[00:14:55] sino también
+[00:14:56] poder solucionarte
+[00:14:57] siéntanse libres
+[00:14:58] de poder hacerle
+[00:14:59] todo tipo de preguntas
+[00:15:00] creo que es la persona
+[00:15:00] que más conoce
+[00:15:01] de Kipu
+[00:15:01] que conozco en sí
+[00:15:03] entonces eso
+[00:15:04] un breve aplauso
+[00:15:04] para Alejo Rojas
+[00:15:05] bueno
+[00:15:14] buenas noches
+[00:15:16] gracias a
+[00:15:18] los organizadores
+[00:15:19] de la institución
+[00:15:20] a los especialistas
+[00:15:23] en conducir
+[00:15:25] estas sesiones
+[00:15:26] de esos tres días
+[00:15:27] la reunión
+[00:15:30] de hoy
+[00:15:31] que nos convoca
+[00:15:32] es el inicio
+[00:15:32] de un evento
+[00:15:33] muy significativo
+[00:15:35] es un evento
+[00:15:38] en realidad
+[00:15:38] de carácter
+[00:15:39] excepcional
+[00:15:40] pocas veces
+[00:15:42] en la historia
+[00:15:42] de la humanidad
+[00:15:44] se plantea
+[00:15:45] el desafío
+[00:15:46] de resolver
+[00:15:46] un problema
+[00:15:47] complejo
+[00:15:49] o aparentemente
+[00:15:51] irresoluble
+[00:15:52] y en la cual
+[00:15:55] se han embarcado
+[00:15:56] distintas generaciones
+[00:15:57] de investigadores
+[00:15:58] y desde perspectivas
+[00:16:01] muy diversas
+[00:16:02] entonces
+[00:16:03] el tema
+[00:16:04] del desafío
+[00:16:05] del Kipu
+[00:16:06] es un enigma
+[00:16:07] pendiente
+[00:16:09] en la historia
+[00:16:09] que se aborde
+[00:16:11] en esta oportunidad
+[00:16:12] entonces
+[00:16:12] en esa medida
+[00:16:15] en esa magnitud
+[00:16:16] debería
+[00:16:18] reconocerse
+[00:16:20] el escenario
+[00:16:22] que se presenta hoy
+[00:16:23] la posibilidad
+[00:16:25] la posibilidad
+[00:16:25] de abordar
+[00:16:26] directamente
+[00:16:27] y realizar
+[00:16:28] pasos significativos
+[00:16:31] un nivel
+[00:16:34] de aproximación
+[00:16:35] máxima
+[00:16:36] en este primer
+[00:16:37] esfuerzo
+[00:16:38] de una serie
+[00:16:39] de eventos
+[00:16:40] que se van
+[00:16:41] a realizar
+[00:16:42] en la institución
+[00:16:45] esto entonces
+[00:16:46] está programado
+[00:16:46] entonces
+[00:16:47] la idea sería
+[00:16:48] de que
+[00:16:48] nos concentremos
+[00:16:50] en la naturaleza
+[00:16:51] del desafío
+[00:16:51] que es
+[00:16:53] desarrollado
+[00:16:55] en un contexto
+[00:16:56] específico
+[00:16:58] que es
+[00:16:58] justamente
+[00:16:59] el de la
+[00:17:00] del Cusco
+[00:17:03] nuclear
+[00:17:04] del área
+[00:17:06] metropolitana
+[00:17:06] de la sociedad
+[00:17:07] inca
+[00:17:08] entonces
+[00:17:08] es un
+[00:17:11] escenario
+[00:17:12] adecuado
+[00:17:12] y el momento
+[00:17:13] oportuno
+[00:17:14] además
+[00:17:14] porque
+[00:17:15] tenemos
+[00:17:15] el desarrollo
+[00:17:18] de la
+[00:17:19] tecnología
+[00:17:20] en general
+[00:17:21] en su
+[00:17:21] nivel
+[00:17:22] de expresión
+[00:17:23] máxima
+[00:17:24] vamos a ver
+[00:17:25] un poco
+[00:17:25] las presentaciones
+[00:17:27] me ayudan
+[00:17:28] mejor
+[00:17:28] vamos a
+[00:17:31] desarrollar
+[00:17:34] un poco
+[00:17:34] el contenido
+[00:17:35] de las
+[00:17:36] de dos
+[00:17:38] presentaciones
+[00:17:39] una seguida
+[00:17:39] de otra
+[00:17:40] y nos quedamos
+[00:17:41] en la primera
+[00:17:43] que
+[00:17:43] es
+[00:17:46] digamos
+[00:17:47] dos
+[00:17:48] contenidos
+[00:17:48] temáticos
+[00:17:49] que están
+[00:17:49] reflejando
+[00:17:50] la idea
+[00:17:51] general
+[00:17:51] del sistema
+[00:17:52] para el
+[00:17:53] propósito
+[00:17:54] de abordarlo
+[00:17:54] directamente
+[00:17:55] en este
+[00:17:56] evento
+[00:17:56] denominado
+[00:17:57] hackathon
+[00:17:58] global
+[00:17:59] porque
+[00:18:00] involucra
+[00:18:01] el compromiso
+[00:18:02] o la
+[00:18:03] participación
+[00:18:04] más diversa
+[00:18:05] posible
+[00:18:06] y siempre
+[00:18:06] generado
+[00:18:07] desde la
+[00:18:07] institución
+[00:18:08] y dentro
+[00:18:09] de la
+[00:18:10] región
+[00:18:10] del
+[00:18:11] Cusco
+[00:18:11] como
+[00:18:14] escenario
+[00:18:16] adecuado
+[00:18:16] entonces
+[00:18:17] vamos a
+[00:18:19] empezar
+[00:18:19] un poco
+[00:18:19] con la
+[00:18:20] idea
+[00:18:20] general
+[00:18:20] del
+[00:18:21] sistema
+[00:18:21] que
+[00:18:22] consiste
+[00:18:22] en
+[00:18:23] un
+[00:18:25] sistema
+[00:18:26] de
+[00:18:26] información
+[00:18:26] que es
+[00:18:27] muy
+[00:18:28] conocido
+[00:18:28] pero
+[00:18:29] pocas veces
+[00:18:30] comprendido
+[00:18:31] en su
+[00:18:32] dimensión
+[00:18:34] o expresión
+[00:18:35] máxima
+[00:18:36] porque
+[00:18:37] el tema
+[00:18:38] es definir
+[00:18:39] pues
+[00:18:40] las
+[00:18:40] características
+[00:18:41] fundamentales
+[00:18:43] o la
+[00:18:43] naturaleza
+[00:18:44] mínima
+[00:18:44] del
+[00:18:45] sistema
+[00:18:45] que
+[00:18:46] para el
+[00:18:47] caso
+[00:18:47] particular
+[00:18:48] es pues
+[00:18:49] la unidad
+[00:18:50] mínima
+[00:18:51] de información
+[00:18:52] la que define
+[00:18:53] el sistema
+[00:18:54] el nudo
+[00:18:55] la existencia
+[00:18:56] la presencia
+[00:18:57] del elemento
+[00:18:58] mínimo
+[00:18:58] es
+[00:19:00] la que define
+[00:19:01] el cuerpo
+[00:19:02] completo
+[00:19:03] orgánico
+[00:19:05] del sistema
+[00:19:06] de información
+[00:19:06] entonces
+[00:19:07] equipo
+[00:19:08] como sabemos
+[00:19:09] define al nudo
+[00:19:10] específico
+[00:19:11] es un término
+[00:19:12] quecho
+[00:19:12] y
+[00:19:13] por
+[00:19:15] derivación
+[00:19:16] se denomina
+[00:19:18] a la estructura
+[00:19:19] de cuerdas
+[00:19:19] anudadas
+[00:19:20] al conjunto
+[00:19:21] de
+[00:19:22] cuerdas
+[00:19:26] en distintos
+[00:19:27] digamos
+[00:19:28] ordenamientos
+[00:19:29] la misma
+[00:19:31] definición
+[00:19:31] de equipo
+[00:19:32] y finalmente
+[00:19:33] la instancia
+[00:19:34] máxima
+[00:19:35] de la
+[00:19:36] definición
+[00:19:37] del equipo
+[00:19:38] es cuando
+[00:19:39] el corpus
+[00:19:40] ya no solamente
+[00:19:41] integra
+[00:19:41] la estructura
+[00:19:42] material
+[00:19:43] sino también
+[00:19:44] la lógica
+[00:19:44] instalada
+[00:19:45] dentro del equipo
+[00:19:45] y por tanto
+[00:19:46] es un sistema
+[00:19:47] de información
+[00:19:48] complejo
+[00:19:50] en su máxima
+[00:19:51] expresión
+[00:19:51] bueno
+[00:19:54] en la imagen
+[00:19:55] en la imagen central
+[00:19:55] tenemos un personaje
+[00:19:56] que es
+[00:19:57] el
+[00:19:57] representante
+[00:20:00] la
+[00:20:02] persona
+[00:20:04] que refleja
+[00:20:04] la institución
+[00:20:05] en ese caso
+[00:20:06] es el
+[00:20:07] equipo
+[00:20:08] camayo
+[00:20:08] y en la imagen
+[00:20:09] clásica
+[00:20:09] de Guamampo
+[00:20:10] Mayala
+[00:20:10] pues tenemos
+[00:20:11] la idea
+[00:20:11] de la estructura
+[00:20:13] en su
+[00:20:14] desplegada
+[00:20:16] en la mano
+[00:20:18] derecha
+[00:20:19] en el extremo
+[00:20:20] inicial
+[00:20:20] en la mano
+[00:20:22] derecha
+[00:20:22] tenemos el
+[00:20:23] extremo
+[00:20:23] inicial
+[00:20:23] del cordón
+[00:20:24] principal
+[00:20:24] del equipo
+[00:20:25] entonces
+[00:20:26] esto es una
+[00:20:27] representación
+[00:20:28] con alta
+[00:20:29] fidelidad
+[00:20:30] del sistema
+[00:20:30] el inicio
+[00:20:31] del equipo
+[00:20:32] en este caso
+[00:20:33] además está
+[00:20:34] definido
+[00:20:35] por un
+[00:20:36] elemento
+[00:20:37] un atributo
+[00:20:39] particular
+[00:20:39] al inicio
+[00:20:40] que lo define
+[00:20:41] en su condición
+[00:20:42] de extremo
+[00:20:43] inicial
+[00:20:43] hay una borla
+[00:20:44] que está
+[00:20:46] opuizu
+[00:20:47] en quechua
+[00:20:47] que define
+[00:20:48] el extremo
+[00:20:50] inicial
+[00:20:50] o como la
+[00:20:51] etiqueta
+[00:20:51] de referencia
+[00:20:52] máxima
+[00:20:53] del equipo
+[00:20:55] y en el
+[00:20:56] extremo
+[00:20:57] final
+[00:20:57] tenemos
+[00:20:57] el elemento
+[00:20:58] envolvente
+[00:20:59] que
+[00:20:59] enrolla
+[00:21:03] el cordón
+[00:21:05] la estructura
+[00:21:06] completa
+[00:21:07] de cuerdas
+[00:21:08] colgantes
+[00:21:08] como se ve
+[00:21:09] en la imagen
+[00:21:09] lateral
+[00:21:11] derecha
+[00:21:12] que es
+[00:21:13] el hallazgo
+[00:21:14] de un equipo
+[00:21:14] arqueológico
+[00:21:15] y
+[00:21:16] tenemos
+[00:21:19] por tanto
+[00:21:19] un extremo
+[00:21:20] final
+[00:21:20] definido
+[00:21:21] por la posición
+[00:21:22] además
+[00:21:23] inferior
+[00:21:25] inicio
+[00:21:26] extremo
+[00:21:27] superior
+[00:21:27] en posición
+[00:21:29] inicial
+[00:21:31] del sistema
+[00:21:32] y el
+[00:21:33] extremo
+[00:21:34] final
+[00:21:34] el mecanismo
+[00:21:35] que envuelve
+[00:21:37] o preserva
+[00:21:37] o almacena
+[00:21:38] la información
+[00:21:39] por el producto
+[00:21:40] del enrollado
+[00:21:42] que se genera
+[00:21:42] para guardar
+[00:21:44] el equipo
+[00:21:45] y a la imagen
+[00:21:46] izquierda
+[00:21:47] tenemos un equipo
+[00:21:47] que se denomina
+[00:21:49] el equipo
+[00:21:49] más grande
+[00:21:50] conservado
+[00:21:51] más grande
+[00:21:52] del mundo
+[00:21:52] y que
+[00:21:53] tiene
+[00:21:55] un número
+[00:21:56] máximo
+[00:21:58] mayor
+[00:21:58] de cuerdas
+[00:21:59] que son
+[00:22:00] más de
+[00:22:00] 1600
+[00:22:01] hasta 1800
+[00:22:03] hay un rango
+[00:22:04] entre cuerdas
+[00:22:05] colgantes
+[00:22:05] y cuerdas
+[00:22:06] suciarias
+[00:22:06] en distintos
+[00:22:07] niveles
+[00:22:08] de
+[00:22:08] jerarquía
+[00:22:11] porque
+[00:22:11] así como
+[00:22:12] hay un soporte
+[00:22:13] principal
+[00:22:13] hay elementos
+[00:22:14] colgantes
+[00:22:15] y finalmente
+[00:22:16] colgantes
+[00:22:16] de colgantes
+[00:22:17] cuerdas
+[00:22:18] que se proyectan
+[00:22:19] desde la cuerda
+[00:22:20] colgante
+[00:22:21] que son
+[00:22:21] denominadas
+[00:22:22] cuerdas
+[00:22:23] subsidiarias
+[00:22:23] siguiente imagen
+[00:22:25] por favor
+[00:22:26] bueno
+[00:22:27] la siguiente
+[00:22:30] bueno
+[00:22:30] no se
+[00:22:31] ha conservado
+[00:22:32] bien la imagen
+[00:22:33] la siguiente
+[00:22:33] por favor
+[00:22:33] bueno
+[00:22:36] hay un
+[00:22:38] me imagino
+[00:22:39] un problema
+[00:22:40] técnico
+[00:22:41] que se resuelve
+[00:22:42] pero la idea
+[00:22:42] es que el sistema
+[00:22:43] de información
+[00:22:44] tiene atributos
+[00:22:46] a características
+[00:22:46] que lo definen
+[00:22:48] y que es
+[00:22:49] pues el reflejo
+[00:22:50] máximo
+[00:22:52] de su
+[00:22:53] definición
+[00:22:54] por sus atributos
+[00:22:55] es decir
+[00:22:56] los rasgos
+[00:22:57] propios del
+[00:22:58] quipu
+[00:22:58] son aquellos
+[00:22:59] que están
+[00:23:00] definiendo
+[00:23:01] el sistema
+[00:23:02] así como le hablaba
+[00:23:03] de un cordón
+[00:23:04] principal
+[00:23:05] o un elemento
+[00:23:05] un soporte
+[00:23:06] central
+[00:23:06] hay elementos
+[00:23:08] colgantes
+[00:23:08] y elementos
+[00:23:10] subsidiarios
+[00:23:11] o atributos
+[00:23:12] particulares
+[00:23:13] que en conjunto
+[00:23:14] definen el sistema
+[00:23:15] bueno
+[00:23:15] el trabajo
+[00:23:16] de registro
+[00:23:17] de las colecciones
+[00:23:17] de equipos
+[00:23:18] arqueológicos
+[00:23:19] que es la idea
+[00:23:20] que nos trae ahora
+[00:23:21] en esta primera
+[00:23:22] presentación
+[00:23:22] para conocer
+[00:23:23] un poco
+[00:23:24] las características
+[00:23:25] del sistema
+[00:23:26] y en su
+[00:23:27] registro
+[00:23:28] específico
+[00:23:29] para el caso
+[00:23:30] de los
+[00:23:30] equipos
+[00:23:31] arqueológicos
+[00:23:32] que se han
+[00:23:32] conservado
+[00:23:33] en los museos
+[00:23:34] y repositorios
+[00:23:34] particulares
+[00:23:36] y locales
+[00:23:38] y del mundo
+[00:23:38] en general
+[00:23:39] es un trabajo
+[00:23:41] continuo
+[00:23:42] y que además
+[00:23:43] ha involucrado
+[00:23:45] muchos
+[00:23:45] investigadores
+[00:23:48] o personas
+[00:23:49] que se han
+[00:23:50] tomado
+[00:23:50] el esfuerzo
+[00:23:52] por generar
+[00:23:53] este conjunto
+[00:23:54] de datos
+[00:23:56] a nivel
+[00:23:56] de
+[00:23:57] datasets
+[00:23:58] o bases
+[00:24:00] o bases
+[00:24:00] de datos
+[00:24:00] que reúnen
+[00:24:02] la información
+[00:24:03] o los datos
+[00:24:04] fundamentales
+[00:24:05] del sistema
+[00:24:05] en la primera
+[00:24:07] experiencia
+[00:24:08] notable
+[00:24:09] importante
+[00:24:10] en quien
+[00:24:10] genera
+[00:24:11] el sistema
+[00:24:11] de registro
+[00:24:13] estándar
+[00:24:13] de los
+[00:24:13] equipos
+[00:24:14] arqueológicos
+[00:24:14] en los museos
+[00:24:15] es desarrollado
+[00:24:18] en la década
+[00:24:18] de los 70
+[00:24:19] bueno
+[00:24:19] de fin
+[00:24:20] de los 60
+[00:24:21] pero básicamente
+[00:24:22] en los 70
+[00:24:23] es que se genera
+[00:24:24] el primer
+[00:24:25] repositorio
+[00:24:26] o la primera
+[00:24:27] base de datos
+[00:24:28] de equipos
+[00:24:28] arqueológicos
+[00:24:29] y que constituye
+[00:24:31] digamos
+[00:24:31] el sistema
+[00:24:31] de referencia
+[00:24:32] fuente básico
+[00:24:34] inicial
+[00:24:34] es una pareja
+[00:24:36] de norteamericanos
+[00:24:38] los Asher
+[00:24:39] Marcia
+[00:24:40] y Robert
+[00:24:40] Asher
+[00:24:41] quienes
+[00:24:42] desarrollan
+[00:24:43] un
+[00:24:44] data book
+[00:24:45] y que
+[00:24:46] reúne
+[00:24:47] un conjunto
+[00:24:48] de
+[00:24:48] más de
+[00:24:49] 215
+[00:24:51] especímenes
+[00:24:52] pero que
+[00:24:53] lo importante
+[00:24:55] en la
+[00:24:56] en el
+[00:24:57] aporte
+[00:24:58] de estos
+[00:25:00] investigadores
+[00:25:00] es que
+[00:25:01] construyen
+[00:25:02] el formato
+[00:25:03] el ordenamiento
+[00:25:05] la configuración
+[00:25:07] de cómo
+[00:25:08] se registra
+[00:25:08] un equipo
+[00:25:09] que tiene
+[00:25:10] un mecanismo
+[00:25:11] de control
+[00:25:11] porque hay
+[00:25:12] un primer
+[00:25:12] nivel
+[00:25:12] que registra
+[00:25:14] el total
+[00:25:15] del equipo
+[00:25:15] y luego
+[00:25:17] el detalle
+[00:25:17] entonces
+[00:25:19] este es
+[00:25:20] el sistema
+[00:25:21] normalizado
+[00:25:22] estándar
+[00:25:23] de registro
+[00:25:23] de los equipos
+[00:25:24] porque
+[00:25:25] en el primer
+[00:25:25] nivel
+[00:25:25] está
+[00:25:26] totalizado
+[00:25:28] el conjunto
+[00:25:28] de
+[00:25:29] cuerdas
+[00:25:30] colgantes
+[00:25:30] que tiene
+[00:25:31] el especímen
+[00:25:32] y finalmente
+[00:25:33] el detalle
+[00:25:35] de ellos
+[00:25:36] entonces
+[00:25:36] hay la posibilidad
+[00:25:37] de contrastar
+[00:25:39] el
+[00:25:39] total
+[00:25:42] o el conjunto
+[00:25:43] de información
+[00:25:44] de las cuerdas
+[00:25:45] colgantes
+[00:25:46] que
+[00:25:47] luego son
+[00:25:48] detalladas
+[00:25:48] con elementos
+[00:25:49] adicionales
+[00:25:49] como las
+[00:25:50] subsidiarias
+[00:25:50] pero digamos
+[00:25:52] el control
+[00:25:54] el nivel
+[00:25:54] de control
+[00:25:55] básico
+[00:25:55] bueno
+[00:25:56] esta experiencia
+[00:25:58] la siguiente
+[00:25:59] por favor
+[00:25:59] esta experiencia
+[00:26:01] se complementa
+[00:26:02] con otros
+[00:26:03] trabajos
+[00:26:03] de investigación
+[00:26:04] que tratan
+[00:26:05] de prolongar
+[00:26:06] la obra
+[00:26:07] de los Asher
+[00:26:07] en
+[00:26:09] la experiencia
+[00:26:12] mayor
+[00:26:12] o
+[00:26:13] continua
+[00:26:14] a la
+[00:26:15] de los
+[00:26:15] investigadores
+[00:26:17] Asher
+[00:26:18] es
+[00:26:19] los registros
+[00:26:21] arqueológicos
+[00:26:22] de
+[00:26:22] los equipos
+[00:26:23] de
+[00:26:24] Gary Hurton
+[00:26:25] que es
+[00:26:25] quien
+[00:26:26] de alguna manera
+[00:26:28] hace más
+[00:26:29] público
+[00:26:30] o notorio
+[00:26:31] la existencia
+[00:26:33] de estos
+[00:26:33] registros
+[00:26:35] particulares
+[00:26:36] en
+[00:26:37] bases de datos
+[00:26:39] o museos
+[00:26:40] y que
+[00:26:41] finalmente
+[00:26:41] son
+[00:26:42] tabulados
+[00:26:44] o estructurados
+[00:26:45] en formatos
+[00:26:46] más convencionales
+[00:26:48] o
+[00:26:48] útiles
+[00:26:49] para
+[00:26:50] bases
+[00:26:52] de datos
+[00:26:52] bueno
+[00:26:53] esta imagen
+[00:26:55] en realidad
+[00:26:56] refleja lo mismo
+[00:26:57] hay un
+[00:26:58] conjunto
+[00:27:00] de cuerdas
+[00:27:00] controladas
+[00:27:02] en un nivel
+[00:27:02] de
+[00:27:03] distancia
+[00:27:06] desde el extremo
+[00:27:07] inicial
+[00:27:07] del
+[00:27:08] equipo
+[00:27:09] el número
+[00:27:11] de elementos
+[00:27:11] que lo componen
+[00:27:12] de cuerdas
+[00:27:13] colgantes
+[00:27:13] y finalmente
+[00:27:15] el espacio
+[00:27:16] entre
+[00:27:17] los grupos
+[00:27:18] estos datos
+[00:27:20] que son
+[00:27:22] y en este
+[00:27:23] formato
+[00:27:24] que desarrolla
+[00:27:25] los Asher
+[00:27:25] es de alguna
+[00:27:26] manera
+[00:27:26] el sistema
+[00:27:27] la variable
+[00:27:29] fundamental
+[00:27:30] en este desafío
+[00:27:31] este desafío
+[00:27:34] aborda
+[00:27:35] preguntas
+[00:27:36] específicas
+[00:27:37] con variables
+[00:27:38] específicas
+[00:27:39] y con
+[00:27:40] pesos
+[00:27:41] relativos
+[00:27:43] o
+[00:27:43] recomendados
+[00:27:45] en este
+[00:27:46] desafío
+[00:27:48] en el reto
+[00:27:49] de la
+[00:27:49] jacatón
+[00:27:50] debe
+[00:27:52] considerarse
+[00:27:53] por tanto
+[00:27:54] esta
+[00:27:54] idea
+[00:27:56] fundamental
+[00:27:57] de
+[00:27:57] concebir
+[00:27:59] el sistema
+[00:28:00] como una
+[00:28:01] secuencia
+[00:28:01] de grupos
+[00:28:02] de cuerdas
+[00:28:03] colgantes
+[00:28:03] de los
+[00:28:04] hipos
+[00:28:05] que
+[00:28:06] tienen
+[00:28:06] distancias
+[00:28:07] relativas
+[00:28:08] entre
+[00:28:08] ellos
+[00:28:09] al comienzo
+[00:28:10] hay una
+[00:28:11] una medida
+[00:28:12] del extremo
+[00:28:13] inicial
+[00:28:14] y al final
+[00:28:15] hay una
+[00:28:17] medida
+[00:28:17] que
+[00:28:18] es el
+[00:28:20] extremo
+[00:28:20] al
+[00:28:21] final
+[00:28:22] del cordón
+[00:28:23] principal
+[00:28:24] del equipo
+[00:28:24] y
+[00:28:25] en el
+[00:28:27] medio
+[00:28:27] están
+[00:28:28] los valores
+[00:28:30] relativos
+[00:28:32] la
+[00:28:33] posición
+[00:28:34] la secuencia
+[00:28:34] de cuerdas
+[00:28:35] colgantes
+[00:28:35] correlativas
+[00:28:37] secuencia
+[00:28:39] 1
+[00:28:39] 4
+[00:28:39] 5
+[00:28:40] 12
+[00:28:40] 13
+[00:28:41] 16
+[00:28:41] esto es
+[00:28:43] digamos
+[00:28:43] la tabla
+[00:28:46] recomendable
+[00:28:47] para poder
+[00:28:49] abordar
+[00:28:50] el tema
+[00:28:50] de
+[00:28:51] la distancia
+[00:28:53] entre grupos
+[00:28:54] y los
+[00:28:55] espacios
+[00:28:56] y los espacios
+[00:28:56] relativos
+[00:28:58] entre ellos
+[00:28:59] que definen
+[00:29:01] la propiedad
+[00:29:02] fundamental
+[00:29:03] del equipo
+[00:29:04] para este desafío
+[00:29:06] que es
+[00:29:07] el ordenamiento
+[00:29:09] de las cuerdas
+[00:29:09] en los equipos
+[00:29:10] el desafío
+[00:29:12] el desafío
+[00:29:12] es
+[00:29:13] generar
+[00:29:14] formatos
+[00:29:15] u ordenamientos
+[00:29:17] de equipos
+[00:29:18] que se
+[00:29:18] relacionen
+[00:29:19] con el modelo
+[00:29:20] propuesto
+[00:29:21] y el modelo
+[00:29:22] propuesto
+[00:29:23] que lo vamos
+[00:29:24] a desarrollar
+[00:29:25] en la segunda
+[00:29:26] parte
+[00:29:26] de la presentación
+[00:29:27] contiene
+[00:29:28] decisiones
+[00:29:32] predispuestas
+[00:29:35] respecto
+[00:29:36] de
+[00:29:37] la distancia
+[00:29:38] relativa
+[00:29:40] entre grupos
+[00:29:42] y la secuencia
+[00:29:43] relativa
+[00:29:44] entre las cuerdas
+[00:29:45] del equipo
+[00:29:46] el ordenamiento
+[00:29:48] o el formato
+[00:29:49] o la composición
+[00:29:50] de las cuerdas
+[00:29:51] esa es la propiedad
+[00:29:52] fundamental
+[00:29:53] planteada
+[00:29:53] para ese desafío
+[00:29:54] como primera
+[00:29:56] aproximación
+[00:29:57] para resolver
+[00:29:58] el enigma
+[00:29:58] de los equipos
+[00:30:00] bien
+[00:30:02] acá tenemos
+[00:30:03] una imagen
+[00:30:04] pero
+[00:30:05] dentro
+[00:30:06] de un proyecto
+[00:30:07] que
+[00:30:08] se ha ido
+[00:30:09] concibiendo
+[00:30:11] de manera
+[00:30:12] progresiva
+[00:30:12] y de manera
+[00:30:13] de enriquecer
+[00:30:16] las bases
+[00:30:17] de datos
+[00:30:17] que es
+[00:30:18] desarrollada
+[00:30:20] por un
+[00:30:21] investigador
+[00:30:22] que trabaja
+[00:30:23] en IBM
+[00:30:24] me parece
+[00:30:25] que es
+[00:30:25] Ashok
+[00:30:26] Koshla
+[00:30:26] bueno
+[00:30:27] este proyecto
+[00:30:29] ha documentado
+[00:30:32] las bases
+[00:30:32] de datos
+[00:30:33] entonces
+[00:30:33] es una
+[00:30:35] experiencia
+[00:30:36] recomendable
+[00:30:37] para
+[00:30:38] de consulta
+[00:30:39] independientemente
+[00:30:41] de las bases
+[00:30:41] de datos
+[00:30:42] o las fuentes
+[00:30:43] primarias
+[00:30:44] como en el caso
+[00:30:45] de
+[00:30:45] Asher
+[00:30:46] Hurton
+[00:30:47] Pereira
+[00:30:49] y
+[00:30:50] Cuave
+[00:30:50] que es
+[00:30:51] la base
+[00:30:53] de datos
+[00:30:54] propuesta
+[00:30:56] planteada
+[00:30:56] para este
+[00:30:57] desafío
+[00:30:58] son
+[00:30:59] 600
+[00:31:00] especímenes
+[00:31:01] que se comparten
+[00:31:04] para que puedan
+[00:31:05] ser abordadas
+[00:31:06] dentro
+[00:31:07] de este
+[00:31:07] desafío
+[00:31:10] de encontrar
+[00:31:11] patrones
+[00:31:12] luego
+[00:31:12] casos
+[00:31:14] puntuales
+[00:31:15] que se aproximen
+[00:31:17] más
+[00:31:17] al modelo
+[00:31:19] planteado
+[00:31:20] y finalmente
+[00:31:22] correspondencias
+[00:31:23] o correlaciones
+[00:31:24] que son
+[00:31:24] las tres
+[00:31:25] preguntas
+[00:31:25] planteadas
+[00:31:26] en el desafío
+[00:31:27] bueno
+[00:31:29] entonces
+[00:31:29] esa es la
+[00:31:30] representación
+[00:31:31] esquemática
+[00:31:32] del mismo
+[00:31:33] ejemplar
+[00:31:34] el caso
+[00:31:35] de Puruchuco
+[00:31:35] un equipo
+[00:31:36] emblemático
+[00:31:37] dentro de un
+[00:31:37] conjunto
+[00:31:38] de equipos
+[00:31:38] cuya
+[00:31:40] información
+[00:31:40] está
+[00:31:41] correlacionada
+[00:31:42] estos son
+[00:31:43] ya trabajos
+[00:31:44] de publicación
+[00:31:45] conocidos
+[00:31:46] bueno
+[00:31:46] siguiente imagen
+[00:31:47] por favor
+[00:31:48] dentro del esfuerzo
+[00:31:51] por sostener
+[00:31:53] esta empresa
+[00:31:54] de prolongar
+[00:31:56] la obra
+[00:31:56] desarrollada
+[00:31:58] previamente
+[00:31:59] por los
+[00:32:00] investigadores
+[00:32:01] mencionados
+[00:32:02] se ha
+[00:32:03] visto
+[00:32:04] la necesidad
+[00:32:05] de
+[00:32:05] construir
+[00:32:07] una base
+[00:32:09] de datos
+[00:32:10] para
+[00:32:10] los propósitos
+[00:32:12] del desafío
+[00:32:13] y además
+[00:32:14] que
+[00:32:15] contenga
+[00:32:17] una
+[00:32:19] estructura
+[00:32:20] que sea
+[00:32:21] que genere
+[00:32:22] también
+[00:32:22] un estándar
+[00:32:23] entonces
+[00:32:23] es una
+[00:32:25] propuesta
+[00:32:25] complementaria
+[00:32:26] que puede
+[00:32:28] detallarse
+[00:32:29] más técnicamente
+[00:32:31] en el proceso
+[00:32:32] bueno
+[00:32:32] la idea
+[00:32:33] del ecosistema
+[00:32:35] del equipo
+[00:32:35] es
+[00:32:36] justamente
+[00:32:37] integrar
+[00:32:38] este nuevo
+[00:32:39] recurso
+[00:32:40] disponible
+[00:32:41] de
+[00:32:42] las fuentes
+[00:32:43] primarias
+[00:32:44] conservadas
+[00:32:45] en documentos
+[00:32:46] administrativos
+[00:32:47] coloniales
+[00:32:48] o en fuentes
+[00:32:49] documentales
+[00:32:50] conservadas
+[00:32:52] en archivos
+[00:32:53] en general
+[00:32:53] en el
+[00:32:55] transcurso del evento
+[00:32:56] el día de mañana
+[00:32:57] vamos a tener
+[00:32:58] una presentación
+[00:32:59] particular
+[00:33:00] especial
+[00:33:01] que nos va
+[00:33:02] a abordar
+[00:33:03] justamente
+[00:33:03] este tema
+[00:33:04] de las fuentes
+[00:33:05] primarias
+[00:33:06] o
+[00:33:06] a los testimonios
+[00:33:08] etnohistóricos
+[00:33:09] que conservan
+[00:33:10] información
+[00:33:11] de equipos
+[00:33:12] conservadas
+[00:33:13] exclusivamente
+[00:33:14] en papel
+[00:33:14] es decir
+[00:33:16] equipos
+[00:33:17] que no se han
+[00:33:18] conservado
+[00:33:19] materialmente
+[00:33:20] pero si
+[00:33:21] su testimonio
+[00:33:22] ha quedado
+[00:33:23] registrado
+[00:33:24] en documentos
+[00:33:25] coloniales
+[00:33:26] escritos
+[00:33:27] conservados
+[00:33:29] en archivos
+[00:33:29] este tipo
+[00:33:32] de fuente
+[00:33:32] ha sido
+[00:33:33] integrado
+[00:33:33] al proyecto
+[00:33:34] en
+[00:33:35] un
+[00:33:37] primer
+[00:33:38] caso
+[00:33:39] modélico
+[00:33:41] que es el
+[00:33:42] caso de
+[00:33:42] Huanungo
+[00:33:43] entonces
+[00:33:45] para el caso
+[00:33:46] se ha desarrollado
+[00:33:47] por tanto
+[00:33:48] el mismo
+[00:33:49] sistema
+[00:33:50] de registro
+[00:33:51] del
+[00:33:51] quipu
+[00:33:52] pero
+[00:33:53] no directamente
+[00:33:54] de un quipu
+[00:33:56] arqueológico
+[00:33:57] sino de un quipu
+[00:33:58] generado
+[00:33:59] que vamos a
+[00:33:59] compartir
+[00:34:00] con ustedes
+[00:34:00] la imagen
+[00:34:02] va a ser
+[00:34:02] disponible
+[00:34:04] pero
+[00:34:04] acá tenemos
+[00:34:05] la descripción
+[00:34:06] física
+[00:34:07] de dicho
+[00:34:08] material
+[00:34:08] el
+[00:34:10] quipu
+[00:34:11] generado
+[00:34:12] a partir
+[00:34:12] del documento
+[00:34:14] tiene
+[00:34:14] ha sido
+[00:34:17] descrito
+[00:34:17] en el
+[00:34:18] sistema
+[00:34:19] estándar
+[00:34:20] generado
+[00:34:20] por
+[00:34:20] Asher
+[00:34:21] continuado
+[00:34:22] por Hurton
+[00:34:23] continuado
+[00:34:24] por Pereira
+[00:34:25] que es la
+[00:34:26] estructura
+[00:34:27] digamos
+[00:34:27] fundamental
+[00:34:28] de la base
+[00:34:29] de datos
+[00:34:30] de los quipus
+[00:34:30] aparte
+[00:34:32] de otros
+[00:34:32] muchos
+[00:34:33] investigadores
+[00:34:34] o
+[00:34:34] participantes
+[00:34:36] en estos
+[00:34:36] proyectos
+[00:34:36] que también
+[00:34:37] merecen
+[00:34:38] reconocimiento
+[00:34:39] bueno
+[00:34:40] entonces
+[00:34:41] estamos
+[00:34:42] ante
+[00:34:43] el
+[00:34:43] empleo
+[00:34:47] del sistema
+[00:34:47] estándar
+[00:34:47] de registro
+[00:34:48] pero ya
+[00:34:49] no de un quipu
+[00:34:50] arqueológico
+[00:34:50] sino de un quipu
+[00:34:52] conservado
+[00:34:53] en un documento
+[00:34:54] colonial
+[00:34:54] bueno
+[00:34:56] todas estas
+[00:34:57] medidas
+[00:34:59] y valores
+[00:35:00] y colores
+[00:35:02] obviamente
+[00:35:04] representan
+[00:35:04] un modelo
+[00:35:05] es decir
+[00:35:07] una aproximación
+[00:35:09] una
+[00:35:10] idea
+[00:35:13] de cómo
+[00:35:14] el quipu
+[00:35:15] original
+[00:35:16] que no se ha
+[00:35:17] conservado
+[00:35:17] podría haber
+[00:35:19] sido dispuesto
+[00:35:20] o ordenado
+[00:35:21] entonces
+[00:35:22] esa composición
+[00:35:23] es el misterio
+[00:35:24] y que vamos
+[00:35:24] a verla
+[00:35:25] en la
+[00:35:26] segunda parte
+[00:35:27] a continuación
+[00:35:27] siguiente
+[00:35:28] bueno
+[00:35:30] vamos a retroceder
+[00:35:31] un momento
+[00:35:32] a la imagen
+[00:35:32] anterior
+[00:35:33] pero
+[00:35:33] simplemente
+[00:35:34] para que quede
+[00:35:35] claro
+[00:35:35] que
+[00:35:36] existe un
+[00:35:37] componente
+[00:35:38] estructural
+[00:35:39] básico
+[00:35:40] fundamental
+[00:35:41] que define
+[00:35:42] los grupos
+[00:35:43] como vimos
+[00:35:44] ya antes
+[00:35:45] y luego
+[00:35:46] los grupos
+[00:35:46] de cuerdas
+[00:35:47] colgantes
+[00:35:47] y los espacios
+[00:35:48] relativos
+[00:35:49] y finalmente
+[00:35:49] la descripción
+[00:35:51] de las
+[00:35:52] cuerdas
+[00:35:53] individuales
+[00:35:54] y en algunos
+[00:35:57] casos
+[00:35:57] unas cuerdas
+[00:35:59] individuales
+[00:36:00] asociadas
+[00:36:00] que son las
+[00:36:01] cuerdas
+[00:36:01] subsidiarias
+[00:36:02] bueno
+[00:36:03] los elementos
+[00:36:05] fundamentales
+[00:36:05] es la
+[00:36:06] torsión
+[00:36:07] el anclaje
+[00:36:09] que es el
+[00:36:09] mecanismo
+[00:36:10] de articulación
+[00:36:11] de una cuerda
+[00:36:12] con otra
+[00:36:12] en un equipo
+[00:36:13] la descripción
+[00:36:14] de los nudos
+[00:36:15] el largo
+[00:36:16] total
+[00:36:17] de la cuerda
+[00:36:17] el extremo
+[00:36:19] final
+[00:36:19] qué tipo
+[00:36:21] de extremo
+[00:36:21] final
+[00:36:22] si está
+[00:36:22] roto
+[00:36:23] si está
+[00:36:23] anudado
+[00:36:24] o está
+[00:36:25] sin
+[00:36:26] anudar
+[00:36:27] con una
+[00:36:28] torsión
+[00:36:29] simplemente
+[00:36:29] los colores
+[00:36:30] acá hay
+[00:36:31] incluso
+[00:36:31] una comparación
+[00:36:32] con la
+[00:36:32] de los
+[00:36:33] Asher
+[00:36:33] y finalmente
+[00:36:34] los valores
+[00:36:35] este es el
+[00:36:36] sistema
+[00:36:37] estándar
+[00:36:37] de registro
+[00:36:38] de los
+[00:36:38] KIPUS
+[00:36:39] y
+[00:36:40] de todo
+[00:36:43] el detalle
+[00:36:43] estas características
+[00:36:44] para el desafío
+[00:36:46] sólo se van a abordar
+[00:36:48] tres
+[00:36:49] repito
+[00:36:50] para el desafío
+[00:36:51] planteado
+[00:36:52] sólo tres
+[00:36:53] variables
+[00:36:54] se van a
+[00:36:56] recomendar
+[00:36:57] siguiente
+[00:36:58] por favor
+[00:36:58] bueno
+[00:37:00] finalmente
+[00:37:02] para
+[00:37:03] terminar
+[00:37:04] esta idea
+[00:37:05] de la
+[00:37:05] de la estructura
+[00:37:07] de datos
+[00:37:07] que obviamente
+[00:37:09] va a ser
+[00:37:10] detallada
+[00:37:12] o
+[00:37:13] consultada
+[00:37:15] o a través
+[00:37:17] de mentorías
+[00:37:18] respondiendo
+[00:37:23] a consultas
+[00:37:25] particulares
+[00:37:25] hay un
+[00:37:29] componente
+[00:37:30] crítico
+[00:37:31] que sería
+[00:37:32] el cuarto
+[00:37:33] componente
+[00:37:35] o variable
+[00:37:35] recomendable
+[00:37:36] en el caso
+[00:37:38] específico
+[00:37:38] que se quiera
+[00:37:39] abordar
+[00:37:40] el tema
+[00:37:41] de
+[00:37:42] establecer
+[00:37:47] las correspondencias
+[00:37:48] con el modelo
+[00:37:48] planteado
+[00:37:49] bueno
+[00:37:49] las variables
+[00:37:51] recomendadas
+[00:37:52] en realidad
+[00:37:52] primero es
+[00:37:53] la posición
+[00:37:53] luego el valor
+[00:37:55] y finalmente
+[00:37:55] el color
+[00:37:56] estas variables
+[00:37:58] como señalamos
+[00:38:00] es la posición
+[00:38:00] relativa
+[00:38:01] de las
+[00:38:02] cuerdas
+[00:38:03] dentro de los grupos
+[00:38:04] dentro del conjunto
+[00:38:05] de cuerdas
+[00:38:06] del KIP
+[00:38:07] esta es
+[00:38:09] la variable
+[00:38:10] que se va a resolver
+[00:38:12] abordar
+[00:38:12] atacar
+[00:38:13] durante
+[00:38:14] esta
+[00:38:15] hackathon
+[00:38:15] propuesta
+[00:38:16] luego
+[00:38:17] y
+[00:38:18] en
+[00:38:18] orden
+[00:38:20] en
+[00:38:21] segundo
+[00:38:22] orden
+[00:38:22] va a ser
+[00:38:23] el valor
+[00:38:24] por tanto
+[00:38:26] no se va a abordar
+[00:38:27] directamente
+[00:38:28] la variable
+[00:38:29] nudo
+[00:38:30] ni sus
+[00:38:31] características
+[00:38:31] particulares
+[00:38:32] como
+[00:38:33] propuesta
+[00:38:34] recomendable
+[00:38:35] en esta
+[00:38:36] hackathon
+[00:38:37] se asume
+[00:38:40] se conoce
+[00:38:41] que el valor
+[00:38:41] es el resultado
+[00:38:42] de la secuencia
+[00:38:44] de nudos
+[00:38:44] en una cuerda
+[00:38:45] de un KIP
+[00:38:46] ¿correcto?
+[00:38:48] y finalmente
+[00:38:48] el color
+[00:38:49] pero
+[00:38:51] para la hackathon
+[00:38:52] como criterio
+[00:38:53] de búsqueda
+[00:38:54] va a ser
+[00:38:56] el color
+[00:38:57] estructurado
+[00:38:59] o el color
+[00:39:00] dentro
+[00:39:02] de patrones
+[00:39:03] cromáticos
+[00:39:04] o
+[00:39:04] ordenamientos
+[00:39:06] pues
+[00:39:08] el color
+[00:39:09] normalmente
+[00:39:11] se aborda
+[00:39:11] desde una
+[00:39:12] perspectiva
+[00:39:12] de identidad
+[00:39:13] específica
+[00:39:14] identidad
+[00:39:14] cromática
+[00:39:15] o una
+[00:39:18] correlación
+[00:39:18] entre una
+[00:39:19] categoría
+[00:39:20] y un color
+[00:39:20] para el caso
+[00:39:21] no se va a abordar
+[00:39:23] desde esa
+[00:39:24] perspectiva
+[00:39:25] como
+[00:39:26] recomendable
+[00:39:29] dentro del
+[00:39:30] proceso
+[00:39:30] de evaluación
+[00:39:31] y para
+[00:39:33] el
+[00:39:34] jurado
+[00:39:36] como
+[00:39:36] digamos
+[00:39:38] propuesta
+[00:39:38] del desafío
+[00:39:39] ¿no es cierto?
+[00:39:40] ¿eso qué significa?
+[00:39:42] que el color
+[00:39:42] se va a reconocer
+[00:39:45] dentro
+[00:39:46] del ordenamiento
+[00:39:47] del conjunto
+[00:39:49] de cuerdas
+[00:39:50] antes
+[00:39:53] que
+[00:39:53] correspondencias
+[00:39:55] específicas
+[00:39:56] ¿no?
+[00:39:57] si hay alguna
+[00:39:57] duda adicional
+[00:39:58] se puede
+[00:39:59] hacer
+[00:40:01] en los casos
+[00:40:03] solicitados
+[00:40:05] ¿no?
+[00:40:05] es decir
+[00:40:06] es como que los colores
+[00:40:07] simplemente tienen un código
+[00:40:09] que los identifica
+[00:40:11] ¿no?
+[00:40:12] que no
+[00:40:12] que reflejan colores
+[00:40:14] pero para el caso
+[00:40:15] son simplemente
+[00:40:16] correspondencias
+[00:40:19] entre
+[00:40:20] la codificación
+[00:40:21] que se ha
+[00:40:23] registrado
+[00:40:24] en la base
+[00:40:24] de datos
+[00:40:25] de los quipus
+[00:40:25] arqueológicos
+[00:40:26] ¿no?
+[00:40:27] es como si fuese
+[00:40:27] color
+[00:40:28] uno, dos, tres, cuatro
+[00:40:29] cinco, seis
+[00:40:30] entonces
+[00:40:30] ¿cómo se comporta
+[00:40:32] el color
+[00:40:33] dentro de cada
+[00:40:34] quipu?
+[00:40:35] y como digamos
+[00:40:36] como
+[00:40:37] experiencia
+[00:40:38] o como
+[00:40:39] perspectiva
+[00:40:40] de análisis
+[00:40:42] recomendado
+[00:40:43] para el caso
+[00:40:43] mencionaba
+[00:40:46] el caso adicional
+[00:40:47] de una variable
+[00:40:48] en la cual
+[00:40:48] se aborda
+[00:40:49] el tema
+[00:40:49] del mecanismo
+[00:40:51] de articulación
+[00:40:52] que genera
+[00:40:53] dos posibilidades
+[00:40:54] y
+[00:40:55] cuya composición
+[00:40:58] dentro
+[00:40:58] de las bases
+[00:40:59] de datos
+[00:40:59] tiene que ser
+[00:41:01] abordada
+[00:41:01] de una manera
+[00:41:02] crítica
+[00:41:04] ¿correcto?
+[00:41:05] porque
+[00:41:06] digamos
+[00:41:07] es una variable
+[00:41:08] que tiene
+[00:41:11] propiedades
+[00:41:12] que son
+[00:41:12] de una variable
+[00:41:15] constructiva
+[00:41:16] independientemente
+[00:41:17] de una variable
+[00:41:18] informativa
+[00:41:20] ¿sí?
+[00:41:21] es decir
+[00:41:21] es el resultado
+[00:41:22] del proceso
+[00:41:23] constructivo
+[00:41:25] o
+[00:41:25] pretende
+[00:41:27] informarnos
+[00:41:28] de algo
+[00:41:29] ¿no?
+[00:41:29] hay que hacer
+[00:41:30] esta distinción
+[00:41:31] en todos los
+[00:41:32] quipus
+[00:41:33] perdón
+[00:41:34] en todas las variables
+[00:41:34] pero en el caso
+[00:41:36] particular
+[00:41:36] recomendado
+[00:41:37] con esta
+[00:41:39] observación
+[00:41:39] señalada
+[00:41:40] ¿no?
+[00:41:41] y bueno
+[00:41:41] hay una postura
+[00:41:42] en la base
+[00:41:43] de datos
+[00:41:44] siguiente por favor
+[00:41:46] finalmente
+[00:41:49] el tema
+[00:41:50] de las bases
+[00:41:52] de datos
+[00:41:53] como se
+[00:41:54] señaló
+[00:41:55] es un esfuerzo
+[00:41:56] conjunto
+[00:41:57] es un esfuerzo
+[00:41:59] logrado
+[00:42:00] y es un resultado
+[00:42:01] evidente
+[00:42:02] en muchas experiencias
+[00:42:03] en el mundo
+[00:42:04] ¿sí?
+[00:42:05] hay distintas
+[00:42:06] instituciones
+[00:42:07] que generan
+[00:42:08] un estándar
+[00:42:09] en los
+[00:42:10] datasets
+[00:42:11] ¿sí?
+[00:42:12] todos son procesos
+[00:42:13] constructivos
+[00:42:14] señalaba
+[00:42:15] la experiencia
+[00:42:16] referencial
+[00:42:18] de
+[00:42:19] los
+[00:42:20] investigadores
+[00:42:21] involucrados
+[00:42:22] en los
+[00:42:23] registros
+[00:42:24] básicos
+[00:42:26] ¿no?
+[00:42:26] descriptivos
+[00:42:27] de los
+[00:42:28] quipus
+[00:42:28] arqueológicos
+[00:42:29] así mismo
+[00:42:30] existen
+[00:42:31] otras
+[00:42:32] experiencias
+[00:42:33] de construcción
+[00:42:34] de bases
+[00:42:35] de datos
+[00:42:35] propiamente
+[00:42:36] ¿eh?
+[00:42:37] y estas
+[00:42:38] experiencias
+[00:42:39] son conocidas
+[00:42:40] porque son
+[00:42:41] disponibles
+[00:42:41] y están
+[00:42:42] libres
+[00:42:42] en las
+[00:42:44] en la nube
+[00:42:45] ¿no?
+[00:42:45] en el internet
+[00:42:46] ¿no?
+[00:42:47] muy conocido
+[00:42:48] es el
+[00:42:49] open
+[00:42:50] el repositorio
+[00:42:52] abierto
+[00:42:52] del quipus
+[00:42:53] ¿no es cierto?
+[00:42:54] esa es una
+[00:42:54] base
+[00:42:55] de datos
+[00:42:57] referencial
+[00:42:58] ¿sí?
+[00:42:58] hay que acudir
+[00:42:59] a ellos
+[00:42:59] porque es una
+[00:43:00] experiencia propia
+[00:43:01] lograda y
+[00:43:02] fruto de
+[00:43:02] mucho esfuerzo
+[00:43:03] en su momento
+[00:43:05] actualizada
+[00:43:07] sistemáticamente
+[00:43:09] y que sigue
+[00:43:10] digamos
+[00:43:11] este proyecto
+[00:43:12] así mismo
+[00:43:14] existen
+[00:43:14] otra
+[00:43:15] base de datos
+[00:43:16] referencial
+[00:43:17] ¿no?
+[00:43:18] otro repositorio
+[00:43:19] que es
+[00:43:20] la guía de campo
+[00:43:21] del quipu
+[00:43:22] que
+[00:43:22] administra
+[00:43:24] como señalaba
+[00:43:25] el
+[00:43:26] investigador
+[00:43:28] Ashok
+[00:43:29] Koshla
+[00:43:29] y
+[00:43:30] que tiene
+[00:43:31] una
+[00:43:31] experiencia
+[00:43:33] muy productiva
+[00:43:36] muy lograda
+[00:43:37] de la
+[00:43:38] investigadora
+[00:43:39] científica
+[00:43:40] de datos
+[00:43:41] Karen Thompson
+[00:43:41] ¿no?
+[00:43:43] entonces
+[00:43:44] estas experiencias
+[00:43:45] son
+[00:43:46] digamos
+[00:43:47] la posibilidad
+[00:43:47] justamente
+[00:43:48] de ampliar
+[00:43:49] nuestro
+[00:43:49] conocimiento
+[00:43:50] y
+[00:43:50] obviamente
+[00:43:52] la institución
+[00:43:53] y la experiencia
+[00:43:53] propia
+[00:43:54] genera
+[00:43:55] pues
+[00:43:55] un estándar
+[00:43:57] como producto
+[00:43:58] de la
+[00:43:59] generación
+[00:44:00] de esta
+[00:44:01] experiencia
+[00:44:02] que es
+[00:44:02] propiamente
+[00:44:03] del
+[00:44:03] desciframiento
+[00:44:04] generado
+[00:44:05] a partir
+[00:44:06] de un
+[00:44:06] modelo
+[00:44:06] propuesto
+[00:44:07] ¿sí?
+[00:44:08] en este
+[00:44:08] caso
+[00:44:08] digamos
+[00:44:09] constituye
+[00:44:10] una
+[00:44:11] experiencia
+[00:44:12] nueva
+[00:44:12] ¿no?
+[00:44:13] entonces
+[00:44:13] habría que
+[00:44:14] acudir
+[00:44:15] a una
+[00:44:15] a un
+[00:44:18] estándar
+[00:44:18] obviamente
+[00:44:19] nuevo
+[00:44:19] y específico
+[00:44:21] y apropiado
+[00:44:21] para el
+[00:44:22] caso
+[00:44:22] ¿no?
+[00:44:22] entonces
+[00:44:23] de alguna
+[00:44:24] manera
+[00:44:25] está
+[00:44:25] validado
+[00:44:26] y justificado
+[00:44:27] pues
+[00:44:27] la creación
+[00:44:28] de este
+[00:44:29] ecosistema
+[00:44:30] ¿no?
+[00:44:32] y
+[00:44:32] finalmente
+[00:44:32] el sistema
+[00:44:35] de referencia
+[00:44:36] para el
+[00:44:36] caso
+[00:44:37] peruano
+[00:44:37] es el
+[00:44:37] trabajo
+[00:44:38] de
+[00:44:38] Hugo
+[00:44:39] Pereira
+[00:44:39] que tuve
+[00:44:40] la suerte
+[00:44:41] de yo
+[00:44:41] hacer
+[00:44:41] en realidad
+[00:44:42] el trabajo
+[00:44:42] de registro
+[00:44:43] descriptivo
+[00:44:44] y en el cual
+[00:44:45] se alcanzó
+[00:44:45] el estándar
+[00:44:46] máximo
+[00:44:46] en el
+[00:44:47] registro
+[00:44:48] de los
+[00:44:48] hipus
+[00:44:48] arqueológicos
+[00:44:49] ¿no?
+[00:44:50] en algunos
+[00:44:51] casos
+[00:44:51] se ha retomado
+[00:44:52] esa experiencia
+[00:44:53] y
+[00:44:53] de alguna
+[00:44:54] manera
+[00:44:54] reúne
+[00:44:55] los requisitos
+[00:44:56] a las
+[00:44:57] condiciones
+[00:44:57] máximas
+[00:44:58] para
+[00:44:58] la época
+[00:44:59] ¿sí?
+[00:45:00] hay un
+[00:45:01] esfuerzo
+[00:45:01] de refinar
+[00:45:02] la descripción
+[00:45:03] pero todavía
+[00:45:04] no se ha
+[00:45:04] logrado
+[00:45:05] ¿no?
+[00:45:06] en este
+[00:45:06] caso
+[00:45:07] por ejemplo
+[00:45:07] es la
+[00:45:08] composición
+[00:45:09] de los
+[00:45:10] elementos
+[00:45:11] que componen
+[00:45:11] una cuerda
+[00:45:13] ¿sí?
+[00:45:14] que en este
+[00:45:14] proyecto
+[00:45:15] también se
+[00:45:15] logró
+[00:45:16] para el
+[00:45:16] cordón
+[00:45:17] principal
+[00:45:17] aunque
+[00:45:18] sea
+[00:45:18] inédito
+[00:45:19] pero
+[00:45:19] digamos
+[00:45:20] el nivel
+[00:45:22] de registro
+[00:45:23] a un
+[00:45:24] nivel
+[00:45:24] de
+[00:45:25] máxima
+[00:45:27] de
+[00:45:27] subregistro
+[00:45:28] máximo
+[00:45:28] es la
+[00:45:30] composición
+[00:45:30] de los
+[00:45:31] elementos
+[00:45:31] o hilos
+[00:45:32] que componen
+[00:45:33] una cuerda
+[00:45:34] esto
+[00:45:35] se desarrolló
+[00:45:37] en este
+[00:45:37] proyecto
+[00:45:38] y asimismo
+[00:45:39] clave
+[00:45:39] es
+[00:45:40] la distancia
+[00:45:41] entre grupos
+[00:45:42] que es
+[00:45:43] la idea
+[00:45:43] de
+[00:45:44] definir
+[00:45:45] con mayor
+[00:45:45] rigor
+[00:45:46] o con mayor
+[00:45:46] precisión
+[00:45:47] dicho comportamiento
+[00:45:48] que es la
+[00:45:49] variable fundamental
+[00:45:50] para el desafío
+[00:45:51] ¿correcto?
+[00:45:53] bueno
+[00:45:53] hubo
+[00:45:54] pereiro
+[00:45:54] creo que
+[00:45:56] hemos terminado
+[00:45:57] esto simplemente
+[00:45:58] es una idea
+[00:45:59] de los
+[00:46:00] pasos
+[00:46:00] lógicos
+[00:46:01] de la
+[00:46:02] construcción
+[00:46:03] de un
+[00:46:03] quipu
+[00:46:03] diez
+[00:46:04] pasos
+[00:46:04] constructivos
+[00:46:05] para hacer
+[00:46:05] un quipu
+[00:46:06] que es una
+[00:46:07] experiencia
+[00:46:07] de reproducción
+[00:46:10] de un quipu
+[00:46:11] que
+[00:46:11] es una
+[00:46:13] experiencia
+[00:46:13] de
+[00:46:15] seguir
+[00:46:16] los pasos
+[00:46:17] para
+[00:46:18] desarrollar
+[00:46:19] un quipu
+[00:46:19] inca
+[00:46:20] y que
+[00:46:21] bueno
+[00:46:22] ha sido
+[00:46:22] una experiencia
+[00:46:23] propia
+[00:46:23] mía
+[00:46:23] que
+[00:46:24] digamos
+[00:46:24] la he
+[00:46:25] continuado
+[00:46:27] de manera
+[00:46:28] más o menos
+[00:46:29] sistemática
+[00:46:30] de generar
+[00:46:31] modelos
+[00:46:31] de equipos
+[00:46:32] pero además
+[00:46:33] pero además
+[00:46:35] en
+[00:46:36] como algoritmo
+[00:46:39] constructivo
+[00:46:40] del quipu
+[00:46:41] digamos
+[00:46:41] se podría
+[00:46:44] validar
+[00:46:45] cada vez
+[00:46:46] que se genera
+[00:46:46] una réplica
+[00:46:47] nueva
+[00:46:48] pues
+[00:46:48] la validez
+[00:46:49] de este
+[00:46:50] algoritmo
+[00:46:51] propuesto
+[00:46:52] como hace
+[00:46:53] unos 15 años
+[00:46:54] atrás
+[00:46:54] tuve
+[00:46:55] la oportunidad
+[00:46:56] de desarrollar
+[00:46:57] esta experiencia
+[00:46:57] de reproducción
+[00:46:59] de equipos
+[00:47:00] arqueológicos
+[00:47:00] diez pasos
+[00:47:03] constructivos
+[00:47:03] y nos vamos
+[00:47:04] a quedar
+[00:47:05] en los señalados
+[00:47:06] que son
+[00:47:06] el formato
+[00:47:08] que es el ordenamiento
+[00:47:09] de las cuerdas
+[00:47:09] el color
+[00:47:10] que es el patrón
+[00:47:11] de color
+[00:47:11] y los nudos
+[00:47:13] que en realidad
+[00:47:14] es el valor
+[00:47:15] ¿sí?
+[00:47:17] que
+[00:47:17] que son
+[00:47:19] las variables
+[00:47:19] estudiar
+[00:47:20] analizar
+[00:47:21] de la base
+[00:47:21] de datos
+[00:47:22] que se corresponde
+[00:47:24] con el paso
+[00:47:24] 7, 8 y 9
+[00:47:26] del proceso
+[00:47:27] de manufactura
+[00:47:28] esta es una
+[00:47:29] propuesta
+[00:47:30] sistemática
+[00:47:33] orgánica
+[00:47:35] el ecosistema
+[00:47:37] es una base
+[00:47:37] de datos
+[00:47:38] que integra
+[00:47:39] toda esta experiencia
+[00:47:40] previa
+[00:47:41] o sea
+[00:47:42] registrar los quipus
+[00:47:43] generar
+[00:47:45] el algoritmo
+[00:47:46] constructivo
+[00:47:46] del quipu
+[00:47:47] hacer la búsqueda
+[00:47:49] de los documentos
+[00:47:51] que conservan
+[00:47:51] testimonios
+[00:47:52] de quipus
+[00:47:53] generar el modelo
+[00:47:55] del quipu
+[00:47:56] documental
+[00:47:57] registrar
+[00:47:59] ese equipo
+[00:47:59] en el estándar
+[00:48:00] de registro
+[00:48:01] de los quipus
+[00:48:02] y luego
+[00:48:03] contrastar
+[00:48:04] con las bases
+[00:48:05] de datos
+[00:48:05] de los quipus
+[00:48:06] arqueológicos
+[00:48:08] conservados
+[00:48:08] en los museos
+[00:48:09] es un proceso
+[00:48:10] digamos
+[00:48:10] continuo
+[00:48:11] es una secuencia
+[00:48:12] que podría tener
+[00:48:14] una validez
+[00:48:15] especial
+[00:48:16] siguiente
+[00:48:17] creo que tenemos
+[00:48:18] otra
+[00:48:19] la segunda parte
+[00:48:20] bueno
+[00:48:21] la segunda parte
+[00:48:22] más breve
+[00:48:22] porque
+[00:48:23] en realidad
+[00:48:24] es un estudio
+[00:48:25] de caso
+[00:48:25] cuya
+[00:48:27] cuyo detalle
+[00:48:33] está en la página
+[00:48:34] web
+[00:48:35] y que refleja
+[00:48:39] la experiencia
+[00:48:43] o el resultado
+[00:48:45] convencional
+[00:48:46] de los estudios
+[00:48:51] previos
+[00:48:51] lo que van a ver
+[00:48:53] en la página
+[00:48:54] web
+[00:48:54] es un
+[00:48:56] registro
+[00:48:59] historiográfico
+[00:49:01] son fuentes
+[00:49:03] previas
+[00:49:05] estudios
+[00:49:06] previos
+[00:49:06] de alguna manera
+[00:49:07] pero esta
+[00:49:09] lo que les traigo
+[00:49:10] ahora
+[00:49:10] para compartir
+[00:49:11] es
+[00:49:12] digamos
+[00:49:13] la versión
+[00:49:14] alternativa
+[00:49:17] o renovada
+[00:49:18] de
+[00:49:19] los estudios
+[00:49:20] previos
+[00:49:21] respecto a este tema
+[00:49:22] a este estudio
+[00:49:24] de caso
+[00:49:24] perdón
+[00:49:25] bueno
+[00:49:26] la idea
+[00:49:27] de esta segunda
+[00:49:28] presentación
+[00:49:29] trata
+[00:49:29] específicamente
+[00:49:30] de un estudio
+[00:49:32] de caso
+[00:49:33] de un testimonio
+[00:49:35] único
+[00:49:35] de un testimonio
+[00:49:38] excepcional
+[00:49:39] que quede
+[00:49:41] grabado
+[00:49:43] que quede
+[00:49:43] registrado
+[00:49:44] en ustedes
+[00:49:44] la idea
+[00:49:46] de que
+[00:49:47] estamos
+[00:49:48] ante un testimonio
+[00:49:50] privilegiado
+[00:49:51] único
+[00:49:52] clave
+[00:49:53] y determinante
+[00:49:56] para el
+[00:49:57] propósito
+[00:49:57] de la
+[00:49:58] hackathon
+[00:49:59] y de la evaluación
+[00:50:00] y de los resultados
+[00:50:01] bueno
+[00:50:04] en la
+[00:50:05] tengo un segundo
+[00:50:06] PPT
+[00:50:06] entonces
+[00:50:08] el
+[00:50:09] el
+[00:50:13] segundo
+[00:50:14] no
+[00:50:15] bueno
+[00:50:16] puedes presentarle
+[00:50:17] la página web
+[00:50:19] bien
+[00:50:22] el
+[00:50:23] la versión
+[00:50:25] que va a ser
+[00:50:27] compartida
+[00:50:27] obviamente
+[00:50:28] con mayor detalle
+[00:50:29] o resuelto
+[00:50:31] ante sus dudas
+[00:50:32] es que estamos
+[00:50:34] a un testimonio
+[00:50:35] conservado
+[00:50:36] en un
+[00:50:38] documento
+[00:50:38] colonial
+[00:50:39] que procede
+[00:50:40] de la región
+[00:50:41] de Huánuco
+[00:50:42] en la época
+[00:50:43] de los
+[00:50:43] incas
+[00:50:43] este testimonio
+[00:50:48] contiene
+[00:50:48] una relación
+[00:50:50] de categorías
+[00:50:51] y de valores
+[00:50:52] asociados
+[00:50:53] estos
+[00:50:56] valores
+[00:50:58] reflejan
+[00:51:00] valores
+[00:51:01] parciales
+[00:51:03] de un total
+[00:51:06] potencialmente
+[00:51:09] asociado
+[00:51:10] a una unidad
+[00:51:11] administrativa
+[00:51:12] inca
+[00:51:13] es decir
+[00:51:14] la suma
+[00:51:18] de los
+[00:51:19] valores
+[00:51:20] parciales
+[00:51:21] de este
+[00:51:21] testimonio
+[00:51:22] que hay un
+[00:51:23] archivo
+[00:51:24] asociado
+[00:51:25] está
+[00:51:28] corroborado
+[00:51:30] de manera
+[00:51:31] independiente
+[00:51:32] por el valor
+[00:51:34] total
+[00:51:34] de las
+[00:51:35] por el valor
+[00:51:39] total
+[00:51:39] de la unidad
+[00:51:40] administrativa
+[00:51:41] poblacional
+[00:51:42] que es de
+[00:51:42] cuatro
+[00:51:43] barangas
+[00:51:43] que nos
+[00:51:45] remite
+[00:51:46] a
+[00:51:46] cuatro mil
+[00:51:47] contribuyentes
+[00:51:49] ¿sí?
+[00:51:50] bueno
+[00:51:50] el
+[00:51:52] CSV
+[00:51:52] que
+[00:51:53] se genera
+[00:51:54] bueno
+[00:51:54] esta lista
+[00:51:56] de categorías
+[00:51:57] ha sido
+[00:51:58] investigada
+[00:52:00] como en el
+[00:52:00] caso
+[00:52:01] en este
+[00:52:02] caso
+[00:52:02] que se
+[00:52:02] ve
+[00:52:02] y en el
+[00:52:03] caso
+[00:52:03] de los
+[00:52:04] estudios
+[00:52:05] etnohistóricos
+[00:52:06] clásicos
+[00:52:06] por
+[00:52:07] John
+[00:52:08] Murra
+[00:52:09] por ejemplo
+[00:52:09] o por
+[00:52:10] Catherine
+[00:52:10] Julien
+[00:52:11] por ejemplo
+[00:52:12] que son
+[00:52:12] dos
+[00:52:12] investigadores
+[00:52:13] destacados
+[00:52:14] del tema
+[00:52:14] bueno
+[00:52:15] la idea
+[00:52:16] es de que
+[00:52:17] tenemos
+[00:52:18] en este
+[00:52:20] caso
+[00:52:20] valores
+[00:52:21] parciales
+[00:52:21] en un
+[00:52:24] orden
+[00:52:24] secuencial
+[00:52:25] y que
+[00:52:27] están
+[00:52:28] formando
+[00:52:29] un valor
+[00:52:30] o una suma
+[00:52:31] total
+[00:52:32] pero cuya
+[00:52:33] composición
+[00:52:33] u ordenamiento
+[00:52:34] siguen
+[00:52:36] patrones
+[00:52:37] como por
+[00:52:37] ejemplo
+[00:52:38] la
+[00:52:39] este
+[00:52:39] la repetición
+[00:52:42] la repetición
+[00:52:43] de un mismo
+[00:52:43] valor
+[00:52:44] y que
+[00:52:46] es un
+[00:52:48] patrón
+[00:52:48] constante
+[00:52:49] un caso
+[00:52:49] dos casos
+[00:52:51] y tres casos
+[00:52:52] ¿sí?
+[00:52:54] es decir
+[00:52:54] hay
+[00:52:55] información
+[00:52:57] adicional
+[00:52:58] en este
+[00:52:58] equipo
+[00:52:59] hay datos
+[00:53:02] que
+[00:53:03] son como
+[00:53:04] el ruido
+[00:53:05] o como
+[00:53:05] valores
+[00:53:07] particulares
+[00:53:11] que
+[00:53:12] según
+[00:53:13] el testimonio
+[00:53:14] están
+[00:53:14] reflejando
+[00:53:15] eventos
+[00:53:16] históricos
+[00:53:17] posteriores
+[00:53:18] es decir
+[00:53:19] añadiduras
+[00:53:20] ¿sí?
+[00:53:20] por tanto
+[00:53:21] podemos
+[00:53:23] sustraer
+[00:53:24] estos valores
+[00:53:24] parciales
+[00:53:25] para reconocer
+[00:53:27] la estructura
+[00:53:27] básica
+[00:53:28] del sistema
+[00:53:28] y bueno
+[00:53:31] hay una secuencia
+[00:53:32] continua
+[00:53:33] que se repite
+[00:53:35] en un patrón
+[00:53:35] de 120
+[00:53:37] a 60
+[00:53:38] y nuevamente
+[00:53:39] se repite
+[00:53:40] de 120
+[00:53:40] a 60
+[00:53:41] ¿sí?
+[00:53:42] en ese
+[00:53:43] en ese caso
+[00:53:43] si vemos
+[00:53:44] antes
+[00:53:44] arriba
+[00:53:45] en este
+[00:53:46] patrón
+[00:53:47] de 120
+[00:53:47] a 60
+[00:53:48] un poco
+[00:53:50] sí
+[00:53:50] ahí
+[00:53:51] gracias
+[00:53:52] en esta
+[00:53:53] relación
+[00:53:53] de 120
+[00:53:54] a 60
+[00:53:55] hay un detalle
+[00:53:56] particular
+[00:53:56] que estas
+[00:53:58] dos cuerdas
+[00:53:59] esta relación
+[00:54:02] de estos
+[00:54:02] dos valores
+[00:54:03] registrados
+[00:54:04] en el testimonio
+[00:54:05] colonial
+[00:54:06] de Huánuco
+[00:54:07] el documento
+[00:54:08] es de
+[00:54:08] 1549
+[00:54:10] y es producto
+[00:54:13] de un juicio
+[00:54:14] y que en origen
+[00:54:16] ha sido
+[00:54:17] un registro
+[00:54:17] administrativo
+[00:54:18] colonial
+[00:54:19] del tributo
+[00:54:20] en la región
+[00:54:21] de Huánuco
+[00:54:21] bueno
+[00:54:22] esta relación
+[00:54:24] de 120
+[00:54:25] y 60
+[00:54:25] se repite
+[00:54:26] pero en el documento
+[00:54:27] está fuera de lugar
+[00:54:28] en el primer caso
+[00:54:31] es una relación
+[00:54:32] de oro y plata
+[00:54:33] que responde
+[00:54:34] a una pregunta
+[00:54:34] anticipada
+[00:54:35] al testimonio
+[00:54:36] del tributo
+[00:54:37] en la región
+[00:54:38] de Huánuco
+[00:54:38] es decir
+[00:54:40] estas dos cuerdas
+[00:54:41] han tenido
+[00:54:43] que ser
+[00:54:44] restituidas
+[00:54:45] a su lugar
+[00:54:46] original
+[00:54:47] por la
+[00:54:48] correlación
+[00:54:49] numérica
+[00:54:49] y esta es una
+[00:54:51] de las razones
+[00:54:51] por la cual
+[00:54:52] nunca se estudió
+[00:54:53] este testimonio
+[00:54:54] en su integridad
+[00:54:55] porque había
+[00:54:56] información
+[00:54:57] que estaba
+[00:54:57] fuera de su lugar
+[00:54:58] o habían
+[00:55:00] cuerdas
+[00:55:02] añadidas
+[00:55:02] o valores
+[00:55:03] adicionales
+[00:55:06] o que no
+[00:55:08] responden
+[00:55:09] a la lógica
+[00:55:10] básica
+[00:55:10] de las
+[00:55:11] relaciones
+[00:55:12] numéricas
+[00:55:13] plateadas
+[00:55:14] como por ejemplo
+[00:55:15] un mismo valor
+[00:55:16] que se repite
+[00:55:17] o relaciones
+[00:55:18] de proporción
+[00:55:19] como por ejemplo
+[00:55:20] de 120 a 60
+[00:55:22] 120 a 60
+[00:55:26] que se vuelve
+[00:55:26] a repetir
+[00:55:27] entonces
+[00:55:29] esto es
+[00:55:30] la fundamentación
+[00:55:31] o la explicación
+[00:55:32] de la
+[00:55:34] ubicación
+[00:55:35] en su posición
+[00:55:36] original
+[00:55:36] porque antes
+[00:55:38] simplemente
+[00:55:39] estos datos
+[00:55:40] estaban fuera
+[00:55:40] del sistema
+[00:55:41] fuera del registro
+[00:55:43] según los estudios
+[00:55:44] previos
+[00:55:45] bueno
+[00:55:46] pero
+[00:55:47] hemos visto
+[00:55:48] valores de 400
+[00:55:50] de 200
+[00:55:51] todos además
+[00:55:52] son múltiplos
+[00:55:53] de
+[00:55:54] de 4000
+[00:55:55] ¿no?
+[00:55:57] o
+[00:55:57] fracciones
+[00:56:00] y en este caso
+[00:56:01] por ejemplo
+[00:56:02] 120
+[00:56:02] es un valor
+[00:56:04] que representa
+[00:56:06] como una tasa
+[00:56:08] o un valor
+[00:56:09] de porcentaje
+[00:56:10] del 3%
+[00:56:11] de 4000
+[00:56:11] porque
+[00:56:13] la unidad
+[00:56:15] es el 40
+[00:56:16] ¿no?
+[00:56:16] el 1%
+[00:56:17] de 1000
+[00:56:18] en este caso
+[00:56:19] son
+[00:56:19] tres veces
+[00:56:20] 40
+[00:56:21] y el siguiente
+[00:56:23] valor
+[00:56:24] es la mitad
+[00:56:24] de esa unidad
+[00:56:25] de referencia
+[00:56:26] ¿sí?
+[00:56:27] entonces
+[00:56:28] así como hay
+[00:56:29] tasas
+[00:56:30] o porcentajes
+[00:56:31] existen
+[00:56:32] particiones
+[00:56:33] ¿no?
+[00:56:34] o segmentos
+[00:56:36] que componen
+[00:56:36] esa totalidad
+[00:56:37] bueno
+[00:56:39] entonces
+[00:56:40] nuevamente
+[00:56:41] ¿no?
+[00:56:41] 400
+[00:56:42] a 40
+[00:56:43] en esa relación
+[00:56:44] 240
+[00:56:47] que es
+[00:56:48] cuatro veces
+[00:56:48] seis veces
+[00:56:50] 40
+[00:56:51] perdón
+[00:56:52] seis veces 40
+[00:56:52] y luego el patrón
+[00:56:54] 40
+[00:56:54] hay un valor
+[00:56:55] como residual
+[00:56:56] de 60
+[00:56:57] y continúa
+[00:56:59] las cuerdas
+[00:57:00] con valores
+[00:57:01] de 40
+[00:57:02] pero acá tenemos
+[00:57:03] un valor nuevamente
+[00:57:04] residual
+[00:57:04] bueno
+[00:57:07] el sistema
+[00:57:08] termina
+[00:57:11] con dos valores
+[00:57:11] parciales
+[00:57:13] que suman
+[00:57:14] un total
+[00:57:14] de mil
+[00:57:14] dos valores
+[00:57:19] que registran
+[00:57:20] un total
+[00:57:21] de mil
+[00:57:21] que representa
+[00:57:22] la cuarta
+[00:57:23] parte del total
+[00:57:24] que son
+[00:57:26] los cuatro
+[00:57:26] los cuatro mil
+[00:57:27] tributarios
+[00:57:28] ¿correcto?
+[00:57:30] entonces
+[00:57:30] hay como una
+[00:57:32] selección previa
+[00:57:34] de un total
+[00:57:35] compuesto
+[00:57:36] de cuatro mil
+[00:57:36] en un segmento
+[00:57:38] de mil
+[00:57:38] y luego
+[00:57:39] dividido en dos
+[00:57:40] valores
+[00:57:41] simétricos
+[00:57:43] y todo lo demás
+[00:57:46] suma
+[00:57:47] tres mil
+[00:57:48] si no
+[00:57:50] consideramos
+[00:57:51] estos valores
+[00:57:52] residuales
+[00:57:53] que corresponden
+[00:57:54] a una
+[00:57:55] categoría
+[00:57:56] fundamental
+[00:57:57] que es de los
+[00:57:58] servicios locales
+[00:57:59] este caso
+[00:58:02] del
+[00:58:02] quipu
+[00:58:03] de
+[00:58:03] guanucó
+[00:58:06] es un
+[00:58:07] contraste
+[00:58:08] de cuerdas
+[00:58:08] existen
+[00:58:10] dos grupos
+[00:58:11] de cuerdas
+[00:58:11] las estatales
+[00:58:12] y las locales
+[00:58:14] según
+[00:58:15] el documento
+[00:58:17] y según
+[00:58:17] el registro
+[00:58:19] contable
+[00:58:23] los valores
+[00:58:24] si
+[00:58:25] seguimos
+[00:58:26] bueno
+[00:58:35] queda la idea
+[00:58:37] planteada
+[00:58:38] los quipus
+[00:58:39] en resumen
+[00:58:41] para el modelo
+[00:58:42] propuesto
+[00:58:43] es un
+[00:58:44] contraste
+[00:58:45] es un
+[00:58:47] contraste
+[00:58:48] entre
+[00:58:48] servicios
+[00:58:49] estatales
+[00:58:51] y locales
+[00:58:53] la idea
+[00:58:55] fundamental
+[00:58:56] del sistema
+[00:58:57] es que
+[00:58:58] los
+[00:58:59] el caso
+[00:59:01] del quipu
+[00:59:02] de guanucó
+[00:59:02] que es un
+[00:59:03] quipu
+[00:59:04] de planificación
+[00:59:04] estatal
+[00:59:05] tiene una
+[00:59:07] relación
+[00:59:08] fundamental
+[00:59:09] que es
+[00:59:10] dividir
+[00:59:11] el total
+[00:59:13] de la población
+[00:59:14] local
+[00:59:15] en dos
+[00:59:16] segmentos
+[00:59:16] primero
+[00:59:18] los servicios
+[00:59:18] estatales
+[00:59:19] y luego
+[00:59:20] los servicios
+[00:59:20] locales
+[00:59:21] y dentro
+[00:59:23] de los servicios
+[00:59:24] estatales
+[00:59:25] hemos visto
+[00:59:25] valores
+[00:59:26] y categorías
+[00:59:28] que también
+[00:59:28] son resultados
+[00:59:29] de esta división
+[00:59:31] de valores
+[00:59:32] de segmentos
+[00:59:35] para el caso
+[00:59:37] de los servicios
+[00:59:37] locales
+[00:59:38] a ver si volvemos
+[00:59:39] a la tabla
+[00:59:40] la que vimos
+[00:59:42] con detalle
+[00:59:42] muy importante
+[00:59:46] estas
+[00:59:48] estas cuerdas
+[00:59:49] estas cuerdas
+[00:59:52] las primeras
+[00:59:52] de los servicios
+[00:59:53] estatales
+[00:59:54] las primeras
+[00:59:55] de inicio
+[00:59:55] del quipu
+[00:59:56] estas dos
+[00:59:57] cuerdas
+[00:59:57] son
+[00:59:58] de contribuyentes
+[01:00:00] que realizan
+[01:00:02] servicios
+[01:00:03] laborales
+[01:00:04] para la construcción
+[01:00:06] de monumentos
+[01:00:07] son albañiles
+[01:00:09] o pirca
+[01:00:10] camayos
+[01:00:10] que es la categoría
+[01:00:11] entonces
+[01:00:12] hay un
+[01:00:14] hay un número
+[01:00:15] de
+[01:00:15] tributarios
+[01:00:17] destinados
+[01:00:18] a la construcción
+[01:00:19] de monumentos
+[01:00:19] en el Cusco
+[01:00:21] porque
+[01:00:21] el lugar
+[01:00:23] de destino
+[01:00:24] es el Cusco
+[01:00:24] de Cehuánuco
+[01:00:25] y
+[01:00:26] la cuerda
+[01:00:28] siguiente
+[01:00:29] son los
+[01:00:30] asistentes
+[01:00:32] o criados
+[01:00:33] de los
+[01:00:34] primeros
+[01:00:35] es decir
+[01:00:36] se disponen
+[01:00:38] de
+[01:00:38] 800
+[01:00:39] servicios
+[01:00:40] estatales
+[01:00:41] para construir
+[01:00:43] monumentos
+[01:00:43] en el Cusco
+[01:00:44] luego
+[01:00:45] de estas
+[01:00:46] dos categorías
+[01:00:47] vienen
+[01:00:48] los servicios
+[01:00:49] a los linajes
+[01:00:50] de los
+[01:00:50] incas
+[01:00:51] en la fuente
+[01:00:52] documental
+[01:00:53] señalan que son
+[01:00:54] llanaconas
+[01:00:56] de los
+[01:00:56] incas
+[01:00:56] y para el
+[01:00:58] caso
+[01:00:58] del
+[01:01:01] inca
+[01:01:02] del décimo
+[01:01:03] inca
+[01:01:04] reinante
+[01:01:05] que es
+[01:01:05] Huayna Capa
+[01:01:06] y del
+[01:01:07] noveno
+[01:01:09] inca
+[01:01:09] que es
+[01:01:11] Tupac
+[01:01:11] Inca
+[01:01:11] Yupanqui
+[01:01:12] en el
+[01:01:14] linaje
+[01:01:15] de los
+[01:01:15] incas
+[01:01:16] hay una
+[01:01:16] secuencia
+[01:01:17] que además
+[01:01:18] se correlaciona
+[01:01:19] con los
+[01:01:19] proyectos
+[01:01:20] espacionistas
+[01:01:20] incas
+[01:01:21] de estar
+[01:01:22] desarrollados
+[01:01:24] por dos
+[01:01:25] incas
+[01:01:27] el padre
+[01:01:27] y el hijo
+[01:01:28] en este
+[01:01:29] caso
+[01:01:29] bueno
+[01:01:31] en este
+[01:01:32] caso
+[01:01:32] presenta
+[01:01:34] la imagen
+[01:01:35] que junto
+[01:01:35] este
+[01:01:38] es el
+[01:01:39] testimonio
+[01:01:40] que no
+[01:01:41] no lo hemos
+[01:01:41] podido
+[01:01:42] ver
+[01:01:42] en detalle
+[01:01:43] en el
+[01:01:43] PPT
+[01:01:44] pero son
+[01:01:44] este es el
+[01:01:46] testimonio
+[01:01:46] documental
+[01:01:47] de John
+[01:01:47] Burra
+[01:01:48] y que
+[01:01:49] identifica
+[01:01:50] la cuerda
+[01:01:52] uno
+[01:01:52] con la cuerda
+[01:01:53] dos
+[01:01:54] en los
+[01:01:56] servicios
+[01:01:57] para la
+[01:01:58] construcción
+[01:01:59] de monumentos
+[01:02:00] y si
+[01:02:01] seguimos
+[01:02:01] abajo
+[01:02:02] la cuerda
+[01:02:03] tres
+[01:02:03] y cuatro
+[01:02:04] son
+[01:02:04] respectivamente
+[01:02:05] para
+[01:02:06] Huayna Capa
+[01:02:06] y
+[01:02:07] para
+[01:02:08] su padre
+[01:02:10] el mismo
+[01:02:10] número
+[01:02:11] de
+[01:02:11] tributarios
+[01:02:14] luego
+[01:02:15] viene
+[01:02:16] en la
+[01:02:17] categoría
+[01:02:17] más para
+[01:02:18] la guarda
+[01:02:19] de sus
+[01:02:19] armas
+[01:02:19] diez
+[01:02:20] adicionales
+[01:02:21] es decir
+[01:02:22] es un
+[01:02:22] valor
+[01:02:22] suplementario
+[01:02:23] que puede ser
+[01:02:25] resultado del
+[01:02:26] momento
+[01:02:26] pero
+[01:02:27] digamos
+[01:02:28] existe una
+[01:02:30] estructura
+[01:02:30] básica
+[01:02:32] una
+[01:02:32] estructura
+[01:02:33] fundamental
+[01:02:34] y luego
+[01:02:35] viene
+[01:02:35] un
+[01:02:35] contraste
+[01:02:37] de
+[01:02:37] Mismas
+[01:02:38] o gente
+[01:02:38] que
+[01:02:38] trasplantada
+[01:02:39] dos
+[01:02:39] provincias
+[01:02:40] en la
+[01:02:40] época
+[01:02:40] de los
+[01:02:41] incas
+[01:02:41] que suma
+[01:02:42] un total
+[01:02:42] de
+[01:02:42] cuatro
+[01:02:43] cientos
+[01:02:43] y con
+[01:02:44] los
+[01:02:45] respectivamente
+[01:02:46] ciento
+[01:02:46] cincuenta
+[01:02:47] y ciento
+[01:02:47] cincuenta
+[01:02:48] hace un
+[01:02:48] total
+[01:02:49] de
+[01:02:49] setecientos
+[01:02:50] setecientos
+[01:02:51] es un
+[01:02:52] valor
+[01:02:52] residual
+[01:02:52] de una
+[01:02:53] selección
+[01:02:54] previa
+[01:02:54] que ha
+[01:02:55] sido
+[01:02:55] de
+[01:02:55] ochocientos
+[01:02:56] designados
+[01:02:56] al
+[01:02:56] Cusco
+[01:02:57] para
+[01:02:57] construir
+[01:02:57] monumentos
+[01:02:58] como
+[01:02:59] hemos
+[01:02:59] visto
+[01:03:00] entonces
+[01:03:01] tenemos
+[01:03:01] un
+[01:03:02] valor
+[01:03:02] total
+[01:03:02] de
+[01:03:02] mil
+[01:03:03] quinientos
+[01:03:03] descompuesto
+[01:03:04] primero
+[01:03:04] en
+[01:03:04] ochocientos
+[01:03:05] y los
+[01:03:06] setecientos
+[01:03:07] restantes
+[01:03:08] en
+[01:03:09] cuatrocientos
+[01:03:10] y en
+[01:03:11] doscientos
+[01:03:12] en
+[01:03:14] cuatrocientos
+[01:03:14] y en
+[01:03:15] trescientos
+[01:03:16] perdón
+[01:03:17] ¿si?
+[01:03:18] entonces
+[01:03:18] es una
+[01:03:19] estructura
+[01:03:19] digamos
+[01:03:20] regular
+[01:03:22] hay un
+[01:03:22] patrón
+[01:03:22] de
+[01:03:23] composición
+[01:03:24] si
+[01:03:25] seguimos
+[01:03:25] acá
+[01:03:27] vemos
+[01:03:27] por ejemplo
+[01:03:28] identificadas
+[01:03:28] las
+[01:03:28] cuerdas
+[01:03:29] que son
+[01:03:30] ciento
+[01:03:30] veinte
+[01:03:31] y
+[01:03:32] sesenta
+[01:03:32] pero
+[01:03:33] acá
+[01:03:33] no se
+[01:03:34] mencionan
+[01:03:34] las
+[01:03:34] dos
+[01:03:35] cuerdas
+[01:03:35] que son
+[01:03:36] de
+[01:03:36] oro
+[01:03:37] y
+[01:03:37] plata
+[01:03:37] que
+[01:03:37] tienen
+[01:03:37] los
+[01:03:38] mismos
+[01:03:38] valores
+[01:03:38] y
+[01:03:41] luego
+[01:03:42] hay
+[01:03:42] una
+[01:03:42] relación
+[01:03:43] de
+[01:03:43] cuatrocientos
+[01:03:44] a diez
+[01:03:44] que es
+[01:03:45] una
+[01:03:45] relación
+[01:03:45] de
+[01:03:45] tejedores
+[01:03:46] con
+[01:03:47] la
+[01:03:47] gente
+[01:03:47] que
+[01:03:48] se
+[01:03:48] encarga
+[01:03:48] de hacer
+[01:03:48] el
+[01:03:49] teñido
+[01:03:49] para
+[01:03:50] los
+[01:03:50] tejedores
+[01:03:51] y
+[01:03:52] así
+[01:03:52] el
+[01:03:53] documento
+[01:03:54] son
+[01:03:56] de
+[01:03:56] categorías
+[01:03:57] locales
+[01:03:58] ya
+[01:03:58] no
+[01:03:58] estatales
+[01:03:59] ya
+[01:03:59] no
+[01:03:59] servicio
+[01:04:00] al
+[01:04:00] Cusco
+[01:04:00] a
+[01:04:00] los
+[01:04:01] incas
+[01:04:01] o
+[01:04:01] como
+[01:04:02] mismas
+[01:04:02] sino
+[01:04:03] todos
+[01:04:03] son
+[01:04:03] categorías
+[01:04:04] locales
+[01:04:05] en el
+[01:04:06] modelo
+[01:04:06] que se
+[01:04:06] le va a
+[01:04:07] presentar
+[01:04:07] está el
+[01:04:08] detalle
+[01:04:08] de las
+[01:04:09] categorías
+[01:04:09] locales
+[01:04:10] que son
+[01:04:11] seis
+[01:04:11] es un
+[01:04:13] patrón
+[01:04:14] que ustedes
+[01:04:14] tienen que
+[01:04:15] encontrar
+[01:04:15] seis
+[01:04:17] grupos
+[01:04:17] de
+[01:04:17] categorías
+[01:04:18] locales
+[01:04:20] servicios
+[01:04:21] locales
+[01:04:21] es una
+[01:04:22] constante
+[01:04:23] es un
+[01:04:23] estándar
+[01:04:23] inca
+[01:04:24] planteado
+[01:04:25] en el
+[01:04:26] desafío
+[01:04:27] si
+[01:04:29] ustedes
+[01:04:30] identifican
+[01:04:31] ese
+[01:04:31] patrón
+[01:04:32] de seis
+[01:04:32] géneros
+[01:04:33] de categorías
+[01:04:34] tributarias
+[01:04:35] locales
+[01:04:36] tienen
+[01:04:37] resuelto
+[01:04:37] medio
+[01:04:38] problema
+[01:04:38] bueno
+[01:04:41] eso es
+[01:04:42] el
+[01:04:43] tema
+[01:04:45] del
+[01:04:45] modelo
+[01:04:47] propuesto
+[01:04:47] se va a
+[01:04:48] compartir
+[01:04:48] una
+[01:04:48] imagen
+[01:04:48] con
+[01:04:49] ustedes
+[01:04:49] y ya
+[01:04:50] no hay
+[01:04:50] más
+[01:04:50] PPT
+[01:04:51] ¿no es
+[01:04:52] cierto?
+[01:04:54] les
+[01:04:55] agradezco
+[01:04:56] cualquier
+[01:04:57] pregunta
+[01:04:58] hay un
+[01:04:59] equipo
+[01:05:00] técnico
+[01:05:00] que les
+[01:05:01] puede
+[01:05:01] dar
+[01:05:01] la
+[01:05:02] asistencia
+[01:05:03] y
+[01:05:03] queda el
+[01:05:04] desafío
+[01:05:04] planteado
+[01:05:05] establecer
+[01:05:07] la
+[01:05:07] correlación
+[01:05:09] entre
+[01:05:11] el
+[01:05:11] modelo
+[01:05:12] planteado
+[01:05:13] y
+[01:05:13] las
+[01:05:14] bases
+[01:05:14] de
+[01:05:14] datos
+[01:05:15] según
+[01:05:16] patrones
+[01:05:17] que se
+[01:05:17] encuentren
+[01:05:18] primero
+[01:05:19] de manera
+[01:05:20] digamos
+[01:05:20] independiente
+[01:05:22] y luego
+[01:05:23] el desafío
+[01:05:24] de
+[01:05:24] encontrar
+[01:05:25] los
+[01:05:26] casos
+[01:05:27] más
+[01:05:28] representativos
+[01:05:29] que reflejen
+[01:05:30] este modelo
+[01:05:30] este patrón
+[01:05:32] cuya
+[01:05:33] imagen
+[01:05:33] se va a
+[01:05:34] compartir
+[01:05:35] con
+[01:05:35] ustedes
+[01:05:35] ¿sí?
+[01:05:37] entonces
+[01:05:37] va a haber
+[01:05:38] una
+[01:05:38] instancia
+[01:05:39] de
+[01:05:40] transmitirles
+[01:05:43] de compartir
+[01:05:44] con ustedes
+[01:05:45] este
+[01:05:46] ejemplo
+[01:05:47] clave
+[01:05:47] este
+[01:05:48] ejemplo
+[01:05:48] fundamental
+[01:05:49] a través
+[01:05:50] de una
+[01:05:51] imagen
+[01:05:52] gráfica
+[01:05:52] gráfica
+[01:05:53] más
+[01:05:54] simplificada
+[01:05:56] ¿no?
+[01:05:57] estructurada
+[01:05:58] ¿no?
+[01:05:59] tabulada
+[01:05:59] ¿no?
+[01:06:01] bueno
+[01:06:02] eso sería
+[01:06:04] respecto al tema
+[01:06:05] de la
+[01:06:06] presentación
+[01:06:08] gracias
+[01:06:11] bueno
+[01:06:27] ¿qué tal?
+[01:06:27] les gustó
+[01:06:28] la
+[01:06:28] creo que no
+[01:06:29] bueno
+[01:06:31] aquí ya tuvimos
+[01:06:32] la presentación
+[01:06:33] de Alejo
+[01:06:33] sobre los
+[01:06:34] quipus
+[01:06:34] muy importante
+[01:06:35] como
+[01:06:36] recap
+[01:06:37] pues existe
+[01:06:39] este documento
+[01:06:40] existe
+[01:06:42] este documento
+[01:06:44] que es un documento
+[01:06:45] histórico
+[01:06:45] como comentó
+[01:06:46] Alejo
+[01:06:46] de 1500
+[01:06:49] documentos
+[01:06:49] que detalla
+[01:06:50] la información
+[01:06:51] que se
+[01:06:52] pues
+[01:06:54] como
+[01:06:54] los datos
+[01:06:55] que fue dando
+[01:06:56] un quipu
+[01:06:57] camaya
+[01:06:57] sobre
+[01:06:58] el estado
+[01:06:59] ¿no?
+[01:07:00] en WANUC
+[01:07:00] entonces a partir
+[01:07:01] de esto
+[01:07:02] hemos reconstruido
+[01:07:03] hemos generado
+[01:07:05] un quipu
+[01:07:05] en base al estándar
+[01:07:06] que tenemos
+[01:07:07] en nuestra base
+[01:07:07] de datos
+[01:07:08] ya les vamos
+[01:07:09] a compartir
+[01:07:10] la imagen
+[01:07:10] de cómo se ve
+[01:07:11] este quipu
+[01:07:11] y la idea
+[01:07:12] de la jacatón
+[01:07:13] es encontrar
+[01:07:14] quipus
+[01:07:15] en la base
+[01:07:15] de datos
+[01:07:16] oficial
+[01:07:17] que se parezcan
+[01:07:19] que tengan
+[01:07:19] alguna relación
+[01:07:20] a cómo se estructura
+[01:07:22] este equipo
+[01:07:23] en particular
+[01:07:23] y bueno
+[01:07:24] como dijo Alejo
+[01:07:25] si tienen dudas
+[01:07:26] cualquier cosa
+[01:07:27] nos pueden escribir
+[01:07:28] por el Discord
+[01:07:29] también vamos a estar
+[01:07:30] aquí
+[01:07:31] entonces
+[01:07:31] cuando vayan
+[01:07:32] a los salones
+[01:07:33] vamos a estar pasando
+[01:07:34] por los salones
+[01:07:35] nos preguntan
+[01:07:35] cualquier duda
+[01:07:36] que tengan
+[01:07:36] y vamos a poder
+[01:07:37] ayudarlos
+[01:07:37] bueno
+[01:07:39] antes de pasar
+[01:07:40] antes de cerrar
+[01:07:45] esta presentación
+[01:07:46] de bienvenida
+[01:07:46] a la jacatón
+[01:07:47] queremos agradecer
+[01:07:49] nuevamente
+[01:07:50] al doctor
+[01:07:52] al doctor
+[01:07:53] Marty
+[01:07:53] Marty
+[01:07:55] Parsinen
+[01:07:56] que pues
+[01:07:57] es un
+[01:07:58] es un crack
+[01:07:59] en historia
+[01:08:00] inca
+[01:08:01] y de los quipus
+[01:08:02] de hecho
+[01:08:05] ha escrito
+[01:08:06] muchos libros
+[01:08:06] interesantes
+[01:08:07] dos
+[01:08:09] de los cuales
+[01:08:09] vamos a estar
+[01:08:10] regalando
+[01:08:10] a los ganadores
+[01:08:11] de esta jacatón
+[01:08:13] son libros
+[01:08:14] que relatan
+[01:08:15] igualmente
+[01:08:16] como este documento
+[01:08:17] que hemos mostrado
+[01:08:18] es información
+[01:08:20] de muchos quipus
+[01:08:21] de casi 100 quipus
+[01:08:22] que tenemos
+[01:08:22] que tenemos aquí
+[01:08:24] entonces
+[01:08:25] muchas gracias
+[01:08:26] al doctor
+[01:08:27] Marty
+[01:08:27] y también
+[01:08:28] agradecer
+[01:08:29] al doctor
+[01:08:30] David
+[01:08:31] Prem
+[01:08:31] David
+[01:08:32] muchas gracias
+[01:08:33] he tenido el placer
+[01:08:35] de conocerlo
+[01:08:35] esta semana
+[01:08:36] un personaje
+[01:08:37] muy crack
+[01:08:38] matemático
+[01:08:39] y también sabe
+[01:08:40] un montón
+[01:08:40] de historia inca
+[01:08:41] entonces
+[01:08:42] ellos dos
+[01:08:43] van a estar
+[01:08:43] aquí con nosotros
+[01:08:44] también como mentores
+[01:08:45] y jurados
+[01:08:46] en el evento
+[01:08:46] así que
+[01:08:47] cualquier duda
+[01:08:48] que tengan
+[01:08:49] pueden consultar
+[01:08:49] con ellos
+[01:08:50] o con nosotros
+[01:08:51] también
+[01:08:51] que vamos a estar aquí
+[01:08:52] y bueno
+[01:08:54] eso es todo
+[01:08:55] muchas gracias
+[01:08:55] por haber venido
+[01:08:56] a la inauguración
+[01:08:58] de esta jacatón
+[01:08:59] y disfrútenla
+[01:09:01] y con todo
+[01:09:02] a romperla
+[01:09:03] antes de que se retiren
+[01:09:08] no sé si gustan
+[01:09:09] pasar a tomarnos
+[01:09:10] una foto
+[01:09:11] como recuerdo
+[01:09:13] de esta jacatón
+[01:09:14] global
+[01:09:14] del quipu
+[01:09:15] así que
+[01:09:16] creo que nos podemos
+[01:09:16] pronar en la parte
+[01:09:17] como de acá adelante
+[01:09:19] por favor

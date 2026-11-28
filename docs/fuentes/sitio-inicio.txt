@@ -1,0 +1,183 @@
+
+
+ Historia inmersiva: Quipu Hackathon
+
+[Saltar al contenido](#main)
+
+[](/)[Hackatón](/#tracks)[Modelo](/#modelo)[Premios](/#premios)[Bases](/bases)[Recursos](/#recursos)[FAQ](/#faq)[Marca](/brand)
+
+[ES](/)[EN](/en)Menú
+27 al 29 de noviembre
+# Hackathon del quipu
+
+Organizado por[](https://khipu.edu.pe/)
+
+00días
+00horas
+00minutos
+00segundos
+[Unirse](https://luma.com/20r90p2n)[Bases de la hackathon](/bases)
+
+## Preguntas
+- 
+01 Patrones
+¿Qué quipus del corpus presentan patrones estructurales, numéricos y cromáticos compatibles con el modelo etnohistórico?
+- 
+02 Cinco quipus
+¿Cuáles son los cinco quipus arqueológicos del corpus que mejor representan el género del modelo etnohistórico y qué evidencias sustentan su selección?
+- 
+03 Evidencia
+¿Cómo demostrar que las correspondencias identificadas responden a una regularidad verificable y no a una coincidencia?
+
+El encuentro
+## Cusco, y online.
+
+KHIPU, San Sebastián.
+Equipos de 2 a 4.
+Cupo de 35 equipos.
+Inscripción hasta el 25 de noviembre.
+Repo público, uso del corpus, pitch el domingo.
+
+## Premios
+
+Primer lugar
+S/2,500
+Réplica de quipu + publicación
+
+Segundo lugar
+S/1,500
+Réplica de quipu + publicación
+
+Tercer lugar
+S/800
+Réplica de quipu
+
+## El modelo: el Quipu de Huánuco
+En 1549, un documento colonial registró los servicios que los chupaychos de Huánuco prestaban al Inca: cultivar, construir y tejer. El modelo propone que ese registro se organizó en dos bloques.
+- 
+### Servicios estatales
+(800 + 700) + 500 = 2.000
+- 
+### Servicios locales
+(800 + 580) + 500 = 1.880
+La hipótesis espera dos bloques de 2.000. La ficha no es simétrica: el tramo local suma 580, no 700. Busca estructuras comparables. No fuerces los datos a coincidir.
+[Leer la guía del modelo](/bases#modelo)
+
+## Qué puedes construir
+Elige una pregunta del reto. Una app pequeña o un notebook reproducible bastan si puedes mostrar la evidencia.
+- I
+### Buscador visual
+Dibuja las cuerdas de cada quipu en el orden registrado y resalta los grupos que cumplen una regla del modelo de Huánuco.
+En la demo: Abre un quipu y muestra qué cuerdas coinciden y qué datos faltan.
+- II
+### Ranking de cinco quipus
+Compara proporciones, posiciones y patrones de color. Explica cómo puntúas cada candidato sin tratar los valores vacíos como ceros.
+En la demo: Compara el quinto y el sexto puesto y señala qué evidencia cambió el orden.
+- III
+### Notebook de validación
+Si tu patrón depende del orden, mezcla las cuerdas dentro de cada ficha varias veces y aplica la misma regla al orden original y a cada mezcla.
+En la demo: Grafica cuántas coincidencias aparecen con el orden original y cuántas al mezclarlo.[Ver una primera consulta](/bases#empezar)
+
+## Recursos
+Explora el corpus del reto con Open Quipu. Empieza con Small para buscar patrones o usa Medium para reconstruir las ramas de un quipu.
+- 
+### Small
+37 526 cuerdas de nivel 1 en una tabla sencilla, con orden, valor, color y espaciado de grupos registrado.
+
+[SQLite](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/small/quipus.sqlite)
+Todas las tablas de esta edición en un archivo para hacer consultas SQL.
+
+[CSV de cuerdas](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/small/cords.csv)
+Una fila por cuerda. Ábrelo en una hoja de cálculo o un notebook.
+
+[CSV de quipus](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/small/quipus.csv)
+Lista de identificadores QU, sin filas de cuerdas.
+- 
+### Medium
+600 fichas de inventario y 52 706 cuerdas. Incluye subsidiarias, vínculos y espaciado para reconstruir quipus.
+
+[SQLite](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/medium/quipus.sqlite)
+Todas las tablas de esta edición en un archivo para hacer consultas SQL.
+
+[CSV de cuerdas](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/medium/cords.csv)
+Una fila por cuerda. Ábrelo en una hoja de cálculo o un notebook.
+
+[CSV de quipus](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/medium/quipus.csv)
+Una fila por quipu, con sus códigos KH y datos de inventario.
+- 
+### Large
+Incluye Medium, las tablas originales del OKR y el registro KH. Úsalo para consultar medidas y contrastar fuentes.
+
+[SQLite](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/large/quipus.sqlite)
+Todas las tablas de esta edición en un archivo para hacer consultas SQL.
+
+[Tablas CSV](https://github.com/open-quipu/quipus/tree/00f56d77fd021ead55177dd046c34340638c2609/large/csv)
+Un archivo por tabla, incluidas las de nudos, colores y medidas de la fuente.
+
+[Cómo reconstruir un quipu (PDF)](/recursos/guia-reconstruir-un-quipu.pdf)
+Guía práctica para dibujar cuerdas, ramas y grupos a partir de SQLite. Usa KH0002 como ejemplo.
+
+[Quipu Huánuco, de Alejo Rojas (PDF)](/recursos/huanuco/presentation.pdf)
+Ocho diapositivas sobre la visita de 1549, los servicios descritos y cómo se representan en la reconstrucción.
+
+[open-quipu/quipus en GitHub](https://github.com/open-quipu/quipus)
+Repositorio con los archivos publicados, el esquema y ejemplos de consultas.
+Las tres ediciones incluyen el espaciado de grupos registrado en group_spacing_cm. Léelo una vez por grupo; un campo vacío no equivale a cero.
+Los archivos de Open Quipu están bajo licencia MIT y se basan en [Open Khipu Repository 2.1.0](https://doi.org/10.5281/zenodo.18025748). Para participar en el reto, consulta [la sección 8 de las bases](/bases#seccion-8).
+[Leer la guía del modelo](/bases#modelo)[Datos de la ficha de Huánuco](/bases#ficha-huanuco)[Ver una consulta de ejemplo y las referencias](/bases#empezar)
+
+## Preguntas frecuentes
+
+### ¿Cuándo y dónde?
+
+### ¿Para quién es?
+
+### ¿Cómo me inscribo?
+
+### ¿Puedo usar IA?
+
+### 
+
+### 
+
+### 
+
+### 
+
+## Organizan
+
+[](https://inkalab.org/)
+[](https://khipu.edu.pe/)[](https://arandano.org/)
+[](https://inkalab.org/)
+[](https://khipu.edu.pe/)[](https://arandano.org/)
+
+Con el apoyo de[](https://khipu.ai/khipux/)
+
+## Agenda
+Instituto KHIPU, Cusco y online. Horarios en hora de Lima.
+
+### Viernes 27
+- 17:30Acreditación
+- 18:30Kickoff
+- 19:00El modelo
+- 21:00Hacking
+
+### Sábado 28
+- 09:00Apertura
+- 10:30Etnohistoria del quipu
+- 12:30Computación inka
+- 18:00Mentoría
+
+### Domingo 29
+- 09:15Cierre de entregas
+- 10:00Pitches
+- 11:30Premiación
+[Ver el cronograma completo](/bases#seccion-18)
+
+[](/)
+Hackatón Global del Quipu 2026
+Cusco y online · 27–29 de noviembre
+## El evento[Hackatón](/#tracks)[Ejemplos de proyectos](/#ejemplos)[Premios](/#premios)[Agenda](/#agenda)[FAQ](/#faq)[Ver ubicación](https://maps.google.com/?q=Instituto+Khipu+Camino+Real+1126+Cusco)
+## Recursos[Bases y reglas](/bases)[El modelo de Huánuco](/bases#modelo)[Datos del reto](/#recursos)[Marca](/brand)[Kit de marca](/brand/downloads/quipu-brand-kit.zip)[Luma](https://luma.com/20r90p2n)
+Quipu · 2026[Volver arriba](#main)
+

@@ -1,0 +1,69 @@
+
+
+ Marca Quipu | Logos y recursos del hackatón
+
+[Saltar al contenido](#main)
+
+[](/)[Hackatón](/#tracks)[Modelo](/#modelo)[Premios](/#premios)[Bases](/bases)[Recursos](/#recursos)[FAQ](/#faq)[Marca](/brand)
+
+[ES](/brand)[EN](/en/brand)Menú
+
+# Marca
+Logos de Quipu en SVG, PNG, JPG, AVIF y WebP. Portada para Luma y recursos del hackatón.[Descargar todo](/brand/downloads/quipu-brand-kit.zip)
+
+## Logo principal
+[Descargar SVG](/brand/quipu-logo.svg)
+
+## Color y tipografía
+
+Papel · #FFFFFF
+Tinta · #111111
+Terracota · #AA4935
+
+IM Fell English
+Títulos, texto y navegación.
+UnifrakturMaguntia
+Rótulos breves de la crónica.
+Usa tinta sobre papel para el texto y los dibujos. Reserva la terracota para el símbolo del logo.
+
+## Dibujos de la crónica
+Quipu · [PNG](/brand/quipu-illustration.png)Plano de Cusco · [WebP](/cusco-plate.webp)
+Datos: Esri, OpenStreetMap.
+
+## Solo el ícono
+
+Negro
+[SVG](/brand/downloads/quipu-symbol-black.svg)[PNG](/brand/downloads/quipu-symbol-black.png)[JPG](/brand/downloads/quipu-symbol-black.jpg)[AVIF](/brand/downloads/quipu-symbol-black.avif)[WEBP](/brand/downloads/quipu-symbol-black.webp)
+
+Blanco
+[SVG](/brand/downloads/quipu-symbol-white.svg)[PNG](/brand/downloads/quipu-symbol-white.png)[JPG](/brand/downloads/quipu-symbol-white.jpg)[AVIF](/brand/downloads/quipu-symbol-white.avif)[WEBP](/brand/downloads/quipu-symbol-white.webp)
+
+## Ícono y nombre
+
+Negro
+[SVG](/brand/downloads/quipu-lockup-black.svg)[PNG](/brand/downloads/quipu-lockup-black.png)[JPG](/brand/downloads/quipu-lockup-black.jpg)[AVIF](/brand/downloads/quipu-lockup-black.avif)[WEBP](/brand/downloads/quipu-lockup-black.webp)
+
+Blanco
+[SVG](/brand/downloads/quipu-lockup-white.svg)[PNG](/brand/downloads/quipu-lockup-white.png)[JPG](/brand/downloads/quipu-lockup-white.jpg)[AVIF](/brand/downloads/quipu-lockup-white.avif)[WEBP](/brand/downloads/quipu-lockup-white.webp)
+
+## Solo el nombre
+
+Negro
+[SVG](/brand/downloads/quipu-wordmark-black.svg)[PNG](/brand/downloads/quipu-wordmark-black.png)[JPG](/brand/downloads/quipu-wordmark-black.jpg)[AVIF](/brand/downloads/quipu-wordmark-black.avif)[WEBP](/brand/downloads/quipu-wordmark-black.webp)
+
+Blanco
+[SVG](/brand/downloads/quipu-wordmark-white.svg)[PNG](/brand/downloads/quipu-wordmark-white.png)[JPG](/brand/downloads/quipu-wordmark-white.jpg)[AVIF](/brand/downloads/quipu-wordmark-white.avif)[WEBP](/brand/downloads/quipu-wordmark-white.webp)
+
+## Open Graph
+1200 × 630[PNG](/brand/quipu-og-chronicle.png)[JPG](/brand/quipu-og-chronicle.jpg)
+
+## Para Luma
+1600 × 1600[PNG](/brand/quipu-luma-chronicle.png)[JPG](/brand/quipu-luma-chronicle.jpg)
+
+[](/)
+Hackatón Global del Quipu 2026
+Cusco y online · 27–29 de noviembre
+## El evento[Hackatón](/#tracks)[Ejemplos de proyectos](/#ejemplos)[Premios](/#premios)[Agenda](/#agenda)[FAQ](/#faq)[Ver ubicación](https://maps.google.com/?q=Instituto+Khipu+Camino+Real+1126+Cusco)
+## Recursos[Bases y reglas](/bases)[El modelo de Huánuco](/bases#modelo)[Datos del reto](/#recursos)[Marca](/brand)[Kit de marca](/brand/downloads/quipu-brand-kit.zip)[Luma](https://luma.com/20r90p2n)
+Quipu · 2026[Volver arriba](#main)
+

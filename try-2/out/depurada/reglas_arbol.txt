@@ -1,0 +1,23 @@
+k=10, cluster QU1001=6
+
+|--- pares <= 0.49
+|   |--- class: 0
+|--- pares >  0.49
+|   |--- log_n_cuerdas <= 3.54
+|   |   |--- cobertura_valor <= 0.97
+|   |   |   |--- class: 1
+|   |   |--- cobertura_valor >  0.97
+|   |   |   |--- class: 1
+|   |--- log_n_cuerdas >  3.54
+|   |   |--- class: 0
+
+Importancias:
+pares              0.779
+log_n_cuerdas      0.210
+cobertura_valor    0.011
+balance_cuerpo     0.000
+cierre_frac        0.000
+cierre_grande      0.000
+cierre_sim         0.000
+series_color       0.000
+mottled            0.000

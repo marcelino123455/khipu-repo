@@ -1,0 +1,337 @@
+quipu_id,record_index,n_cuerdas,motivo
+QU0002,1,7,pocas cuerdas
+QU0003,1,7,pocas cuerdas
+QU0005,1,40,cobertura de valor 0.78 < 0.8
+QU0007,1,146,demasiadas cuerdas (otra escala)
+QU0008,1,225,demasiadas cuerdas (otra escala)
+QU0009,1,28,cobertura de valor 0.39 < 0.8
+QU0011,1,15,cobertura de valor 0.73 < 0.8
+QU0012,1,85,cobertura de valor 0.35 < 0.8
+QU0013,1,89,cobertura de valor 0.45 < 0.8
+QU0015,1,12,cobertura de valor 0.75 < 0.8
+QU0016,1,7,pocas cuerdas
+QU0019,1,9,cobertura de valor 0.44 < 0.8
+QU0023,1,7,pocas cuerdas
+QU0024,1,3,pocas cuerdas
+QU0025,1,2,pocas cuerdas
+QU0026,1,54,cobertura de valor 0.59 < 0.8
+QU0028,1,19,cobertura de valor 0.74 < 0.8
+QU0029,1,49,cobertura de valor 0.57 < 0.8
+QU0033,1,415,demasiadas cuerdas (otra escala)
+QU0034,1,12,cobertura de valor 0.33 < 0.8
+QU0038,1,4,pocas cuerdas
+QU0040,1,9,cobertura de valor 0.33 < 0.8
+QU0042,1,16,cobertura de valor 0.19 < 0.8
+QU0043,1,4,pocas cuerdas
+QU0045,1,37,cobertura de valor 0.73 < 0.8
+QU0046,1,74,cobertura de valor 0.78 < 0.8
+QU0047,1,78,cobertura de valor 0.51 < 0.8
+QU0052,1,11,cobertura de valor 0.64 < 0.8
+QU0056,1,79,cobertura de valor 0.61 < 0.8
+QU0059,1,61,cobertura de valor 0.66 < 0.8
+QU0060,1,313,demasiadas cuerdas (otra escala)
+QU0062,1,20,cobertura de valor 0.60 < 0.8
+QU0063,1,20,cobertura de valor 0.60 < 0.8
+QU0065,1,3,pocas cuerdas
+QU0067,1,557,demasiadas cuerdas (otra escala)
+QU0068,1,38,cobertura de valor 0.47 < 0.8
+QU0071,1,8,cobertura de valor 0.75 < 0.8
+QU0074,1,7,pocas cuerdas
+QU0075,1,5,pocas cuerdas
+QU0075,2,5,pocas cuerdas
+QU0076,1,147,demasiadas cuerdas (otra escala)
+QU0077,1,140,demasiadas cuerdas (otra escala)
+QU0078,1,215,demasiadas cuerdas (otra escala)
+QU0079,1,1650,demasiadas cuerdas (otra escala)
+QU0080,1,88,cobertura de valor 0.36 < 0.8
+QU0081,1,252,demasiadas cuerdas (otra escala)
+QU0083,1,25,cobertura de valor 0.24 < 0.8
+QU0084,1,93,cobertura de valor 0.37 < 0.8
+QU0085,1,186,demasiadas cuerdas (otra escala)
+QU0089,1,74,cobertura de valor 0.57 < 0.8
+QU0091,1,8,cobertura de valor 0.00 < 0.8
+QU0092,1,6,pocas cuerdas
+QU0093,1,3,pocas cuerdas
+QU0094,1,319,demasiadas cuerdas (otra escala)
+QU0095,1,42,cobertura de valor 0.12 < 0.8
+QU0096,1,45,cobertura de valor 0.78 < 0.8
+QU0099,1,27,cobertura de valor 0.33 < 0.8
+QU0104,1,6,pocas cuerdas
+QU0105,1,146,demasiadas cuerdas (otra escala)
+QU0106,1,66,cobertura de valor 0.67 < 0.8
+QU0107,1,64,cobertura de valor 0.73 < 0.8
+QU0108,1,80,cobertura de valor 0.45 < 0.8
+QU0117,1,49,cobertura de valor 0.78 < 0.8
+QU0119,1,34,cobertura de valor 0.68 < 0.8
+QU0120,1,287,demasiadas cuerdas (otra escala)
+QU0122,1,7,pocas cuerdas
+QU0123,1,42,cobertura de valor 0.02 < 0.8
+QU0124,1,163,demasiadas cuerdas (otra escala)
+QU0125,1,339,demasiadas cuerdas (otra escala)
+QU0129,1,15,cobertura de valor 0.73 < 0.8
+QU0130,1,7,pocas cuerdas
+QU0132,1,280,demasiadas cuerdas (otra escala)
+QU0139,1,6,pocas cuerdas
+QU0140,1,269,demasiadas cuerdas (otra escala)
+QU0143,1,146,demasiadas cuerdas (otra escala)
+QU0144,1,11,cobertura de valor 0.55 < 0.8
+QU0145,1,47,cobertura de valor 0.74 < 0.8
+QU0146,1,13,cobertura de valor 0.62 < 0.8
+QU0148,1,181,demasiadas cuerdas (otra escala)
+QU0149,1,4,pocas cuerdas
+QU0151,1,13,cobertura de valor 0.77 < 0.8
+QU0152,1,180,demasiadas cuerdas (otra escala)
+QU0163,1,23,cobertura de valor 0.78 < 0.8
+QU0166,1,3,pocas cuerdas
+QU0167,1,6,pocas cuerdas
+QU0169,1,18,cobertura de valor 0.61 < 0.8
+QU0170,1,18,cobertura de valor 0.67 < 0.8
+QU0174,2,5,pocas cuerdas
+QU0177,1,19,cobertura de valor 0.68 < 0.8
+QU0178,1,222,demasiadas cuerdas (otra escala)
+QU0182,1,101,cobertura de valor 0.58 < 0.8
+QU0187,1,224,demasiadas cuerdas (otra escala)
+QU0188,1,219,demasiadas cuerdas (otra escala)
+QU0191,1,27,cobertura de valor 0.78 < 0.8
+QU0194,1,5,pocas cuerdas
+QU0194,2,1,pocas cuerdas
+QU0195,1,4,pocas cuerdas
+QU0198,1,32,cobertura de valor 0.75 < 0.8
+QU0199,1,3,pocas cuerdas
+QU0202,1,101,cobertura de valor 0.00 < 0.8
+QU0203,1,7,pocas cuerdas
+QU0206,1,2,pocas cuerdas
+QU0207,1,1,pocas cuerdas
+QU0208,1,5,pocas cuerdas
+QU0214,1,30,cobertura de valor 0.27 < 0.8
+QU0215,1,37,cobertura de valor 0.32 < 0.8
+QU0216,1,12,cobertura de valor 0.50 < 0.8
+QU0218,1,30,cobertura de valor 0.73 < 0.8
+QU0219,1,201,demasiadas cuerdas (otra escala)
+QU0220,1,17,cobertura de valor 0.76 < 0.8
+QU0222,1,168,demasiadas cuerdas (otra escala)
+QU0229,2,2,pocas cuerdas
+QU0230,1,406,demasiadas cuerdas (otra escala)
+QU0232,1,281,demasiadas cuerdas (otra escala)
+QU0233,1,472,demasiadas cuerdas (otra escala)
+QU0234,1,49,cobertura de valor 0.73 < 0.8
+QU0235,1,570,demasiadas cuerdas (otra escala)
+QU0236,1,45,cobertura de valor 0.64 < 0.8
+QU0237,1,6,pocas cuerdas
+QU0238,1,149,demasiadas cuerdas (otra escala)
+QU0239,1,159,demasiadas cuerdas (otra escala)
+QU0240,1,176,demasiadas cuerdas (otra escala)
+QU0241,1,50,cobertura de valor 0.78 < 0.8
+QU0242,1,24,cobertura de valor 0.67 < 0.8
+QU0243,1,23,cobertura de valor 0.57 < 0.8
+QU0245,1,222,demasiadas cuerdas (otra escala)
+QU0248,1,13,cobertura de valor 0.46 < 0.8
+QU0250,1,136,demasiadas cuerdas (otra escala)
+QU0251,1,266,demasiadas cuerdas (otra escala)
+QU0254,1,46,cobertura de valor 0.61 < 0.8
+QU0256,1,76,cobertura de valor 0.75 < 0.8
+QU0259,1,7,pocas cuerdas
+QU0261,1,7,pocas cuerdas
+QU0262,1,167,demasiadas cuerdas (otra escala)
+QU0263,1,39,cobertura de valor 0.77 < 0.8
+QU0264,1,33,cobertura de valor 0.27 < 0.8
+QU0267,1,123,demasiadas cuerdas (otra escala)
+QU0268,1,76,cobertura de valor 0.07 < 0.8
+QU0271,1,238,demasiadas cuerdas (otra escala)
+QU0278,1,38,cobertura de valor 0.76 < 0.8
+QU0279,1,24,cobertura de valor 0.71 < 0.8
+QU0281,1,58,cobertura de valor 0.71 < 0.8
+QU0282,1,48,cobertura de valor 0.29 < 0.8
+QU0283,1,133,demasiadas cuerdas (otra escala)
+QU0284,1,112,cobertura de valor 0.74 < 0.8
+QU0285,1,41,cobertura de valor 0.76 < 0.8
+QU0287,1,111,cobertura de valor 0.51 < 0.8
+QU0288,1,71,cobertura de valor 0.66 < 0.8
+QU0289,1,6,pocas cuerdas
+QU0290,1,32,cobertura de valor 0.59 < 0.8
+QU0291,1,32,cobertura de valor 0.56 < 0.8
+QU0292,1,73,cobertura de valor 0.70 < 0.8
+QU0293,1,32,cobertura de valor 0.72 < 0.8
+QU0294,1,26,cobertura de valor 0.00 < 0.8
+QU0295,1,26,cobertura de valor 0.00 < 0.8
+QU0297,1,74,cobertura de valor 0.49 < 0.8
+QU0301,1,12,cobertura de valor 0.25 < 0.8
+QU0302,1,11,cobertura de valor 0.64 < 0.8
+QU0304,1,14,cobertura de valor 0.50 < 0.8
+QU0305,1,6,pocas cuerdas
+QU0306,1,44,cobertura de valor 0.00 < 0.8
+QU0307,1,6,pocas cuerdas
+QU0308,1,152,demasiadas cuerdas (otra escala)
+QU0310,1,306,demasiadas cuerdas (otra escala)
+QU0312,1,206,demasiadas cuerdas (otra escala)
+QU0314,1,90,cobertura de valor 0.60 < 0.8
+QU0316,1,223,demasiadas cuerdas (otra escala)
+QU0319,1,4,pocas cuerdas
+QU0320,1,81,cobertura de valor 0.40 < 0.8
+QU0321,1,5,pocas cuerdas
+QU0322,1,4,pocas cuerdas
+QU0323,1,4,pocas cuerdas
+QU0324,1,3,pocas cuerdas
+QU0325,1,63,cobertura de valor 0.70 < 0.8
+QU0327,1,4,pocas cuerdas
+QU0328,1,7,pocas cuerdas
+QU0330,1,7,pocas cuerdas
+QU0331,1,10,cobertura de valor 0.20 < 0.8
+QU0332,1,149,demasiadas cuerdas (otra escala)
+QU0333,1,332,demasiadas cuerdas (otra escala)
+QU0334,1,219,demasiadas cuerdas (otra escala)
+QU0335,1,29,cobertura de valor 0.38 < 0.8
+QU0336,1,80,cobertura de valor 0.71 < 0.8
+QU0337,1,22,cobertura de valor 0.59 < 0.8
+QU0338,1,13,cobertura de valor 0.62 < 0.8
+QU0340,1,9,cobertura de valor 0.78 < 0.8
+QU0342,1,145,demasiadas cuerdas (otra escala)
+QU0343,1,173,demasiadas cuerdas (otra escala)
+QU0344,1,69,cobertura de valor 0.64 < 0.8
+QU0345,1,23,cobertura de valor 0.70 < 0.8
+QU0346,1,72,cobertura de valor 0.71 < 0.8
+QU0347,1,61,cobertura de valor 0.74 < 0.8
+QU0348,1,43,cobertura de valor 0.21 < 0.8
+QU0350,1,22,cobertura de valor 0.68 < 0.8
+QU0351,1,41,cobertura de valor 0.37 < 0.8
+QU0352,1,14,cobertura de valor 0.79 < 0.8
+QU0353,1,59,cobertura de valor 0.53 < 0.8
+QU0354,1,56,cobertura de valor 0.71 < 0.8
+QU0355,1,66,cobertura de valor 0.64 < 0.8
+QU0356,1,59,cobertura de valor 0.64 < 0.8
+QU0359,1,5,pocas cuerdas
+QU0360,1,2,pocas cuerdas
+QU0362,1,22,cobertura de valor 0.50 < 0.8
+QU0363,1,102,cobertura de valor 0.21 < 0.8
+QU0364,1,38,cobertura de valor 0.63 < 0.8
+QU0370,1,46,cobertura de valor 0.72 < 0.8
+QU0371,1,43,cobertura de valor 0.49 < 0.8
+QU0372,1,7,pocas cuerdas
+QU0373,1,148,demasiadas cuerdas (otra escala)
+QU0376,1,24,cobertura de valor 0.62 < 0.8
+QU0377,1,51,cobertura de valor 0.65 < 0.8
+QU0379,1,30,cobertura de valor 0.67 < 0.8
+QU0380,1,5,pocas cuerdas
+QU0382,1,24,cobertura de valor 0.00 < 0.8
+QU0383,1,5,pocas cuerdas
+QU0385,1,15,cobertura de valor 0.67 < 0.8
+QU0387,1,7,pocas cuerdas
+QU0388,1,85,cobertura de valor 0.54 < 0.8
+QU0390,1,37,cobertura de valor 0.62 < 0.8
+QU0393,1,68,cobertura de valor 0.74 < 0.8
+QU0394,1,40,cobertura de valor 0.25 < 0.8
+QU0396,1,7,pocas cuerdas
+QU0398,1,6,pocas cuerdas
+QU0402,1,18,cobertura de valor 0.00 < 0.8
+QU0403,1,12,cobertura de valor 0.17 < 0.8
+QU0408,1,4,pocas cuerdas
+QU0409,1,58,cobertura de valor 0.78 < 0.8
+QU0413,1,395,demasiadas cuerdas (otra escala)
+QU0414,1,23,cobertura de valor 0.52 < 0.8
+QU0415,1,59,cobertura de valor 0.46 < 0.8
+QU0418,1,134,demasiadas cuerdas (otra escala)
+QU0419,1,78,cobertura de valor 0.59 < 0.8
+QU0420,1,216,demasiadas cuerdas (otra escala)
+QU0421,1,257,demasiadas cuerdas (otra escala)
+QU0422,1,126,demasiadas cuerdas (otra escala)
+QU0423,1,86,cobertura de valor 0.77 < 0.8
+QU0424,1,110,cobertura de valor 0.75 < 0.8
+QU0425,1,77,cobertura de valor 0.75 < 0.8
+QU0430,1,117,cobertura de valor 0.78 < 0.8
+QU0431,1,148,demasiadas cuerdas (otra escala)
+QU0432,1,71,cobertura de valor 0.59 < 0.8
+QU0433,1,70,cobertura de valor 0.37 < 0.8
+QU0435,1,195,demasiadas cuerdas (otra escala)
+QU0438,1,137,demasiadas cuerdas (otra escala)
+QU0439,1,32,cobertura de valor 0.00 < 0.8
+QU0440,1,87,cobertura de valor 0.69 < 0.8
+QU0449,1,24,cobertura de valor 0.71 < 0.8
+QU0450,1,75,cobertura de valor 0.59 < 0.8
+QU0451,1,189,demasiadas cuerdas (otra escala)
+QU0453,1,864,demasiadas cuerdas (otra escala)
+QU0454,1,125,demasiadas cuerdas (otra escala)
+QU0455,1,126,demasiadas cuerdas (otra escala)
+QU0456,1,98,cobertura de valor 0.73 < 0.8
+QU0457,1,130,demasiadas cuerdas (otra escala)
+QU0459,1,38,cobertura de valor 0.76 < 0.8
+QU0460,1,50,cobertura de valor 0.40 < 0.8
+QU0462,1,44,cobertura de valor 0.73 < 0.8
+QU0463,1,206,demasiadas cuerdas (otra escala)
+QU0466,1,7,pocas cuerdas
+QU0472,1,30,cobertura de valor 0.50 < 0.8
+QU0473,1,62,cobertura de valor 0.69 < 0.8
+QU0474,1,59,cobertura de valor 0.80 < 0.8
+QU0475,1,16,cobertura de valor 0.56 < 0.8
+QU0476,1,86,cobertura de valor 0.72 < 0.8
+QU0482,1,12,cobertura de valor 0.58 < 0.8
+QU0483,1,138,demasiadas cuerdas (otra escala)
+QU0484,1,236,demasiadas cuerdas (otra escala)
+QU0485,1,211,demasiadas cuerdas (otra escala)
+QU0487,1,132,demasiadas cuerdas (otra escala)
+QU0490,1,131,demasiadas cuerdas (otra escala)
+QU0491,1,289,demasiadas cuerdas (otra escala)
+QU0492,1,162,demasiadas cuerdas (otra escala)
+QU0494,1,173,demasiadas cuerdas (otra escala)
+QU0495,1,83,cobertura de valor 0.27 < 0.8
+QU0496,1,114,cobertura de valor 0.28 < 0.8
+QU0497,1,93,cobertura de valor 0.53 < 0.8
+QU0498,1,101,cobertura de valor 0.64 < 0.8
+QU0500,1,5,pocas cuerdas
+QU0501,1,150,demasiadas cuerdas (otra escala)
+QU0502,1,298,demasiadas cuerdas (otra escala)
+QU0504,1,37,cobertura de valor 0.65 < 0.8
+QU0506,1,183,demasiadas cuerdas (otra escala)
+QU0509,1,6,pocas cuerdas
+QU0510,1,55,cobertura de valor 0.67 < 0.8
+QU0511,1,29,cobertura de valor 0.69 < 0.8
+QU0512,1,35,cobertura de valor 0.71 < 0.8
+QU0513,1,8,cobertura de valor 0.75 < 0.8
+QU0514,1,166,demasiadas cuerdas (otra escala)
+QU0515,1,53,cobertura de valor 0.58 < 0.8
+QU0516,1,4,pocas cuerdas
+QU0517,1,5,pocas cuerdas
+QU0520,1,80,cobertura de valor 0.76 < 0.8
+QU0522,1,21,cobertura de valor 0.76 < 0.8
+QU0523,1,8,cobertura de valor 0.75 < 0.8
+QU0524,1,24,cobertura de valor 0.71 < 0.8
+QU0528,1,28,cobertura de valor 0.71 < 0.8
+QU0529,1,51,cobertura de valor 0.55 < 0.8
+QU0530,1,12,cobertura de valor 0.58 < 0.8
+QU0531,1,59,cobertura de valor 0.68 < 0.8
+QU0532,1,9,cobertura de valor 0.33 < 0.8
+QU0533,1,4,pocas cuerdas
+QU0534,1,100,cobertura de valor 0.79 < 0.8
+QU0536,1,22,cobertura de valor 0.45 < 0.8
+QU0540,1,20,cobertura de valor 0.70 < 0.8
+QU0541,1,4,pocas cuerdas
+QU0542,1,55,cobertura de valor 0.00 < 0.8
+QU0543,1,17,cobertura de valor 0.00 < 0.8
+QU0545,1,10,cobertura de valor 0.00 < 0.8
+QU0546,1,63,cobertura de valor 0.68 < 0.8
+QU0549,1,15,cobertura de valor 0.67 < 0.8
+QU0551,1,82,cobertura de valor 0.68 < 0.8
+QU0553,1,30,cobertura de valor 0.20 < 0.8
+QU0554,1,100,cobertura de valor 0.76 < 0.8
+QU0556,1,53,cobertura de valor 0.09 < 0.8
+QU0559,1,51,cobertura de valor 0.43 < 0.8
+QU0560,1,54,cobertura de valor 0.54 < 0.8
+QU0561,1,61,cobertura de valor 0.54 < 0.8
+QU0562,1,32,cobertura de valor 0.38 < 0.8
+QU0563,1,9,cobertura de valor 0.00 < 0.8
+QU0564,1,7,pocas cuerdas
+QU0569,1,50,cobertura de valor 0.52 < 0.8
+QU0570,1,19,cobertura de valor 0.68 < 0.8
+QU0571,1,189,demasiadas cuerdas (otra escala)
+QU0572,1,162,demasiadas cuerdas (otra escala)
+QU0573,1,32,cobertura de valor 0.66 < 0.8
+QU0574,1,33,cobertura de valor 0.00 < 0.8
+QU0575,1,85,cobertura de valor 0.59 < 0.8
+QU0576,1,39,cobertura de valor 0.56 < 0.8
+QU0577,1,60,cobertura de valor 0.07 < 0.8
+QU0578,1,57,cobertura de valor 0.00 < 0.8
+QU0579,1,18,cobertura de valor 0.00 < 0.8
+QU0580,1,89,cobertura de valor 0.00 < 0.8
+QU0581,1,21,cobertura de valor 0.00 < 0.8
+QU0582,1,160,demasiadas cuerdas (otra escala)
+QU0583,1,45,cobertura de valor 0.00 < 0.8
+QU0584,1,120,cobertura de valor 0.00 < 0.8

@@ -1,0 +1,659 @@
+
+
+ Bases y reglas | Hackatón Global del Quipu 2026
+
+[Saltar al contenido](#main)
+
+[](/)[Hackatón](/#tracks)[Modelo](/bases#modelo)[Premios](/#premios)[Bases](/bases)[Recursos](/bases#recursos)[FAQ](/#faq)[Marca](/brand)
+
+[ES](/bases)[EN](/en/rules)Menú
+# Bases y reglas
+Descifrando el Quipu
+[Descargar las bases](/bases-y-reglas.md)[Ir a la guía del modelo](#modelo)
+
+## El modelo: el Quipu de Huánuco
+En 1549, un documento colonial registró los servicios que los chupaychos de Huánuco prestaban al Inca: cultivar, construir y tejer. El modelo propone que ese registro se organizó en dos bloques.
+- 
+### Servicios estatales
+(800 + 700) + 500 = 2.000
+- 
+### Servicios locales
+(800 + 580) + 500 = 1.880
+La hipótesis espera dos bloques de 2.000. La ficha no es simétrica: el tramo local suma 580, no 700. Busca estructuras comparables. No fuerces los datos a coincidir.
+
+### Ficha de referencia · QU1001
+Esta reproducción moderna de Huánuco, antes identificada como QU10001, es una referencia independiente del corpus arqueológico. Usa el esquema de Medium y conserva los valores y códigos de color Ascher, incluidas las subsidiarias 3.1 y 4.1.
+#### Presentación del modelo[Quipu Huánuco, de Alejo Rojas (PDF)](/recursos/huanuco/presentation.pdf)
+Las diapositivas relacionan el testimonio de 1549 con las categorías de servicio y muestran el modelo propuesto de dos bloques de 2.000. La ficha descargable conserva los valores de esta reconstrucción: sus subtotales son 2.000 y 1.880.
+#### Archivos de la ficha
+
+[Huánuco (SQLite)](/recursos/huanuco/quipus.sqlite)
+La ficha completa en un archivo: inventario, 28 cuerdas y la vista de espaciado. Úsalo para consultar con SQL.
+
+[Cuerdas de Huánuco (CSV)](/recursos/huanuco/cords.csv)
+Una fila por cuerda, con orden, valor, color y cuerda padre si corresponde. El espaciado ilustrativo se repite en las cuerdas de nivel 1 de cada grupo.
+
+[Inventario de Huánuco (CSV)](/recursos/huanuco/quipus.csv)
+Una sola fila que identifica la reproducción QU1001. Se vincula al CSV de cuerdas mediante quipu_id.
+
+[Espaciado del modelo (CSV)](/recursos/huanuco/model_group_spacing.csv)
+Una fila por grupo, con el orden de su primera y última cuerda y la distancia ilustrativa hasta el siguiente grupo. El último no tiene distancia.
+Esta ficha moderna no tiene código KH. El espaciado de 2 a 6 cm es ilustrativo: la fuente muestra separaciones, pero no registra medidas. En group_spacing_cm, el valor indica la distancia después del grupo y se repite en sus cuerdas de nivel 1. Léelo una vez por grupo.[](/recursos/huanuco/diagram-es.png)Diagrama del orden, las ramas, el color y el espaciado del modelo. Selecciona la imagen para ampliarla.
+
+Ver tablas de la base de datos
+Son las mismas columnas que en las descargas. Desplázate horizontalmente para verlas todas. model_group_spacing identifica los grupos del modelo y marca sus valores como illustrative. NULL indica que el campo no tiene valor.
+
+quipu
+ | quipu_id | alias | museum | provenance | okr_ids | image_url
+ | QU1001 | Huánuco (modern reconstruction) | NULL | NULL | [] | NULL
+
+model_group_spacing
+ | model_group | quipu_id | first_order | last_order | group_spacing_cm | spacing_source
+ | 1 | QU1001 | 1 | 2 | 2.0 | illustrative
+ | 2 | QU1001 | 3 | 6 | 4.0 | illustrative
+ | 3 | QU1001 | 7 | 12 | 2.0 | illustrative
+ | 4 | QU1001 | 13 | 21 | 3.0 | illustrative
+ | 5 | QU1001 | 22 | 24 | 6.0 | illustrative
+ | 6 | QU1001 | 25 | 25 | 2.0 | illustrative
+ | 7 | QU1001 | 26 | 26 | NULL | not_applicable
+
+cord
+ | cord_id | quipu_id | record_index | recorded_order | total_value | color_pattern | value_status | color_status | okr_level | parent_cord_id | okr_classification | okr_group_id | group_spacing_cm
+ | huanuco:cord:1 | QU1001 | 1 | 1 | 400 | W | available | complete | 1 | NULL | NULL | NULL | 2.0
+ | huanuco:cord:2 | QU1001 | 1 | 2 | 400 | W:KB | available | complete | 1 | NULL | NULL | NULL | 2.0
+ | huanuco:cord:3 | QU1001 | 1 | 3 | 150 | KB | available | complete | 1 | NULL | NULL | NULL | 4.0
+ | huanuco:cord:3.1 | QU1001 | 1 | 1 | 10 | BL | available | complete | 2 | huanuco:cord:3 | NULL | NULL | NULL
+ | huanuco:cord:4 | QU1001 | 1 | 4 | 150 | KB | available | complete | 1 | NULL | NULL | NULL | 4.0
+ | huanuco:cord:4.1 | QU1001 | 1 | 1 | 20 | BL | available | complete | 2 | huanuco:cord:4 | NULL | NULL | NULL
+ | huanuco:cord:5 | QU1001 | 1 | 5 | 200 | W | available | complete | 1 | NULL | NULL | NULL | 4.0
+ | huanuco:cord:6 | QU1001 | 1 | 6 | 200 | W | available | complete | 1 | NULL | NULL | NULL | 4.0
+ | huanuco:cord:7 | QU1001 | 1 | 7 | 120 | AB | available | complete | 1 | NULL | NULL | NULL | 2.0
+ | huanuco:cord:8 | QU1001 | 1 | 8 | 60 | AB | available | complete | 1 | NULL | NULL | NULL | 2.0
+ | huanuco:cord:9 | QU1001 | 1 | 9 | 120 | AB | available | complete | 1 | NULL | NULL | NULL | 2.0
+ | huanuco:cord:10 | QU1001 | 1 | 10 | 60 | AB | available | complete | 1 | NULL | NULL | NULL | 2.0
+ | huanuco:cord:11 | QU1001 | 1 | 11 | 400 | W | available | complete | 1 | NULL | NULL | NULL | 2.0
+ | huanuco:cord:12 | QU1001 | 1 | 12 | 40 | W | available | complete | 1 | NULL | NULL | NULL | 2.0
+ | huanuco:cord:13 | QU1001 | 1 | 13 | 240 | AB | available | complete | 1 | NULL | NULL | NULL | 3.0
+ | huanuco:cord:14 | QU1001 | 1 | 14 | 40 | W | available | complete | 1 | NULL | NULL | NULL | 3.0
+ | huanuco:cord:15 | QU1001 | 1 | 15 | 40 | W | available | complete | 1 | NULL | NULL | NULL | 3.0
+ | huanuco:cord:16 | QU1001 | 1 | 16 | 40 | W | available | complete | 1 | NULL | NULL | NULL | 3.0
+ | huanuco:cord:17 | QU1001 | 1 | 17 | 60 | W | available | complete | 1 | NULL | NULL | NULL | 3.0
+ | huanuco:cord:18 | QU1001 | 1 | 18 | 40 | AB | available | complete | 1 | NULL | NULL | NULL | 3.0
+ | huanuco:cord:19 | QU1001 | 1 | 19 | 40 | W | available | complete | 1 | NULL | NULL | NULL | 3.0
+ | huanuco:cord:20 | QU1001 | 1 | 20 | 40 | W | available | complete | 1 | NULL | NULL | NULL | 3.0
+ | huanuco:cord:21 | QU1001 | 1 | 21 | 40 | W | available | complete | 1 | NULL | NULL | NULL | 3.0
+ | huanuco:cord:22 | QU1001 | 1 | 22 | 68 | BL | available | complete | 1 | NULL | NULL | NULL | 6.0
+ | huanuco:cord:23 | QU1001 | 1 | 23 | 40 | GG | available | complete | 1 | NULL | NULL | NULL | 6.0
+ | huanuco:cord:24 | QU1001 | 1 | 24 | 40 | GG | available | complete | 1 | NULL | NULL | NULL | 6.0
+ | huanuco:cord:25 | QU1001 | 1 | 25 | 500 | W | available | complete | 1 | NULL | NULL | NULL | 2.0
+ | huanuco:cord:26 | QU1001 | 1 | 26 | 500 | W:KB | available | complete | 1 | NULL | NULL | NULL | NULL
+El esquema de arriba agrupa las cuerdas 1–2, 3–6 y 25 en el tramo estatal, y las cuerdas 7–12, 13–21 y 26 en el tramo local. Las demás filas se conservan en la ficha, pero no entran en esas sumas.
+El 4.000 es una referencia administrativa: cuatro waranqas (agrupaciones nominales de mil unidades domésticas), dos a cada lado del Huallaga. Esa división geográfica no equivale a la separación entre servicios estatales y locales de la reconstrucción.
+- [Extracto de la visita de 1549 (en inglés)](https://worldhistorycommons.org/report-general-inspection-chupaychu#doc-text)
+- [John V. Murra: estudio de la mit’a y las waranqas (PDF)](https://www.chungara.cl/Vols/1983/Vol10/La_mit%27a_al_Tawaitinsuyu.pdf)
+### Qué buscar en los datos
+
+Posición
+Conserva el orden de las cuerdas colgantes dentro de cada ficha. El ordinal y la distancia al punto de unión son medidas distintas; revisa los saltos o repeticiones antes de formar bloques.
+
+Valor
+Suma los valores por bloque y compara sus proporciones con el total. Si falta un valor, indica que el bloque está incompleto: un campo vacío no es un cero.
+
+Color
+Busca repeticiones y contrastes entre grupos de cuerdas. En la reconstrucción aparecen series de tres. Compara la secuencia de códigos sin suponer que un color equivale siempre a un servicio.
+### Cómo empezar
+- Busca candidatos. Define qué contará como parecido antes de recorrer el corpus. Por ejemplo, busca dos bloques contiguos que sumen cerca de la mitad cada uno, con una subdivisión comparable.
+- Explica tu selección. Si eliges la segunda pregunta, muestra tus cinco mejores candidatos. Señala las cuerdas, los valores, el patrón de color y los datos faltantes que sustentan el orden.
+- Ponlo a prueba. Si tu hipótesis depende del orden, mezcla varias veces las cuerdas dentro de cada ficha, manteniendo juntas las características de cada cuerda. Aplica la misma regla a los datos reales y a cada mezcla. Compara las coincidencias y reporta también los casos que no pudiste evaluar.
+Elige una pregunta principal. Una coincidencia es evidencia de una estructura compatible, no una traducción del quipu ni una prueba de que registraba lo mismo.
+[Ir a los datos y al LEEME](#recursos)[Ver las tres preguntas de las bases](#seccion-3)
+
+## Qué puedes construir
+Elige una pregunta del reto. Una app pequeña o un notebook reproducible bastan si puedes mostrar la evidencia.
+- I
+### Buscador visual
+Dibuja las cuerdas de cada quipu en el orden registrado y resalta los grupos que cumplen una regla del modelo de Huánuco.
+En la demo: Abre un quipu y muestra qué cuerdas coinciden y qué datos faltan.
+- II
+### Ranking de cinco quipus
+Compara proporciones, posiciones y patrones de color. Explica cómo puntúas cada candidato sin tratar los valores vacíos como ceros.
+En la demo: Compara el quinto y el sexto puesto y señala qué evidencia cambió el orden.
+- III
+### Notebook de validación
+Si tu patrón depende del orden, mezcla las cuerdas dentro de cada ficha varias veces y aplica la misma regla al orden original y a cada mezcla.
+En la demo: Grafica cuántas coincidencias aparecen con el orden original y cuántas al mezclarlo.[Ver una primera consulta](#empezar)
+
+### En esta página
+
+En esta página
+- [El modelo de Huánuco](#modelo)
+- [Ejemplos de proyectos](#ejemplos)
+- [Recursos](#recursos)
+- [Objeto](#seccion-1)
+- [Propósito y misión](#seccion-2)
+- [Tres preguntas guía](#seccion-3)
+- [Elegibilidad](#seccion-4)
+- [Inscripción](#seccion-5)
+- [Equipos](#seccion-6)
+- [Código de conducta](#seccion-7)
+- [Propiedad intelectual, datos y apertura](#seccion-8)
+- [Originalidad y uso de herramientas de IA](#seccion-9)
+- [Mentoría y checkpoints](#seccion-10)
+- [Entregables y plazos](#seccion-11)
+- [Desarrollo del trabajo](#seccion-12)
+- [Evaluación](#seccion-13)
+- [Desempates](#seccion-14)
+- [Descalificación](#seccion-15)
+- [Premios](#seccion-16)
+- [Participación remota](#seccion-17)
+- [Cronograma detallado (hora a hora)](#seccion-18)
+- [Resultado esperado](#seccion-19)
+- [Aceptación](#seccion-20)
+
+ | Campo
+ | Detalle
+
+ | Fechas
+ | 27-29 de noviembre de 2026
+
+ | Lugar
+ | Instituto Superior Privado KHIPU, Cusco (sede San Sebastián)
+
+ | Modalidad
+ | Híbrida (presencial y remota)
+
+ | Zona horaria
+ | América/Lima (UTC-5), hora de Cusco
+
+ | Fecha del documento
+ | 6 de noviembre de 2026 (América/Lima)
+
+## 1. Objeto
+
+Las presentes bases regulan la participación en la Hackatón Global del Quipu 2026. El evento busca un avance verificable en el desciframiento del quipu mediante tres preguntas guía, un modelo etnohistórico de referencia y un corpus arqueológico, con soluciones transparentes, reproducibles y explicables.
+
+## 2. Propósito y misión
+
+Propósito: obtener el mayor avance e impacto en el desciframiento del quipu. Misión: definir la naturaleza del quipu y reconocer las posibilidades y los límites del sistema.
+
+## 3. Tres preguntas guía
+
+La hackatón parte de un modelo etnohistórico de referencia, desarrollado por Alejo Rojas, que proporciona una base constructiva y lógica para investigar el quipu. A partir de este modelo y del corpus arqueológico, los equipos desarrollarán soluciones para reconocer correspondencias, identificar registros potencialmente relacionados y demostrar la consistencia de sus hallazgos.
+
+Cada equipo declara una pregunta principal (nivel 1, 2 o 3) y puede abordar las restantes.
+
+ | Nivel
+ | Pregunta
+ | Enfoque
+
+ | 1
+ | ¿Qué quipus del corpus presentan patrones estructurales, numéricos y cromáticos compatibles con el modelo etnohistórico?
+ | Reconocimiento y validación del modelo
+
+ | 2
+ | ¿Cuáles son los cinco quipus arqueológicos del corpus que mejor representan el género del modelo etnohistórico y qué evidencias sustentan su selección?
+ | Representatividad y selección de candidatos
+
+ | 3
+ | ¿Cómo demostrar que las correspondencias identificadas responden a una regularidad verificable y no a una coincidencia?
+ | Validación, controles e incertidumbre
+
+## 4. Elegibilidad
+
+- Pueden participar sólo personas mayores de 18 años.
+
+- Perfiles bienvenidos: historia, arqueología, etnohistoria, computación, programación, ciencia de datos, IA y afines. 
+
+- Participación presencial en Cusco o remota desde cualquier país. 
+
+- Miembros del comité organizador, mentores de seguimiento cercano y jueces no pueden competir ni integrar equipos participantes.
+
+- Una persona solo puede pertenecer a un equipo.
+
+## 5. Inscripción
+
+ | Aspecto
+ | Detalle
+
+ | Canal
+ | [https://luma.com/20r90p2n](https://luma.com/20r90p2n)
+
+ | Plazo
+ | 25 Noviembre
+
+ | Tope
+ | 35 equipos en total como máximo
+
+ | Cupos
+ | 60 personas de forma presencial (15 equipos)
+80 personas de forma remota (20 equipos)
+Máximo número de equipos y participantes.
+
+ | Aceptación
+ | Al inscribirse, cada participante acepta estas bases, el código de conducta y las condiciones de uso de datos y de apertura de código
+
+ | Cierre anticipado
+ | La organización puede cerrar inscripciones antes de plazo si se alcanza el tope
+
+## 6. Equipos
+
+ | Regla
+ | Detalle
+
+ | Tamaño
+ | Mínimo 2, recomendado 3, máximo 4 personas
+
+ | Perfiles
+ | Se recomienda mezclar al menos un perfil de humanidades o ciencias sociales con al menos un perfil técnico
+
+ | Modalidad
+ | Presencial, remoto o mixto
+
+ | Pregunta principal
+ | Declarar nivel 1, 2 o 3 el viernes 27, en la ventana de formación de equipos (20:30-21:15)
+
+ | Conformación
+ | Se confirma en el kickoff; cambios posteriores requieren aviso a la organización
+
+## 7. Código de conducta
+
+Todas las personas participantes, mentores y del jurado se comprometen a:
+
+- Tratar con respeto a cualquier persona, sin acoso, discriminación ni intimidación. 
+
+- Citar fuentes y no apropiarse del trabajo ajeno. 
+
+- No sabotear repositorios, datos ni demos de otros equipos. 
+
+- Seguir las indicaciones de moderación en sala y en canales remotos. 
+
+- Reportar incidentes a la organización por el canal oficial (Por definir).
+
+El incumplimiento puede causar amonestación, descalificación o expulsión del espacio (presencial o virtual).
+
+## 8. Propiedad intelectual, datos y apertura
+
+- 
+El corpus, el modelo etnohistórico y los materiales oficiales se entregan solo para uso durante la hackatón y según la licencia publicada por la organización (hasta el 30 de noviembre). 
+
+- 
+Queda prohibido redistribuir el dataset fuera del evento salvo autorización escrita. 
+
+- 
+Las soluciones deben ser transparentes: reglas, supuestos y límites visibles. 
+
+- 
+El código de la solución presentada debe publicarse en repositorio público (GitHub o GitLab) con licencia abierta compatible (MIT, Apache-2.0 u otra aprobada; detalle final: Por definir). 
+
+- 
+Al participar, el equipo autoriza a la organización a archivar, exhibir y reutilizar el código y los resultados con fines académicos y de difusión del evento, con atribución al equipo. 
+
+- 
+Se reconocen los derechos morales de autoría al equipo, pero se establece que la institución organizadora adquiere los derechos de explotación comercial sobre los desarrollos resultantes.
+
+- 
+Los participantes conservan la titularidad y el derecho a publicar sus hallazgos, otorgando a la institución una licencia no exclusiva, perpetua y gratuita para utilizar, reproducir y divulgar los resultados con fines académicos de investigación.
+
+## 9. Originalidad y uso de herramientas de IA
+
+- El trabajo debe crearse durante la hackatón. No se admite código o resultados preparados de antemano para el desafío.
+
+- Se permite usar librerías públicas, plantillas genéricas y herramientas de IA. 
+
+- Es obligatorio declarar en el README qué herramientas de IA se usaron y en qué partes. 
+
+- El equipo debe poder explicar cualquier módulo en sus propias palabras. El jurado puede pedir una modificación en vivo o una explicación oral. 
+
+- Presentar como propio un trabajo ajeno, u ocultar el uso sustancial de IA cuando se pida transparencia, es causal de descalificación.
+
+## 10. Mentoría y checkpoints
+
+No hay entregas obligatorias intermedias. Los equipos gestionan su ritmo. Lo que sí hay son checkpoints fijos de mentoría y mentores disponibles durante todo el evento.
+
+ | Elemento
+ | Detalle
+
+ | Mentores todo el tiempo
+ | Hay mentores disponibles en sala y por video durante los bloques de hacking y office hours, no solo en los checkpoints.
+
+ | Checkpoints fijos
+ | 3 check-ins programados por equipo (viernes, sábado mañana y sábado tarde). Turnos cortos (unos 10-15 minutos). Todos los equipos (remoto y presencial) pasan por el checkpoint.
+
+ | Modalidad del checkpoint
+ | Presencial en sala o por enlace de video para equipos remotos o mixtos.
+
+ | Propósito
+ | Desbloquear, contrastar evidencia y Uso del corpus; no resolver el desafío por el equipo.
+
+ | Office hours
+ | Fuera de los checkpoints, cola abierta de mentoría en los horarios del cronograma.
+
+## 11. Entregables y plazos
+
+Cada equipo entrega el paquete completo al cierre. Lo remoto tiene el mismo estándar; el video es respaldo, no sustituto preferente de la demo en vivo. El entregable se subirá en un formulario administrado horas antes de la entrega.
+
+ | #
+ | Entregable
+ | Descripción
+
+ | 1
+ | Repositorio / link
+ | Repo público con código, README, instrucciones de reproducción y declaración de uso de IA.
+
+ | 2
+ | Demo en vivo
+ | URL desplegada o ejecución en vivo ante el jurado.
+
+ | 3
+ | Presentación (PPT o equivalente)
+ | Láminas con enlace abierto.
+
+ | 4
+ | Pitch (en vivo)
+ | 5 minutos de exposición + 3 minutos de preguntas. Puede realizarse en español o en inglés.
+
+ | 5
+ | Uso del corpus
+ | Qué quipus usaron, cómo los filtraron o muestrearon, y qué evidencias obtuvieron.
+
+ | 6
+ | Pregunta respondida
+ | Nivel principal (1, 2 o 3) y secundarias si aplica.
+
+Cierre de entregas: domingo 29 de noviembre de 2026, a las 09:15 (América/Lima). Obligatorio antes del inicio de presentaciones: repo/link, Uso del corpus y presentación (slides). Equipos remotos entregan además el video de demo. A esa hora se congelan los repositorios. Canal de submission: Link de formulario entregado el día 29 Nov 2026.
+
+Inicio de presentaciones: domingo 29 de noviembre de 2026, a las 10:00 (América/Lima).
+
+## 12. Desarrollo del trabajo
+
+Etapas de referencia (no son entregas obligatorias intermedias):
+
+ | Etapa
+ | Descripción
+
+ | 1
+ | Comprensión y formalización del modelo
+
+ | 2
+ | Aplicación al corpus y respuesta a la pregunta guía
+
+ | 3
+ | Validación, Uso del corpus, documentación y resultados
+
+Los equipos autogestionan el ritmo. Los checkpoints de mentoría y las office hours están para desbloquear, no para imponer un único camino.
+
+## 13. Evaluación
+
+El jurado califica sobre 100 puntos:
+
+ | Criterio
+ | Puntaje
+
+ | Coherencia etnohistórica y aplicación del modelo
+ | 25
+
+ | Desarrollo y funcionamiento de la solución computacional
+ | 25
+
+ | Resultados, avance y respuesta a la pregunta guía
+ | 35
+
+ | Validación, documentación, transparencia y presentación
+ | 15
+
+ | Total
+ | 100
+
+- Todos los equipos se presentarán desde las 10:00 del domingo: 5 minutos de pitch y 3 minutos de preguntas. El pitch puede ser en español o en inglés.
+
+- El jurado completa la ficha durante o justo después de cada presentación. 
+
+- Deliberación del jurado: 13:00-13:30. Premiación: 13:30-14:00. 
+
+- Jurado híbrido: mismos enlaces de demo y sala virtual. 
+
+- Los checkpoints entran en la calificación. Solo 10 equipos pitchearan el día Domingo 29. 
+
+- Número orientativo de jueces: 5.
+
+## 14. Desempates
+
+Si dos o más equipos empatan en puntaje total, se aplica este orden:
+
+- Mayor puntaje en Resultados, avance y respuesta a la pregunta guía (35). 
+
+- Mayor puntaje en Coherencia etnohistórica (25). 
+
+- Mayor claridad y transparencia en la explicación oral ante el jurado.
+
+## 15. Descalificación
+
+Puede descalificarse a un equipo o persona por:
+
+- Plagio o reutilización no declarada de una solución ajena al evento. 
+
+- Uso de datos fuera de los autorizados o filtración del corpus. 
+
+- Código o resultados elaborados antes del kickoff para este desafío. 
+
+- Negativa a explicar o demostrar la solución cuando el jurado lo solicite. 
+
+- Incumplimiento grave del código de conducta. 
+
+- Entrega fuera de plazo o sin repositorio accesible al cierre.
+
+La organización registra la decisión y la comunica al equipo.
+
+## 16. Premios
+
+ | Puesto
+ | Premio
+ | Incentivos
+
+ | 1er. Lugar
+ | S/ 2,500.00
+ | 1 Réplica de Quipu de Huánuco 1 Una publicación impresa
+
+ | 2do. Lugar
+ | S/ 1,500.00
+ | 1 Réplica de Quipu de Huánuco 1 Publicación impresa
+
+ | 3er. Lugar
+ | S/ 800.00
+ | 1 Réplica de Quipu de Huánuco
+
+## 17. Participación remota
+
+- Mismos derechos, deberes, plazos y criterios que en presencial. 
+
+- Disponibilidad en kickoff, checkpoints de mentoría, office hours asignadas y ronda de pitches, por enlace de video. 
+
+- Presentación en vivo remoto. Aplica los mismos tiempos que equipos presenciales. 
+
+- Fallos de conectividad no extienden el plazo de entrega (09:15 del domingo). 
+
+- El pitch puede ser en español o en inglés. 
+
+- Equipos mixtos permitidos. Horario oficial: America/Lima (UTC-5).
+
+## 18. Cronograma detallado (hora a hora)
+
+Horarios en America/Lima (UTC-5), Cusco. Modalidad híbrida: equipos remotos se conectan por el enlace oficial de video. Mentores disponibles durante todo el evento; además hay 3 checkpoints fijos de mentoría.
+
+### Viernes 27 de noviembre de 2026
+
+ | Hora
+ | Actividad
+
+ | 17:30-18:30
+ | Acreditación presencial y check-in remoto (enlaces, acceso a datos, canal)
+
+ | 18:30-19:00
+ | Inauguración y kickoff (híbrido)
+
+ | 19:00-19:30
+ | Charla del corpus y modelo etnohistórico. Alejo Rojas
+
+ | 19:30-20:00
+ | Presentación de las tres preguntas guía
+
+ | 20:00-20:30
+ | Formación de equipos y declaración de pregunta principal (nivel 1, 2 o 3)
+
+ | 20:30-21:00
+ | Snacks
+
+ | 21:00-22:00
+ | Bloque de hacking; mentores en office hours (sala y video)
+
+ | 22:00-22:30
+ | Checkpoint de mentoría 1 (turnos cortos por equipo; presencial y por video)
+
+ | 23:00
+ | Cierre de sala presencial; equipos remotos pueden continuar
+
+### Sábado 28 de noviembre de 2026
+
+ | Hora
+ | Actividad
+
+ | 09:00-09:20
+ | Apertura del día y sync híbrido
+
+ | 09:20-10:30
+ | Bloque de hacking
+
+ | 10:30-11:00
+ | Charla: Etnohistoria del Quipu. Martti Pärssinen
+
+ | 11:00-12:30
+ | Bloqueo de hacking y checkpoint de mentoría 2
+
+ | 12:30-13:00
+ | Charla: Computación Inka. Dhavit Prem
+
+ | 13:00-14:00
+ | Almuerzo
+
+ | 14:00-18:00
+ | Bloque de hacking
+
+ | 18:00-20:00
+ | Checkpoint de mentoría 3 (último fijo; presencial y por video)
+
+ | 20:00
+ | Cierre de sala presencial; remoto puede continuar
+
+### Domingo 29 de noviembre de 2026
+
+ | Hora
+ | Actividad
+
+ | 08:00-09:15
+ | Ajustes finales (híbrido)
+
+ | 09:15
+ | CIERRE DE ENTREGAS: repo/link, Uso del corpus, presentación (slides). Remotos: además video de demo. Se congelan los repositorios.
+
+ | 09:15-09:55
+ | Preparación técnica de demos y orden de pitches
+
+ | 10:00
+ | INICIO DE PRESENTACIONES (pitch). Slot: 3 min exposición + 2 min preguntas. Todos los equipos; remoto por enlace de video.
+
+ | 10:00-11:00
+ | Ronda de pitches (orden publicado en el canal; ~7 min por equipo + transición)
+
+ | 11:00-11:30
+ | Deliberación del jurado (presencial + remoto)
+
+ | 11:30-12:30
+ | Premiación
+
+ | 12:30-13:00
+ | Clausura
+
+Moderación de referencia: Anthony Cueva. Enlace de sala Zoom o Meet. Orden de pitches: se publica en el canal oficial el domingo por la mañana.
+
+## 19. Resultado esperado
+
+Se busca un avance verificable en la reconstrucción de la lógica del quipu: firma validada respecto del Modelo etnohistórico, candidatos priorizados con evidencia para un arqueólogo, y demostración de que el hallazgo no es casualidad.
+
+## 20. Aceptación
+
+La inscripción implica la lectura y aceptación de estas bases. La organización puede publicar precisiones menores sin alterar el espíritu del desafío. Cambios sustanciales se comunicarán por el canal oficial. 
+
+Contacto de organización sobre el material y/o la hackatón: [hi@cueva.io](mailto:hi@cueva.io) | [shiara.arauzo@gmail.com](mailto:shiara.arauzo@gmail.com) | [alejo.rojas@pucp.pe](mailto:alejo.rojas@pucp.pe)
+
+## Recursos
+Explora el corpus del reto con Open Quipu. Empieza con Small para buscar patrones o usa Medium para reconstruir las ramas de un quipu.
+- 
+### Small
+37 526 cuerdas de nivel 1 en una tabla sencilla, con orden, valor, color y espaciado de grupos registrado.
+
+[SQLite](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/small/quipus.sqlite)
+Todas las tablas de esta edición en un archivo para hacer consultas SQL.
+
+[CSV de cuerdas](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/small/cords.csv)
+Una fila por cuerda. Ábrelo en una hoja de cálculo o un notebook.
+
+[CSV de quipus](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/small/quipus.csv)
+Lista de identificadores QU, sin filas de cuerdas.
+- 
+### Medium
+600 fichas de inventario y 52 706 cuerdas. Incluye subsidiarias, vínculos y espaciado para reconstruir quipus.
+
+[SQLite](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/medium/quipus.sqlite)
+Todas las tablas de esta edición en un archivo para hacer consultas SQL.
+
+[CSV de cuerdas](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/medium/cords.csv)
+Una fila por cuerda. Ábrelo en una hoja de cálculo o un notebook.
+
+[CSV de quipus](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/medium/quipus.csv)
+Una fila por quipu, con sus códigos KH y datos de inventario.
+- 
+### Large
+Incluye Medium, las tablas originales del OKR y el registro KH. Úsalo para consultar medidas y contrastar fuentes.
+
+[SQLite](https://raw.githubusercontent.com/open-quipu/quipus/00f56d77fd021ead55177dd046c34340638c2609/large/quipus.sqlite)
+Todas las tablas de esta edición en un archivo para hacer consultas SQL.
+
+[Tablas CSV](https://github.com/open-quipu/quipus/tree/00f56d77fd021ead55177dd046c34340638c2609/large/csv)
+Un archivo por tabla, incluidas las de nudos, colores y medidas de la fuente.
+
+[Cómo reconstruir un quipu (PDF)](/recursos/guia-reconstruir-un-quipu.pdf)
+Guía práctica para dibujar cuerdas, ramas y grupos a partir de SQLite. Usa KH0002 como ejemplo.
+
+[Quipu Huánuco, de Alejo Rojas (PDF)](/recursos/huanuco/presentation.pdf)
+Ocho diapositivas sobre la visita de 1549, los servicios descritos y cómo se representan en la reconstrucción.
+
+[open-quipu/quipus en GitHub](https://github.com/open-quipu/quipus)
+Repositorio con los archivos publicados, el esquema y ejemplos de consultas.
+Las tres ediciones incluyen el espaciado de grupos registrado en group_spacing_cm. Léelo una vez por grupo; un campo vacío no equivale a cero.
+Los archivos de Open Quipu están bajo licencia MIT y se basan en [Open Khipu Repository 2.1.0](https://doi.org/10.5281/zenodo.18025748). Para participar en el reto, consulta [la sección 8 de las bases](#seccion-8).
+[Leer la guía del modelo](#modelo)[Datos de la ficha de Huánuco](#ficha-huanuco)
+
+### Tu primera consulta
+Usa Small en CSV o SQLite. En el CSV, filtra QU0291 / KH0304 y ordena por recorded_order y cord_id. En SQLite, ejecuta esta consulta para ver las primeras ocho cuerdas de Puruchuco.
+SELECT recorded_order, color_pattern, total_value,
+ okr_group_id, group_spacing_cm
+FROM cord
+WHERE quipu_id = 'QU0291' AND okr_id = 'KH0304'
+ORDER BY recorded_order, cord_id
+LIMIT 8;
+La primera cuerda tiene valor 1. La segunda está vacía: no la cuentes como cero. Conserva el orden dentro de cada ficha KH. Usa Medium para seguir cuerdas padre y subsidiarias o Large para consultar medidas originales.
+En tu demo, muestra qué evaluaste, qué coincidió y qué no pudiste evaluar. Esta ficha sirve para aprender a leer los datos; aquí no se presenta como una coincidencia con Huánuco.
+### Referencias complementarias
+Úsalas para consultar una ficha o contrastar un registro. Para comparar resultados del reto, empieza con el corpus oficial de arriba.
+- [Khipu Field Guide](https://www.khipufieldguide.com/databook/excel_khipus/) · Fichas en Excel por quipu.
+- [Ascher Databooks · Cornell](https://courses.cit.cornell.edu/quipu/) · Descripciones originales, códigos y fotografías.
+- [Khipu Database Project · Harvard](https://web.archive.org/web/20200205073605/http:/khipukamayuq.fas.harvard.edu/Khipu-Data-Tables.html) · Archivo histórico de fichas de Urton y colaboradores.
+- [Open Khipu Repository · Issue #1](https://github.com/khipulab/open-khipu-repository/issues/1) · Discusión sobre registros históricos recuperados y mediciones alternativas. No es otra versión de los datos del reto.[Volver al inicio](/)
+
+[](/)
+Hackatón Global del Quipu 2026
+Cusco y online · 27–29 de noviembre
+## El evento[Hackatón](/#tracks)[Ejemplos de proyectos](/bases#ejemplos)[Premios](/#premios)[Agenda](/#agenda)[FAQ](/#faq)[Ver ubicación](https://maps.google.com/?q=Instituto+Khipu+Camino+Real+1126+Cusco)
+## Recursos[Bases y reglas](/bases)[El modelo de Huánuco](/bases#modelo)[Datos del reto](/bases#recursos)[Marca](/brand)[Kit de marca](/brand/downloads/quipu-brand-kit.zip)[Luma](https://luma.com/20r90p2n)
+Quipu · 2026[Volver arriba](#main)
+

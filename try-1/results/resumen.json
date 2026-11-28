@@ -1,0 +1,25 @@
+{
+  "semilla": 2026,
+  "permutaciones_por_ficha": 199,
+  "fichas_total": 587,
+  "fichas_evaluables": 233,
+  "fichas_no_evaluables": 354,
+  "no_evaluables_por_motivo": {
+    "sin bloques completos con cierre evaluable": 292,
+    "menos de 8 cuerdas": 62
+  },
+  "referencia_QU1001_score": 0.9976894407095286,
+  "significativas_p<=0.05": 69,
+  "significativas_q_bh<=0.10": 61,
+  "umbral_p90": 0.720837104427955,
+  "fichas_sobre_umbral_real": 24,
+  "fichas_sobre_umbral_perm_media": 12.904522613065327,
+  "p_global": 0.005,
+  "top5": [
+    "QU0055/KH0056",
+    "QU0226/KH0232",
+    "QU0298/KH0311",
+    "QU0458/KH0473",
+    "QU0219/KH0225"
+  ]
+}

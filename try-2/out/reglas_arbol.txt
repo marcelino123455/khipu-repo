@@ -1,0 +1,26 @@
+k=10, cluster QU1001=5
+
+|--- cierre_grande <= 1.38
+|   |--- cierre_grande <= 1.23
+|   |   |--- class: 0
+|   |--- cierre_grande >  1.23
+|   |   |--- class: 0
+|--- cierre_grande >  1.38
+|   |--- balance_cuerpo <= 0.46
+|   |   |--- class: 0
+|   |--- balance_cuerpo >  0.46
+|   |   |--- series_color <= 0.32
+|   |   |   |--- class: 1
+|   |   |--- series_color >  0.32
+|   |   |   |--- class: 0
+
+Importancias:
+cierre_grande      0.637
+series_color       0.221
+balance_cuerpo     0.142
+cierre_sim         0.000
+cierre_frac        0.000
+pares              0.000
+cobertura_valor    0.000
+mottled            0.000
+log_n_cuerdas      0.000

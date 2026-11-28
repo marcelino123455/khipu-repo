@@ -1,0 +1,33 @@
+# Datos del reto: las bases (§8) prohíben redistribuirlos fuera del evento y el repo es público.
+# Se regeneran con: bash scripts/descargar_recursos.sh
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Materiales oficiales descargados (PDF, imágenes y copias del sitio). El resumen está en docs/*.md
+docs/fuentes/*.pdf
+docs/fuentes/*.png
+
+# LaTeX (temporales de compilación)
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.synctex.gz
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Entorno y SO
+.env
+.env.*
+.DS_Store
