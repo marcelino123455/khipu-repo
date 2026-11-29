@@ -9,6 +9,7 @@
 | `urton2005.pdf` | Urton, G. y Brezine, C. J. (2005). "Khipu Accounting in Ancient Peru". *Science* 309: 1065–1067 | Control positivo de Puruchuco |
 | `Information_Control_in_the_Palace_of_Pur.pdf` | Urton, G. y Brezine, C. J. (2007). "Information Control in the Palace of Puruchuco". En Burger, Morris y Matos (eds.), *Variations in the Expression of Inka Power*, Dumbarton Oaks: 357–384 | Versión extendida, con más relaciones y su interpretación |
 | `pdf-textos-andinos-…-pp-29-56_compress.pdf` | Pärssinen, M. y Kiviharju, J. (2004). *Textos andinos*, t. I, pp. 29–56. Escaneado | Cómo se organizaban color, orden y número. Pärssinen es jurado |
+| `docs/img/libro-extra/` → transcrito en [`fuentes/visita-canta-1549.md`](fuentes/visita-canta-1549.md) | Pärssinen, M. y Kiviharju, J. (2010). *Textos andinos*, t. II, doc. 36: "Visitación del repartimiento de Nicolás de Ribera en Canta (1549)", pp. 293–315 | Contraste costa (Maranga/Guaura) vs. sierra (Canta) en 1549: prueba primaria de que los *yungas* no daban indios de guerra, 6 oficios locales en Canta, censo con subtotal 450 + 50 = 500 y tributo al Inca en bloques 100/50/10 |
 | `7_historia_10_julien_h.pdf` | Julien, C. (2011). "Las huacas pacariscas de Arequipa y el volcán Misti" | **No aplica** al reto |
 
 ## 1. La fuente del modelo: la visita de 1549 (Helmer)
@@ -123,6 +124,18 @@ En el corpus, UR064, UR066 y UR067 tienen procedencia "Huaquerones", no "Puruchu
 - Las sumas totales suelen aparecer en cuerdas de series separadas por espacios vacíos, en una cuerda colocada sobre el cordón principal o en la primera colgante.
 - El cero se indica por "el no uso" de un nudo. Aun así, en nuestros datos `no_knots` es ambiguo (ver §3).
 - Estos textos son transcripciones de tributos, almacenes, censos y registros de *mit'a*.
+
+## 4b. *Textos andinos*, Tomo II, doc. 36: Visita de Maranga, Guaura y Canta de 1549 ([`fuentes/visita-canta-1549.md`](fuentes/visita-canta-1549.md))
+
+Del mismo año (1549) y la misma visita general de La Gasca que la de los Chupachos de Huánuco, pero cubriendo en un solo expediente tres pisos ecológicos de la encomienda de Nicolás de Ribera el Mozo: **Maranga** (valle de Lima), **Guaura** (costa de Huaura/Huacho) y **Canta** (sierra de Lima, cuenca alta del Chillón). Respalda directamente cinco puntos del reto:
+
+1. **Prueba documental de que la costa (*yungas*) no daba indios de guerra (por qué no hay cierre 500/500 en la costa):**
+   - En **Guaura (costa)**, al preguntar con qué indios contribuían para la guerra al Inca: *"Dixo qu'ellos no daban ningunos por ser yungas"* (líns. 389–391).
+   - En **Canta (sierra)**, en cambio: *"Y más daban çinquenta yndios para la guerra para que anduviesen con él y çient yndios para cargas y dyez mugeres y honbres sus hermanos para sus yanaconas"* (líns. 655–658).
+2. **Contraste entre memoria oral sin *khipu* y lectura exacta desde *khipus* locales:** en Guaura el cacique don Diego lee el censo demográfico con formato de *khipu* (casados → mancebos → viudas → viejos: 102 + 47 + 6 = 155), pero no sabe las cantidades del tributo incaico *"porque los viejos y camayos que lo sabían son los más muertos"* (líns. 378–379). En Canta, donde se conservaban los *khipus* locales, dan cifras exactas tanto del censo como del tributo al Inca y a seis encomenderos sucesivos.
+3. **Los 6 rubros de especialistas locales también aparecen en Canta:** declaran 16 pueblos estacionales (*"que vienen a ellas a tiempos"*, líns. 606–620) y oficios que cubren exactamente las 6 categorías funcionales de Alejo Rojas en Huánuco: **extractores** (oro de Chuquibanba y plata de los Yaros), **tejedores** (*roperos*, vestidos de lana, reposteros y alfombras), **pastores** (*obejeros* en Caruacaya), **productores agrícolas** (*chácaras* de maíz, papas, oca, quinua, coca y ají), **cazadores** (*paxareros* en Chacalla, 400 perdices) y **artesanos** (*alpargateros* en Canchacancha y Aragaco, *olleros* en Achim).
+4. **Composición del tributo incaico en bloques 100 / 50 / 10 (pares y razones 2:1 y 10:1):** en Canta (líns. 650–658), todas las cifras anuales al Inca son múltiplos redondos en proporción 2:1, 1:1 o 10:1: **100** ovejas y **50** vestidos de lana (2:1); **10** costales de coca y **10** de ají (par 10/10); **100** pares de ojotas, **50** cargas de charqui (2:1) y **100** pochas de maíz; **50** indios de guerra, **100** cargadores (1:2) y **10** yanaconas (10:1).
+5. **Árbol de sumas en el censo de Canta (partes interdecimales que suman un total redondo):** las 8 parcialidades suman las casas de sus pueblos (58 + 23 + 35 + 108 + 36 + 52 + 72 + 66) para cerrar en un subtotal redondo de **450 casas** (`CCCC° L`), más **50 casas** en Rococha = **500 casas** (media *waranqa* exacta). En el corpus tenemos quipus de todas las zonas del documento: Maranga (`QU0046`), Márquez en el bajo Chillón (`QU0118`, `QU0136`), Huaura (`QU0222`) y Huacho (`QU0552`, etc.).
 
 ## 5. Qué cambia para el reto
 

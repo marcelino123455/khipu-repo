@@ -27,10 +27,10 @@
 | Criterio | Fuente | En concreto |
 | --- | --- | --- |
 | Buscar el **formato**, no los valores absolutos | Charla §1.1 y §6 | "No deberíamos esperar que exista un quipu arqueológico con estos valores". El corpus tiene quipus de **ejecución o rendimiento**, no de planificación |
-| **6 categorías locales**, en orden fijo | Charla §1.2–1.3; diapositiva 5 (`lecturas.md` §1b) | Extractores → tejedores → pastores → productores → cazadores → artesanos |
+| **6 categorías locales**, en orden fijo | Charla §1.2–1.3; diapositiva 5 (`lecturas.md` §1b); visita de Canta 1549 (`fuentes/visita-canta-1549.md`) | Extractores → tejedores → pastores → productores → cazadores → artesanos (en Canta 1549 aparecen los mismos 6 oficios: mineros, roperos, ovejeros, chácaras, pajareros y alpargateros/olleros) |
 | **El espaciado manda sobre el color** | Charla §1.4–1.5 | 6 grupos separados por espacio, o 2 colores alternados. Qué colores sean da igual: los de QU1001 los eligió Alejo |
-| **Composición:** un total que se parte en partes iguales o proporcionales | Charla §1.7; Julien 1988; visita de 1549 | Pares 400/400, razones 2:1 (120:60) y 10:1 (400:40), unidad 40 = 1 % de 4.000 ("de cada cient yndios… tress") |
-| En la costa **no hay cierre 500/500** | Charla §1.6 | La población costera no iba a la guerra, y el corpus es en un 90–98 % de Lima e Ica |
+| **Composición:** un total que se parte en partes iguales o proporcionales | Charla §1.7; Julien 1988; visitas de Huánuco y Canta 1549 | Pares 400/400 (o 10/10 en Canta), razones 2:1 (120:60 en Huánuco; 100:50 en Canta) y 10:1 (400:40 en Huánuco; 100:10 en Canta), unidad 40 = 1 % de 4.000 ("de cada cient yndios… tress") |
+| En la costa **no hay cierre 500/500** | Charla §1.6; visita de Guaura y Canta 1549 (`fuentes/visita-canta-1549.md`, líns. 389–391 y 655–657) | La población costera no iba a la guerra (*"no daban ningunos por ser yungas"*, Guaura 1549), mientras que la sierra sí (*"çinquenta yndios para la guerra"*, Canta 1549), y el corpus es en un 90–98 % de Lima e Ica |
 | **Fuera del modelo básico:** el 68, las cuerdas azules y verdes y las subsidiarias | Charla §2; Julien (el 68 es el sobrante) | Excluir G5 y las subsidiarias de QU1001 al comparar |
 | **Puruchuco como control positivo** | Inauguración; Urton y Brezine 2005, 2007 | Jerarquía UR063/UR073 → UR064/UR068 → UR066/UR067 (`lecturas.md` §3) |
 | **Comparar la lógica, no la silueta** | Urton y Brezine 2007, nota 4 | QU1001 es un quipu reconstruido a partir de un texto (*encipherment*) |

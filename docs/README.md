@@ -25,6 +25,7 @@ Información extraída de https://hackatonquipu.com y de sus recursos oficiales 
 | `open-quipu-README.md` | README del repo de datos open-quipu/quipus |
 | `facebook-vid/` | Inauguración: guía (`README.md`) y transcripción limpia |
 | `yt-vid/` | Charla "Etnohistoria del quipu de Huánuco" de Alejo Rojas: guía con lo relevante para el reto (`README.md`), transcripción limpia y transcripción en bruto. Responde si importa el orden de las 6 categorías, qué pesa más entre espaciado y sumas, y si hay que buscar las mismas cifras |
+| `visita-canta-1549.md` | Transcripción ordenada y análisis de *Textos Andinos*, Tomo II (Pärssinen y Kiviharju 2010), doc. 36: "Visitación del repartimiento de Nicolás de Ribera en Canta (1549)", pp. 293–315 (extraído de `docs/img/libro-extra/`) |
 | `sitio-*.txt` | Texto plano de la portada, las bases y la página de marca, tal como estaban al extraerlos |
 
 Los PDF, PNG y `data/` no se versionan (ver `.gitignore`). Para recuperarlos: `bash scripts/descargar_recursos.sh`.
