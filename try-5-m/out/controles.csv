@@ -1,0 +1,19 @@
+﻿politica,quipu_id,record_index,referencia,control,motivo,n_cuerdas,nulos_ficha,ceros_ficha,zonas,variantes,zonas_evaluables_D,zona_C,frente_C,puesto_C,zona_D,puesto_D,p_D,p_ficha_D,q_D_corpus,q_D_calibrado,q_D_solo_controles,orden_p_tam,orden_p_sum,cotejo_cero,estado
+null,QU0067,1,False,True,AS057/UR1057: formato proporcional 1:2 publicado,557,398,0,1,V2_espacio,1,319-386,2,37,319-386,31,0.19704486397484808,0.19704486397484808,0.5839166683770517,0.5725853564376546,0.39408972794969616,0.95,,,D evaluable
+null,QU0131,1,False,True,AS120/UR1120: suma interna publicada,32,0,0,0,,0,,,,,,,,,,,,,,sin zona de seis unidades
+null,QU0287,1,False,True,UR063: seis unidades publicadas,111,54,0,2,V2_espacio · V4_serie,2,1-76,3,84,1-76,97,0.6994986307868002,1.0,1.0,1.0,1.0,0.28888888888888886,,,D evaluable
+null,QU0288,1,False,True,"UR064: Puruchuco, nivel II",71,24,0,0,,0,,,,,,,,,,,,,,sin zona de seis unidades
+null,QU0290,1,False,True,"UR066: Puruchuco, nivel III",32,13,0,0,,0,,,,,,,,,,,,,UR068 16+36+56: ?+1+? → QU0290 #15: 1 · UR068 25+45+65: 1+1+? → QU0290 #24: 2 · UR068 32+52+72: 64+59+39 → QU0290 #31: ?,sin zona de seis unidades
+null,QU0291,1,False,True,"UR067: Puruchuco, nivel III",32,14,0,0,,0,,,,,,,,,,,,,UR068 29+49+69: 1+2+2 → QU0291 #28: ?,sin zona de seis unidades
+null,QU0292,1,False,True,"UR068: Puruchuco, nivel II",73,22,0,0,,0,,,,,,,,,,,,,,sin zona de seis unidades
+null,QU0297,1,False,True,UR073: fragmento de un duplicado de UR063,74,38,0,0,,0,,,,,,,,,,,,,,sin zona de seis unidades
+null,QU1001,1,True,False,"Huánuco G1–G4, referencia de construcción",21,0,0,1,V1_2+4 · V3_alterna,1,7-21,1,,7-21,,0.0003736815450070639,0.0003736815450070639,,0.012206930470230755,,0.005555555555555556,0.001388888888888889,,D evaluable
+cero_verificado,QU0067,1,False,True,AS057/UR1057: formato proporcional 1:2 publicado,557,41,357,1,V2_espacio,1,319-386,2,44,319-386,48,0.33362811023073785,0.33362811023073785,0.658216437419286,0.6522136705435353,0.6672562204614757,0.95,,,D evaluable
+cero_verificado,QU0131,1,False,True,AS120/UR1120: suma interna publicada,32,0,0,0,,0,,,,,,,,,,,,,,sin zona de seis unidades
+cero_verificado,QU0287,1,False,True,UR063: seis unidades publicadas,111,10,44,2,V2_espacio · V4_serie,2,1-76,3,87,1-76,97,0.6372172011145515,1.0,1.0,1.0,1.0,0.28888888888888886,,,D evaluable
+cero_verificado,QU0288,1,False,True,"UR064: Puruchuco, nivel II",71,12,12,0,,0,,,,,,,,,,,,,,sin zona de seis unidades
+cero_verificado,QU0290,1,False,True,"UR066: Puruchuco, nivel III",32,3,10,0,,0,,,,,,,,,,,,,UR068 16+36+56: 0+1+? → QU0290 #15: 1 · UR068 25+45+65: 1+1+? → QU0290 #24: 2 · UR068 32+52+72: 64+59+39 → QU0290 #31: ?,sin zona de seis unidades
+cero_verificado,QU0291,1,False,True,"UR067: Puruchuco, nivel III",32,2,12,0,,0,,,,,,,,,,,,,UR068 29+49+69: 1+2+2 → QU0291 #28: ?,sin zona de seis unidades
+cero_verificado,QU0292,1,False,True,"UR068: Puruchuco, nivel II",73,4,18,0,,0,,,,,,,,,,,,,,sin zona de seis unidades
+cero_verificado,QU0297,1,False,True,UR073: fragmento de un duplicado de UR063,74,8,30,0,,0,,,,,,,,,,,,,,sin zona de seis unidades
+cero_verificado,QU1001,1,True,False,"Huánuco G1–G4, referencia de construcción",21,0,0,1,V1_2+4 · V3_alterna,1,7-21,1,,7-21,,0.0003736815450070639,0.0003736815450070639,,0.009155197852673066,,0.005555555555555556,0.001388888888888889,,D evaluable

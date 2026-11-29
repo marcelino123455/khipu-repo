@@ -1,0 +1,47 @@
+﻿politica,variante,panel,criterio,unidad,umbral,evaluables,no_evaluables,observados,esperados,p_global,modelo,error_max_esperados,error_max_p_global,rangos_BH
+null,completa,corpus,comp,zona,0.05,119,7,12,2.788953979287582,2.2477632553217066e-05,Poisson-binomial,,,
+null,completa,corpus,color,zona,0.05,124,2,13,2.111876908548412,1.7562611295446743e-07,Poisson-binomial,,,
+null,completa,corpus,esp,zona,0.05,93,33,5,1.1310349383680562,0.004886224946022022,Poisson-binomial,,,
+null,completa,corpus,orden,zona,0.05,126,0,4,2.525,0.24574116726028694,Poisson-binomial,,,
+null,completa,corpus,p_D,zona,0.01,123,3,6,0.4610002933972206,7.896905700220451e-06,Fisher discreto + Poisson-binomial,,,
+null,completa,corpus,q_D,ficha,0.1,97,490,4,0.021823865201681412,6.3401728588163495e-06,Fisher discreto + Bonferroni + BH conjunto,3.490125446973758e-08,4.9133680401765525e-09,6
+null,completa,calibracion,comp,zona,0.05,120,7,12,2.81673963653915,2.4891004965658648e-05,Poisson-binomial,,,
+null,completa,calibracion,color,zona,0.05,125,2,13,2.111876908548412,1.7562611295446743e-07,Poisson-binomial,,,
+null,completa,calibracion,esp,zona,0.05,94,33,5,1.1310349383680562,0.004886224946022022,Poisson-binomial,,,
+null,completa,calibracion,orden,zona,0.05,127,0,5,2.551388888888889,0.11189196762931111,Poisson-binomial,,,
+null,completa,calibracion,p_D,zona,0.01,124,3,7,0.46401376778014414,5.092553570285508e-07,Fisher discreto + Poisson-binomial,,,
+null,completa,calibracion,q_D,ficha,0.1,98,490,5,0.021604456570399184,5.234008225962622e-07,Fisher discreto + Bonferroni + BH conjunto,3.383921663924221e-08,4.762499376116131e-09,6
+null,completa,controles,comp,zona,0.05,3,0,0,0.07159429588198163,1.0,Poisson-binomial,,,
+null,completa,controles,color,zona,0.05,3,0,0,0.07410016048913665,1.0,Poisson-binomial,,,
+null,completa,controles,esp,zona,0.05,1,2,0,0.0,1.0,Poisson-binomial,,,
+null,completa,controles,orden,zona,0.05,3,0,0,0.11666666666666667,1.0,Poisson-binomial,,,
+null,completa,controles,p_D,zona,0.01,3,0,0,0.017831580371573306,1.0,Fisher discreto + Poisson-binomial,,,
+null,completa,controles,q_D,ficha,0.1,2,6,0,0.07781451704598417,1.0,Fisher discreto + Bonferroni + BH conjunto,0.0,0.0,2
+null,sin_espacio,corpus,comp,zona,0.05,119,7,12,2.788953979287582,2.2477632553217066e-05,Poisson-binomial,,,
+null,sin_espacio,corpus,color,zona,0.05,124,2,13,2.111876908548412,1.7562611295446743e-07,Poisson-binomial,,,
+null,sin_espacio,corpus,orden,zona,0.05,126,0,4,2.525,0.24574116726028689,Poisson-binomial,,,
+null,sin_espacio,corpus,p_D,zona,0.01,118,8,8,0.5320839903590162,7.7264141921452e-08,Fisher discreto + Poisson-binomial,,,
+null,sin_espacio,corpus,q_D,ficha,0.1,94,493,4,0.030014698034162925,1.543728331840282e-05,Fisher discreto + Bonferroni + BH conjunto,1.88633795266136e-08,2.3223427830024705e-09,7
+cero_verificado,completa,corpus,comp,zona,0.05,122,4,10,3.1471211127473864,0.001238329700049436,Poisson-binomial,,,
+cero_verificado,completa,corpus,color,zona,0.05,124,2,13,2.111876908548412,1.7562611295446743e-07,Poisson-binomial,,,
+cero_verificado,completa,corpus,esp,zona,0.05,93,33,5,1.1310349383680562,0.004886224946022022,Poisson-binomial,,,
+cero_verificado,completa,corpus,orden,zona,0.05,126,0,6,2.526388888888889,0.040644831653193304,Poisson-binomial,,,
+cero_verificado,completa,corpus,p_D,zona,0.01,123,3,4,0.47764111511379215,0.0014189468410534536,Fisher discreto + Poisson-binomial,,,
+cero_verificado,completa,corpus,q_D,ficha,0.1,97,490,3,0.02386244732191362,0.00010017454530768076,Fisher discreto + Bonferroni + BH conjunto,5.371694630106107e-08,7.550019996927604e-09,6
+cero_verificado,completa,calibracion,comp,zona,0.05,123,4,10,3.1749067699989544,0.0013250023585171403,Poisson-binomial,,,
+cero_verificado,completa,calibracion,color,zona,0.05,125,2,13,2.111876908548412,1.7562611295446743e-07,Poisson-binomial,,,
+cero_verificado,completa,calibracion,esp,zona,0.05,94,33,5,1.1310349383680562,0.004886224946022022,Poisson-binomial,,,
+cero_verificado,completa,calibracion,orden,zona,0.05,127,0,7,2.552777777777778,0.013835053277323163,Poisson-binomial,,,
+cero_verificado,completa,calibracion,p_D,zona,0.01,124,3,5,0.4806545894967157,0.00013257158187756485,Fisher discreto + Poisson-binomial,,,
+cero_verificado,completa,calibracion,q_D,ficha,0.1,98,490,4,0.02371818071965751,7.858789462928612e-06,Fisher discreto + Bonferroni + BH conjunto,5.2929632303349246e-08,7.440319613513627e-09,6
+cero_verificado,completa,controles,comp,zona,0.05,3,0,0,0.12285152842865771,1.0,Poisson-binomial,,,
+cero_verificado,completa,controles,color,zona,0.05,3,0,0,0.07410016048913665,1.0,Poisson-binomial,,,
+cero_verificado,completa,controles,esp,zona,0.05,1,2,0,0.0,1.0,Poisson-binomial,,,
+cero_verificado,completa,controles,orden,zona,0.05,3,0,0,0.11666666666666667,1.0,Poisson-binomial,,,
+cero_verificado,completa,controles,p_D,zona,0.01,3,0,0,0.01980287519097164,1.0,Fisher discreto + Poisson-binomial,,,
+cero_verificado,completa,controles,q_D,ficha,0.1,2,6,0,0.0850732916650871,1.0,Fisher discreto + Bonferroni + BH conjunto,0.0,0.0,2
+cero_verificado,sin_espacio,corpus,comp,zona,0.05,122,4,10,3.1471211127473864,0.001238329700049436,Poisson-binomial,,,
+cero_verificado,sin_espacio,corpus,color,zona,0.05,124,2,13,2.111876908548412,1.7562611295446743e-07,Poisson-binomial,,,
+cero_verificado,sin_espacio,corpus,orden,zona,0.05,126,0,6,2.526388888888889,0.040644831653193304,Poisson-binomial,,,
+cero_verificado,sin_espacio,corpus,p_D,zona,0.01,121,5,7,0.5555829004389877,1.6761387653419053e-06,Fisher discreto + Poisson-binomial,,,
+cero_verificado,sin_espacio,corpus,q_D,ficha,0.1,96,491,4,0.03204616283821013,1.866370149131503e-05,Fisher discreto + Bonferroni + BH conjunto,2.681381356625636e-08,3.299560982159554e-09,7

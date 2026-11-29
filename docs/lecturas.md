@@ -153,7 +153,7 @@ Del mismo año (1549) y la misma visita general de La Gasca que la de los Chupac
 
 Esto se implementa en `try-6/` (ver `try-6/SPEC.md`).
 
-## 6. Preguntas para los mentores (cerradas el 29-nov sin respuesta: decisiones del equipo)
+## 6. Preguntas para los mentores (decisiones del equipo; **las respuestas que llegaron están en [`fuentes/mentoria.md`](fuentes/mentoria.md)** y mandan sobre esta tabla)
 
 Ya no hubo tiempo de preguntar. Cada pregunta queda cerrada con la decisión que mejor se apoya en las fuentes, y así hay que presentarla: como **decisión del equipo**, no como respuesta de Alejo.
 
@@ -196,7 +196,7 @@ La síntesis de todo esto frente a nuestros intentos está en `docs/hallazgos.md
 1. **QU0131 aparece publicado como suma interna (fig. 32 y 34, pp. 68–70).** Urton muestra la ficha de Berlín AS120/UR1120 (VA 47083) como ejemplo de *internal summing*:
    - 32 cuerdas en 4 grupos de 8; los grupos 2–4 suman, posición por posición, el grupo 1; el total es 43.372. El análisis es de P. Kononenko.
    - Es un control positivo **dentro de una ficha** y publicado. Complementa a Puruchuco, cuyas relaciones son entre fichas (`AGENTS.md`, error 3).
-   - Urton **no** describe la proporción constante de cada parte (33,9 / 42,6 / 23,5 %) que midió try-9. Eso sigue siendo nuestro.
+   - Urton **no** describe la proporción constante de cada parte (33,9 / 42,6 / 23,5 %) que midió try-9, **pero Ascher sí** (corregido el 29-nov): sus notas de AS120, transcritas en el Khipu Field Guide, dan «p 2j /P 1j = 0.342 max. deviation 1.2% p 3j /P 1j = 0.425 max. deviation 0.7% p 4j /P 1j = 0.235 max. deviation 0.9%» (§9). **La proporción constante no es un hallazgo nuestro**: try-9 la redescubrió sin codificarla, lo que la convierte en un control positivo más.
 2. **«Formato proporcional» (cap. IV, pp. 113–126): el 1:2 está en el número de cuerdas, no en los valores.**
    - Los dos quipus «reales» son el Yale/Bingham (709 cuerdas) y el de Ica AS 57 (508). Se organizan en conjuntos de 20–22 cuerdas separados por varios cm, y una borla parte cada conjunto en **7 + 13–15**.
    - Urton lo lee como un estándar de identidad o relevancia del dato, por ejemplo cuánto trabajo va a lo local y cuánto al Estado (el doble). **Aclara que los valores de los dos lados no guardan esa razón** (p. 123).
@@ -268,3 +268,26 @@ La síntesis de todo esto frente a nuestros intentos está en `docs/hallazgos.md
 6. **Verificar antes de afirmar:** los UR del conjunto de Santa en Medrano y Urton (2018), y convertir en script los dos barridos de §8.3.
 7. ~~Preguntas nuevas para los mentores~~ (no hubo tiempo; quedan como decisiones del equipo en §6): los grupos 7 + 14 se tratan como una lectura de la **posición**, y **QU0131 se usa como control positivo publicado intra-ficha**.
 8. **Todo esto se implementa en `try-10/`** (`try-10/SPEC.md`): formato de 6 unidades + composición con nulos N1v y N3c, Huánuco sintético para medir la potencia, 1:2 en número de cuerdas (QU0067), regla de Locke (QU0001), sumas internas (QU0131), razón 5:1 como sensibilidad y tests por región.
+
+## 9. Khipu Field Guide (Ashok Khosla): las sumas de Ascher y un control externo (29-nov)
+
+> Fuente pública: <https://www.khipufieldguide.com/> (consultada el 29-nov). Base: [Ascher Sums Overview](https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html). El KFG trabaja sobre los mismos khipus del OKR: su identificador (KH0134, KH0300…) es el `okr_id` de nuestro corpus (QU0131 → KH0134, QU0287 → KH0300). Las cifras cambian entre páginas del KFG (versiones del análisis): no se mezclan.
+
+**Qué es.** Marcia Ascher anotó relaciones de suma en sus *databooks*; el KFG las transcribió para 220 khipus («There are 61 khipus that contain some 'Ascher relationship'»), generalizó cada tipo a un detector y lo corrió sobre todo el corpus: «Out of 654 khipus, there are 464 (70.9%) khipus with some sort of Ascher relationship».
+
+**Tipos de relación y criterios publicados** (cada página de `notebook/analyses/` tiene sus «Search Criteria"):
+- **Colgante-colgante** (8.088 ocurrencias en 158 khipus «significativos»): «Pendant cords that are Sums of a set of Contiguous Pendant cords, regardless of color, or parent cord group». Total ≥ 11, sumandos contiguos (los ceros intermedios no cuentan), ventana ≤ 250, coincidencia **exacta**, y ante varias opciones la de menos sumandos. La tabla de base de datos publica **6.956 sumas** con su cuerda, valor y sumandos ([pendant_pendant_sum_relation](https://www.khipufieldguide.com/notebook/fieldmarks/analyses/database/pendant_pendant_sum_relation.html)): es la que usa try-12 como control externo.
+- **Indexadas** (suma de las cuerdas de igual posición en grupos contiguos: el caso de QU0131 y QU0048), **por color**, **subsidiarias**, **pares de grupos** (sumas ≥ 21), **bandas de grupo** y **cuerdas superiores** (Locke; «Sum top cords strongly associate (>95%) with banded groups, and 70% of the time with 6 cord groups»).
+
+**Tres resultados del KFG que usamos:**
+1. **El azar también da sumas.** Apéndice 3 (Monte Carlo): «1.8 sums exist for every pendant cord»; los khipus aleatorios se distinguen de los reales por tener totales mayores, sumas más lejos de sus sumandos, menos sumandos y un reparto 50/50 entre sumas a derecha e izquierda, frente al ≈ 60/40 de los reales. **Contar sumas no prueba nada sin un nulo**: es el argumento de nuestra pregunta 3.
+2. **Dirección.** «Right-handed sums occur on the left side of the khipu. Left-handed sums occur on the right side»: las sumas grandes con el total a la izquierda están en las primeras 4–5 cuerdas. Es una regularidad de **orden** (M6 de `fuentes/mentoria.md`).
+3. **Los khipus de valores muy grandes casi no tienen sumas** («Large cord-value khipus appear to be more of an 'executive summary'», [conclusions](https://www.khipufieldguide.com/notebook/analyses/conclusions.html)). Encaja con M9 del mentor: un nivel administrativo alto tiene valores menos detallados.
+
+**Lo que corrige o confirma en nuestro trabajo:**
+- **QU0131 (AS120 = KH0134):** Ascher ya anotó que G1 es la suma posición por posición de G2–G4 **y** la razón constante de cada parte (0,342 / 0,425 / 0,235; ver §8). Lo usamos como control positivo, no como hallazgo.
+- **QU0118 (AS107 = KH0121) y QU0458 (UR237 = KH0473) son duplicados**: «KH0473 was identified by Winston Wright as a duplicate of KH0121». Lo comprobamos en los datos: es la misma secuencia invertida (`AGENTS.md`, error 12).
+- **UR210 y UR211 (QU0434) son el mismo objeto físico** («The actual objects have the same accession number»).
+- **El cero es un valor real:** la primera condición de una cuerda «lockeana» es «It has no knots (cord value = 0)» ([DatabaseBuild](https://www.khipufieldguide.com/databook/DatabaseBuild.html) §4.14), y las cuerdas rotas se tratan aparte. Es la regla del **cero verificado** (`fuentes/mentoria.md` §2).
+- **El 6 como tamaño de categoría:** sobre los khipus censales del valle de Santa (Medrano), el KFG propone «find out how many things there are in a category set S … and then find khipus with color bands of that category size n(S)» ([color_bands](https://www.khipufieldguide.com/notebook/analyses/color_bands.html) §7). Es la misma lógica de nuestra búsqueda de las 6 categorías locales.
+- **Puruchuco:** el detector del KFG, que mira dentro de cada khipu, no recupera las relaciones publicadas entre niveles; el KFG las alineó a mano (1.439 frente a 1.447). Coincide con el error 3 de `AGENTS.md`.

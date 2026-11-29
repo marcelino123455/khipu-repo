@@ -22,6 +22,7 @@ import csv
 import math
 import re
 import sqlite3
+from contextlib import closing
 from pathlib import Path
 from statistics import NormalDist
 
@@ -35,6 +36,17 @@ OUT = ROOT / "out"
 SQL = """SELECT quipu_id, record_index, recorded_order, total_value, color_pattern,
                 okr_group_id, group_spacing_cm
          FROM cord WHERE okr_level = 1 ORDER BY quipu_id, record_index, recorded_order"""
+
+SQL_CERO_VERIFICADO = """SELECT c.quipu_id, c.record_index, c.recorded_order,
+       CASE WHEN c.total_value IS NULL AND c.value_status = 'no_knots'
+                      AND o.TERMINATION IN ('K', 'U', 'D')
+            THEN 0 ELSE c.total_value END,
+       c.color_pattern, c.okr_group_id, c.group_spacing_cm
+FROM cord AS c
+LEFT JOIN okr_cord AS o ON c.cord_id LIKE 'okr:%'
+    AND o.CORD_ID = CAST(substr(c.cord_id, instr(c.cord_id, 'cord:') + 5) AS INT)
+WHERE c.okr_level = 1
+ORDER BY c.quipu_id, c.record_index, c.recorded_order"""
 
 # Tamaños de las 6 categorías locales: Rojas, diapositiva 5 (docs/img/huanuco-arbol-sumas.png;
 # docs/lecturas.md §1b) = ficha QU1001 G3+G4; y el documento de 1549 sin oro ni plata
@@ -56,18 +68,22 @@ def _ficha(q, ri, rows, b=None, sp=None):
         gid = [(-1 if r[5] is None else r[5]) for r in rows]
         b = grupos(gid)
         sp = np.array([np.nan if rows[a][6] is None else float(rows[a][6]) for a, _ in b])
-    return {"quipu_id": q, "record_index": ri, "v": v, "c": c, "b": b, "sp": sp}
+    return {"quipu_id": q, "record_index": ri, "v": v, "c": c, "b": b, "sp": sp,
+            "orden": [r[2] for r in rows]}
 
 
-def cargar_corpus():
-    con = sqlite3.connect(DATA / "medium" / "quipus.sqlite")
-    prov = dict(con.execute("SELECT quipu_id, provenance FROM quipu"))
-    alias = dict(con.execute("SELECT quipu_id, alias FROM quipu"))
+def cargar_corpus(cero_verificado=False):
+    edicion = "large" if cero_verificado else "medium"
+    ruta = DATA / edicion / "quipus.sqlite"
+    sql = SQL_CERO_VERIFICADO if cero_verificado else SQL
     filas = {}
-    for r in con.execute(SQL):
-        if r[0] == "QU1001":
-            continue
-        filas.setdefault((r[0], r[1]), []).append(r)
+    with closing(sqlite3.connect(f"{ruta.as_uri()}?mode=ro", uri=True)) as con:
+        prov = dict(con.execute("SELECT quipu_id, provenance FROM quipu"))
+        alias = dict(con.execute("SELECT quipu_id, alias FROM quipu"))
+        for r in con.execute(sql):
+            if r[0] == "QU1001":
+                continue
+            filas.setdefault((r[0], r[1]), []).append(r)
     fichas = [_ficha(q, ri, rows) for (q, ri), rows in filas.items()]
     for f in fichas:
         f["provenance"] = prov.get(f["quipu_id"])
@@ -79,8 +95,9 @@ def cargar_corpus():
 def cargar_huanuco():
     """QU1001 DEPURADO (AGENTS.md, error 2): G1–G4 = cuerdas 1–21. Fuera G5 (68 40 40),
     G6–G7 (cierre 500/500) y las subsidiarias (nivel 2, ya excluidas por el SQL)."""
-    con = sqlite3.connect(DATA / "huanuco" / "quipus.sqlite")
-    rows = list(con.execute(SQL))
+    ruta = DATA / "huanuco" / "quipus.sqlite"
+    with closing(sqlite3.connect(f"{ruta.as_uri()}?mode=ro", uri=True)) as con:
+        rows = list(con.execute(SQL))
     with open(DATA / "huanuco" / "model_group_spacing.csv", encoding="utf-8-sig") as fh:
         sp_rows = list(csv.DictReader(fh))[:4]                       # G1..G4
     b = [(int(r["first_order"]) - 1, int(r["last_order"])) for r in sp_rows]
@@ -259,6 +276,13 @@ def mid_p(pmf, x):
     return min(1.0, p), min(1.0, float(pmf[x + 1:].sum() + 0.5 * pmf[x]))
 
 
+def colas_pmf(pmf):
+    """Masas alcanzables y sus colas exactas y mid-p, en orden del estadístico."""
+    cola = np.cumsum(pmf[::-1])[::-1].clip(0, 1)
+    ok = pmf > 0
+    return pmf[ok], cola[ok], (cola - 0.5 * pmf)[ok]
+
+
 # ---------- forma
 def forma(partes):
     tam = np.array([e - s for s, e in partes], float)
@@ -308,6 +332,7 @@ def prueba_composicion(f, partes):
     U, cnt = np.unique(vals, return_counts=True)
     fr = cnt / cnt.sum()
     R = relacion(U)
+    sin_relacion = 1 - R
     q = float(fr @ R @ fr)
     tot = np.zeros(m + 1)
     tot[0] = 1.0
@@ -321,15 +346,17 @@ def prueba_composicion(f, partes):
             P = tot[:, None] * fr[None, :]
         else:
             S = P @ R
-            new = P.sum(1)[:, None] - S
+            new = P @ sin_relacion
             new[1:] += S[:-1]
             P = new * fr[None, :]
     pmf = P.sum(1) if P is not None else tot
     E = m * q
     p, mp = mid_p(pmf, x)
+    nulo = colas_pmf(pmf)
     return {"comp_pares": m, "comp_rel": x, "comp_esperado": E,
             "comp_kappa": (x - E) / (m - E) if m - E > 1e-12 else np.nan,
-            "comp_p": p, "comp_midp": mp, "comp_pmin": float(pmf[m])}
+            "comp_p": p, "comp_midp": mp, "comp_pmin": float(nulo[1][-1]),
+            "_comp_nulo": nulo}
 
 
 # ---------- color
@@ -380,9 +407,11 @@ def prueba_color(f, partes, b):
     pmf = P.sum((1, 2))
     E = float((np.arange(5) * pmf).sum())
     p, mp = mid_p(pmf, A)
+    nulo = colas_pmf(pmf)
     return {"colores": " ".join(d), "color_A": A,
             "color_kappa": (A - E) / (4 - E) if 4 - E > 1e-12 else np.nan,
-            "color_p": p, "color_midp": mp, "color_pmin": float(pmf[4])}
+            "color_p": p, "color_midp": mp, "color_pmin": float(nulo[1][-1]),
+            "_color_nulo": nulo}
 
 
 # ---------- espacio
@@ -394,15 +423,16 @@ def prueba_espacio(f, partes):
     j0 = next(j for j, (ga, ge) in enumerate(b) if ga <= partes[0][0] < ge)
     gaps = np.array(sp[:-1], float)
     gaps = gaps[~np.isnan(gaps)]
-    if j0 == 0 or np.isnan(sp[j0 - 1]) or len(gaps) < 2:
-        return {"esp_cm": np.nan if j0 == 0 else sp[j0 - 1], "esp_rango": np.nan,
+    g = sp[j0 - 1] if j0 > 0 and partes[0][0] == b[j0][0] else np.nan
+    if np.isnan(g) or len(gaps) < 2:
+        return {"esp_cm": g, "esp_rango": np.nan,
                 "esp_p": np.nan, "esp_midp": np.nan, "esp_pmin": np.nan, "esp_n": len(gaps)}
-    g = sp[j0 - 1]
     n = len(gaps)
+    nulo = colas_pmf(np.unique(gaps, return_counts=True)[1] / n)
     p = float((gaps >= g).sum() / n)
     mp = float(((gaps > g).sum() + 0.5 * (gaps == g).sum()) / n)
     return {"esp_cm": g, "esp_rango": float((gaps < g).sum() / (n - 1)), "esp_p": p,
-            "esp_midp": mp, "esp_pmin": 1.0 / n, "esp_n": n}
+            "esp_midp": mp, "esp_pmin": float(nulo[1][-1]), "esp_n": n, "_esp_nulo": nulo}
 
 
 # ---------- tipo de cuenta (de try-2-m/c7_calculados.py, en escala logarítmica)
@@ -509,7 +539,7 @@ def diagrama(titulo, f, partes, extra=""):
     filas, marcas, prev = ["", "", ""], [], None
     for u, (s, e) in enumerate(partes):
         for i in range(s, e):
-            cel = (str(i + 1), "?" if np.isnan(v[i]) else str(int(v[i])), c[i] or "-")
+            cel = (str(f["orden"][i]), "?" if np.isnan(v[i]) else str(int(v[i])), c[i] or "-")
             w = max(map(len, cel))
             if prev is not None:
                 if i != prev + 1:

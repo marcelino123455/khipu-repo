@@ -91,8 +91,8 @@
 3. **QU0131 (Ica, Berlín) es un reparto.**
    - Las cuerdas 1–8 son la suma de 9–16, 17–24 y 25–32.
    - Cada parte se lleva la misma fracción en las 8 posiciones: 33,9 %, 42,6 % y 23,5 %.
-   - Es el mecanismo de Lupaca que describe Julien. La suma ya figuraba entre las sumas de Ascher (AS120) y la publica Urton (2025, fig. 34, p. 70, con análisis de Kononenko); la proporcionalidad constante no la encontramos descrita en ninguno de los dos.
-   - Por eso la suma sirve de **control positivo intra-ficha** (reproducida el 29-nov: 7 de 8 posiciones exactas y una por 1). El hallazgo propio es la proporción constante (`lecturas.md` §8).
+   - Es el mecanismo de Lupaca que describe Julien. La suma y **también la proporción constante** ya las anotó Ascher (AS120: «p 2j /P 1j = 0.342…», transcrito en el Khipu Field Guide, `lecturas.md` §9), y Urton (2025, fig. 34) publica la suma.
+   - Por eso QU0131 es un **control positivo intra-ficha** (reproducido el 29-nov: 7 de 8 posiciones exactas y una por 1), **no un hallazgo nuestro** (corregido el 29-nov: antes dábamos la proporción constante como propia).
 4. **QU0048 (Costa Sur) tiene un bloque resumen al principio.** Las cuerdas 1–18 son la suma de 19–36 y 37–54, como los totales al inicio que describe *Textos andinos*. Además, otro tramo suyo reaparece en QU0346 (Nazca).
 5. **El redondeo explica los subtotales. La firma de Huánuco es la unidad, y es rara** (try-7 y try-9). Con un nulo que conserva el redondeo, no hay exceso de totales de grupo redondos (371 frente a 358,8; p = 0,21). Contra N2 sí lo hay (p = 0,001).
 6. **El formato de las 6 categorías locales es raro.**
@@ -113,14 +113,14 @@
     - Con N1v sí hay exceso (38/196), pero sale en parte de la similitud de magnitudes entre grupos vecinos. Con N1g (barajar dentro del grupo) quedan 19/181 (p = 0,002), y QU1001 no lo muestra (p = 0,19).
     - **Ningún candidato fuerte es a la vez robusto a N1g y de tamaño comparable al bloque de Huánuco (≤ 40 cuerdas).**
 11. **El formato solo no discrimina** (try-10). F-COL (6 tramos de 2 colores) sale en exceso frente al barajado de tramos (32 frente a 13,7), pero ese nulo está sesgado a la baja, como en try-7. F-ESP (6 unidades por espaciado) sale **menos** de lo esperado (346 frente a 411,5).
-12. **QU0131, control positivo intra-ficha publicado, se recupera** (try-10, B3): G2 + G3 + G4 = G1, p = 0,0001, reparto constante 34 / 43 / 23 % (CV ≤ 0,05). Lo encontró el equipo en Urton (2025), una fuente que el reto no menciona. Además salen QU0048 y una suma nueva, **QU0373**. Las 6 sumas internas del corpus son de la costa sur.
+12. **QU0131, control positivo intra-ficha publicado, se recupera** (try-10, B3): G2 + G3 + G4 = G1, p = 0,0001, reparto constante 34 / 43 / 23 % (CV ≤ 0,05; ya anotado por Ascher, `lecturas.md` §9). Lo encontró el equipo en Urton (2025), una fuente que el reto no menciona. Además salen QU0048 y una suma nueva, **QU0373**. Las 6 sumas internas del corpus son de la costa sur.
 13. **La regla de Locke se cumple más que por azar** (try-10, B2): 14 cuerdas superiores igualan la suma de sus colgantes vecinas, frente a 1,6 esperadas (p = 0,0001), en 8 fichas (la que más, QU0343 con 4). En cambio, el 1:2 en número de cuerdas de Urton solo aparece en QU0067 (q = 0,003) y no es un patrón regional (B1, p = 0,30).
 
 ## 6. Fichas de los candidatos
 
 | Quipu | Apoyos | Qué tiene | Cautela |
 | --- | --- | --- | --- |
-| **QU0136** (UR1124DETAIL1 / AS124DETAIL1, Márquez, Berlín; 23 cuerdas, sin NULL) | try-4 (q 0,036), try-6 (el más cercano), try-9 unidad (p_U 0,016) | Total 19.585 ≈ 20.000, con u₁ = 200. Cadena 2:1: **300 · 600 · 1.200**. Una cuerda grande sola: 2.800. Grupos 4.390 · 1.818 · 6.577 · 6.800. **G1 (blanco) es interdecimal**, como un conteo: 120, 106, 50, 73, 189, 320, 379, 972, 471, 1.610, 100. **G3–G4 son múltiplos de 400**: 400, 1.200, 2.800, 4.800, 2.000. Encaja con la distinción de Urton entre conteo e instrucción, y quizá con "lo programado frente a lo ejecutado" de Alejo. | Es un registro "DETAIL1" (una parte de AS124). p_U no sobrevive a BH. La lectura programado/ejecutado es una **hipótesis**. |
+| **QU0136** (UR1124DETAIL1 / AS124DETAIL1, Márquez, Berlín; 23 cuerdas, sin NULL; **19 de 23 cuerdas rotas**, ver error 11 de `AGENTS.md`) | try-4 (q 0,036), try-6 (el más cercano), try-9 unidad (p_U 0,016) | Total 19.585 ≈ 20.000, con u₁ = 200. Cadena 2:1: **300 · 600 · 1.200**. Una cuerda grande sola: 2.800. Grupos 4.390 · 1.818 · 6.577 · 6.800. **G1 (blanco) es interdecimal**, como un conteo: 120, 106, 50, 73, 189, 320, 379, 972, 471, 1.610, 100. **G3–G4 son múltiplos de 400**: 400, 1.200, 2.800, 4.800, 2.000. Encaja con la distinción de Urton entre conteo e instrucción, y quizá con "lo programado frente a lo ejecutado" de Alejo. | Es un registro "DETAIL1" (una parte de AS124). p_U no sobrevive a BH. La lectura programado/ejecutado es una **hipótesis**. |
 | **QU0269** (UR047, Museo Larco, Pueblo Libre) **↔ QU0434** (UR211, Berlín, Ica/Pisco) | QU0269: try-1, try-8, try-9 · QU0434: try-1, try-6, try-9 | Las 43 cuerdas de QU0269 reaparecen en QU0434 (cuerdas 48–90): 32 iguales, 5 distintas y 6 NULL (try-9, p 0,005). | Los **colores no coinciden** (35 % con la mejor correspondencia). Más que el mismo objeto catalogado dos veces, parecen quipus gemelos (Urton 2005, *duplicate accounts*). Hay que verificarlo en el Khipu Field Guide. |
 | **QU0118** (UR1107 / AS107, Márquez, Berlín) | try-4, try-5 (N3), try-6 | Tiene el formato 2 + 4 y la alternancia LB/YB | Muchos NULL: la composición no se puede evaluar |
 | **QU0131** (UR1120 / AS120, Ica, Berlín) | try-9 (suma y reparto, p 0,005) | Un total con tres partes proporcionales constantes (§5.3) | Solo un método. La suma ya estaba en Ascher y en Urton (2025): es control positivo, no hallazgo. Lo nuevo es la proporción constante |
@@ -189,3 +189,17 @@
   Conviene mantenerlo para try-10.
 - **Página visual (privada) con QU1001 y los candidatos:** https://claude.ai/artifact/SY2QkXinfH1CRi3An7vKVM. Usa la numeración del repo anterior: su "try-6" es el try-9 de aquí, "try-5" es try-8 y "try-4" es try-7. Contiene valores del corpus, así que solo se comparte dentro del evento.
 - **El repo anterior** (`diegorandolp/hack-quipu`, ahora privado) tiene `data/` y PDF oficiales **en el historial**. No debe volver a ser público sin limpiar ese historial. Este repo ignora `data/`, `*.sqlite` y `docs/books/`.
+
+## 9. Regla del top 5 final (preregistrada el 29-nov a las 03:55, antes de ver try-11 y try-12)
+
+La pregunta 2 no es la nuestra, pero el jurado pide candidatos (pregunta secundaria 1). El top 5 se elige con esta regla, escrita **antes** de correr los enfoques finales:
+
+1. **Universo:** quipus con ≥ 2 apoyos en `docs/consenso_metodos.csv`, más las fichas con q ≤ 0,10 en `try-11/out/ranking.csv` y las 10 primeras de `try-12/out/fichas.csv` (regla R2).
+2. **No son candidatos:** los controles positivos publicados (QU0131, QU0287, QU0297, QU0288, QU0292, QU0290, QU0291, QU0067, QU0048) ni QU1001.
+3. **Auditoría (descarta):** cada familia de duplicados cuenta una vez (QU0118↔QU0458, QU0269↔QU0434); una ficha con más de la mitad de las cuerdas rotas no puede apoyarse en evidencia de valores (`try-12/out/auditoria.csv`).
+4. **Orden:** número de **familias de evidencia** independientes en las que la ficha tiene señal (q ≤ 0,10, o p ≤ 0,05 si el método no corrige):
+   - **forma y orden** (try-6, try-1-m, try-5-m, try-10 formato, try-11);
+   - **contabilidad** (try-3, try-7, try-9, try-10 posición, try-12 con nulos);
+   - **sumas publicadas por el KFG** para ese khipu (externo).
+   Desempates: que la señal se mantenga con R3 (sin cuerdas rotas) y con el nulo de orden mayor; luego, menos NULL.
+5. Cada candidato se presenta con lo que coincidió, lo que **no** coincidió y lo que no se pudo evaluar. Nunca como «traducción».

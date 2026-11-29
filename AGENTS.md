@@ -144,9 +144,12 @@ En el `README.md` raíz ya está declarada la pregunta (principal 3, secundaria 
 - **Fuera del modelo básico** quedan el 68, las cuerdas azules y verdes y las subsidiarias. El gran aporte es el espacio entre la cuerda 6 y la 7, entre lo estatal y lo local.
 
 ## Reglas para trabajar con los datos (obligatorias)
-1. **Vacío/NULL ≠ 0.** Nunca imputes cero. Marca los bloques con faltantes como incompletos y repórtalos.
+1. **Vacío/NULL ≠ 0, salvo el «cero verificado».** Nunca imputes cero a ciegas. Marca los bloques con faltantes como incompletos y repórtalos.
+   - **Cero verificado (29-nov):** el mentor respondió «sin nudos = 0» (`docs/fuentes/mentoria.md`, M10). Una cuerda `no_knots` con terminación **K, U o D** (entera, `okr_cord.TERMINATION` en `data/large`) vale **0**; si es **B** (rota), R, C o no hay dato, sigue siendo NULL. Los dos casos de Puruchuco donde `no_knots` escondía un valor perdido son cuerdas rotas de 6 y 3,5 cm (`mentoria.md` §2). Los intentos anteriores al 29-nov usan NULL ≠ 0 para todo `no_knots`.
+   - Con ceros, **un sumando 0 no cuenta**: exige ≥ 2 sumandos positivos, o el cero fabrica igualdades triviales (x = x + 0).
 2. **Conserva el orden** (`recorded_order`) dentro de cada ficha. En Small, filtra siempre por `quipu_id` **y** `okr_id`; en Medium, por `quipu_id` + `record_index`, o haz el join con `json_each(okr_ids)`.
 3. **`group_spacing_cm` se lee una vez por grupo** (`okr_group_id`). Un 0 registrado es 0 y un vacío no se estima.
+   - **Ojo: no siempre es el hueco** (ver error 10). Para comparar huecos, usa el **hueco medido** `START_POSITION(g+1) − END_POSITION(g)` de `okr_cord_cluster` (`data/large`).
 4. Subsidiarias: `okr_level` > 1 y `parent_cord_id`. Su `recorded_order` es local entre hermanas.
 5. QU1001 (Huánuco) es la **referencia, no un candidato**. Exclúyelo de los rankings del corpus.
 6. Los CSV llevan BOM: en pandas, `encoding="utf-8-sig"`. Para distinguir NULL de cadena vacía, usa SQLite.
@@ -168,6 +171,9 @@ Estos errores aparecieron en intentos anteriores y se corrigieron el 28-nov. Rev
 7. **Reporta cuántas reglas o detectores se evaluaron en cada ficha** (por ejemplo, la columna `n_reglas`). Un score con 2 de 3 reglas no vale lo mismo que uno con 3, y NULL ≠ 0 impide completarlo.
 8. **Antes de cambiar un método, comprueba que tu entorno reproduce sus salidas versionadas:** corre la versión sin cambios y compárala byte a byte. Así separas el efecto del cambio del efecto del entorno. Instala `requirements.txt` completo, porque try-7 y try-9 usan numba y scipy.
 9. **Numeración antigua:** `lecturas.md` y los `SPEC*.md`, `VERIFICACION*.md` y `logs/` de try-7, try-8 y try-9 usan los nombres del repo anterior (su try-4 es nuestro try-7, su try-5 es try-8 y su try-6 es try-9). Confírmalo en el código antes de corregir nada.
+10. **`group_spacing_cm` no significa lo mismo en todas las fichas** (comprobado el 29-nov). Es el `SPACING` de `okr_cord_cluster`, y en 178 de 368 quipus con ≥ 4 grupos anchos coincide con el hueco hasta el grupo siguiente, pero en **150 coincide con el ancho del grupo** (`END − START`; p. ej. QU0552, QU0506, QU0048). Los métodos por espaciado anteriores (V2 de try-1-m, F-ESP de try-10, la prueba de espacio de try-2-m y try-5-m) lo usaron tal cual. Los intentos nuevos usan el **hueco medido** y dejan `group_spacing_cm` como sensibilidad.
+11. **Una cuerda rota puede tener el valor truncado.** La parte baja de la cuerda, donde van las unidades, es la primera que se pierde (`okr_cord.TERMINATION = 'B'`), y eso infla los múltiplos de 10. Reporta `frac_rotas` de cada candidato. QU0136 tiene 19 de 23 cuerdas rotas: sus «múltiplos de 400» pueden ser un efecto de la rotura, así que no lo presentes como evidencia de valor sin esa advertencia.
+12. **Duplicados físicos:** cuenta una sola vez cada familia de duplicados en los tests globales y en el consenso (QU0269↔QU0434 ya está documentado). **QU0458 (UR237) es QU0118 (AS107) leído al revés**: los dos están en Berlín y la secuencia coincide invertida salvo 3 cuerdas (500 frente a 50, 10 frente a 100, 66 frente a ?). Es, casi seguro, el mismo quipu registrado dos veces en sentido contrario: cuéntalo una vez. También muestra que el sentido de `recorded_order` depende del registrador (M7 de `mentoria.md`).
 
 ## Reglas del repo y la entrega (de las bases)
 - **No subas `data/` ni redistribuyas el corpus** (§8). El repo final debe ser **público** y tener **licencia abierta** (MIT o Apache-2.0).
