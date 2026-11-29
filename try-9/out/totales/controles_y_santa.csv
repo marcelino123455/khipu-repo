@@ -1,0 +1,10 @@
+grupo_control,modo,quipu_id,alias,provenance,n_cords,n_known,n_G,S_G,p_G,n_R,S_R,T_max_R,T*,p_R,u1,S_U,discriminante,p_U,frac_inmoviles,evaluable,rango_perfil
+referencia_huanuco,principal,QU1001,Huánuco (modern reconstruction),,26,26,5,3,0.443,21,0.0,4028.0,4000.0,1.0,40.0,0.6923076923076923,True,0.001,0.23076923076923078,True,
+puruchuco_ur068,principal,QU0292,UR068,Puruchuco,73,51,6,2,0.235,4,0.0021382751247327157,1421.0,1400.0,0.206,14.0,0.0,True,1.0,0.39285714285714285,True,127.0
+puruchuco_ur068,no_knots_cero,QU0292,UR068,Puruchuco,73,73,6,2,0.268,106,0.0,3501.0,3500.0,0.521,35.0,0.3013698630136986,True,1.0,0.7123287671232876,False,
+censo_santa_1670,principal,QU0310,UR087,Santa,306,266,0,0,,0,,,,,,,False,,,False,
+censo_santa_1670,principal,QU0311,UR088,Santa,54,47,0,0,,0,,,,,,,False,,,False,
+censo_santa_1670,principal,QU0312,UR089,Santa,206,170,3,0,1.0,0,,,,,,,False,,0.3333333333333333,True,
+censo_santa_1670,principal,QU0313,UR090,Santa,108,106,2,0,1.0,0,,,,,,,False,,0.1724137931034483,True,
+censo_santa_1670,principal,QU0314,UR091,Santa,90,54,2,1,0.469,1,0.056338028169014086,852.0,900.0,0.953,9.0,0.018518518518518517,True,0.874,0.3333333333333333,True,48.0
+censo_santa_1670,principal,QU0315,UR092,Santa,60,49,0,0,,0,,,,,,,False,,,False,

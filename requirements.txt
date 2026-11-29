@@ -4,3 +4,5 @@ scikit-learn
 matplotlib
 ripser
 persim
+scipy
+numba

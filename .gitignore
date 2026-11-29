@@ -9,6 +9,11 @@ data/
 docs/fuentes/*.pdf
 docs/fuentes/*.png
 
+# Artículos con derechos de autor (JSTOR, Science): solo para lectura local, no se redistribuyen.
+# El resumen está en docs/lecturas.md
+docs/books/
+docs/books.zip
+
 # LaTeX (temporales de compilación)
 *.aux
 *.log

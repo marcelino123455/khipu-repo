@@ -1,0 +1,588 @@
+quipu_id,record_index,okr_id,alias,museum,provenance,n_cords,n_known,n_null,n_G,S_G,S_G_exactos,p_G,q_G,n_R,S_R,T_max_R,T*,p_R,q_R,u1,S_U,discriminante,p_U,q_U,p_G_N2,p_R_N2,p_U_N2,frac_inmoviles,N3c_poco_informativo,S_U_discriminante,evaluable,elegible_ranking,score_perfil,rango_perfil
+QU0001,1,KH0002,AS001,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,14,14,0,2,1,0,0.285,1.0,0,,,,,,,,False,,,0.279,,,0.16666666666666666,False,False,True,False,,
+QU0002,1,KH0003,AS002,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,7,7,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.4,False,False,False,False,,
+QU0003,1,KH0004,AS003,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,7,7,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.16666666666666666,False,False,False,False,,
+QU0004,1,KH0005,AS004,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,19,19,0,2,0,0,1.0,1.0,20,0.000444247001332741,4685.0,4500.0,0.137,0.6862962962962963,45.0,0.0,True,1.0,1.0,1.0,0.153,1.0,0.3684210526315789,False,True,True,True,0.0,108.0
+QU0005,1,KH0006,AS005,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,40,31,9,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0006,1,KH0007,AS006,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,42,42,0,6,2,2,0.503,1.0,38,0.0011098779134295228,1314.0,1300.0,0.474,0.8443801652892562,13.0,0.023809523809523808,True,0.915,1.0,0.507,0.496,0.943,0.16666666666666666,False,True,True,True,0.038578905933551705,50.0
+QU0007,1,KH0008,AS007,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,146,136,10,8,1,0,0.81,1.0,10,0.001669449081803005,759.0,800.0,0.312,0.7570666666666667,8.0,0.3333333333333333,True,0.039,1.0,0.837,0.281,0.061,0.359375,False,True,True,True,1.408935392973501,2.0
+QU0008,1,KH0009,AS008,"Pitt Rivers Museum, University of Oxford, Oxford, England",,225,177,48,10,1,0,0.942,1.0,14,0.0008807750820722236,52199.0,50000.0,0.195,0.6862962962962963,500.0,0.0,False,,,0.942,0.178,,0.11594202898550725,False,False,True,False,,
+QU0009,1,KH0010,AS009,"Pitt Rivers Museum, University of Oxford, Oxford, England",,28,11,17,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0010,1,KH0011,AS010,"Niedersächsisches Landesmuseum, Hannover, Germany",,25,20,5,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,False,False,,
+QU0011,1,KH0012,AS011,"Niedersächsisches Landesmuseum, Hannover, Germany",,15,11,4,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.1111111111111111,False,False,False,False,,
+QU0012,1,KH0013,AS012,"Niedersächsisches Landesmuseum, Hannover, Germany",,85,30,55,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0013,1,KH0014,AS013,"Niedersächsisches Landesmuseum, Hannover, Germany",,89,40,49,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0014,1,KH0015,AS014,"British Museum, London, England",,42,42,0,1,0,0,1.0,1.0,1,0.020480854853072127,2246.0,2200.0,0.93,0.974191616766467,22.0,0.07142857142857142,True,0.279,1.0,1.0,0.933,0.36,0.09523809523809523,False,True,True,True,0.5543957967264024,13.0
+QU0015,1,KH0016,AS015,"Penn Museum, Philadelphia, PA, USA",,12,9,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0016,1,KH0017,AS016,"Penn Museum, Philadelphia, PA, USA",,7,7,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0017,1,KH0018,AS017,"Penn Museum, Philadelphia, PA, USA",,20,17,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0018,1,KH0019,AS018,"Penn Museum, Philadelphia, PA, USA",,9,9,0,1,0,0,1.0,1.0,1,0.047619047619047616,630.0,600.0,0.642,0.8661904761904762,6.0,0.0,True,1.0,1.0,1.0,0.551,1.0,0.0,False,True,True,True,0.0,137.0
+QU0019,1,KH0020,AS019,"Penn Museum, Philadelphia, PA, USA",,9,4,5,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0020,1,KH0021,AS020,"Penn Museum, Philadelphia, PA, USA",,10,10,0,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.1,False,False,True,False,,
+QU0021,1,KH0022,AS021,"Penn Museum, Philadelphia, PA, USA",,54,51,3,4,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.17142857142857143,False,False,True,False,,
+QU0023,1,KH0024,AS023,"Penn Museum, Philadelphia, PA, USA",,7,4,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0024,1,KH0025,AS024,"Penn Museum, Philadelphia, PA, USA",,3,2,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0025,1,KH0026,AS025,"Penn Museum, Philadelphia, PA, USA",,2,0,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0026,1,KH0027,AS026A,"Penn Museum, Philadelphia, PA, USA",,54,32,22,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0027,1,KH0028,AS026B,"Penn Museum, Philadelphia, PA, USA",,105,92,13,4,0,0,1.0,1.0,3,0.011804384485666104,610.0,600.0,0.379,0.8053750000000001,6.0,0.02040816326530612,True,0.949,1.0,1.0,0.358,0.949,0.2608695652173913,False,True,True,True,0.022733787572707352,55.0
+QU0028,1,KH0029,AS027,"Penn Museum, Philadelphia, PA, USA",,19,14,5,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0029,1,KH0030,AS028,"Penn Museum, Philadelphia, PA, USA",,49,28,21,0,0,0,,,1,0.010830324909747292,1385.0,1400.0,0.317,0.7570666666666667,14.0,0.0,True,1.0,1.0,,0.303,1.0,0.0,False,True,True,True,0.0,128.0
+QU0030,1,KH0031,AS029,"Wereldmuseum, Rotterdam, Netherlands",Aankoop,87,70,17,7,0,0,1.0,1.0,4,0.011020062164453235,9118.0,9000.0,0.58,0.8443801652892562,90.0,0.0,True,1.0,1.0,1.0,0.566,1.0,0.34210526315789475,False,True,True,True,0.0,97.0
+QU0031,1,KH0032,AS030;UR043,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA","La puntilla, between Paracas and Pisco",22,21,1,2,0,0,1.0,1.0,4,0.02642559109874826,728.0,700.0,0.895,0.974191616766467,7.0,0.047619047619047616,True,0.852,1.0,1.0,0.918,0.959,0.23809523809523808,False,True,True,True,0.06956040523329989,47.0
+QU0032,1,KH0033,AS031;UR1031;UR044,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,54,49,5,7,3,1,0.112,1.0,19,0.0,2020.0,2000.0,0.176,0.6862962962962963,20.0,0.10204081632653061,True,0.494,1.0,0.09,0.198,0.026,0.16326530612244897,False,True,True,True,0.30627305107635305,29.0
+QU0033,1,KH0034,UR1032;AS032,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",Nazca,415,149,266,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0034,1,KH0035,UR1033A;AS033A,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,12,4,8,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0035,1,KH0036,UR1033B;AS033B,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,18,18,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0036,1,KH0037,UR1033C;AS033C,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,15,14,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0037,1,KH0038,UR1033D;AS033D,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,25,23,2,1,1,1,0.389,1.0,0,,,,,,,,False,,,0.347,,,0.0,False,False,False,False,,
+QU0038,1,KH0039,UR1033E;AS033E,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,4,4,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0039,1,KH0040,UR1033F;AS033F,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,21,19,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0040,1,KH0041,UR1033G;AS033G,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,9,3,6,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0041,1,KH0042,UR1034;AS034,"Smithsonian National Museum of Natural History, Washington D.C., USA",Pachacamac,108,95,13,7,1,1,1.0,1.0,4,0.0008340283569641367,1199.0,1200.0,0.061,0.6862962962962963,12.0,0.0,True,1.0,1.0,0.85,0.059,1.0,0.5185185185185185,True,True,False,False,,
+QU0042,1,KH0043,AS035A,"Brooklyn Museum, Brooklyn, NY, USA",,16,3,13,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0043,1,KH0044,AS035B,"Brooklyn Museum, Brooklyn, NY, USA",,4,4,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.25,False,False,False,False,,
+QU0044,1,KH0045,AS035C,"Brooklyn Museum, Brooklyn, NY, USA",,8,8,0,2,0,0,1.0,1.0,5,0.001669449081803005,946.0,900.0,0.131,0.6862962962962963,9.0,0.25,True,0.276,1.0,1.0,0.157,0.152,0.0,False,True,True,True,0.5590909179347823,12.0
+QU0045,1,KH0046,AS035D,"Brooklyn Museum, Brooklyn, NY, USA",,37,27,10,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.25,False,False,False,False,,
+QU0046,1,KH0047,AS036,"Museo Jacinto Jijón y Caamaño, Quito, Ecuador","Maranga, Huaca 1",74,58,16,2,1,1,0.831,1.0,0,,,,,,,,False,,,0.444,,,0.5384615384615384,True,False,False,False,,
+QU0047,1,KH0048,AS037,"Museo Jacinto Jijón y Caamaño, Quito, Ecuador",,78,40,38,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0048,1,KH0049,AS038;PE036,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",Costa Sur,108,102,6,3,1,0,0.343,1.0,1,0.0484744696466641,57226.0,60000.0,0.53,0.8443801652892562,600.0,0.0,True,1.0,1.0,0.344,0.504,1.0,0.018518518518518517,False,True,True,True,0.0,70.0
+QU0049,1,KH0050,AS039,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,36,30,6,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0050,1,KH0051,UR1040;AS040,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,27,24,3,1,1,1,0.175,1.0,0,,,,,,,,False,,,0.194,,,0.0,False,False,False,False,,
+QU0051,1,KH0052,AS041,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,32,30,2,8,2,0,0.562,1.0,15,0.0007698229407236335,1706.0,1700.0,0.195,0.6862962962962963,17.0,0.0,True,1.0,1.0,0.512,0.207,1.0,0.35714285714285715,False,True,True,True,0.0,125.0
+QU0052,1,KH0053,AS042,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,11,7,4,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0053,1,KH0054,AS043,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,27,24,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0054,1,KH0055,AS044,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,87,79,8,3,1,0,0.512,1.0,0,,,,,,,,False,,,0.522,,,0.3333333333333333,False,False,True,False,,
+QU0055,1,KH0056,AS045,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,40,35,5,3,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.5,False,False,True,False,,
+QU0056,1,KH0057,AS046;PE041,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,79,48,31,1,1,0,0.295,1.0,0,,,,,,,,False,,,0.31,,,0.3333333333333333,False,False,False,False,,
+QU0057,1,KH0058,AS047;PE035,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,81,79,2,8,1,0,0.94,1.0,5,0.00398406374501992,992.0,1000.0,0.276,0.7392424242424243,10.0,0.0967741935483871,False,,,0.936,0.306,,0.125,False,False,True,False,,
+QU0058,1,KH0059,AS048,"Museo Amano, Lima, Peru",,52,46,6,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0059,1,KH0060,UR1049;AS049,"Museo Amano, Lima, Peru",,61,40,21,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,False,False,,
+QU0060,1,KH0061,AS050,"Ana Maria Soldi, Lima, Peru",,313,118,195,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0061,1,KH0062,UR1051;AS051,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",Hacienda Ullujalla y Callengo,30,27,3,2,1,0,0.342,1.0,0,,,,,,,,False,,,0.304,,,0.16666666666666666,False,False,True,False,,
+QU0062,1,KH0063,UR1052;AS052,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,20,12,8,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0063,1,KH0064,UR1053;AS053,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,20,12,8,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0064,1,KH0065,AS054,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,21,19,2,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.1,False,False,True,False,,
+QU0065,1,KH0066,AS055,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,3,3,0,1,0,0,1.0,1.0,1,0.01789611523352248,4582.0,4500.0,0.286,0.7392424242424243,45.0,0.0,True,1.0,1.0,1.0,0.32,1.0,0.0,False,True,True,True,0.0,109.0
+QU0066,1,KH0067,AS056;UR163,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,8,7,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0067,1,KH0068,UR1057;AS057,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,557,159,398,4,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.21428571428571427,False,False,True,False,,
+QU0068,1,KH0069,UR1058;AS058,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,38,18,20,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0069,1,KH0070,AS059,"Óscar Núñez del Prado, Cuzco, Peru",,8,8,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0070,1,KH0071,AS060,"Óscar Núñez del Prado, Cuzco, Peru",,15,15,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0071,1,KH0072,AS061,"Óscar Núñez del Prado, Cuzco, Peru",,8,6,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0072,1,KH0073,AS062,"Óscar Núñez del Prado, Cuzco, Peru",,16,14,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0073,1,KH0074,AS063,"Óscar Núñez del Prado, Cuzco, Peru",,9,8,1,2,1,0,0.369,1.0,0,,,,,,,,False,,,0.373,,,0.0,False,False,True,False,,
+QU0073,2,KH0075,AS063,"Óscar Núñez del Prado, Cuzco, Peru",,24,24,0,3,1,0,0.655,1.0,0,,,,,,,,False,,,0.649,,,0.375,False,False,True,False,,
+QU0074,1,KH0076,AS064,"Óscar Núñez del Prado, Cuzco, Peru",,7,4,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0075,1,KH0077,AS065,"Óscar Núñez del Prado, Cuzco, Peru",,5,5,0,2,1,0,0.489,1.0,1,0.0014265335235378032,701.0,700.0,0.016,0.6799999999999999,7.0,0.0,True,1.0,1.0,0.565,0.019,1.0,0.0,False,True,True,True,0.0,135.0
+QU0075,2,KH0078,AS065,"Óscar Núñez del Prado, Cuzco, Peru",,5,2,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0076,1,KH0079,AS066,"Óscar Núñez del Prado, Cuzco, Peru",,147,142,5,19,8,8,0.094,1.0,48,0.0,927.0,900.0,0.442,0.8443801652892562,9.0,0.11428571428571428,True,0.473,1.0,0.006,0.469,0.396,0.07317073170731707,False,True,True,True,0.32513885926218844,26.0
+QU0077,1,KH0080,AS067,"Óscar Núñez del Prado, Cuzco, Peru",,140,40,100,6,1,1,0.8,1.0,4,0.021897810218978103,777.0,800.0,0.668,0.8798473282442748,8.0,0.041666666666666664,True,0.953,1.0,0.796,0.655,0.958,0.125,False,True,True,True,0.02090709936167361,56.0
+QU0078,1,KH0081,AS068;UR281,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Monte de Cacatilla, Valle de Nazca",215,200,15,21,7,0,0.258,1.0,44,0.0,18209.0,18000.0,0.092,0.6862962962962963,180.0,0.0,True,1.0,1.0,0.25,0.095,1.0,0.11475409836065574,False,True,True,True,0.0,86.0
+QU0079,1,KH0082,AS069,"Percy Dauelsberg, Arica, Chile",Lluta Valley,1650,276,1374,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0080,1,KH0083,AS070;UR035,"Percy Dauelsberg, Arica, Chile",Mollepampa,88,32,56,0,0,0,,,7,0.012461059190031152,1284.0,1300.0,0.88,0.9706451612903225,13.0,0.4,True,0.064,1.0,,0.893,0.063,0.0,False,True,True,True,1.193820026016113,4.0
+QU0081,1,KH0084,AS071,"Percy Dauelsberg, Arica, Chile",,252,19,233,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0083,1,KH0086,AS073,"Rancho San Juan, Ica, Peru","Rancho San Juan, Ica Valley",25,6,19,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0084,1,KH0087,AS074,"Musée du quai Branly - Jacques Chirac, Paris, France",,93,34,59,1,1,1,0.15,1.0,0,,,,,,,,False,,,0.136,,,0.0,False,False,False,False,,
+QU0085,1,KH0088,AS075,"Musée du quai Branly - Jacques Chirac, Paris, France",Pachacamac,186,95,91,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.42857142857142855,False,False,False,False,,
+QU0086,1,KH0089,AS076,"Musée du quai Branly - Jacques Chirac, Paris, France",,15,15,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0087,1,KH0090,AS077,"Musée du quai Branly - Jacques Chirac, Paris, France",,33,30,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0088,1,KH0091,AS078,"Musée du quai Branly - Jacques Chirac, Paris, France","Hacienda Copara, Nazca",27,22,5,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0089,1,KH0092,AS079,"Musée du quai Branly - Jacques Chirac, Paris, France",,74,42,32,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0090,1,KH0093,AS080,"Musée du quai Branly - Jacques Chirac, Paris, France",,16,15,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,False,False,,
+QU0091,1,KH0094,AS081,"Musée du quai Branly - Jacques Chirac, Paris, France",,8,0,8,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0092,1,KH0095,AS082,"Musée du quai Branly - Jacques Chirac, Paris, France",,6,5,1,1,1,0,0.199,1.0,0,,,,,,,,False,,,0.16,,,0.75,True,False,False,False,,
+QU0093,1,KH0096,AS083,"Musée du quai Branly - Jacques Chirac, Paris, France",,3,3,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0094,1,KH0097,UR1084;AS084,"Musée du quai Branly - Jacques Chirac, Paris, France",,319,258,61,4,1,0,0.853,1.0,1,0.04329681794470527,3834.0,4000.0,0.694,0.8870676691729322,40.0,0.08695652173913043,True,0.263,1.0,0.863,0.677,0.142,0.10416666666666667,False,True,True,True,0.5800442515102421,11.0
+QU0095,1,KH0098,AS085,"Musée d’ethnographie de Genève, Geneva, Switzerland",,42,5,37,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.6666666666666666,True,False,False,False,,
+QU0096,1,KH0099,AS086;MM1086,"Museum der Kulturen, Basel, Switzerland",Huacho,45,35,10,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0097,1,KH0100,UR1087;AS087;N003,"Museum Fünf Kontinente, Munich, Germany",Peru,89,87,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0098,1,KH0101,UR1088;AS088;N006,"Museum Fünf Kontinente, Munich, Germany",Huacho,87,83,4,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0099,1,KH0102,AS089,"Museum Fünf Kontinente, Munich, Germany",Peru,27,9,18,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.6666666666666666,True,False,False,False,,
+QU0100,1,KH0103,AS090;N002,"Museum Fünf Kontinente, Munich, Germany",Peru,56,56,0,8,3,3,1.0,1.0,25,0.0011680293675955281,12902.0,13000.0,0.509,0.8443801652892562,130.0,0.0,True,1.0,1.0,0.373,0.441,1.0,0.14285714285714285,False,True,True,True,0.0,91.0
+QU0101,1,KH0104,UR1091;AS091,"Museum Fünf Kontinente, Munich, Germany",,89,77,12,4,1,1,0.227,1.0,0,,,,,,,,False,,,0.443,,,0.13043478260869565,False,False,True,False,,
+QU0102,1,KH0105,AS092,"Museum Fünf Kontinente, Munich, Germany",Peru,56,50,6,5,1,1,0.459,1.0,0,,,,,,,,False,,,0.52,,,0.07407407407407407,False,False,True,False,,
+QU0103,1,KH0106,AS093,"Museum Fünf Kontinente, Munich, Germany",,70,57,13,1,1,1,0.119,1.0,0,,,,,,,,False,,,0.105,,,0.5,False,False,False,False,,
+QU0104,1,KH0107,AS094,"Museum Fünf Kontinente, Munich, Germany",Peru,6,3,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0105,1,KH0108,UR1095;AS095;N004,"Museum Fünf Kontinente, Munich, Germany",Pachacamac,146,140,6,5,0,0,1.0,1.0,18,0.008968609865470852,5714.0,6000.0,0.877,0.9706451612903225,60.0,0.0,True,1.0,1.0,1.0,0.895,1.0,0.31007751937984496,False,True,True,True,0.0,107.0
+QU0106,1,KH0109,UR1096;AS096,"Museum Fünf Kontinente, Munich, Germany",Pachacamac,66,44,22,1,1,1,0.182,1.0,0,,,,,,,,False,,,0.098,,,0.5,False,False,False,False,,
+QU0107,1,KH0110,UR1097;AS097,"Ethnologisches Museum, Berlin, Germany",Pachacamac,64,47,17,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0108,1,KH0111,UR1098;AS098,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,80,36,44,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0109,1,KH0112,UR1099;AS099,"Ethnologisches Museum, Berlin, Germany",Pachacamac,48,48,0,16,3,0,0.66,1.0,120,0.00038476337052712584,15505.0,16000.0,0.573,0.8443801652892562,160.0,0.0,True,1.0,1.0,0.676,0.563,1.0,0.041666666666666664,False,True,True,True,0.0,88.0
+QU0110,1,KH0113,UR1100;AS100,"Ethnologisches Museum, Berlin, Germany",Ica,66,62,4,2,0,0,1.0,1.0,2,0.006622516556291391,604.0,600.0,0.091,0.6862962962962963,6.0,0.25,True,0.293,1.0,1.0,0.13,0.399,0.125,False,True,True,True,0.5331323796458906,15.0
+QU0111,1,KH0114,AS101-PART1,"Ethnologisches Museum, Berlin, Germany",Pachacamac,9,9,0,2,2,2,0.097,1.0,1,0.0,700.0,700.0,0.105,0.6862962962962963,7.0,0.0,True,1.0,1.0,0.026,0.01,1.0,0.4444444444444444,False,True,True,True,0.0,136.0
+QU0112,1,KH0115,AS101-PART2,"Ethnologisches Museum, Berlin, Germany",Pachacamac,16,16,0,2,1,1,0.298,1.0,1,0.021739130434782608,920.0,900.0,0.499,0.8443801652892562,9.0,0.0625,True,0.486,1.0,0.26,0.446,0.884,0.375,False,True,True,True,0.3133637307377066,27.0
+QU0113,1,KH0116,UR1102;AS102,"Ethnologisches Museum, Berlin, Germany",Pachacamac,18,18,0,2,1,1,1.0,1.0,3,0.015228426395939087,641.0,600.0,0.465,0.8443801652892562,6.0,0.2222222222222222,True,0.273,1.0,0.25,0.523,0.356,0.6111111111111112,True,True,False,False,,
+QU0114,1,KH0117,UR1103;AS103;N012,"Ethnologisches Museum, Berlin, Germany",Ica,43,42,1,4,0,0,1.0,1.0,6,0.0024937655860349127,12030.0,12000.0,0.217,0.6862962962962963,120.0,0.0,True,1.0,1.0,1.0,0.18,1.0,0.06451612903225806,False,True,True,True,0.0,94.0
+QU0115,1,KH0118,UR1104;AS104;UR224,"Ethnologisches Museum, Berlin, Germany",Pachacamac,21,21,0,4,0,0,1.0,1.0,6,0.0006813536225300931,205515.0,210000.0,0.135,0.6862962962962963,2100.0,0.0,True,1.0,1.0,1.0,0.124,1.0,0.0,False,True,True,True,0.0,62.0
+QU0116,1,KH0119,UR1105;AS105;N016,"Ethnologisches Museum, Berlin, Germany",Ica,12,10,2,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0117,1,KH0120,UR1106;AS106,"Ethnologisches Museum, Berlin, Germany",Marquez,49,38,11,2,0,0,1.0,1.0,10,0.0006253908692933083,5734.0,6000.0,0.114,0.6862962962962963,60.0,0.0,True,1.0,1.0,1.0,0.121,1.0,0.09090909090909091,False,True,True,True,0.0,106.0
+QU0118,1,KH0121,UR1107;AS107,"Ethnologisches Museum, Berlin, Germany",Marquez,29,25,4,3,1,1,1.0,1.0,3,0.015471167369901548,720.0,700.0,0.394,0.8269135802469136,7.0,0.0,True,1.0,1.0,0.357,0.429,1.0,0.4117647058823529,False,True,True,True,0.0,134.0
+QU0119,1,KH0122,UR1108;AS108,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,34,23,11,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0120,1,KH0123,UR1109;AS109,"Ethnologisches Museum, Berlin, Germany",Ica,287,226,61,34,7,5,0.868,1.0,111,0.0,5619.0,6000.0,1.0,1.0,60.0,0.08695652173913043,True,0.589,1.0,0.369,0.546,0.038,0.38848920863309355,False,True,True,True,0.22988470521289836,33.0
+QU0121,1,KH0124,AS110,"Ethnologisches Museum, Berlin, Germany",Pachacamac,20,19,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.2,False,False,False,False,,
+QU0122,1,KH0125,AS111,"Ethnologisches Museum, Berlin, Germany",Pachacamac,7,7,0,1,0,0,1.0,1.0,2,0.02564102564102564,975.0,1000.0,0.815,0.942517006802721,10.0,0.8571428571428571,False,,,1.0,0.784,,0.42857142857142855,False,False,True,False,,
+QU0123,1,KH0126,AS112,"Ethnologisches Museum, Berlin, Germany",Pachacamac,42,1,41,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0124,1,KH0127,UR1113;AS113,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,163,111,52,6,0,0,1.0,1.0,6,0.0043559427504667085,2890.0,3000.0,0.562,0.8443801652892562,30.0,0.06818181818181818,True,0.925,1.0,1.0,0.542,0.159,0.029850746268656716,False,True,True,True,0.03385826726096737,51.0
+QU0125,1,KH0128,UR1114;AS114,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,339,157,182,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0126,1,KH0129,AS115,"Ethnologisches Museum, Berlin, Germany",Ica,48,42,6,8,0,0,1.0,1.0,1,0.04397705544933078,1046.0,1000.0,0.934,0.974191616766467,10.0,0.0,False,,,1.0,0.92,,0.0,False,False,True,False,,
+QU0127,1,KH0130,UR1116;AS116,"Ethnologisches Museum, Berlin, Germany",Ica,13,12,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.25,False,False,False,False,,
+QU0128,1,KH0131,UR1117;AS117,"Ethnologisches Museum, Berlin, Germany",Ica,11,11,0,1,0,0,1.0,1.0,6,0.043187982474441895,4793.0,5000.0,0.627,0.8568,50.0,0.0,False,,,1.0,0.678,,0.5454545454545454,True,False,False,False,,
+QU0129,1,KH0132,UR1118;AS118,"Ethnologisches Museum, Berlin, Germany",Pachacamac,15,11,4,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0130,1,KH0133,UR1119;AS119,"Ethnologisches Museum, Berlin, Germany",Pachacamac,7,6,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0131,1,KH0134,UR1120;AS120,"Ethnologisches Museum, Berlin, Germany",Ica,32,32,0,4,1,0,0.523,1.0,6,0.004947433518862091,292175.0,290000.0,0.722,0.905,2900.0,0.0,True,1.0,1.0,0.562,0.725,1.0,0.0,False,True,True,True,0.0,60.0
+QU0132,1,KH0135,UR1121;AS121,"Ethnologisches Museum, Berlin, Germany",Pachacamac,280,20,260,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.2857142857142857,False,False,False,False,,
+QU0133,1,KH0136,AS122,"Ethnologisches Museum, Berlin, Germany",Lima,8,8,0,1,0,0,1.0,1.0,3,0.0037359900373599006,833.0,800.0,0.197,0.6862962962962963,8.0,0.125,True,0.57,1.0,1.0,0.164,0.676,0.25,False,True,True,True,0.24412514432750865,32.0
+QU0134,1,KH0137,UR1123;AS123,"Ethnologisches Museum, Berlin, Germany",Ica,70,58,12,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.1,False,False,False,False,,
+QU0135,1,KH0138,UR1124;AS124,"Ethnologisches Museum, Berlin, Germany",Marquez,35,30,5,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.2727272727272727,False,False,True,False,,
+QU0136,1,KH0139,UR1124DETAIL1;AS124DETAIL1,"Ethnologisches Museum, Berlin, Germany",Marquez,23,23,0,4,1,0,0.614,1.0,6,0.012833168805528134,19585.0,20000.0,0.909,0.974191616766467,200.0,0.2608695652173913,True,0.016,1.0,0.643,0.914,0.001,0.21739130434782608,False,True,True,True,1.7958800173440752,1.0
+QU0137,1,KH0140,AS125,"Ethnologisches Museum, Berlin, Germany",Pachacamac,16,15,1,4,0,0,1.0,1.0,6,0.0013980427401637707,48362.0,50000.0,0.158,0.6862962962962963,500.0,0.0,False,,,1.0,0.167,,0.0,False,False,True,False,,
+QU0138,1,KH0141,UR1126;AS126,"Ethnologisches Museum, Berlin, Germany",Ica,104,91,13,11,8,7,0.029,1.0,3,0.01569713758079409,1083.0,1100.0,0.586,0.8443801652892562,11.0,0.0,True,1.0,1.0,0.007,0.544,1.0,0.4430379746835443,False,True,True,True,0.0,131.0
+QU0139,1,KH0142,AS127;UR1127,"Ethnologisches Museum, Berlin, Germany",Nazca,6,5,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0140,1,KH0143,AS128,"Ethnologisches Museum, Berlin, Germany",Nazca,269,130,139,4,0,0,1.0,1.0,1,0.018641132728939594,9817.0,10000.0,0.354,0.7715384615384615,100.0,0.05,False,,,1.0,0.339,,0.4489795918367347,False,False,True,False,,
+QU0141,1,KH0144,AS129,"Ethnologisches Museum, Berlin, Germany",Ica,14,14,0,2,1,0,0.478,1.0,1,0.06740776662811952,26807.0,25000.0,0.629,0.8568,250.0,0.0,True,1.0,1.0,0.485,0.591,1.0,0.0,False,True,True,True,0.0,76.0
+QU0142,1,KH0145,UR1130;AS130,"Ethnologisches Museum, Berlin, Germany",near Lima,16,14,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0143,1,KH0147,UR1131;AS131,"Ethnologisches Museum, Berlin, Germany",Pachacamac,146,124,22,2,1,0,0.254,1.0,6,0.0,907.0,900.0,0.065,0.6862962962962963,9.0,0.16666666666666666,True,0.393,1.0,0.235,0.064,0.269,0.12,False,True,True,True,0.4056074496245733,20.0
+QU0144,1,KH0148,AS132,"Ethnologisches Museum, Berlin, Germany",Marquez,11,6,5,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0145,1,KH0149,AS133,"Ethnologisches Museum, Berlin, Germany",Marquez,47,35,12,2,1,0,0.403,1.0,0,,,,,,,,False,,,0.255,,,0.2857142857142857,False,False,True,False,,
+QU0146,1,KH0150,AS134,"Ethnologisches Museum, Berlin, Germany",Pachacamac,13,8,5,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0147,1,KH0151,UR1135;AS135,"Ethnologisches Museum, Berlin, Germany",Ica,22,20,2,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.125,False,False,False,False,,
+QU0148,1,KH0152,UR1136;AS136,"Ethnologisches Museum, Berlin, Germany",Nazca,181,162,19,18,2,0,0.989,1.0,63,0.0,2846.0,3000.0,0.47,0.8443801652892562,30.0,0.037037037037037035,True,0.928,1.0,0.99,0.479,0.349,0.1419753086419753,False,True,True,True,0.032452023781137915,53.0
+QU0149,1,KH0153,AS137,"Ethnologisches Museum, Berlin, Germany",Chuquitanta,4,4,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0150,1,KH0154,UR1138;AS138,"Ethnologisches Museum, Berlin, Germany",Ica,35,35,0,5,2,0,0.243,1.0,10,0.0057561486132914706,4354.0,4500.0,0.837,0.9486,45.0,0.17142857142857143,True,0.155,1.0,0.228,0.816,0.002,0.11428571428571428,False,True,True,True,0.8096683018297085,8.0
+QU0151,1,KH0155,AS139,"Ethnologisches Museum, Berlin, Germany",Pachacamac,13,10,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0152,1,KH0156,UR1140;AS140;N009,"Ethnologisches Museum, Berlin, Germany",Nazca,180,180,0,20,7,1,0.389,1.0,173,0.0,4238.0,4000.0,0.764,0.9297241379310345,40.0,0.0,True,1.0,1.0,0.435,0.755,1.0,0.2111111111111111,False,True,True,True,0.0,111.0
+QU0153,1,KH0157,UR1141;AS141,"Ethnologisches Museum, Berlin, Germany",Ica,20,20,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0154,1,KH0158,AS142,"Ethnologisches Museum, Berlin, Germany",Ica,12,11,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.6666666666666666,True,False,False,False,,
+QU0155,1,KH0159,UR1143;AS143,"Ethnologisches Museum, Berlin, Germany",Ica,30,30,0,9,2,0,0.715,1.0,33,0.0005419602284570809,362158.0,360000.0,0.422,0.8443801652892562,3600.0,0.0,True,1.0,1.0,0.691,0.437,1.0,0.03333333333333333,False,True,True,True,0.0,59.0
+QU0156,1,KH0160,UR1144;AS144,"Ethnologisches Museum, Berlin, Germany",Pachacamac,62,56,6,14,2,0,0.647,1.0,26,0.0,3161.0,3000.0,0.218,0.6862962962962963,30.0,0.0,True,1.0,1.0,0.63,0.208,1.0,0.08928571428571429,False,True,True,True,0.0,117.0
+QU0157,1,KH0161,UR1145;AS145,"Ethnologisches Museum, Berlin, Germany",Pachacamac,88,73,15,3,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.17857142857142858,False,False,True,False,,
+QU0158,1,KH0162,UR1146;AS146;N010,"Ethnologisches Museum, Berlin, Germany",Ica,110,95,15,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.625,True,False,False,False,,
+QU0159,1,KH0163,UR1147;AS147,"Ethnologisches Museum, Berlin, Germany",Ocucaje,18,18,0,9,3,2,0.61,1.0,11,0.0061162079510703364,1308.0,1300.0,0.678,0.8798473282442748,13.0,0.05555555555555555,True,0.71,1.0,0.105,0.753,0.766,0.2222222222222222,False,True,True,True,0.14874165128092473,39.0
+QU0160,1,KH0164,UR1148;AS148,"Ethnologisches Museum, Berlin, Germany",Ocucaje,20,20,0,10,3,0,0.221,1.0,45,0.0,12336.0,12000.0,0.148,0.6862962962962963,120.0,0.0,True,1.0,1.0,0.194,0.176,1.0,0.05,False,True,True,True,0.0,93.0
+QU0161,1,KH0165,UR1149;AS149,"Ethnologisches Museum, Berlin, Germany",Ocucaje,112,106,6,20,3,0,0.564,1.0,47,0.000526592943654555,78417.0,80000.0,0.49,0.8443801652892562,800.0,0.0,True,1.0,1.0,0.541,0.507,1.0,0.0449438202247191,False,True,True,True,0.0,66.0
+QU0162,1,KH0166,UR1150;AS150,"Ethnologisches Museum, Berlin, Germany",Ica,27,26,1,3,0,0,1.0,1.0,3,0.0022271714922048997,1492.0,1500.0,0.151,0.6862962962962963,15.0,0.0625,True,0.762,1.0,1.0,0.154,0.582,0.3125,False,True,True,True,0.1180450286603995,42.0
+QU0163,1,KH0167,UR1151;AS151,"Ethnologisches Museum, Berlin, Germany",Pachacamac,23,18,5,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.6666666666666666,True,False,False,False,,
+QU0164,1,KH0168,UR1152;AS152,"Ethnologisches Museum, Berlin, Germany",Ica,80,69,11,16,3,0,0.735,1.0,77,0.0004997501249375312,9770.0,10000.0,0.5,0.8443801652892562,100.0,0.02631578947368421,False,,,0.817,0.533,,0.25,False,False,True,False,,
+QU0165,1,KH0169,AS153,"Ethnologisches Museum, Berlin, Germany",,21,20,1,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.4,False,False,True,False,,
+QU0166,1,KH0170,UR1154;AS154,"Ethnologisches Museum, Berlin, Germany",near Lima,3,3,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0167,1,KH0171,AS155,"Ethnologisches Museum, Berlin, Germany",near Lima,6,6,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0168,1,KH0172,AS156,"Ethnologisches Museum, Berlin, Germany",Pachacamac,65,61,4,28,18,18,0.224,1.0,21,0.0,2260.0,2300.0,0.941,0.974191616766467,23.0,0.0,True,1.0,1.0,0.001,0.21,1.0,0.5517241379310345,True,True,False,False,,
+QU0169,1,KH0173,AS157,"Ethnologisches Museum, Berlin, Germany",,18,11,7,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0170,1,KH0174,AS158,"Ethnologisches Museum, Berlin, Germany",Pachacamac,18,12,6,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.8,True,False,False,False,,
+QU0171,1,KH0175,AS159,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,35,35,0,6,1,1,0.56,1.0,0,,,,,,,,False,,,0.569,,,0.22580645161290322,False,False,True,False,,
+QU0172,1,KH0176,AS160,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,23,19,4,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.6666666666666666,True,False,False,False,,
+QU0173,1,KH0177,UR1161;AS161,"Ethnologisches Museum, Berlin, Germany",Ica,8,8,0,1,1,1,0.401,1.0,0,,,,,,,,False,,,0.375,,,0.25,False,False,False,False,,
+QU0174,1,KH0178,UR1162A;AS162,"Ethnologisches Museum, Berlin, Germany",Ica,16,15,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0174,2,KH0179,UR1162A;AS162,"Ethnologisches Museum, Berlin, Germany",Ica,5,4,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0175,1,KH0180,UR1163;AS163,"Ethnologisches Museum, Berlin, Germany",Pachacamac,26,22,4,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.4166666666666667,False,False,False,False,,
+QU0176,1,KH0181,AS164,"Ethnologisches Museum, Berlin, Germany",Ica,22,22,0,3,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.1875,False,False,True,False,,
+QU0177,1,KH0182,UR1165;AS165,"Ethnologisches Museum, Berlin, Germany",Pachacamac,19,13,6,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,True,False,,
+QU0178,1,KH0183,UR1166;AS166,"Ethnologisches Museum, Berlin, Germany",Ica,222,67,155,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0179,1,KH0184,UR1167;AS167;N015,"Ethnologisches Museum, Berlin, Germany",Pachacamac,9,8,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0180,1,KH0185,AS168,"Ethnologisches Museum, Berlin, Germany",,18,17,1,6,5,5,1.0,1.0,0,,,,,,,,False,,,0.003,,,0.5,False,False,True,False,,
+QU0181,1,KH0186,AS169,"Ethnologisches Museum, Berlin, Germany",,30,28,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0182,1,KH0187,AS170,"Ethnologisches Museum, Berlin, Germany",Pachacamac,101,59,42,3,2,0,0.252,1.0,3,0.0003808073115003808,22506.0,23000.0,0.043,0.6862962962962963,230.0,0.0,True,1.0,1.0,0.275,0.043,1.0,0.16666666666666666,False,True,True,True,0.0,80.0
+QU0183,1,KH0188,AS171,"Ethnologisches Museum, Berlin, Germany",Ica,23,23,0,2,1,1,0.645,1.0,0,,,,,,,,False,,,0.239,,,0.25,False,False,True,False,,
+QU0184,1,KH0189,AS172,"Ethnologisches Museum, Berlin, Germany",Pachacamac,32,31,1,8,4,2,0.411,1.0,33,0.003067484662576687,51014.0,50000.0,0.766,0.9297241379310345,500.0,0.20833333333333334,False,,,0.055,0.769,,0.4827586206896552,False,False,True,False,,
+QU0185,1,KH0190,AS173,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,13,13,0,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.09090909090909091,False,False,True,False,,
+QU0186,1,KH0191,AS174,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,13,13,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0187,1,KH0192,UR1175;AS175,"Ethnologisches Museum, Berlin, Germany",Pachacamac,224,185,39,20,9,0,0.021,1.0,9,0.002079002079002079,2405.0,2400.0,0.315,0.7570666666666667,24.0,0.13333333333333333,True,0.398,1.0,0.028,0.314,0.112,0.35353535353535354,False,True,True,True,0.40011692792631215,21.0
+QU0188,1,KH0193,UR1176;AS176,"Ethnologisches Museum, Berlin, Germany",Nazca,219,91,128,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0189,1,KH0194,AS177,"Ethnologisches Museum, Berlin, Germany",near Lima,15,15,0,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,True,False,,
+QU0190,1,KH0195,AS178,"Ethnologisches Museum, Berlin, Germany",near Lima,29,27,2,3,3,3,1.0,1.0,2,0.043478260869565216,655.0,700.0,0.788,0.9297241379310345,7.0,0.0,True,1.0,1.0,0.009,0.787,1.0,0.7692307692307693,True,True,False,False,,
+QU0191,1,KH0196,UR1179;AS179,"Ethnologisches Museum, Berlin, Germany",Ica,27,21,6,5,1,1,0.558,1.0,10,0.004344677769732078,22146.0,22000.0,0.724,0.905,220.0,0.0,True,1.0,1.0,0.594,0.679,1.0,0.0,False,True,True,True,0.0,81.0
+QU0192,1,KH0197,UR1180;AS180,"Ethnologisches Museum, Berlin, Germany",Ica,27,25,2,2,0,0,1.0,1.0,1,0.016555329654371186,3443.0,3500.0,0.263,0.7392424242424243,35.0,0.0,True,1.0,1.0,1.0,0.286,1.0,0.17647058823529413,False,True,True,True,0.0,116.0
+QU0193,1,KH0198,AS181;UR236,"Ethnologisches Museum, Berlin, Germany",,41,37,4,8,2,0,0.606,1.0,13,0.004784688995215311,4954.0,5000.0,0.783,0.9297241379310345,50.0,0.1,False,,,0.628,0.802,,0.0,False,False,True,False,,
+QU0194,1,KH0199,AS182,"Ethnologisches Museum, Berlin, Germany",,5,5,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0194,2,KH0200,AS182,"Ethnologisches Museum, Berlin, Germany",,1,1,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0195,1,KH0201,AS183,"Ethnologisches Museum, Berlin, Germany",,4,4,0,2,2,2,0.506,1.0,0,,,,,,,,False,,,0.031,,,0.25,False,False,True,False,,
+QU0196,1,KH0202,AS184,"Ethnologisches Museum, Berlin, Germany",,9,9,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0197,1,KH0203,AS185,"Ethnologisches Museum, Berlin, Germany",,23,23,0,2,1,0,0.317,1.0,5,0.0196078431372549,564.0,600.0,0.744,0.9232116788321169,6.0,0.13043478260869565,True,0.65,1.0,0.385,0.712,0.459,0.5217391304347826,True,True,False,False,,
+QU0198,1,KH0204,AS186,"Ethnologisches Museum, Berlin, Germany",,32,24,8,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0199,1,KH0205,AS187,"Ethnologisches Museum, Berlin, Germany",Pachacamac,3,3,0,1,1,0,0.123,1.0,0,,,,,,,,False,,,0.107,,,0.0,False,False,False,False,,
+QU0200,1,KH0206,AS188,"Ethnologisches Museum, Berlin, Germany",Pachacamac,12,11,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.16666666666666666,False,False,False,False,,
+QU0201,1,KH0207,AS189,"Ethnologisches Museum, Berlin, Germany",Pachacamac,23,20,3,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.16666666666666666,False,False,True,False,,
+QU0202,1,KH0208,AS190,"American Museum of Natural History, New York, NY, USA",Ica,101,0,101,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0203,1,KH0209,AS191,"American Museum of Natural History, New York, NY, USA",Ica,7,6,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,False,False,,
+QU0204,1,KH0210,AS192,"American Museum of Natural History, New York, NY, USA",Ica,10,10,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.2,False,False,False,False,,
+QU0205,1,KH0211,AS193,"American Museum of Natural History, New York, NY, USA",Ica,8,7,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0206,1,KH0212,AS194,"American Museum of Natural History, New York, NY, USA",Ica,2,1,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0207,1,KH0213,AS195,"American Museum of Natural History, New York, NY, USA",Ica,1,1,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0208,1,KH0214,AS196,"American Museum of Natural History, New York, NY, USA",Ica,5,5,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.2,False,False,False,False,,
+QU0209,1,KH0215,AS197,"American Museum of Natural History, New York, NY, USA",Ica,9,9,0,1,0,0,1.0,1.0,1,0.03158228852563085,12602.0,13000.0,0.803,0.9350000000000002,130.0,0.0,True,1.0,1.0,1.0,0.793,1.0,0.0,False,True,True,True,0.0,92.0
+QU0210,1,KH0216,AS198,"American Museum of Natural History, New York, NY, USA",,19,19,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0211,1,KH0217,AS199,"American Museum of Natural History, New York, NY, USA",,73,67,6,7,0,0,1.0,1.0,7,0.0005002501250625312,2488.0,2500.0,0.089,0.6862962962962963,25.0,0.08333333333333333,True,0.695,1.0,1.0,0.099,0.309,0.046511627906976744,False,True,True,True,0.15801519540988615,37.0
+QU0212,1,KH0218,AS200,"American Museum of Natural History, New York, NY, USA",probably Central Coast Late Period,37,37,0,8,2,0,1.0,1.0,94,0.0,1949.0,1900.0,0.492,0.8443801652892562,19.0,0.0,True,1.0,1.0,0.582,0.651,1.0,0.6756756756756757,True,True,False,False,,
+QU0213,1,KH0219,AS201,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",Ica,10,10,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0214,1,KH0220,AS202,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",,30,8,22,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0215,1,KH0221,AS203,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",,37,12,25,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0216,1,KH0222,AS204,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",Ica,12,6,6,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0217,1,KH0223,AS205,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",,10,9,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0218,1,KH0224,AS206,"Fowler Museum, UCLA, Los Angeles, CA, USA",,30,22,8,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.6666666666666666,True,False,False,False,,
+QU0219,1,KH0225,AS207A,"Museum of Science, Buffalo, NY, USA",,201,135,66,3,2,2,1.0,1.0,0,,,,,,,,False,,,0.044,,,1.0,True,False,False,False,,
+QU0220,1,KH0226,AS207B,"Museum of Science, Buffalo, NY, USA",,17,13,4,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0221,1,KH0227,AS207C,"Museum of Science, Buffalo, NY, USA",,14,12,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0222,1,KH0228,AS208;UR083,"Weltmuseum Wien, Vienna, Austria","Huaura Valley, near Lima, on Santa Rosalia Hacienda",168,130,38,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0223,1,KH0229,AS209,"Royal Ontario Museum, Toronto, Ontario, Canada",,56,55,1,5,2,0,0.387,1.0,7,0.0007993605115907274,40032.0,40000.0,0.116,0.6862962962962963,400.0,0.0,True,1.0,1.0,0.395,0.116,1.0,0.0,False,True,True,True,0.0,73.0
+QU0224,1,KH0230,AS210,"Field Museum, Chicago, IL, USA",,30,26,4,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,False,False,,
+QU0225,1,KH0231,AS211,"Náprstek Museum, Prague, Czech Republic",,50,40,10,1,1,1,0.295,1.0,0,,,,,,,,False,,,0.3,,,0.47058823529411764,False,False,False,False,,
+QU0226,1,KH0232,AS212,"Joslyn Art Museum, Omaha, NE, USA",,65,64,1,2,0,0,1.0,1.0,3,0.0033444816053511705,598.0,600.0,0.213,0.6862962962962963,6.0,0.18181818181818182,True,0.287,1.0,1.0,0.263,0.35,0.22727272727272727,False,True,True,True,0.5421181032660076,14.0
+QU0227,1,KH0233,AS213,"Leo J. Harris, St. Paul, MN, USA",,18,17,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0228,1,KH0234,AS214,"Hood Museum of Art, Hanover, NH, USA",,20,20,0,1,1,1,0.342,1.0,0,,,,,,,,False,,,0.154,,,0.6666666666666666,True,False,False,False,,
+QU0229,1,KH0235,AS215,"Hood Museum of Art, Hanover, NH, USA",Nazca,27,27,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.16666666666666666,False,False,False,False,,
+QU0229,2,KH0236,AS215,"Hood Museum of Art, Hanover, NH, USA",Nazca,2,1,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0230,1,KH0237,UR001,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,406,178,228,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.6666666666666666,True,False,False,False,,
+QU0231,1,KH0238,UR002,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,72,69,3,6,2,0,0.471,1.0,15,0.000817512943954946,33301.0,35000.0,0.201,0.6862962962962963,350.0,0.0,True,1.0,1.0,0.478,0.222,1.0,0.1323529411764706,False,True,True,True,0.0,75.0
+QU0232,1,KH0239,UR003,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,281,138,143,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0233,1,KH0240,UR004,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,472,335,137,4,1,0,0.616,1.0,1,0.005387484459179445,2413.0,2400.0,0.146,0.6862962962962963,24.0,0.0,True,1.0,1.0,0.633,0.162,1.0,0.38461538461538464,False,True,True,True,0.0,121.0
+QU0234,1,KH0241,UR005,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,49,36,13,1,1,0,0.478,1.0,0,,,,,,,,False,,,0.483,,,0.3125,False,False,False,False,,
+QU0235,1,KH0242,UR006,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,570,306,264,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0236,1,KH0243,UR007,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,45,29,16,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0237,1,KH0244,UR008,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,6,6,0,2,0,0,1.0,1.0,1,0.00398406374501992,502.0,500.0,0.043,0.6862962962962963,5.0,0.6666666666666666,False,,,1.0,0.024,,0.5,False,False,True,False,,
+QU0238,1,KH0245,UR009,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,149,91,58,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0239,1,KH0246,UR010,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,159,142,17,9,2,0,0.827,1.0,4,0.013513513513513514,625.0,600.0,0.496,0.8443801652892562,6.0,0.12,True,0.622,1.0,0.804,0.506,0.783,0.23880597014925373,False,True,True,True,0.20620961530918128,36.0
+QU0240,1,KH0247,UR011,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,176,132,44,17,4,0,0.641,1.0,92,0.0004664489904711135,165396.0,170000.0,0.601,0.8443801652892562,1700.0,0.0,True,1.0,1.0,0.72,0.63,1.0,0.09195402298850575,False,True,True,True,0.0,64.0
+QU0241,1,KH0248,UR012,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,50,39,11,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,True,False,,
+QU0242,1,KH0249,UR013,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,24,16,8,2,1,0,0.646,1.0,0,,,,,,,,False,,,0.66,,,0.3333333333333333,False,False,True,False,,
+QU0243,1,KH0250,UR014,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,23,13,10,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0244,1,KH0251,UR015,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,65,56,9,7,3,2,0.508,1.0,11,0.00020004000800160032,19065.0,19000.0,0.063,0.6862962962962963,190.0,0.0,True,1.0,1.0,0.294,0.064,1.0,0.1935483870967742,False,True,True,True,0.0,83.0
+QU0245,1,KH0252,UR016,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,222,163,59,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0246,1,KH0253,UR017,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,95,77,18,4,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.47619047619047616,False,False,True,False,,
+QU0247,1,KH0254,UR018,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,31,27,4,4,1,0,0.637,1.0,6,0.0038786219484371436,26473.0,25000.0,0.488,0.8443801652892562,250.0,0.0,True,1.0,1.0,0.637,0.459,1.0,0.18518518518518517,False,True,True,True,0.0,77.0
+QU0248,1,KH0255,UR019,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,13,6,7,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0249,1,KH0256,UR020,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,24,22,2,5,1,0,0.699,1.0,7,0.005681818181818182,11599.0,12000.0,0.599,0.8443801652892562,120.0,0.0,True,1.0,1.0,0.701,0.582,1.0,0.045454545454545456,False,True,True,True,0.0,95.0
+QU0250,1,KH0257,UR021,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,136,119,17,3,3,2,0.012,1.0,0,,,,,,,,False,,,0.006,,,0.6857142857142857,True,False,False,False,,
+QU0251,1,KH0258,UR022,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,266,164,102,5,1,1,0.744,1.0,2,0.015317286652078774,914.0,900.0,0.508,0.8443801652892562,9.0,0.08333333333333333,True,0.718,1.0,0.734,0.53,0.68,0.13953488372093023,False,True,True,True,0.14387555575769967,40.0
+QU0252,1,KH0259,UR023,"Museum Fünf Kontinente, Munich, Germany",Atarco,10,9,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0253,1,KH0260,UR024,"Museum Fünf Kontinente, Munich, Germany",Atarco,10,9,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0254,1,KH0261,UR026,"Museum Fünf Kontinente, Munich, Germany",,46,28,18,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0255,1,KH0262,UR027,"Museum Fünf Kontinente, Munich, Germany",Atarco,14,13,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0256,1,KH0263,UR028,"Museum Fünf Kontinente, Munich, Germany",Atarco,76,57,19,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0257,1,KH0264,UR029,"Museum Fünf Kontinente, Munich, Germany",Atarco,35,31,4,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0258,1,KH0265,UR032,"Phoebe Hearst Museum of Anthropology, Berkeley, CA, USA",,38,31,7,2,0,0,1.0,1.0,1,0.024822695035460994,1128.0,1100.0,0.559,0.8443801652892562,11.0,0.0,True,1.0,1.0,1.0,0.579,1.0,0.23076923076923078,False,True,True,True,0.0,130.0
+QU0259,1,KH0266,UR033,"Phoebe Hearst Museum of Anthropology, Berkeley, CA, USA",,7,7,0,1,1,1,1.0,1.0,0,,,,,,,,False,,,0.478,,,0.8571428571428571,True,False,False,False,,
+QU0260,1,KH0267,UR034,"Museo de la Nación, Lima, Peru",,87,78,9,5,0,0,1.0,1.0,3,0.03225806451612903,622.0,600.0,0.664,0.8798473282442748,6.0,0.2,True,0.781,1.0,1.0,0.732,0.508,0.5,False,True,True,True,0.10734896612269966,43.0
+QU0261,1,KH0268,UR036;UR133,"Museo Chileno de Arte Precolombino, Santiago, Chile","Playa Miller #6, Arica, Chile",7,7,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0262,1,KH0269,UR037,"Museo Amano, Lima, Peru",,167,145,22,3,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.13333333333333333,False,False,True,False,,
+QU0263,1,KH0270,UR038,"Museo Amano, Lima, Peru",,39,30,9,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.25,False,False,False,False,,
+QU0264,1,KH0272,UR040,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",Nazca,33,9,24,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0265,1,KH0273,UR041,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,43,36,7,3,1,1,0.231,1.0,0,,,,,,,,False,,,0.275,,,0.5294117647058824,True,False,False,False,,
+QU0266,1,KH0274,UR042,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,25,21,4,2,0,0,1.0,1.0,1,0.0421455938697318,522.0,500.0,0.307,0.7570666666666667,5.0,0.4,False,,,1.0,0.302,,0.2,False,False,True,False,,
+QU0267,1,KH0275,UR045,"Museo Larco, Lima, Peru",,123,78,45,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0268,1,KH0276,UR046,"Museo Larco, Lima, Peru","Pueblo Libre, Lima, Peru",76,5,71,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0269,1,KH0277,UR047,"Museo Larco, Lima, Peru","Pueblo Libre, Lima, Peru",43,43,0,5,4,4,1.0,1.0,0,,,,,,,,False,,,0.01,,,0.9761904761904762,True,False,False,False,,
+QU0270,1,KH0278,UR048,"Museo Larco, Lima, Peru","Pueblo Libre, Lima, Peru",45,39,6,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0271,1,KH0279,UR049,"Museo Larco, Lima, Peru",,238,137,101,3,1,1,1.0,1.0,2,0.012345679012345678,1260.0,1300.0,0.63,0.8568,13.0,0.13333333333333333,True,0.382,1.0,0.378,0.646,0.45,0.17647058823529413,False,True,True,True,0.41793663708829126,19.0
+QU0272,1,KH0283,UR053A,"Banco Central de Reserva del Perú, Lima, Peru",,49,48,1,1,0,0,1.0,1.0,1,0.015748031496062992,2540.0,2500.0,0.405,0.8295180722891567,25.0,0.0,True,1.0,1.0,1.0,0.394,1.0,0.0,False,True,True,True,0.0,120.0
+QU0273,1,KH0284,UR053B,"Banco Central de Reserva del Perú, Lima, Peru",,36,36,0,1,1,1,0.262,1.0,1,0.0,1000.0,1000.0,0.012,0.6799999999999999,10.0,0.05555555555555555,False,,,0.339,0.012,,0.1111111111111111,False,False,True,False,,
+QU0274,1,KH0285,UR053C,"Banco Central de Reserva del Perú, Lima, Peru",,61,61,0,1,0,0,1.0,1.0,1,0.01060070671378092,1415.0,1400.0,0.326,0.7570666666666667,14.0,0.06557377049180328,True,0.511,1.0,1.0,0.363,0.603,0.21311475409836064,False,True,True,True,0.2915790998652873,31.0
+QU0275,1,KH0286,UR053D,"Banco Central de Reserva del Perú, Lima, Peru",,72,72,0,2,1,0,0.661,1.0,1,0.04329107868930878,4181.0,4000.0,0.549,0.8443801652892562,40.0,0.0,True,1.0,1.0,0.67,0.574,1.0,0.06944444444444445,False,True,True,True,0.0,112.0
+QU0276,1,KH0287,UR053E,"Banco Central de Reserva del Perú, Lima, Peru",,70,70,0,4,1,0,0.701,1.0,5,0.0,1032.0,1000.0,0.065,0.6862962962962963,10.0,0.08571428571428572,False,,,0.692,0.055,,0.38571428571428573,False,False,True,False,,
+QU0277,1,KH0290,UR056A,"Rijksmuseum voor Volkenkunde, Leiden, Netherlands",,28,24,4,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0278,1,KH0291,UR056B,"Rijksmuseum voor Volkenkunde, Leiden, Netherlands",,38,29,9,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.5,False,False,False,False,,
+QU0279,1,KH0292,UR056C,"Rijksmuseum voor Volkenkunde, Leiden, Netherlands",,24,17,7,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0280,1,KH0293,UR057,"Museum Fünf Kontinente, Munich, Germany",Atarco,21,21,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,False,False,,
+QU0281,1,KH0294,UR058A,"Museo Arqueológico San Miguel de Azapa, Arica, Chile","Playa Miller #6, Arica, Chile",58,41,17,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0282,1,KH0295,UR058B,"Museo Arqueológico San Miguel de Azapa, Arica, Chile",,48,14,34,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0283,1,KH0296,UR059,"Lowe Art Museum, Miami, FL, USA",,133,97,36,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0284,1,KH0297,UR060,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,112,83,29,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0285,1,KH0298,UR061,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,41,31,10,6,1,1,0.764,1.0,3,0.015965166908563134,775.0,800.0,0.546,0.8443801652892562,8.0,0.0,True,1.0,1.0,0.762,0.585,1.0,0.2916666666666667,False,True,True,True,0.0,133.0
+QU0286,1,KH0299,UR062,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,22,21,1,3,1,0,0.414,1.0,10,0.007556675062972292,1985.0,2000.0,0.877,0.9706451612903225,20.0,0.25,True,0.216,1.0,0.401,0.85,0.058,0.0,False,True,True,True,0.6655462488490691,10.0
+QU0287,1,KH0300,UR063,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Puruchuco,111,57,54,1,1,0,0.297,1.0,0,,,,,,,,False,,,0.302,,,0.0,False,False,False,False,,
+QU0288,1,KH0301,UR064,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,71,47,24,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0289,1,KH0302,UR065,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,6,4,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0290,1,KH0303,UR066,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,32,19,13,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.25,False,False,False,False,,
+QU0291,1,KH0304,UR067,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,32,18,14,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0292,1,KH0305,UR068,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Puruchuco,73,51,22,6,2,2,0.235,1.0,4,0.0021382751247327157,1421.0,1400.0,0.206,0.6862962962962963,14.0,0.0,True,1.0,1.0,0.219,0.184,1.0,0.39285714285714285,False,True,True,True,0.0,127.0
+QU0293,1,KH0306,UR069,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,32,23,9,3,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.5333333333333333,True,False,False,False,,
+QU0294,1,KH0307,UR070,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,26,0,26,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0295,1,KH0308,UR071,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,26,0,26,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0296,1,KH0309,UR072,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,61,59,2,3,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.35294117647058826,False,False,True,False,,
+QU0297,1,KH0310,UR073,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Puruchuco,74,36,38,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.2,False,False,True,False,,
+QU0298,1,KH0311,UR074,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,66,58,8,3,2,0,0.28,1.0,0,,,,,,,,False,,,0.336,,,0.4,False,False,True,False,,
+QU0299,1,KH0312,UR075,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,13,12,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0300,1,KH0313,UR076,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,24,24,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0301,1,KH0314,UR077,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Puruchuco,12,3,9,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0302,1,KH0315,UR078,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,11,7,4,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0303,1,KH0316,UR079,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,30,25,5,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,False,False,,
+QU0304,1,KH0317,UR080,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,14,7,7,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0305,1,KH0318,UR081,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,6,2,4,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0306,1,KH0319,UR082,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,44,0,44,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0307,1,KH0320,UR084,"Museo Chileno de Arte Precolombino, Santiago, Chile","Playa Miller #6, Arica, Chile",6,4,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0308,1,KH0321,UR085,"Biblioteca Museo Temple Radicati, Lima, Peru",,152,143,9,8,2,0,0.526,1.0,1,0.05000656254101588,7619.0,8000.0,0.772,0.9297241379310345,80.0,0.05555555555555555,True,0.376,1.0,0.538,0.804,0.203,0.0661764705882353,False,True,True,True,0.42481215507233894,18.0
+QU0309,1,KH0322,UR086,"Biblioteca Museo Temple Radicati, Lima, Peru",,107,93,14,7,3,1,0.211,1.0,0,,,,,,,,False,,,0.255,,,0.3333333333333333,False,False,True,False,,
+QU0310,1,KH0323,UR087,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,306,266,40,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0311,1,KH0324,UR088,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,54,47,7,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0312,1,KH0325,UR089,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,206,170,36,3,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,True,False,,
+QU0313,1,KH0326,UR090,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,108,106,2,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.1724137931034483,False,False,True,False,,
+QU0314,1,KH0327,UR091,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,90,54,36,2,1,0,0.469,1.0,1,0.056338028169014086,852.0,900.0,0.953,0.974191616766467,9.0,0.018518518518518517,True,0.874,1.0,0.463,0.945,0.898,0.3333333333333333,False,True,True,True,0.05848856736559696,48.0
+QU0315,1,KH0328,UR092,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,60,49,11,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0316,1,KH0329,UR093,"Biblioteca Museo Temple Radicati, Lima, Peru",,223,164,59,1,1,0,0.294,1.0,0,,,,,,,,False,,,0.293,,,0.875,True,False,False,False,,
+QU0317,1,KH0330,UR094,"Biblioteca Museo Temple Radicati, Lima, Peru",,25,20,5,3,1,0,0.519,1.0,3,0.000999000999000999,4045.0,4000.0,0.059,0.6862962962962963,40.0,0.125,True,0.317,1.0,0.495,0.071,0.171,0.3333333333333333,False,True,True,True,0.49894073778224846,16.0
+QU0318,1,KH0331,UR095,"Biblioteca Museo Temple Radicati, Lima, Peru",,26,24,2,2,1,0,0.609,1.0,5,0.0037641154328732747,1594.0,1600.0,0.497,0.8443801652892562,16.0,0.05263157894736842,True,0.599,1.0,0.569,0.479,0.642,0.15789473684210525,False,True,True,True,0.22257317761068865,35.0
+QU0319,1,KH0332,UR096,"Biblioteca Museo Temple Radicati, Lima, Peru",,4,3,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0320,1,KH0333,UR097,"Biblioteca Museo Temple Radicati, Lima, Peru",,81,32,49,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.4,False,False,False,False,,
+QU0321,1,KH0334,UR098,"Biblioteca Museo Temple Radicati, Lima, Peru",,5,2,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0322,1,KH0335,UR099,"Biblioteca Museo Temple Radicati, Lima, Peru",,4,4,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.5,False,False,False,False,,
+QU0323,1,KH0336,UR100,"Biblioteca Museo Temple Radicati, Lima, Peru",,4,3,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0324,1,KH0337,UR101,"Biblioteca Museo Temple Radicati, Lima, Peru",,3,3,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0325,1,KH0338,UR102,"Biblioteca Museo Temple Radicati, Lima, Peru",,63,44,19,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.5,False,False,False,False,,
+QU0326,1,KH0340,UR104,"Biblioteca Museo Temple Radicati, Lima, Peru",,16,14,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0327,1,KH0341,UR105,"Biblioteca Museo Temple Radicati, Lima, Peru",,4,4,0,1,0,0,1.0,1.0,2,0.013741833746339265,4439.0,4500.0,0.324,0.7570666666666667,45.0,0.0,True,1.0,1.0,1.0,0.344,1.0,0.25,False,True,True,True,0.0,110.0
+QU0328,1,KH0342,UR106,"Biblioteca Museo Temple Radicati, Lima, Peru",,7,7,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.14285714285714285,False,False,False,False,,
+QU0329,1,KH0343,UR107,"Biblioteca Museo Temple Radicati, Lima, Peru",,25,25,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0330,1,KH0344,UR108,"Biblioteca Museo Temple Radicati, Lima, Peru",,7,6,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0331,1,KH0345,UR109,"Biblioteca Museo Temple Radicati, Lima, Peru",,10,2,8,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0332,1,KH0347,UR111,"Biblioteca Museo Temple Radicati, Lima, Peru",,149,65,84,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0333,1,KH0349,UR113,"Världskulturmuseet, Gothenburg, Sweden",Nazca,332,268,64,5,3,1,0.049,1.0,3,0.0196078431372549,641.0,600.0,0.561,0.8443801652892562,6.0,0.38461538461538464,True,0.075,1.0,0.099,0.57,0.061,0.23214285714285715,False,True,True,True,1.1249387366083,6.0
+QU0334,1,KH0350,UR114,"Världskulturmuseet, Gothenburg, Sweden",Nazca,219,85,134,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0335,1,KH0351,UR115;UR126,"Världskulturmuseet, Gothenburg, Sweden",Pachacamac,29,11,18,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0336,1,KH0352,UR116A,"Världskulturmuseet, Gothenburg, Sweden",,80,57,23,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0337,1,KH0353,UR116B,"Världskulturmuseet, Gothenburg, Sweden",,22,13,9,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0338,1,KH0354,UR117A,"Världskulturmuseet, Gothenburg, Sweden",Paracas,13,8,5,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0339,1,KH0355,UR117B,"Världskulturmuseet, Gothenburg, Sweden",Paracas,11,9,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0340,1,KH0356,UR117C,"Världskulturmuseet, Gothenburg, Sweden",Paracas,9,7,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0341,1,KH0357,UR117D,"Världskulturmuseet, Gothenburg, Sweden",Paracas,24,22,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0342,1,KH0358,UR118,"Världskulturmuseet, Gothenburg, Sweden",Paracas,145,142,3,21,4,0,0.432,1.0,74,0.00047596382674916705,5178.0,5000.0,0.554,0.8443801652892562,50.0,0.0,False,,,0.452,0.6,,0.06766917293233082,False,False,True,False,,
+QU0343,1,KH0359,UR119,"Världskulturmuseet, Gothenburg, Sweden",Paracas,173,152,21,21,3,1,0.649,1.0,84,0.0008326394671107411,6167.0,6000.0,0.793,0.9297241379310345,60.0,0.0,True,1.0,1.0,0.65,0.813,1.0,0.028985507246376812,False,True,True,True,0.0,103.0
+QU0344,1,KH0360,UR120,"Världskulturmuseet, Gothenburg, Sweden",Huacho,69,44,25,1,1,0,0.322,1.0,0,,,,,,,,False,,,0.306,,,0.25,False,False,False,False,,
+QU0345,1,KH0361,UR121,"Världskulturmuseet, Gothenburg, Sweden",Nazca,23,16,7,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0346,1,KH0362,UR122,"Världskulturmuseet, Gothenburg, Sweden",Nazca,72,51,21,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0347,1,KH0363,UR123,"Världskulturmuseet, Gothenburg, Sweden",Pachacamac,61,45,16,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0348,1,KH0364,UR124,"Världskulturmuseet, Gothenburg, Sweden",Pachacamac,43,9,34,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0349,1,KH0365,UR125,"Världskulturmuseet, Gothenburg, Sweden",Paracas,8,8,0,2,2,1,0.046,1.0,0,,,,,,,,False,,,0.048,,,0.25,False,False,True,False,,
+QU0350,1,KH0366,UR127,"Världskulturmuseet, Gothenburg, Sweden",,22,15,7,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0351,1,KH0367,UR128,"Världskulturmuseet, Gothenburg, Sweden",,41,15,26,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.125,False,False,False,False,,
+QU0352,1,KH0368,UR129,"Världskulturmuseet, Gothenburg, Sweden",,14,11,3,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.4,False,False,False,False,,
+QU0353,1,KH0369,UR130,"Museo Chileno de Arte Precolombino, Santiago, Chile","Playa Miller #6, Arica, Chile",59,31,28,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0354,1,KH0370,UR131A,"Museo Chileno de Arte Precolombino, Santiago, Chile",Lluta Valley,56,40,16,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0355,1,KH0371,UR131B,"Museo Chileno de Arte Precolombino, Santiago, Chile",Lluta Valley,66,42,24,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3076923076923077,False,False,False,False,,
+QU0356,1,KH0372,UR131C,"Museo Chileno de Arte Precolombino, Santiago, Chile",Lluta Valley,59,38,21,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,False,False,,
+QU0357,1,KH0373,UR132,"Museo Chileno de Arte Precolombino, Santiago, Chile","Playa Miller #6, Arica, Chile",9,8,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0358,1,KH0374,UR134,"Lowe Art Museum, Miami, FL, USA","Chancay, Central Coast",12,11,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0359,1,KH0375,UR135,"Lowe Art Museum, Miami, FL, USA","Chancay, Central Coast",5,4,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0360,1,KH0376,UR136,"Lowe Art Museum, Miami, FL, USA","Chancay, Central Coast",2,2,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0361,1,KH0377,UR137,"Lowe Art Museum, Miami, FL, USA","Chancay, Central Coast",21,19,2,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.21052631578947367,False,False,False,False,,
+QU0362,1,KH0378,UR138,"Lowe Art Museum, Miami, FL, USA",Cuzco,22,11,11,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0363,1,KH0379,UR139,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,102,21,81,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0364,1,KH0380,UR140,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,38,24,14,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0365,1,KH0381,UR141,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,24,20,4,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0366,1,KH0382,UR142,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,21,18,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0367,1,KH0383,UR143,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,22,18,4,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0368,1,KH0384,UR144,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Pisco,96,96,0,0,0,0,,,1,0.031476997578692496,826.0,800.0,0.526,0.8443801652892562,8.0,0.13541666666666666,True,0.166,1.0,,0.505,0.275,0.11458333333333333,False,True,True,True,0.7798919119599449,9.0
+QU0369,1,KH0385,UR145,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Acari,32,32,0,3,2,1,0.042,1.0,301,0.0,8217.0,8000.0,0.934,0.974191616766467,80.0,0.0,True,1.0,1.0,0.129,0.943,1.0,0.125,False,True,True,True,0.0,99.0
+QU0370,1,KH0386,UR146,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Donation from the collection Belli,46,33,13,6,1,0,0.747,1.0,14,0.002849002849002849,6038.0,6000.0,0.546,0.8443801652892562,60.0,0.0,True,1.0,1.0,0.776,0.524,1.0,0.42857142857142855,False,True,True,True,0.0,104.0
+QU0371,1,KH0387,UR147,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,43,21,22,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0372,1,KH0388,UR148,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,7,5,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0373,1,KH0389,UR149,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,148,100,48,4,1,1,0.598,1.0,15,0.0008326394671107411,2037.0,2000.0,0.238,0.7098245614035088,20.0,0.0,True,1.0,1.0,0.573,0.217,1.0,0.20512820512820512,False,True,True,True,0.0,124.0
+QU0374,1,KH0390,UR150,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,17,17,0,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.23529411764705882,False,False,True,False,,
+QU0375,1,KH0391,UR151,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,12,11,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0376,1,KH0392,UR152,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,24,15,9,2,1,1,1.0,1.0,0,,,,,,,,False,,,0.223,,,0.25,False,False,True,False,,
+QU0377,1,KH0393,UR153,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,51,33,18,3,3,0,0.019,1.0,1,0.0006003602161296778,4997.0,5000.0,0.011,0.6799999999999999,50.0,0.16666666666666666,False,,,0.016,0.017,,0.09090909090909091,False,False,True,False,,
+QU0378,1,KH0394,UR154,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,20,18,2,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.2,False,False,False,False,,
+QU0379,1,KH0395,UR155,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,30,20,10,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.36363636363636365,False,False,False,False,,
+QU0380,1,KH0396,UR156,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Tambo Colorado,5,3,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0381,1,KH0397,UR157,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Tambo Colorado,10,10,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.2,False,False,False,False,,
+QU0382,1,KH0398,UR158,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Tambo Colorado,24,0,24,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0383,1,KH0399,UR159,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Tambo Colorado,5,3,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0384,1,KH0400,UR160,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,18,18,0,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.2222222222222222,False,False,True,False,,
+QU0385,1,KH0401,UR161,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,15,10,5,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0386,1,KH0402,UR162,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,17,14,3,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.625,True,False,False,False,,
+QU0387,1,KH0403,UR164,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,7,7,0,1,0,0,1.0,1.0,1,0.026508911187659127,13354.0,13000.0,0.678,0.8798473282442748,130.0,0.0,True,1.0,1.0,1.0,0.731,1.0,0.0,False,True,True,True,0.0,90.0
+QU0388,1,KH0404,UR165,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",La Molina,85,46,39,0,0,0,,,6,0.0025397674107739605,64813.0,60000.0,0.202,0.6862962962962963,600.0,0.0,True,1.0,1.0,,0.208,1.0,0.0,False,True,True,True,0.0,69.0
+QU0389,1,KH0405,UR166,"American Museum of Natural History, New York, NY, USA","Huando, Chancay, Peru (Gaffron Collection)",30,28,2,4,1,0,0.546,1.0,29,0.006211180124223602,5920.0,6000.0,0.986,0.9977380952380953,60.0,0.0,True,1.0,1.0,0.531,0.982,1.0,0.045454545454545456,False,True,True,True,0.0,105.0
+QU0390,1,KH0406,UR167,"American Museum of Natural History, New York, NY, USA",Ica,37,23,14,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.25,False,False,False,False,,
+QU0391,1,KH0407,UR168,"American Museum of Natural History, New York, NY, USA",Ica,17,14,3,2,1,1,1.0,1.0,0,,,,,,,,False,,,0.231,,,0.6666666666666666,True,False,False,False,,
+QU0392,1,KH0408,UR169,"American Museum of Natural History, New York, NY, USA","Ica Valley, near Callango",41,41,0,1,0,0,1.0,1.0,1,0.007936507936507936,504.0,500.0,0.164,0.6862962962962963,5.0,0.2682926829268293,False,,,1.0,0.163,,0.3902439024390244,False,False,True,False,,
+QU0393,1,KH0409,UR170,"American Museum of Natural History, New York, NY, USA",,68,50,18,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0394,1,KH0410,UR171,"American Museum of Natural History, New York, NY, USA",,40,10,30,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0395,1,KH0411,UR172,"American Museum of Natural History, New York, NY, USA",,28,23,5,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.75,True,False,False,False,,
+QU0396,1,KH0412,UR173,"American Museum of Natural History, New York, NY, USA",,7,7,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0397,1,KH0413,UR174,"American Museum of Natural History, New York, NY, USA",,8,8,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.375,False,False,False,False,,
+QU0398,1,KH0414,UR175,"American Museum of Natural History, New York, NY, USA",,6,5,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0399,1,KH0001,UR176,"American Museum of Natural History, New York, NY, USA",Chuquitanta,96,96,0,4,1,0,0.694,1.0,6,0.008249312557286892,6628.0,7000.0,0.769,0.9297241379310345,70.0,0.010416666666666666,True,0.934,1.0,0.693,0.753,0.651,0.08333333333333333,False,True,True,True,0.029653123769906618,54.0
+QU0400,1,KH0415,UR177,"American Museum of Natural History, New York, NY, USA",Chuquitanta,31,28,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0401,1,KH0416,UR178,"American Museum of Natural History, New York, NY, USA",Cajamarquilla,14,14,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.07142857142857142,False,False,False,False,,
+QU0402,1,KH0417,UR179,"American Museum of Natural History, New York, NY, USA",Cajamarquilla,18,0,18,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0403,1,KH0418,UR180,"American Museum of Natural History, New York, NY, USA",Cajamarquilla,12,2,10,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0404,1,KH0419,UR181,"American Museum of Natural History, New York, NY, USA",Cajamarquilla,8,8,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0405,1,KH0420,UR182,"American Museum of Natural History, New York, NY, USA",Chuquitanta,30,24,6,1,1,0,0.393,1.0,0,,,,,,,,False,,,0.45,,,0.5,False,False,False,False,,
+QU0406,1,KH0421,UR183,"American Museum of Natural History, New York, NY, USA","Chancay, Central Coast",33,30,3,2,0,0,1.0,1.0,1,0.006302632275832848,18881.0,19000.0,0.237,0.7098245614035088,190.0,0.0,True,1.0,1.0,1.0,0.232,1.0,0.19047619047619047,False,True,True,True,0.0,84.0
+QU0407,1,KH0422,UR184,"American Museum of Natural History, New York, NY, USA",,21,19,2,1,1,0,0.445,1.0,0,,,,,,,,False,,,0.403,,,0.0,False,False,False,False,,
+QU0408,1,KH0423,UR185,"American Museum of Natural History, New York, NY, USA",,4,0,4,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0409,1,KH0424,UR186,"American Museum of Natural History, New York, NY, USA","Hda. Huando, Chancay",58,45,13,3,2,0,0.068,1.0,1,0.006711409395973154,1192.0,1200.0,0.17,0.6862962962962963,12.0,0.0,True,1.0,1.0,0.066,0.18,1.0,0.06666666666666667,False,True,True,True,0.0,129.0
+QU0410,1,KH0425,UR187,"American Museum of Natural History, New York, NY, USA","Ica Valley, near Callango",54,53,1,5,0,0,1.0,1.0,10,0.0013481799570579716,46522.0,45000.0,0.273,0.7392424242424243,450.0,0.0,True,1.0,1.0,1.0,0.248,1.0,0.0,False,True,True,True,0.0,71.0
+QU0411,1,KH0426,UR188,"Musée du quai Branly - Jacques Chirac, Paris, France",,64,54,10,9,2,0,0.552,1.0,8,0.014692036522081847,116925.0,120000.0,0.915,0.974191616766467,1200.0,0.0,True,1.0,1.0,0.538,0.911,1.0,0.0,False,True,True,True,0.0,65.0
+QU0412,1,KH0427,UR189,"Musée du quai Branly - Jacques Chirac, Paris, France",,49,44,5,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.16666666666666666,False,False,True,False,,
+QU0413,1,KH0428,UR190,"Musée du quai Branly - Jacques Chirac, Paris, France","Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",395,340,55,3,1,1,1.0,1.0,0,,,,,,,,False,,,0.291,,,0.7297297297297297,True,False,False,False,,
+QU0414,1,KH0429,UR191,"Musée du quai Branly - Jacques Chirac, Paris, France","Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",23,12,11,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0415,1,KH0430,UR192,"Musée du quai Branly - Jacques Chirac, Paris, France","Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",59,27,32,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0416,1,KH0431,UR193,"Ethnologisches Museum, Berlin, Germany","Peru, Fundort: Pachacmac",99,95,4,2,1,0,0.455,1.0,0,,,,,,,,False,,,0.454,,,0.16363636363636364,False,False,True,False,,
+QU0417,1,KH0432,UR194,"Ethnologisches Museum, Berlin, Germany",Ica,35,34,1,3,1,1,0.677,1.0,1,0.027552674230145867,617.0,600.0,0.436,0.8443801652892562,6.0,0.19230769230769232,True,0.489,1.0,0.688,0.471,0.46,0.07692307692307693,False,True,True,True,0.3106911408763798,28.0
+QU0418,1,KH0433,UR195,"Ethnologisches Museum, Berlin, Germany",Huacho,134,105,29,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0419,1,KH0434,UR196,"Ethnologisches Museum, Berlin, Germany",Pachacamac,78,46,32,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0420,1,KH0435,UR197,"Ethnologisches Museum, Berlin, Germany",Pachacamac,216,157,59,2,0,0,1.0,1.0,6,0.01221404953100749,14819.0,15000.0,0.707,0.8969402985074627,150.0,0.0,True,1.0,1.0,1.0,0.692,1.0,0.16666666666666666,False,True,True,True,0.0,89.0
+QU0421,1,KH0436,UR198,"Ethnologisches Museum, Berlin, Germany","Santa Clara, Nazca",257,196,61,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.5833333333333334,True,False,False,False,,
+QU0422,1,KH0437,UR199,"Ethnologisches Museum, Berlin, Germany",Pachacamac,126,98,28,5,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.2857142857142857,False,False,True,False,,
+QU0423,1,KH0438,UR200,"Ethnologisches Museum, Berlin, Germany",Pachacamac,86,66,20,2,0,0,1.0,1.0,6,0.0006822833750284285,21985.0,22000.0,0.14,0.6862962962962963,220.0,0.0,True,1.0,1.0,1.0,0.095,1.0,0.0,False,True,True,True,0.0,82.0
+QU0424,1,KH0439,UR201,"Ethnologisches Museum, Berlin, Germany",Pachacamac,110,82,28,2,0,0,1.0,1.0,4,0.002277904328018223,15922.0,16000.0,0.2,0.6862962962962963,160.0,0.0,True,1.0,1.0,1.0,0.23,1.0,0.08,False,True,True,True,0.0,87.0
+QU0425,1,KH0440,UR202,"Ethnologisches Museum, Berlin, Germany",Pachacamac,77,58,19,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.875,True,False,False,False,,
+QU0426,1,KH0441,UR203,"Ethnologisches Museum, Berlin, Germany",,113,101,12,6,0,0,1.0,1.0,22,0.0,1307.0,1300.0,0.231,0.7098245614035088,13.0,0.08333333333333333,True,0.135,1.0,1.0,0.224,0.25,0.16666666666666666,False,True,True,True,0.8696662315049939,7.0
+QU0427,1,KH0442,UR204,"Ethnologisches Museum, Berlin, Germany",,30,26,4,3,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,True,False,,
+QU0428,1,KH0443,UR205,"Ethnologisches Museum, Berlin, Germany",,21,19,2,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.25,False,False,False,False,,
+QU0429,1,KH0444,UR206,"Ethnologisches Museum, Berlin, Germany",,8,8,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.375,False,False,False,False,,
+QU0430,1,KH0445,UR207,"Ethnologisches Museum, Berlin, Germany",,117,91,26,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0431,1,KH0446,UR208,"Ethnologisches Museum, Berlin, Germany",Pachacamac,148,101,47,9,5,2,0.367,1.0,12,0.007838745800671893,1459.0,1500.0,0.691,0.8870676691729322,15.0,0.1,True,0.412,1.0,0.059,0.869,0.197,0.6666666666666666,True,True,False,False,,
+QU0432,1,KH0447,UR209,"Ethnologisches Museum, Berlin, Germany",Pisco,71,42,29,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,1.0,True,False,False,False,,
+QU0433,1,KH0448,UR210,"Ethnologisches Museum, Berlin, Germany",Ica/Pisco,70,26,44,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0434,1,KH0449,UR211,"Ethnologisches Museum, Berlin, Germany",Ica/Pisco,95,83,12,7,6,5,0.055,1.0,3,0.022556390977443608,1360.0,1400.0,0.923,0.974191616766467,14.0,0.0,True,1.0,1.0,0.001,0.912,1.0,0.7358490566037735,True,True,False,False,,
+QU0435,1,KH0450,UR212,"Ethnologisches Museum, Berlin, Germany",Pachacamac,195,161,34,2,1,0,0.485,1.0,0,,,,,,,,False,,,0.485,,,0.125,False,False,True,False,,
+QU0436,1,KH0451,UR213,"Ethnologisches Museum, Berlin, Germany",Pachacamac,102,82,20,2,1,0,0.39,1.0,1,0.08695652173913043,552.0,600.0,0.938,0.974191616766467,6.0,0.11764705882352941,True,0.876,1.0,0.408,0.931,0.8,0.058823529411764705,False,True,True,True,0.057495893831919276,49.0
+QU0437,1,KH0452,UR214,"Ethnologisches Museum, Berlin, Germany",Pachacamac,17,15,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0438,1,KH0453,UR215,"Ethnologisches Museum, Berlin, Germany",,137,113,24,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0439,1,KH0454,UR216,"Ethnologisches Museum, Berlin, Germany",Pachacamac,32,0,32,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0440,1,KH0455,UR217,"Ethnologisches Museum, Berlin, Germany",Ocucaje,87,60,27,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0441,1,KH0456,UR218,"Ethnologisches Museum, Berlin, Germany",Pachacamac,62,62,0,5,1,0,0.628,1.0,10,0.0017172295363480253,8810.0,9000.0,0.27,0.7392424242424243,90.0,0.0,True,1.0,1.0,0.648,0.272,1.0,0.20967741935483872,False,True,True,True,0.0,98.0
+QU0442,1,KH0457,UR219,"Ethnologisches Museum, Berlin, Germany",Ica,65,58,7,2,0,0,1.0,1.0,1,0.06382978723404255,3760.0,4000.0,0.955,0.974191616766467,40.0,0.020833333333333332,True,0.706,1.0,1.0,0.91,0.526,0.16666666666666666,False,True,True,True,0.15119529894819628,38.0
+QU0443,1,KH0458,UR220,"Ethnologisches Museum, Berlin, Germany",Ica,9,8,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.625,True,False,False,False,,
+QU0444,1,KH0459,UR221,"Ethnologisches Museum, Berlin, Germany",Ica,10,8,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0445,1,KH0460,UR222,"Ethnologisches Museum, Berlin, Germany",Ica,44,39,5,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0446,1,KH0461,UR223,"Ethnologisches Museum, Berlin, Germany",Ica,80,71,9,2,1,0,0.689,1.0,0,,,,,,,,False,,,0.677,,,0.16666666666666666,False,False,True,False,,
+QU0447,1,KH0462,UR225,"Ethnologisches Museum, Berlin, Germany",,23,20,3,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.3333333333333333,False,False,False,False,,
+QU0448,1,KH0463,UR226,"Ethnologisches Museum, Berlin, Germany",Pachacamac,36,32,4,7,1,1,1.0,1.0,11,0.005025125628140704,6717.0,7000.0,0.599,0.8443801652892562,70.0,0.0,True,1.0,1.0,0.725,0.607,1.0,0.125,False,True,True,True,0.0,102.0
+QU0449,1,KH0464,UR227,"Ethnologisches Museum, Berlin, Germany",Pisco,24,17,7,5,5,5,1.0,1.0,0,,,,,,,,False,,,0.001,,,0.7,True,False,False,False,,
+QU0450,1,KH0465,UR228,"Ethnologisches Museum, Berlin, Germany",Pisco,75,44,31,14,14,14,1.0,1.0,28,0.0,1053.0,1100.0,0.875,0.9706451612903225,11.0,0.0,True,1.0,1.0,0.001,0.307,1.0,0.5454545454545454,True,True,False,False,,
+QU0451,1,KH0466,UR229,"Ethnologisches Museum, Berlin, Germany",Ica,189,97,92,7,0,0,1.0,1.0,19,0.0016638935108153079,2704.0,2500.0,0.596,0.8443801652892562,25.0,0.012987012987012988,True,0.925,1.0,1.0,0.612,0.861,0.12987012987012986,False,True,True,True,0.03385826726096737,52.0
+QU0452,1,KH0467,UR230,"Ethnologisches Museum, Berlin, Germany",Pachacamac,36,29,7,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.1111111111111111,False,False,True,False,,
+QU0453,1,KH0468,UR231,"Ethnologisches Museum, Berlin, Germany",Ica/Pisco,864,226,638,7,1,1,0.656,1.0,0,,,,,,,,False,,,0.694,,,0.036585365853658534,False,False,True,False,,
+QU0454,1,KH0469,UR232,"Ethnologisches Museum, Berlin, Germany",Huacho,125,76,49,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0455,1,KH0470,UR233,"Ethnologisches Museum, Berlin, Germany",Huacho,126,90,36,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0456,1,KH0471,UR234,"Ethnologisches Museum, Berlin, Germany",,98,72,26,2,1,0,0.353,1.0,0,,,,,,,,False,,,0.317,,,0.07692307692307693,False,False,True,False,,
+QU0457,1,KH0472,UR235,"Ethnologisches Museum, Berlin, Germany",,130,110,20,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0458,1,KH0473,UR237,"Ethnologisches Museum, Berlin, Germany",,30,26,4,4,1,1,1.0,1.0,14,0.0,1080.0,1100.0,0.665,0.8798473282442748,11.0,0.0,True,1.0,1.0,0.457,0.174,1.0,0.3181818181818182,False,True,True,True,0.0,132.0
+QU0459,1,KH0474,UR238,"Ethnologisches Museum, Berlin, Germany",Ica,38,29,9,2,1,0,0.214,1.0,1,0.011029411764705883,1088.0,1100.0,0.168,0.6862962962962963,11.0,0.2,True,0.409,1.0,0.275,0.221,0.263,0.4,False,True,True,True,0.38827669199265824,22.0
+QU0460,1,KH0475,UR239,"Ethnologisches Museum, Berlin, Germany",,50,20,30,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0461,1,KH0476,UR240,"Ethnologisches Museum, Berlin, Germany",,67,60,7,5,1,1,0.785,1.0,3,0.0223463687150838,3580.0,3500.0,0.618,0.8568,35.0,0.0,True,1.0,1.0,0.698,0.626,1.0,0.15,False,True,True,True,0.0,114.0
+QU0462,1,KH0477,UR241,"Ethnologisches Museum, Berlin, Germany",,44,32,12,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0463,1,KH0478,UR242,"Ethnologisches Museum, Berlin, Germany",Ica,206,177,29,6,0,0,1.0,1.0,1,0.009900990099009901,1616.0,1600.0,0.333,0.7570666666666667,16.0,0.03125,True,0.458,1.0,1.0,0.329,0.53,0.4270833333333333,False,True,True,True,0.3391345219961308,25.0
+QU0464,1,KH0479,UR243,"Ethnologisches Museum, Berlin, Germany",Pachacamac,28,26,2,2,1,0,0.454,1.0,0,,,,,,,,False,,,0.482,,,0.3333333333333333,False,False,True,False,,
+QU0465,1,KH0480,UR244,"Ethnologisches Museum, Berlin, Germany",Pachacamac,72,67,5,3,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.5,False,False,True,False,,
+QU0466,1,KH0481,UR245,"Ethnologisches Museum, Berlin, Germany",Pachacamac,7,7,0,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0467,1,KH0482,UR246,"Ethnologisches Museum, Berlin, Germany",Pachacamac,34,34,0,4,2,0,0.213,1.0,27,0.0,2281.0,2300.0,0.254,0.7392424242424243,23.0,0.0,True,1.0,1.0,0.17,0.249,1.0,0.17647058823529413,False,True,True,True,0.0,122.0
+QU0468,1,KH0483,UR247,"Ethnologisches Museum, Berlin, Germany",Pachacamac,15,15,0,4,0,0,1.0,1.0,6,0.005580974407964201,76343.0,80000.0,0.404,0.8295180722891567,800.0,0.0,True,1.0,1.0,1.0,0.427,1.0,0.0,False,True,True,True,0.0,67.0
+QU0469,1,KH0484,UR248,"Ethnologisches Museum, Berlin, Germany",Pachacamac,21,19,2,4,0,0,1.0,1.0,6,0.00042481945173301346,41927.0,40000.0,0.045,0.6862962962962963,400.0,0.0,True,1.0,1.0,1.0,0.04,1.0,0.0,False,True,True,True,0.0,72.0
+QU0470,1,KH0485,UR249,"Ethnologisches Museum, Berlin, Germany",Pachacamac,14,13,1,3,0,0,1.0,1.0,3,0.0026216801550210875,39277.0,40000.0,0.103,0.6862962962962963,400.0,0.0,True,1.0,1.0,1.0,0.088,1.0,0.1,False,True,True,True,0.0,74.0
+QU0471,1,KH0486,UR250,"Ethnologisches Museum, Berlin, Germany",Ica,19,18,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0472,1,KH0487,UR251,"GRASSI Museum für Völkerkunde, Leipzig, Germany",,30,15,15,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0473,1,KH0488,UR252,"GRASSI Museum für Völkerkunde, Leipzig, Germany",,62,43,19,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0474,1,KH0489,UR253,"GRASSI Museum für Völkerkunde, Leipzig, Germany",Pachacamac,59,47,12,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.5714285714285714,True,False,False,False,,
+QU0475,1,KH0490,UR254,"GRASSI Museum für Völkerkunde, Leipzig, Germany",Pachacamac,16,9,7,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0476,1,KH0491,UR255,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,86,62,24,8,4,2,0.216,1.0,6,0.031007751937984496,1052.0,1100.0,0.957,0.974191616766467,11.0,0.08333333333333333,True,0.824,1.0,0.129,0.938,0.545,0.3333333333333333,False,True,True,True,0.08407278830288423,45.0
+QU0477,1,KH0492,UR256,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,118,99,19,11,2,0,0.609,1.0,11,0.005387484459179445,3071.0,3000.0,0.885,0.9706451612903225,30.0,0.0,True,1.0,1.0,0.604,0.907,1.0,0.3235294117647059,False,True,True,True,0.0,119.0
+QU0478,1,KH0493,UR257,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,10,10,0,2,1,0,0.483,1.0,3,0.0009452594852562575,263246.0,260000.0,0.125,0.6862962962962963,2600.0,0.0,True,1.0,1.0,0.48,0.151,1.0,0.1,False,True,True,True,0.0,61.0
+QU0479,1,KH0494,UR258,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,41,41,0,5,2,0,0.355,1.0,12,0.0013315579227696406,1993.0,2000.0,0.28,0.7392424242424243,20.0,0.0975609756097561,True,0.45,1.0,0.361,0.329,0.182,0.14634146341463414,False,True,True,True,0.3467874862246563,23.0
+QU0480,1,KH0495,UR259,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,13,11,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0481,1,KH0496,UR260,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,24,24,0,1,0,0,1.0,1.0,1,0.008645533141210375,694.0,700.0,0.161,0.6862962962962963,7.0,0.0,True,1.0,1.0,1.0,0.183,1.0,0.5833333333333334,True,True,False,False,,
+QU0482,1,KH0497,UR261,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,12,7,5,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0483,1,KH0498,UR262,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,138,98,40,2,1,0,0.285,1.0,1,0.008489806035818306,16137.0,16000.0,0.257,0.7392424242424243,160.0,0.047619047619047616,True,0.332,1.0,0.321,0.271,0.114,0.09523809523809523,False,True,True,True,0.47886191629596364,17.0
+QU0484,1,KH0499,UR263,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,236,121,115,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0485,1,KH0500,UR264,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,211,148,63,11,2,0,0.706,1.0,3,0.015228426395939087,751.0,800.0,0.45,0.8443801652892562,8.0,0.125,True,0.597,1.0,0.711,0.47,0.593,0.39622641509433965,False,True,True,True,0.2240256688706309,34.0
+QU0486,1,KH0501,UR265,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,14,13,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0487,1,KH0502,UR266,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,132,90,42,6,1,0,0.641,1.0,3,0.02075535896563457,7244.0,7000.0,0.569,0.8443801652892562,70.0,0.0,True,1.0,1.0,0.596,0.627,1.0,0.12,False,True,True,True,0.0,101.0
+QU0488,1,KH0503,UR267A,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,82,75,7,22,6,2,0.427,1.0,35,0.0,2574.0,2500.0,0.317,0.7570666666666667,25.0,0.041666666666666664,True,0.956,1.0,0.366,0.327,0.447,0.3333333333333333,False,True,True,True,0.01954210772389994,57.0
+QU0489,1,KH0504,UR267B,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,103,93,10,18,2,0,0.888,1.0,61,0.0005711022272986865,10433.0,10000.0,0.526,0.8443801652892562,100.0,0.0,False,,,0.904,0.52,,0.29508196721311475,False,False,True,False,,
+QU0490,1,KH0505,UR268,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,131,112,19,17,5,0,0.7,1.0,35,0.0006196158381803282,170995.0,170000.0,0.334,0.7570666666666667,1700.0,0.0,True,1.0,1.0,0.699,0.311,1.0,0.05333333333333334,False,True,True,True,0.0,63.0
+QU0491,1,KH0506,UR269,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,289,189,100,39,7,0,0.493,1.0,54,0.00010001000100010001,18427.0,18000.0,0.114,0.6862962962962963,180.0,0.0,True,1.0,1.0,0.591,0.105,1.0,0.09375,False,True,True,True,0.0,85.0
+QU0492,1,KH0507,UR270,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,162,144,18,13,4,2,0.517,1.0,9,0.00842835894893406,4034.0,4000.0,0.822,0.944189189189189,40.0,0.2962962962962963,True,0.071,1.0,0.325,0.808,0.001,0.2403846153846154,False,True,True,True,1.1487416512809248,5.0
+QU0493,1,KH0508,UR271,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,32,32,0,2,1,0,0.347,1.0,5,0.03021978021978022,8736.0,9000.0,0.585,0.8443801652892562,90.0,0.0,True,1.0,1.0,0.335,0.606,1.0,0.71875,True,True,False,False,,
+QU0494,1,KH0509,UR272,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,173,105,68,1,1,1,0.041,1.0,0,,,,,,,,False,,,0.086,,,0.6666666666666666,True,False,False,False,,
+QU0495,1,KH0510,UR273A,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,83,22,61,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0496,1,KH0511,UR273B,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,114,32,82,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0497,1,KH0512,UR274A,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,93,49,44,5,2,1,0.365,1.0,1,0.008645533141210375,2082.0,2100.0,0.363,0.7811392405063291,21.0,0.0,True,1.0,1.0,0.302,0.374,1.0,0.35714285714285715,False,True,True,True,0.0,123.0
+QU0498,1,KH0513,UR274B,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,101,65,36,6,1,0,0.796,1.0,3,0.0005002501250625312,7996.0,8000.0,0.02,0.6799999999999999,80.0,0.0,True,1.0,1.0,0.786,0.023,1.0,0.05555555555555555,False,True,True,True,0.0,100.0
+QU0499,1,KH0514,UR275,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,112,107,5,24,6,1,0.171,1.0,136,5.88200694076819e-05,70717.0,70000.0,0.174,0.6862962962962963,700.0,0.0,True,1.0,1.0,0.159,0.177,1.0,0.0,False,True,True,True,0.0,68.0
+QU0500,1,KH0515,UR276,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,5,5,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.4,False,False,False,False,,
+QU0501,1,KH0516,UR277,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,150,124,26,10,5,1,0.137,1.0,24,0.0013315579227696406,3851.0,4000.0,0.435,0.8443801652892562,40.0,0.0,True,1.0,1.0,0.119,0.465,1.0,0.19318181818181818,False,True,True,True,0.0,113.0
+QU0502,1,KH0517,UR278,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,298,268,30,29,9,0,0.391,1.0,75,4.166840285011876e-05,23999.0,24000.0,0.114,0.6862962962962963,240.0,0.0,True,1.0,1.0,0.411,0.096,1.0,0.012195121951219513,False,True,True,True,0.0,78.0
+QU0503,1,KH0518,UR279,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,12,12,0,1,1,0,0.192,1.0,1,0.007838745800671893,893.0,900.0,0.158,0.6862962962962963,9.0,0.08333333333333333,True,0.747,1.0,0.189,0.159,0.759,0.08333333333333333,False,True,True,True,0.12667939818460122,41.0
+QU0504,1,KH0519,UR280,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,37,24,13,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.38461538461538464,False,False,True,False,,
+QU0505,1,KH0520,UR282,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Huaca San Pedro, Armatambo",32,27,5,1,1,1,1.0,1.0,0,,,,,,,,False,,,0.093,,,1.0,True,False,False,False,,
+QU0506,1,KH0521,UR283,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Huaca San Pedro, Armatambo",183,172,11,5,1,1,1.0,1.0,9,0.015661912678274565,46038.0,45000.0,0.287,0.7392424242424243,450.0,0.0,True,1.0,1.0,0.731,0.292,1.0,0.625,True,True,False,False,,
+QU0507,1,KH0522,UR284,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",22,21,1,2,1,1,0.213,1.0,0,,,,,,,,False,,,0.272,,,0.2,False,False,True,False,,
+QU0508,1,KH0523,UR285,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",14,12,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0509,1,KH0524,UR286,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",6,6,0,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.16666666666666666,False,False,False,False,,
+QU0510,1,KH0525,UR287,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",55,37,18,1,1,0,0.146,1.0,0,,,,,,,,False,,,0.126,,,0.5,False,False,False,False,,
+QU0511,1,KH0526,UR288,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",29,20,9,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0512,1,KH0527,UR289,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",35,25,10,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0513,1,KH0528,UR290,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",8,6,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0514,1,KH0529,UR291A,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",166,102,64,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0515,1,KH0530,UR292A,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",53,31,22,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0516,1,KH0531,UR293,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",4,4,0,1,0,0,1.0,1.0,1,0.056338028169014086,568.0,600.0,0.572,0.8443801652892562,6.0,0.75,True,0.042,1.0,1.0,0.589,0.028,0.0,False,True,True,True,1.3767507096020994,3.0
+QU0517,1,KH0532,UR294,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",5,4,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0518,1,KH0533,PE001,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,14,13,1,4,0,0,1.0,1.0,10,0.0012515644555694619,23417.0,23000.0,0.349,0.7705194805194805,230.0,0.0,True,1.0,1.0,1.0,0.332,1.0,0.0,False,True,True,True,0.0,79.0
+QU0519,1,KH0534,PE002,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,30,29,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.06666666666666667,False,False,False,False,,
+QU0520,1,KH0535,PE003,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,80,61,19,2,1,0,0.51,1.0,1,0.036608863198458574,519.0,500.0,0.343,0.7672368421052632,5.0,0.5,False,,,0.484,0.317,,0.4166666666666667,False,False,True,False,,
+QU0521,1,KH0536,PE004,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,13,13,0,1,1,0,0.125,1.0,1,0.001996007984031936,501.0,500.0,0.113,0.6862962962962963,5.0,0.3076923076923077,False,,,0.169,0.106,,0.3076923076923077,False,False,True,False,,
+QU0522,1,KH0537,PE005,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,21,16,5,1,1,1,0.37,1.0,0,,,,,,,,False,,,0.373,,,0.25,False,False,False,False,,
+QU0523,1,KH0538,PE006,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,8,6,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0524,1,KH0539,PE007,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,24,17,7,3,2,0,0.097,1.0,3,0.0,1447.0,1400.0,0.029,0.6862962962962963,14.0,0.0,True,1.0,1.0,0.097,0.023,1.0,0.0,False,True,True,True,0.0,126.0
+QU0525,1,KH0540,PE008,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,12,11,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0526,1,KH0541,PE009,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,9,8,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0527,1,KH0542,PE010,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,27,25,2,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0528,1,KH0543,PE011,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,28,20,8,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0529,1,KH0544,PE012,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,51,28,23,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0530,1,KH0545,PE013,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,12,7,5,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0531,1,KH0546,PE014,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,59,40,19,4,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.23076923076923078,False,False,True,False,,
+QU0532,1,KH0547,PE015,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru","Cieneguilla, Valle de Lurin",9,3,6,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0533,1,KH0548,PE016,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru","Cieneguilla, Valle de Lurin",4,2,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0534,1,KH0549,PE017,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,100,79,21,3,1,0,0.833,1.0,0,,,,,,,,False,,,0.822,,,0.35714285714285715,False,False,True,False,,
+QU0535,1,KH0550,PE018,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,28,24,4,2,1,0,0.526,1.0,0,,,,,,,,False,,,0.524,,,0.0,False,False,True,False,,
+QU0536,1,KH0551,PE019,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,22,10,12,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0537,1,KH0552,PE020,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,26,22,4,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0538,1,KH0553,PE021,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,8,8,0,1,1,0,0.141,1.0,1,0.0017172295363480253,3494.0,3500.0,0.027,0.6862962962962963,35.0,0.0,True,1.0,1.0,0.169,0.03,1.0,0.375,False,True,True,True,0.0,115.0
+QU0539,1,KH0554,PE022,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,18,18,0,2,1,0,0.584,1.0,0,,,,,,,,False,,,0.556,,,0.3888888888888889,False,False,True,False,,
+QU0540,1,KH0555,PE023,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,20,14,6,2,1,1,0.367,1.0,1,0.01800327332242226,611.0,600.0,0.194,0.6862962962962963,6.0,0.0,True,0.999,1.0,0.286,0.236,1.0,0.2,False,True,True,True,0.0004345117740176917,58.0
+QU0541,1,KH0556,PE024,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,4,3,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0542,1,KH0557,PE025,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,55,0,55,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0543,1,KH0558,PE026,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,17,0,17,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0544,1,KH0559,PE027,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,53,43,10,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.1111111111111111,False,False,False,False,,
+QU0545,1,KH0560,PE028,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,10,0,10,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0546,1,KH0561,PE029,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,63,43,20,3,0,0,1.0,1.0,6,0.009316770186335404,3073.0,3000.0,0.836,0.9486,30.0,0.0,True,1.0,1.0,1.0,0.763,1.0,0.08333333333333333,False,True,True,True,0.0,118.0
+QU0547,1,KH0562,PE030,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,107,102,5,8,1,0,0.703,1.0,11,5.2628809010052104e-05,25519.0,25000.0,0.01,0.6799999999999999,250.0,0.044444444444444446,True,0.455,1.0,0.752,0.013,0.011,0.08333333333333333,False,True,True,True,0.3419886033428876,24.0
+QU0548,1,KH0563,PE031,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,43,37,6,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0549,1,KH0564,PE032,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,15,10,5,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0550,1,KH0565,PE033,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Ullujaya, Ocucaje, Ica",24,23,1,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.375,False,False,False,False,,
+QU0551,1,KH0566,PE034,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Ullujaya, Ocucaje, Ica",82,56,26,2,0,0,1.0,1.0,1,0.0011123470522803114,899.0,900.0,0.037,0.6862962962962963,9.0,0.041666666666666664,True,0.804,1.0,1.0,0.056,0.771,0.4444444444444444,False,True,True,True,0.0947439512515487,44.0
+QU0552,1,KH0567,PE037,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Costa Central, Huacho",26,26,0,7,2,2,0.792,1.0,20,0.0017172295363480253,9319.0,9000.0,0.52,0.8443801652892562,90.0,0.0,True,1.0,1.0,0.553,0.484,1.0,0.19230769230769232,False,True,True,True,0.0,96.0
+QU0553,1,KH0568,PE038,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,30,6,24,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0554,1,KH0569,PE039,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",Costa Sur,100,76,24,2,1,0,0.471,1.0,0,,,,,,,,False,,,0.489,,,0.0,False,False,True,False,,
+QU0555,1,KH0570,PE040,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,22,19,3,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0556,1,KH0571,PE042,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,53,5,48,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0557,1,KH0572,PE043,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,11,10,1,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0558,1,KH0573,PE044,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,15,12,3,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0559,1,KH0574,PE045,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Región Sur, Quillagua, Valle de Loa",51,22,29,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0560,1,KH0575,PE046A,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,54,29,25,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0561,1,KH0576,PE046B,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,61,33,28,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0562,1,KH0577,PE047,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Lima, Central Coast",32,12,20,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0563,1,KH0578,PE048,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,9,0,9,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0564,1,KH0579,PE049,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,7,1,6,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0565,1,KH0580,PE050,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",foothills of Cerro Solar,20,18,2,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0566,1,KH0581,PE051A,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,32,27,5,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.5,False,False,False,False,,
+QU0567,1,KH0582,PE051B,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,34,34,0,1,1,1,1.0,1.0,0,,,,,,,,False,,,0.139,,,0.5,False,False,False,False,,
+QU0568,1,KH0583,PE052,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,40,34,6,2,2,2,1.0,1.0,117,0.0,1120.0,1100.0,1.0,1.0,11.0,0.0,True,1.0,1.0,0.049,0.72,1.0,0.59375,True,True,False,False,,
+QU0569,1,KH0584,PE053,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,50,26,24,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0570,1,KH0585,PE054,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,19,13,6,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0571,1,KH0586,PE055,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,189,162,27,5,0,0,1.0,1.0,6,0.006512729425695678,2123.0,2100.0,0.788,0.9297241379310345,21.0,0.07692307692307693,True,0.51,1.0,1.0,0.79,0.478,0.17073170731707318,False,True,True,True,0.2924298239020636,30.0
+QU0572,1,KH0587,PE056,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,162,155,7,9,3,1,0.202,1.0,4,0.000999000999000999,1152.0,1200.0,0.094,0.6862962962962963,12.0,0.027777777777777776,True,0.832,1.0,0.223,0.081,0.877,0.1511627906976744,False,True,True,True,0.07987667370927608,46.0
+QU0573,1,KH0588,PE057,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,32,21,11,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0574,1,KH0589,QU001,"Dallas Museum of Art, Dallas, TX, USA",,33,0,33,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0575,1,KH0590,QU002,"Dallas Museum of Art, Dallas, TX, USA",,85,50,35,2,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.35294117647058826,False,False,True,False,,
+QU0576,1,KH0591,QU003,"Dallas Museum of Art, Dallas, TX, USA",,39,22,17,1,0,0,1.0,1.0,0,,,,,,,,False,,,1.0,,,0.0,False,False,False,False,,
+QU0577,1,KH0592,QU004,"Dallas Museum of Art, Dallas, TX, USA",,60,4,56,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0578,1,KH0593,QU005,"Dallas Museum of Art, Dallas, TX, USA",,57,0,57,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0579,1,KH0594,QU006,"Dallas Museum of Art, Dallas, TX, USA",,18,0,18,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0580,1,KH0595,QU007,"Dallas Museum of Art, Dallas, TX, USA",,89,0,89,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0581,1,KH0596,QU008,"Dallas Museum of Art, Dallas, TX, USA",,21,0,21,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0582,1,KH0597,QU009,"Dallas Museum of Art, Dallas, TX, USA",,160,0,160,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0583,1,KH0598,QU010,"Dallas Museum of Art, Dallas, TX, USA",,45,0,45,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,
+QU0584,1,KH0599,QU011,"Dallas Museum of Art, Dallas, TX, USA",,120,0,120,0,0,0,,,0,,,,,,,,False,,,,,,,True,False,False,False,,

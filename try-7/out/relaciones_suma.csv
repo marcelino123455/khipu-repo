@@ -1,0 +1,1601 @@
+quipu_id,okr_id,record_index,es_referencia,detector,tipo_relacion,cuerda_objetivo,valor_objetivo,grupo_objetivo,detalle_sumandos,valores_sumandos,n_sumandos
+QU1001,QU1001,1,True,D1a,tramo_posterior,#11,400,G3,cuerdas #12..#16 (después),40+240+40+40+40,5
+QU1001,QU1001,1,True,D2,subtotal_grupo_repetido,G1(#1..#2) = G3(#7..#12),800,"G1,G3",2 grupos completos suman 800,400+400 == 120+60+120+60+400+40,2
+QU1001,QU1001,1,True,D2,par_cierre_top10,#25/#26,500,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),500/500,2
+QU0001,KH0002,1,False,D1a,tramo_anterior,#7,101,G1019851,cuerdas #1..#6 (antes),4+39+4+40+8+6,6
+QU0001,KH0002,1,False,D1b,colgante_igual_subsidiarias,#3,4,nivel_1->nivel_2,1 subsidiarias directas de #3,4,1
+QU0001,KH0002,1,False,D1b,colgante_igual_subsidiarias,#12,3,nivel_1->nivel_2,2 subsidiarias directas de #12,2+1,2
+QU0001,KH0002,1,False,D2,subtotal_igual_cuerda,#7 (G1019851),101,G1019850,G1019850 (#1..#6),4+39+4+40+8+6,6
+QU0002,KH0003,1,False,D1a,grupo_okr,#1,117,G1019842,grupo G1019841 (#1..#6),20+8+10+50+16+13,6
+QU0002,KH0003,1,False,D2,subtotal_igual_cuerda,#1 (G1019842),117,G1019841,G1019841 (#1..#6),20+8+10+50+16+13,6
+QU0003,KH0004,1,False,D1a,tramo_anterior,#7,76,G1019870,cuerdas #1..#6 (antes),4+10+37+7+14+4,6
+QU0003,KH0004,1,False,D2,subtotal_igual_cuerda,#7 (G1019870),76,G1019869,G1019869 (#1..#6),4+10+37+7+14+4,6
+QU0004,KH0005,1,False,D1a,tramo_anterior,#7,312,G1019884,cuerdas #1..#6 (antes),10+20+40+172+50+20,6
+QU0004,KH0005,1,False,D2,subtotal_igual_cuerda,#7 (G1019884),312,G1019883,G1019883 (#1..#6),10+20+40+172+50+20,6
+QU0005,KH0006,1,False,D1a,grupo_okr,#1,11,G1019893,grupo G1019896 (#11..#14),1+1+8+1,4
+QU0005,KH0006,1,False,D1a,grupo_okr,#7,11,G1019894,grupo G1019896 (#11..#14),1+1+8+1,4
+QU0005,KH0006,1,False,D1a,grupo_okr,#40,11,G1019903,grupo G1019896 (#11..#14),1+1+8+1,4
+QU0005,KH0006,1,False,D1b,colgante_igual_subsidiarias,#37,6,nivel_1->nivel_2,2 subsidiarias directas de #37,3+3,2
+QU0005,KH0006,1,False,D2,subtotal_igual_cuerda,#1 (G1019893),11,G1019896,G1019896 (#11..#14),1+1+8+1,4
+QU0005,KH0006,1,False,D2,par_cierre_top10,#7/#40,11,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),11/11,2
+QU0006,KH0007,1,False,D1a,tramo_anterior,#7,105,G1019922,cuerdas #1..#6 (antes),5+24+9+47+10+10,6
+QU0006,KH0007,1,False,D1a,tramo_anterior,#14,120,G1019924,cuerdas #8..#13 (antes),6+28+12+51+8+15,6
+QU0006,KH0007,1,False,D1a,tramo_anterior,#28,138,G1019928,cuerdas #22..#27 (antes),7+38+14+57+8+14,6
+QU0006,KH0007,1,False,D2,subtotal_igual_cuerda,#7 (G1019922),105,G1019921,G1019921 (#1..#6),5+24+9+47+10+10,6
+QU0006,KH0007,1,False,D2,subtotal_igual_cuerda,#14 (G1019924),120,G1019923,G1019923 (#8..#13),6+28+12+51+8+15,6
+QU0006,KH0007,1,False,D2,subtotal_igual_cuerda,#28 (G1019928),138,G1019927,G1019927 (#22..#27),7+38+14+57+8+14,6
+QU0007,KH0008,1,False,D1a,grupo_okr,#6,10,G1019965,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#16,17,G1019968,grupo G1019993 (#109..#113),4+1+2+9+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#19,10,G1019968,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,tramo_anterior,#20,131,G1019969,cuerdas #14..#19 (antes),4+47+17+50+3+10,6
+QU0007,KH0008,1,False,D1a,tramo_anterior,#27,19,G1019972,cuerdas #24..#26 (antes),5+8+6,3
+QU0007,KH0008,1,False,D1a,tramo_anterior,#41,26,G1019975,cuerdas #39..#40 (antes),24+2,2
+QU0007,KH0008,1,False,D1a,grupo_okr,#42,10,G1019976,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#44,10,G1019976,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#45,10,G1019976,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#47,10,G1019977,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#48,10,G1019977,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#49,10,G1019977,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#55,10,G1019978,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#56,10,G1019978,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#59,59,G1019980,grupo G1019975 (#38..#41),7+24+2+26,4
+QU0007,KH0008,1,False,D1a,grupo_okr,#61,10,G1019980,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#63,10,G1019980,grupo G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D1a,grupo_okr,#68,14,G1019982,grupo G1019973 (#30..#33),1+4+2+7,4
+QU0007,KH0008,1,False,D1a,grupo_okr,#72,17,G1019982,grupo G1019993 (#109..#113),4+1+2+9+1,5
+QU0007,KH0008,1,False,D1a,tramo_anterior,#81,147,G1019985,cuerdas #75..#80 (antes),18+13+48+15+47+6,6
+QU0007,KH0008,1,False,D1a,grupo_okr,#82,14,G1019986,grupo G1019973 (#30..#33),1+4+2+7,4
+QU0007,KH0008,1,False,D1a,tramo_anterior,#96,80,G1019989,cuerdas #90..#95 (antes),6+12+26+4+28+4,6
+QU0007,KH0008,1,False,D1a,tramo_posterior,#137,13,G1019998,cuerdas #138..#141 (después),2+5+2+4,4
+QU0007,KH0008,1,False,D1a,tramo_anterior,#142,11,G1019999,cuerdas #139..#141 (antes),5+2+4,3
+QU0007,KH0008,1,False,D2,subtotal_grupo_repetido,G1019973(#30..#33) = G1019994(#114..#118),14,"G1019973,G1019994",2 grupos completos suman 14,1+4+2+7 == 2+2+1+8+1,2
+QU0007,KH0008,1,False,D2,subtotal_igual_cuerda,#20 (G1019969),131,G1019968,G1019968 (#14..#19),4+47+17+50+3+10,6
+QU0007,KH0008,1,False,D2,subtotal_igual_cuerda,#68 (G1019982),14,G1019973,G1019973 (#30..#33),1+4+2+7,4
+QU0007,KH0008,1,False,D2,subtotal_igual_cuerda,#59 (G1019980),59,G1019975,G1019975 (#38..#41),7+24+2+26,4
+QU0007,KH0008,1,False,D2,subtotal_igual_cuerda,#81 (G1019985),147,G1019984,G1019984 (#75..#80),18+13+48+15+47+6,6
+QU0007,KH0008,1,False,D2,subtotal_igual_cuerda,#6 (G1019965),10,G1019992,G1019992 (#104..#108),4+2+1+2+1,5
+QU0007,KH0008,1,False,D2,subtotal_igual_cuerda,#16 (G1019968),17,G1019993,G1019993 (#109..#113),4+1+2+9+1,5
+QU0007,KH0008,1,False,D2,subtotal_igual_cuerda,#68 (G1019982),14,G1019994,G1019994 (#114..#118),2+2+1+8+1,5
+QU0007,KH0008,1,False,D2,par_cierre_top10,#57/#96,80,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),80/80,2
+QU0007,KH0008,1,False,D2,par_cierre_top10,#17/#54/#62,50,top_10_pct,3 cuerdas iguales en el top 10% (14 mayores),50/50/50,3
+QU0008,KH0009,1,False,D1a,tramo_anterior,#36,117,G1020029,cuerdas #32..#35 (antes),12+28+68+9,4
+QU0008,KH0009,1,False,D1a,grupo_okr,#94,36,G1020041,grupo G1020039 (#82..#85),5+13+4+14,4
+QU0008,KH0009,1,False,D1a,tramo_anterior,#110,1346,G1020044,cuerdas #108..#109 (antes),1311+35,2
+QU0008,KH0009,1,False,D1b,colgante_igual_subsidiarias,#13,46,nivel_1->nivel_2,2 subsidiarias directas de #13,13+33,2
+QU0008,KH0009,1,False,D2,subtotal_igual_cuerda,#94 (G1020041),36,G1020039,G1020039 (#82..#85),5+13+4+14,4
+QU0008,KH0009,1,False,D2,par_cierre_top10,#108/#211/#223,1311,top_10_pct,3 cuerdas iguales en el top 10% (18 mayores),1311/1311/1311,3
+QU0012,KH0013,1,False,D2,par_cierre_top10,#6/#42,24,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),24/24,2
+QU0013,KH0014,1,False,D1a,grupo_okr,#29,16,G1005551,grupo G1005532 (#1..#6),2+5+4+2+1+2,6
+QU0013,KH0014,1,False,D2,subtotal_igual_cuerda,#29 (G1005551),16,G1005532,G1005532 (#1..#6),2+5+4+2+1+2,6
+QU0014,KH0015,1,False,D2,par_cierre_top10,#3/#33,150,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),150/150,2
+QU0016,KH0017,1,False,D1a,tramo_posterior,#1,12,G1005565,cuerdas #2..#7 (después),1+3+1+3+1+3,6
+QU0018,KH0019,1,False,D2,par_cierre_top10,#8/#9,70,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),70/70,2
+QU0021,KH0022,1,False,D1a,tramo_posterior,#28,22,G1005634,cuerdas #29..#32 (después),8+8+3+3,4
+QU0021,KH0022,1,False,D1a,tramo_posterior,#46,30,G1005636,cuerdas #47..#49 (después),11+13+6,3
+QU0021,KH0022,1,False,D1b,colgante_igual_subsidiarias,#4,3,nivel_1->nivel_2,1 subsidiarias directas de #4,3,1
+QU0021,KH0022,1,False,D2,par_cierre_top10,#1/#28,22,top_10_pct,2 cuerdas iguales en el top 10% (5 mayores),22/22,2
+QU0026,KH0027,1,False,D1a,tramo_posterior,#1,42,G1005657,cuerdas #2..#6 (después),29+8+1+1+3,5
+QU0026,KH0027,1,False,D1a,tramo_posterior,#15,10,G1005659,cuerdas #16..#19 (después),3+3+2+2,4
+QU0026,KH0027,1,False,D1b,colgante_igual_subsidiarias,#35,1,nivel_1->nivel_2,1 subsidiarias directas de #35,1,1
+QU0027,KH0028,1,False,D1a,tramo_posterior,#8,24,G1005684,cuerdas #9..#10 (después),12+12,2
+QU0027,KH0028,1,False,D1a,tramo_posterior,#11,31,G1005685,cuerdas #12..#15 (después),9+9+4+9,4
+QU0027,KH0028,1,False,D1b,colgante_igual_subsidiarias,#41,2,nivel_1->nivel_2,1 subsidiarias directas de #41,2,1
+QU0027,KH0028,1,False,D1b,colgante_igual_subsidiarias,#94,1,nivel_1->nivel_2,1 subsidiarias directas de #94,1,1
+QU0027,KH0028,1,False,D2,par_cierre_top10,#5/#6/#7/#8,24,top_10_pct,4 cuerdas iguales en el top 10% (9 mayores),24/24/24/24,4
+QU0030,KH0031,1,False,D1a,tramo_anterior,#58,16,G1005845,cuerdas #56..#57 (antes),12+4,2
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#8,2,nivel_1->nivel_2,1 subsidiarias directas de #8,2,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#12,1,nivel_1->nivel_2,1 subsidiarias directas de #12,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#13,1,nivel_1->nivel_2,1 subsidiarias directas de #13,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#53,1,nivel_1->nivel_2,1 subsidiarias directas de #53,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#69,1,nivel_1->nivel_2,1 subsidiarias directas de #69,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#98,1,nivel_1->nivel_2,1 subsidiarias directas de #98,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#113,1,nivel_1->nivel_2,1 subsidiarias directas de #113,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#130,1,nivel_1->nivel_2,1 subsidiarias directas de #130,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#219,1,nivel_1->nivel_2,1 subsidiarias directas de #219,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#228,1,nivel_1->nivel_2,1 subsidiarias directas de #228,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#241,1,nivel_1->nivel_2,1 subsidiarias directas de #241,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#263,1,nivel_1->nivel_2,1 subsidiarias directas de #263,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#313,1,nivel_1->nivel_2,1 subsidiarias directas de #313,1,1
+QU0033,KH0034,1,False,D1b,colgante_igual_subsidiarias,#390,1,nivel_1->nivel_2,1 subsidiarias directas de #390,1,1
+QU0033,KH0034,1,False,D2,par_cierre_top10,#48/#303,10,top_10_pct,2 cuerdas iguales en el top 10% (15 mayores),10/10,2
+QU0035,KH0036,1,False,D2,subtotal_grupo_repetido,G1004181(#7..#9) = G1004183(#13..#15),18,"G1004181,G1004183",2 grupos completos suman 18,7+9+2 == 5+3+10,2
+QU0035,KH0036,1,False,D2,par_cierre_top10,#15/#18,10,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),10/10,2
+QU0037,KH0038,1,False,D1a,tramo_anterior,#5,60,G1004194,cuerdas #3..#4 (antes),36+24,2
+QU0041,KH0042,1,False,D1a,grupo_okr,#32,20,G1012489,grupo G1012483 (#1..#5),6+3+7+3+1,5
+QU0041,KH0042,1,False,D1a,tramo_anterior,#33,70,G1012489,cuerdas #31..#32 (antes),50+20,2
+QU0041,KH0042,1,False,D1a,grupo_okr,#65,18,G1012494,grupo G1012484 (#6..#10),5+4+5+2+2,5
+QU0041,KH0042,1,False,D1a,tramo_anterior,#68,30,G1012494,cuerdas #64..#67 (antes),4+18+3+5,4
+QU0041,KH0042,1,False,D1a,grupo_okr,#87,40,G1012496,grupo G1012495 (#74..#83),3+1+3+1+6+6+1+9+2+8,10
+QU0041,KH0042,1,False,D1a,grupo_okr,#92,40,G1012497,grupo G1012495 (#74..#83),3+1+3+1+6+6+1+9+2+8,10
+QU0041,KH0042,1,False,D1a,grupo_okr,#98,20,G1012498,grupo G1012483 (#1..#5),6+3+7+3+1,5
+QU0041,KH0042,1,False,D1b,colgante_igual_subsidiarias,#80,1,nivel_1->nivel_2,1 subsidiarias directas de #80,1,1
+QU0041,KH0042,1,False,D2,subtotal_igual_cuerda,#32 (G1012489),20,G1012483,G1012483 (#1..#5),6+3+7+3+1,5
+QU0041,KH0042,1,False,D2,subtotal_igual_cuerda,#65 (G1012494),18,G1012484,G1012484 (#6..#10),5+4+5+2+2,5
+QU0041,KH0042,1,False,D2,subtotal_igual_cuerda,#87 (G1012496),40,G1012495,G1012495 (#74..#83),3+1+3+1+6+6+1+9+2+8,10
+QU0041,KH0042,1,False,D2,par_cierre_top10,#85/#89,125,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),125/125,2
+QU0046,KH0047,1,False,D1a,tramo_anterior,#8,88,G1006241,cuerdas #6..#7 (antes),8+80,2
+QU0046,KH0047,1,False,D1a,tramo_posterior,#39,20,G1006243,cuerdas #40..#41 (después),10+10,2
+QU0046,KH0047,1,False,D1a,tramo_posterior,#44,30,G1006244,cuerdas #45..#46 (después),20+10,2
+QU0046,KH0047,1,False,D1a,tramo_posterior,#45,20,G1006244,cuerdas #46..#47 (después),10+10,2
+QU0046,KH0047,1,False,D2,par_cierre_top10,#2/#7,80,top_10_pct,2 cuerdas iguales en el top 10% (6 mayores),80/80,2
+QU0049,KH0050,1,False,D1a,tramo_posterior,#1,28,G1006030,cuerdas #2..#8 (después),7+6+1+3+6+2+3,7
+QU0049,KH0050,1,False,D1a,grupo_okr,#33,11,G1006040,grupo G1006032 (#6..#8),6+2+3,3
+QU0049,KH0050,1,False,D2,subtotal_igual_cuerda,#33 (G1006040),11,G1006032,G1006032 (#6..#8),6+2+3,3
+QU0051,KH0052,1,False,D1b,colgante_igual_subsidiarias,#9,1,nivel_1->nivel_2,1 subsidiarias directas de #9,1,1
+QU0051,KH0052,1,False,D1b,colgante_igual_subsidiarias,#23,7,nivel_1->nivel_2,2 subsidiarias directas de #23,3+4,2
+QU0052,KH0053,1,False,D2,par_cierre_top10,#6/#7,300,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),300/300,2
+QU0054,KH0055,1,False,D1a,tramo_posterior,#18,20,G1012944,cuerdas #19..#24 (después),4+2+1+11+2,5
+QU0054,KH0055,1,False,D1a,tramo_anterior,#61,16,G1012956,cuerdas #59..#60 (antes),10+6,2
+QU0054,KH0055,1,False,D1a,tramo_anterior,#68,25,G1012958,cuerdas #62..#67 (antes),7+4+1+11+2,5
+QU0054,KH0055,1,False,D1a,tramo_anterior,#87,22,G1012964,cuerdas #80..#86 (antes),6+2+8+1+3+2,6
+QU0054,KH0055,1,False,D1a,tramo_anterior,#89,29,G1012964,cuerdas #87..#88 (antes),22+7,2
+QU0054,KH0055,1,False,D1b,colgante_igual_subsidiarias,#3,43,nivel_1->nivel_2,3 subsidiarias directas de #3,2+4+37,3
+QU0054,KH0055,1,False,D1b,colgante_igual_subsidiarias,#31,3,nivel_1->nivel_2,1 subsidiarias directas de #31,3,1
+QU0054,KH0055,1,False,D2,subtotal_grupo_repetido,G1012942(#8..#13) = G1012960(#72..#77),40,"G1012942,G1012960",2 grupos completos suman 40,1+8+7+17+4+3 == 1+14+7+14+2+2,2
+QU0055,KH0056,1,False,D1a,tramo_posterior,#28,44,G1005994,cuerdas #29..#30 (después),26+18,2
+QU0055,KH0056,1,False,D1b,colgante_igual_subsidiarias,#3,10,nivel_1->nivel_2,1 subsidiarias directas de #3,10,1
+QU0056,KH0057,1,False,D1a,grupo_okr,#12,16,G1018545,grupo G1018549 (#21..#22),4+12,2
+QU0056,KH0057,1,False,D1a,grupo_okr,#18,11,G1018547,grupo G1018565 (#66..#68),6+2+3,3
+QU0056,KH0057,1,False,D1a,tramo_anterior,#22,12,G1018549,cuerdas #20..#21 (antes),8+4,2
+QU0056,KH0057,1,False,D1a,grupo_okr,#38,11,G1018556,grupo G1018565 (#66..#68),6+2+3,3
+QU0056,KH0057,1,False,D2,subtotal_igual_cuerda,#12 (G1018545),16,G1018549,G1018549 (#21..#22),4+12,2
+QU0056,KH0057,1,False,D2,subtotal_igual_cuerda,#22 (G1018549),12,G1018560,G1018560 (#52..#53),2+10,2
+QU0056,KH0057,1,False,D2,subtotal_igual_cuerda,#18 (G1018547),11,G1018565,G1018565 (#66..#68),6+2+3,3
+QU0057,KH0058,1,False,D1a,tramo_anterior,#13,49,G1018455,cuerdas #11..#12 (antes),28+21,2
+QU0057,KH0058,1,False,D1a,tramo_anterior,#17,75,G1018456,cuerdas #14..#16 (antes),37+30+8,3
+QU0057,KH0058,1,False,D1a,tramo_posterior,#74,87,G1018463,cuerdas #75..#81 (después),7+14+8+12+19+15+12,7
+QU0057,KH0058,1,False,D1b,colgante_igual_subsidiarias,#71,12,nivel_1->nivel_2,1 subsidiarias directas de #71,12,1
+QU0058,KH0059,1,False,D1a,tramo_anterior,#18,16,G1006134,cuerdas #11..#17 (antes),2+4+1+6+1+1+1,7
+QU0058,KH0059,1,False,D1a,tramo_anterior,#30,15,G1006137,cuerdas #24..#29 (antes),4+1+7+1+1+1,6
+QU0058,KH0059,1,False,D2,subtotal_igual_cuerda,#30 (G1006137),15,G1006142,G1006142 (#49..#52),1+7+3+4,4
+QU0058,KH0059,1,False,D2,par_cierre_top10,#22/#34,13,top_10_pct,2 cuerdas iguales en el top 10% (5 mayores),13/13,2
+QU0059,KH0060,1,False,D1b,colgante_igual_subsidiarias,#33,1,nivel_1->nivel_2,1 subsidiarias directas de #33,1,1
+QU0059,KH0060,1,False,D1b,colgante_igual_subsidiarias,#34,2,nivel_1->nivel_2,1 subsidiarias directas de #34,2,1
+QU0059,KH0060,1,False,D1b,colgante_igual_subsidiarias,#61,3,nivel_1->nivel_2,2 subsidiarias directas de #61,2+1,2
+QU0060,KH0061,1,False,D1b,colgante_igual_subsidiarias,#248,10,nivel_1->nivel_2,1 subsidiarias directas de #248,10,1
+QU0060,KH0061,1,False,D1b,colgante_igual_subsidiarias,#272,6,nivel_1->nivel_2,1 subsidiarias directas de #272,6,1
+QU0060,KH0061,1,False,D2,par_cierre_top10,#77/#204,1000,top_10_pct,2 cuerdas iguales en el top 10% (12 mayores),1000/1000,2
+QU0061,KH0062,1,False,D1b,colgante_igual_subsidiarias,#16,1,nivel_1->nivel_2,1 subsidiarias directas de #16,1,1
+QU0062,KH0063,1,False,D1b,colgante_igual_subsidiarias,#5,1,nivel_1->nivel_2,1 subsidiarias directas de #5,1,1
+QU0064,KH0065,1,False,D1a,tramo_anterior,#14,40,G1005417,cuerdas #12..#13 (antes),20+20,2
+QU0067,KH0068,1,False,D1a,grupo_okr,#152,53,G1015207,grupo G1015201 (#105..#111),2+5+7+10+11+13+5,7
+QU0067,KH0068,1,False,D1b,colgante_igual_subsidiarias,#384,1,nivel_1->nivel_2,1 subsidiarias directas de #384,1,1
+QU0067,KH0068,1,False,D2,subtotal_igual_cuerda,#152 (G1015207),53,G1015201,G1015201 (#105..#111),2+5+7+10+11+13+5,7
+QU0067,KH0068,1,False,D2,par_cierre_top10,#16/#155,38,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),38/38,2
+QU0067,KH0068,1,False,D2,par_cierre_top10,#15/#150,23,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),23/23,2
+QU0067,KH0068,1,False,D2,par_cierre_top10,#7/#17/#110,13,top_10_pct,3 cuerdas iguales en el top 10% (16 mayores),13/13/13,3
+QU0069,KH0070,1,False,D2,par_cierre_top10,#1/#6,13,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),13/13,2
+QU0072,KH0073,1,False,D1b,colgante_igual_subsidiarias,#14,10,nivel_1->nivel_2,1 subsidiarias directas de #14,10,1
+QU0072,KH0073,1,False,D2,subtotal_grupo_repetido,G1005392(#7..#8) = G1005395(#13..#14),17,"G1005392,G1005395",2 grupos completos suman 17,6+11 == 7+10,2
+QU0073,KH0075,2,False,D1a,tramo_anterior,#20,70,G1006096,cuerdas #15..#19 (antes),28+1+15+14+12,5
+QU0073,KH0075,2,False,D2,par_cierre_top10,#4/#23,72,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),72/72,2
+QU0076,KH0079,1,False,D1a,grupo_okr,#33,40,G1013530,grupo G1013565 (#136..#143),5+5+5+5+5+5+5+5,8
+QU0076,KH0079,1,False,D1a,grupo_okr,#34,40,G1013530,grupo G1013565 (#136..#143),5+5+5+5+5+5+5+5,8
+QU0076,KH0079,1,False,D1a,grupo_okr,#35,40,G1013530,grupo G1013565 (#136..#143),5+5+5+5+5+5+5+5,8
+QU0076,KH0079,1,False,D1a,grupo_okr,#38,40,G1013533,grupo G1013565 (#136..#143),5+5+5+5+5+5+5+5,8
+QU0076,KH0079,1,False,D1a,grupo_okr,#39,40,G1013533,grupo G1013565 (#136..#143),5+5+5+5+5+5+5+5,8
+QU0076,KH0079,1,False,D1a,tramo_posterior,#90,13,G1013551,cuerdas #91..#92 (después),7+6,2
+QU0076,KH0079,1,False,D1a,grupo_okr,#105,25,G1013557,grupo G1013539 (#51..#54),6+7+6+6,4
+QU0076,KH0079,1,False,D1a,grupo_okr,#106,25,G1013557,grupo G1013539 (#51..#54),6+7+6+6,4
+QU0076,KH0079,1,False,D1a,grupo_okr,#107,25,G1013557,grupo G1013539 (#51..#54),6+7+6+6,4
+QU0076,KH0079,1,False,D1a,grupo_okr,#108,25,G1013557,grupo G1013539 (#51..#54),6+7+6+6,4
+QU0076,KH0079,1,False,D1a,grupo_okr,#120,32,G1013560,grupo G1013558 (#109..#116),4+4+4+4+4+4+4+4,8
+QU0076,KH0079,1,False,D1a,grupo_okr,#124,32,G1013560,grupo G1013558 (#109..#116),4+4+4+4+4+4+4+4,8
+QU0076,KH0079,1,False,D1a,grupo_okr,#129,14,G1013562,grupo G1013521 (#22..#23),6+8,2
+QU0076,KH0079,1,False,D1a,grupo_okr,#134,14,G1013564,grupo G1013521 (#22..#23),6+8,2
+QU0076,KH0079,1,False,D1a,tramo_anterior,#145,25,G1013567,cuerdas #139..#143 (antes),5+5+5+5+5,5
+QU0076,KH0079,1,False,D1a,grupo_okr,#146,25,G1013567,grupo G1013539 (#51..#54),6+7+6+6,4
+QU0076,KH0079,1,False,D1a,grupo_okr,#149,25,G1013567,grupo G1013539 (#51..#54),6+7+6+6,4
+QU0076,KH0079,1,False,D1a,grupo_okr,#150,25,G1013567,grupo G1013539 (#51..#54),6+7+6+6,4
+QU0076,KH0079,1,False,D1a,grupo_okr,#151,25,G1013567,grupo G1013539 (#51..#54),6+7+6+6,4
+QU0076,KH0079,1,False,D1a,tramo_posterior,#152,25,G1013567,cuerdas #154..#157 (después),6+6+7+6,4
+QU0076,KH0079,1,False,D2,subtotal_grupo_repetido,G1013555(#100..#103) = G1013557(#105..#108),100,"G1013555,G1013557",2 grupos completos suman 100,28+28+29+15 == 25+25+25+25,2
+QU0076,KH0079,1,False,D2,subtotal_grupo_repetido,G1013518(#14..#16) = G1013536(#42..#45),55,"G1013518,G1013536",2 grupos completos suman 55,16+15+24 == 13+17+8+17,2
+QU0076,KH0079,1,False,D2,subtotal_grupo_repetido,G1013549(#82..#85) = G1013551(#87..#90) = G1013564(#132..#135),52,"G1013549,G1013551,G1013564",3 grupos completos suman 52,13+13+13+13 == 13+13+13+13 == 13+13+14+12,3
+QU0076,KH0079,1,False,D2,subtotal_grupo_repetido,G1013543(#64..#67) = G1013545(#69..#72),51,"G1013543,G1013545",2 grupos completos suman 51,15+15+15+6 == 13+13+12+13,2
+QU0076,KH0079,1,False,D2,subtotal_grupo_repetido,G1013546(#73..#76) = G1013548(#78..#81) = G1013569(#154..#161),50,"G1013546,G1013548,G1013569",3 grupos completos suman 50,13+13+13+11 == 13+12+13+12 == 6+6+7+6+6+6+7+6,3
+QU0076,KH0079,1,False,D2,subtotal_grupo_repetido,G1013558(#109..#116) = G1013571(#163..#170),32,"G1013558,G1013571",2 grupos completos suman 32,4+4+4+4+4+4+4+4 == 4+4+4+4+4+4+4+4,2
+QU0076,KH0079,1,False,D2,subtotal_grupo_repetido,G1013539(#51..#54) = G1013540(#55..#58) = G1013542(#60..#63) = G1013552(#91..#94) = G1013554(#96..#99),25,"G1013539,G1013540,G1013542,G1013552,G1013554",5 grupos completos suman 25,6+7+6+6 == 6+6+7+6 == 6+6+7+6 == 7+6+6+6 == 7+6+6+6,5
+QU0076,KH0079,1,False,D2,subtotal_igual_cuerda,#129 (G1013562),14,G1013521,G1013521 (#22..#23),6+8,2
+QU0076,KH0079,1,False,D2,subtotal_igual_cuerda,#105 (G1013557),25,G1013539,G1013539 (#51..#54),6+7+6+6,4
+QU0076,KH0079,1,False,D2,subtotal_igual_cuerda,#105 (G1013557),25,G1013540,G1013540 (#55..#58),6+6+7+6,4
+QU0076,KH0079,1,False,D2,subtotal_igual_cuerda,#105 (G1013557),25,G1013542,G1013542 (#60..#63),6+6+7+6,4
+QU0076,KH0079,1,False,D2,subtotal_igual_cuerda,#105 (G1013557),25,G1013552,G1013552 (#91..#94),7+6+6+6,4
+QU0076,KH0079,1,False,D2,subtotal_igual_cuerda,#105 (G1013557),25,G1013554,G1013554 (#96..#99),7+6+6+6,4
+QU0076,KH0079,1,False,D2,subtotal_igual_cuerda,#120 (G1013560),32,G1013558,G1013558 (#109..#116),4+4+4+4+4+4+4+4,8
+QU0076,KH0079,1,False,D2,subtotal_igual_cuerda,#33 (G1013530),40,G1013565,G1013565 (#136..#143),5+5+5+5+5+5+5+5,8
+QU0076,KH0079,1,False,D2,subtotal_igual_cuerda,#120 (G1013560),32,G1013571,G1013571 (#163..#170),4+4+4+4+4+4+4+4,8
+QU0076,KH0079,1,False,D2,par_cierre_top10,#33/#34/#35/#38/#39,40,top_10_pct,5 cuerdas iguales en el top 10% (14 mayores),40/40/40/40/40,5
+QU0076,KH0079,1,False,D2,par_cierre_top10,#120/#124,32,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),32/32,2
+QU0076,KH0079,1,False,D2,par_cierre_top10,#122/#123/#125/#147,31,top_10_pct,4 cuerdas iguales en el top 10% (14 mayores),31/31/31/31,4
+QU0077,KH0080,1,False,D1a,tramo_anterior,#116,98,G1013586,cuerdas #112..#115 (antes),54+14+13+17,4
+QU0077,KH0080,1,False,D1a,tramo_anterior,#130,31,G1013591,cuerdas #127..#128 (antes),28+3,2
+QU0077,KH0080,1,False,D2,subtotal_igual_cuerda,#116 (G1013586),98,G1013585,G1013585 (#112..#115),54+14+13+17,4
+QU0078,KH0081,1,False,D1a,tramo_posterior,#78,39,G1019736,cuerdas #79..#80 (después),25+14,2
+QU0078,KH0081,1,False,D1a,tramo_posterior,#90,73,G1019738,cuerdas #91..#95 (después),13+15+17+14+14,5
+QU0078,KH0081,1,False,D1a,grupo_okr,#126,253,G1019743,grupo G1019748 (#154..#160),100+24+40+19+15+50+5,7
+QU0078,KH0081,1,False,D1a,grupo_okr,#163,68,G1019749,grupo G1019732 (#52..#54),33+23+12,3
+QU0078,KH0081,1,False,D1a,grupo_okr,#211,68,G1019756,grupo G1019732 (#52..#54),33+23+12,3
+QU0078,KH0081,1,False,D2,subtotal_igual_cuerda,#163 (G1019749),68,G1019732,G1019732 (#52..#54),33+23+12,3
+QU0078,KH0081,1,False,D2,subtotal_igual_cuerda,#126 (G1019743),253,G1019748,G1019748 (#154..#160),100+24+40+19+15+50+5,7
+QU0079,KH0082,1,False,D1b,colgante_igual_subsidiarias,#207,4,nivel_1->nivel_2,2 subsidiarias directas de #207,2+2,2
+QU0079,KH0082,1,False,D1b,colgante_igual_subsidiarias,#1362,13,nivel_1->nivel_2,1 subsidiarias directas de #1362,13,1
+QU0079,KH0082,1,False,D2,par_cierre_top10,#198/#1138,120,top_10_pct,2 cuerdas iguales en el top 10% (28 mayores),120/120,2
+QU0079,KH0082,1,False,D2,par_cierre_top10,#1110/#1126,100,top_10_pct,2 cuerdas iguales en el top 10% (28 mayores),100/100,2
+QU0081,KH0084,1,False,D1b,colgante_igual_subsidiarias,#30,2,nivel_1->nivel_2,2 subsidiarias directas de #30,1+1,2
+QU0081,KH0084,1,False,D1b,colgante_igual_subsidiarias,#54,2,nivel_1->nivel_2,2 subsidiarias directas de #54,1+1,2
+QU0081,KH0084,1,False,D1b,colgante_igual_subsidiarias,#89,1,nivel_1->nivel_2,1 subsidiarias directas de #89,1,1
+QU0081,KH0084,1,False,D1b,colgante_igual_subsidiarias,#90,4,nivel_1->nivel_2,3 subsidiarias directas de #90,1+2+1,3
+QU0084,KH0087,1,False,D1a,grupo_okr,#61,10,G1013373,grupo G1013378 (#84..#88),1+3+3+1+2,5
+QU0084,KH0087,1,False,D2,subtotal_igual_cuerda,#61 (G1013373),10,G1013378,G1013378 (#84..#88),1+3+3+1+2,5
+QU0085,KH0088,1,False,D2,par_cierre_top10,#2/#5,30,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),30/30,2
+QU0085,KH0088,1,False,D2,par_cierre_top10,#4/#109,27,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),27/27,2
+QU0087,KH0090,1,False,D1a,tramo_posterior,#16,10,G1006068,cuerdas #17..#20 (después),1+3+3+3,4
+QU0087,KH0090,1,False,D2,subtotal_grupo_repetido,G1006065(#1..#4) = G1006072(#27..#29),12,"G1006065,G1006072",2 grupos completos suman 12,1+3+2+6 == 3+2+7,2
+QU0087,KH0090,1,False,D2,subtotal_igual_cuerda,#16 (G1006068),10,G1006069,G1006069 (#17..#20),1+3+3+3,4
+QU0089,KH0092,1,False,D1a,tramo_anterior,#10,10,G1013005,cuerdas #8..#9 (antes),3+7,2
+QU0089,KH0092,1,False,D2,subtotal_grupo_repetido,G1013014(#56..#58) = G1013015(#59..#61),13,"G1013014,G1013015",2 grupos completos suman 13,4+5+4 == 4+5+4,2
+QU0089,KH0092,1,False,D2,par_cierre_top10,#3/#10,10,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),10/10,2
+QU0090,KH0093,1,False,D1a,tramo_posterior,#5,41,G1006074,cuerdas #6..#13 (después),10+6+3+1+6+6+5+4,8
+QU0090,KH0093,1,False,D1a,tramo_posterior,#6,10,G1006074,cuerdas #7..#9 (después),6+3+1,3
+QU0090,KH0093,1,False,D1b,colgante_igual_subsidiarias,#2,70,nivel_1->nivel_2,2 subsidiarias directas de #2,60+10,2
+QU0090,KH0093,1,False,D1b,colgante_igual_subsidiarias,#10,6,nivel_1->nivel_2,4 subsidiarias directas de #10,3+1+1+1,4
+QU0090,KH0093,1,False,D1b,colgante_igual_subsidiarias,#11,6,nivel_1->nivel_2,1 subsidiarias directas de #11,6,1
+QU0094,KH0097,1,False,D1a,tramo_anterior,#193,32,G1012930,cuerdas #191..#192 (antes),10+22,2
+QU0094,KH0097,1,False,D1a,tramo_anterior,#222,22,G1012932,cuerdas #220..#221 (antes),10+12,2
+QU0094,KH0097,1,False,D2,par_cierre_top10,#112/#123,1087,top_10_pct,2 cuerdas iguales en el top 10% (26 mayores),1087/1087,2
+QU0094,KH0097,1,False,D2,par_cierre_top10,#26/#64/#100,1078,top_10_pct,3 cuerdas iguales en el top 10% (26 mayores),1078/1078/1078,3
+QU0096,KH0099,1,False,D2,par_cierre_top10,#18/#40,340,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),340/340,2
+QU0097,KH0100,1,False,D1a,tramo_anterior,#39,23,G1008547,cuerdas #36..#38 (antes),9+4+10,3
+QU0097,KH0100,1,False,D1a,tramo_posterior,#72,220,G1008547,cuerdas #73..#74 (después),10+210,2
+QU0097,KH0100,1,False,D1b,colgante_igual_subsidiarias,#7,10,nivel_1->nivel_2,1 subsidiarias directas de #7,10,1
+QU0097,KH0100,1,False,D2,par_cierre_top10,#32/#66,310,top_10_pct,2 cuerdas iguales en el top 10% (9 mayores),310/310,2
+QU0097,KH0100,1,False,D2,par_cierre_top10,#52/#72,220,top_10_pct,2 cuerdas iguales en el top 10% (9 mayores),220/220,2
+QU0098,KH0101,1,False,D1a,grupo_okr,#5,14,G1008578,grupo G1008591 (#55..#58),4+4+4+2,4
+QU0098,KH0101,1,False,D1a,grupo_okr,#8,10,G1008579,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,grupo_okr,#12,10,G1008580,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,grupo_okr,#16,10,G1008581,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,grupo_okr,#20,10,G1008582,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,grupo_okr,#24,10,G1008583,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,grupo_okr,#28,10,G1008584,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,grupo_okr,#32,10,G1008585,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,grupo_okr,#36,10,G1008586,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,grupo_okr,#40,10,G1008587,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,grupo_okr,#44,10,G1008588,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,grupo_okr,#48,10,G1008589,grupo G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D1a,tramo_anterior,#53,27,G1008590,cuerdas #50..#52 (antes),1+2+24,3
+QU0098,KH0101,1,False,D1a,tramo_posterior,#54,14,G1008590,cuerdas #55..#58 (después),4+4+4+2,4
+QU0098,KH0101,1,False,D1b,colgante_igual_subsidiarias,#26,1,nivel_1->nivel_2,1 subsidiarias directas de #26,1,1
+QU0098,KH0101,1,False,D1b,colgante_igual_subsidiarias,#49,2,nivel_1->nivel_2,1 subsidiarias directas de #49,2,1
+QU0098,KH0101,1,False,D1b,colgante_igual_subsidiarias,#50,1,nivel_1->nivel_2,1 subsidiarias directas de #50,1,1
+QU0098,KH0101,1,False,D2,subtotal_grupo_repetido,G1008580(#12..#15) = G1008585(#32..#35),16,"G1008580,G1008585",2 grupos completos suman 16,10+3+1+2 == 10+3+1+2,2
+QU0098,KH0101,1,False,D2,subtotal_grupo_repetido,G1008579(#8..#11) = G1008581(#16..#19) = G1008582(#20..#23) = G1008583(#24..#27) = G1008584(#28..#31) = G1008586(#36..#39) = G1008587(#40..#43) = G1008588(#44..#47) = G1008589(#48..#51),15,"G1008579,G1008581,G1008582,G1008583,G1008584,G1008586,G1008587,G1008588,G1008589",9 grupos completos suman 15,10+2+1+2 == 10+2+1+2 == 10+2+1+2 == 10+2+1+2 == 10+2+1+2 == 10+2+1+2 == 10+2+1+2 == 10+2+1+2 == 10+2+1+2,9
+QU0098,KH0101,1,False,D2,subtotal_igual_cuerda,#5 (G1008578),14,G1008591,G1008591 (#55..#58),4+4+4+2,4
+QU0098,KH0101,1,False,D2,subtotal_igual_cuerda,#8 (G1008579),10,G1008599,G1008599 (#80..#82),4+4+2,3
+QU0098,KH0101,1,False,D2,par_cierre_top10,#4/#52,24,top_10_pct,2 cuerdas iguales en el top 10% (8 mayores),24/24,2
+QU0098,KH0101,1,False,D2,par_cierre_top10,#5/#54,14,top_10_pct,2 cuerdas iguales en el top 10% (8 mayores),14/14,2
+QU0100,KH0103,1,False,D1a,grupo_okr,#2,110,G1006219,grupo G1006224 (#44..#46),30+40+40,3
+QU0100,KH0103,1,False,D2,subtotal_igual_cuerda,#2 (G1006219),110,G1006224,G1006224 (#44..#46),30+40+40,3
+QU0101,KH0104,1,False,D1a,tramo_posterior,#7,50,G1008556,cuerdas #8..#9 (después),30+20,2
+QU0101,KH0104,1,False,D1a,tramo_anterior,#47,21,G1008568,cuerdas #40..#46 (antes),1+1+1+2+1+2+13,7
+QU0101,KH0104,1,False,D1a,tramo_anterior,#84,17,G1008575,cuerdas #82..#83 (antes),6+11,2
+QU0101,KH0104,1,False,D1a,tramo_anterior,#89,116,G1008576,cuerdas #77..#88 (antes),25+9+10+9+7+6+11+17+6+4+5+7,12
+QU0101,KH0104,1,False,D2,subtotal_igual_cuerda,#47 (G1008568),21,G1008571,G1008571 (#60..#65),5+3+3+2+3+5,6
+QU0101,KH0104,1,False,D2,par_cierre_top10,#6/#7,50,top_10_pct,2 cuerdas iguales en el top 10% (8 mayores),50/50,2
+QU0102,KH0105,1,False,D1a,tramo_posterior,#19,45,G1006231,cuerdas #20..#23 (después),9+6+13+17,4
+QU0103,KH0106,1,False,D1a,tramo_anterior,#23,10,G1013352,cuerdas #21..#22 (antes),5+5,2
+QU0103,KH0106,1,False,D1a,tramo_posterior,#42,11,G1013354,cuerdas #43..#45 (después),4+3+4,3
+QU0105,KH0108,1,False,D1a,tramo_posterior,#19,25,G1008616,cuerdas #20..#23 (después),9+2+3+11,4
+QU0105,KH0108,1,False,D1a,tramo_anterior,#103,11,G1008619,cuerdas #101..#102 (antes),4+7,2
+QU0105,KH0108,1,False,D1a,tramo_anterior,#114,40,G1008620,cuerdas #111..#113 (antes),8+15+17,3
+QU0105,KH0108,1,False,D2,par_cierre_top10,#44/#57,110,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),110/110,2
+QU0105,KH0108,1,False,D2,par_cierre_top10,#27/#114,40,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),40/40,2
+QU0108,KH0111,1,False,D1b,colgante_igual_subsidiarias,#77,2,nivel_1->nivel_2,1 subsidiarias directas de #77,2,1
+QU0110,KH0113,1,False,D1a,tramo_posterior,#1,259,G1001881,cuerdas #2..#7 (después),81+38+31+42+31+36,6
+QU0110,KH0113,1,False,D1a,grupo_okr,#4,31,G1001882,grupo G1001885 (#27..#36),5+4+2+2+2+1+4+3+2+6,10
+QU0110,KH0113,1,False,D1a,grupo_okr,#5,42,G1001882,grupo G1001886 (#37..#45),7+4+7+5+3+3+4+2+7,9
+QU0110,KH0113,1,False,D1a,grupo_okr,#6,31,G1001882,grupo G1001885 (#27..#36),5+4+2+2+2+1+4+3+2+6,10
+QU0110,KH0113,1,False,D1a,grupo_okr,#7,36,G1001882,grupo G1001888 (#56..#63),3+9+1+3+5+8+5+2,8
+QU0110,KH0113,1,False,D1a,tramo_posterior,#14,11,G1001883,cuerdas #15..#16 (después),6+5,2
+QU0110,KH0113,1,False,D2,subtotal_igual_cuerda,#1 (G1001881),259,G1001882,G1001882 (#2..#7),81+38+31+42+31+36,6
+QU0110,KH0113,1,False,D2,subtotal_igual_cuerda,#4 (G1001882),31,G1001885,G1001885 (#27..#36),5+4+2+2+2+1+4+3+2+6,10
+QU0110,KH0113,1,False,D2,subtotal_igual_cuerda,#5 (G1001882),42,G1001886,G1001886 (#37..#45),7+4+7+5+3+3+4+2+7,9
+QU0110,KH0113,1,False,D2,subtotal_igual_cuerda,#7 (G1001882),36,G1001888,G1001888 (#56..#63),3+9+1+3+5+8+5+2,8
+QU0112,KH0115,1,False,D1a,tramo_anterior,#15,120,G1001909,cuerdas #13..#14 (antes),60+60,2
+QU0113,KH0116,1,False,D1a,grupo_okr,#8,50,G1002003,grupo G1002002 (#1..#3),10+20+20,3
+QU0113,KH0116,1,False,D1a,grupo_okr,#9,50,G1002003,grupo G1002002 (#1..#3),10+20+20,3
+QU0113,KH0116,1,False,D1a,grupo_okr,#10,50,G1002003,grupo G1002002 (#1..#3),10+20+20,3
+QU0113,KH0116,1,False,D1a,grupo_okr,#12,50,G1002003,grupo G1002002 (#1..#3),10+20+20,3
+QU0113,KH0116,1,False,D2,subtotal_igual_cuerda,#8 (G1002003),50,G1002002,G1002002 (#1..#3),10+20+20,3
+QU0113,KH0116,1,False,D2,par_cierre_top10,#15/#16,60,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),60/60,2
+QU0117,KH0120,1,False,D1a,tramo_posterior,#10,423,G1002064,cuerdas #11..#13 (después),23+200+200,3
+QU0118,KH0121,1,False,D1a,tramo_anterior,#28,80,G1002061,cuerdas #24..#27 (antes),10+10+10+50,4
+QU0119,KH0122,1,False,D1b,colgante_igual_subsidiarias,#11,5,nivel_1->nivel_2,1 subsidiarias directas de #11,5,1
+QU0120,KH0123,1,False,D1a,tramo_posterior,#123,110,G1002127,cuerdas #124..#125 (después),90+20,2
+QU0120,KH0123,1,False,D1a,tramo_anterior,#165,200,G1002136,cuerdas #163..#164 (antes),100+100,2
+QU0120,KH0123,1,False,D1a,tramo_posterior,#170,300,G1002137,cuerdas #171..#173 (después),100+100+100,3
+QU0120,KH0123,1,False,D1a,tramo_anterior,#175,200,G1002138,cuerdas #173..#174 (antes),100+100,2
+QU0120,KH0123,1,False,D1a,tramo_anterior,#181,200,G1002139,cuerdas #179..#180 (antes),100+100,2
+QU0120,KH0123,1,False,D1a,tramo_anterior,#230,200,G1002154,cuerdas #228..#229 (antes),140+60,2
+QU0120,KH0123,1,False,D2,subtotal_grupo_repetido,G1002104(#5..#9) = G1002105(#10..#14),682,"G1002104,G1002105",2 grupos completos suman 682,100+213+125+104+140 == 100+213+125+104+140,2
+QU0120,KH0123,1,False,D2,subtotal_grupo_repetido,G1002125(#109..#113) = G1002126(#114..#118),570,"G1002125,G1002126",2 grupos completos suman 570,90+200+120+40+120 == 90+200+120+40+120,2
+QU0120,KH0123,1,False,D2,subtotal_grupo_repetido,G1002157(#242..#245) = G1002159(#250..#253) = G1002160(#254..#257),520,"G1002157,G1002159,G1002160",3 grupos completos suman 520,70+200+100+150 == 70+100+200+150 == 70+100+200+150,3
+QU0120,KH0123,1,False,D2,subtotal_grupo_repetido,G1002149(#219..#220) = G1002152(#225..#226),240,"G1002149,G1002152",2 grupos completos suman 240,140+100 == 130+110,2
+QU0120,KH0123,1,False,D2,par_cierre_top10,#86/#160/#170/#213,300,top_10_pct,4 cuerdas iguales en el top 10% (23 mayores),300/300/300/300,4
+QU0120,KH0123,1,False,D2,par_cierre_top10,#6/#11/#16,213,top_10_pct,3 cuerdas iguales en el top 10% (23 mayores),213/213/213,3
+QU0120,KH0123,1,False,D2,par_cierre_top10,#262/#265/#268/#272/#274/#277/#280,202,top_10_pct,7 cuerdas iguales en el top 10% (23 mayores),202/202/202/202/202/202/202,7
+QU0120,KH0123,1,False,D2,par_cierre_top10,#248/#252/#256,200,top_10_pct,3 cuerdas iguales en el top 10% (23 mayores),200/200/200,3
+QU0124,KH0127,1,False,D1a,tramo_anterior,#64,49,G1002198,cuerdas #62..#63 (antes),28+21,2
+QU0124,KH0127,1,False,D1a,tramo_posterior,#82,256,G1002200,cuerdas #83..#85 (después),93+80+83,3
+QU0125,KH0128,1,False,D1a,tramo_anterior,#129,21,G1002269,cuerdas #126..#128 (antes),4+6+11,3
+QU0125,KH0128,1,False,D1a,tramo_posterior,#152,20,G1002269,cuerdas #153..#154 (después),10+10,2
+QU0125,KH0128,1,False,D1a,tramo_posterior,#317,20,G1002270,cuerdas #318..#319 (después),10+10,2
+QU0125,KH0128,1,False,D1b,colgante_igual_subsidiarias,#289,10,nivel_1->nivel_2,1 subsidiarias directas de #289,10,1
+QU0125,KH0128,1,False,D2,par_cierre_top10,#66/#68,231,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),231/231,2
+QU0125,KH0128,1,False,D2,par_cierre_top10,#161/#162,223,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),223/223,2
+QU0125,KH0128,1,False,D2,par_cierre_top10,#321/#324,200,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),200/200,2
+QU0126,KH0129,1,False,D2,par_cierre_top10,#1/#2,663,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),663/663,2
+QU0134,KH0137,1,False,D1a,tramo_anterior,#70,20,G1002363,cuerdas #68..#69 (antes),10+10,2
+QU0134,KH0137,1,False,D1b,colgante_igual_subsidiarias,#53,15,nivel_1->nivel_2,1 subsidiarias directas de #53,15,1
+QU0135,KH0138,1,False,D1a,tramo_anterior,#16,20,G1002471,cuerdas #14..#15 (antes),10+10,2
+QU0138,KH0141,1,False,D1a,tramo_anterior,#97,60,G1002525,cuerdas #95..#96 (antes),20+40,2
+QU0138,KH0141,1,False,D2,subtotal_grupo_repetido,G1002503(#1..#10) = G1002505(#12..#21) = G1002509(#34..#43) = G1002513(#56..#65),170,"G1002503,G1002505,G1002509,G1002513",4 grupos completos suman 170,21+20+21+12+20+12+20+12+20+12 == 21+20+21+12+20+12+20+12+20+12 == 21+20+21+12+20+12+20+12+20+12 == 21+21+20+12+20+12+20+12+20+12,4
+QU0138,KH0141,1,False,D2,subtotal_grupo_repetido,G1002511(#45..#54) = G1002523(#87..#90),150,"G1002511,G1002523",2 grupos completos suman 150,20+20+20+12+12+20+12+12+11+11 == 30+40+30+50,2
+QU0138,KH0141,1,False,D2,par_cierre_top10,#92/#97,60,top_10_pct,2 cuerdas iguales en el top 10% (9 mayores),60/60,2
+QU0139,KH0142,1,False,D1a,tramo_posterior,#1,175,G1002569,cuerdas #2..#5 (después),33+12+45+85,4
+QU0139,KH0142,1,False,D1a,tramo_anterior,#4,45,G1002570,cuerdas #2..#3 (antes),33+12,2
+QU0140,KH0143,1,False,D1a,tramo_anterior,#63,12,G1002576,cuerdas #61..#62 (antes),1+11,2
+QU0140,KH0143,1,False,D1a,tramo_posterior,#78,11,G1002577,cuerdas #79..#80 (después),10+1,2
+QU0140,KH0143,1,False,D1a,tramo_anterior,#82,12,G1002577,cuerdas #79..#81 (antes),10+1+1,3
+QU0140,KH0143,1,False,D1a,tramo_posterior,#94,10,G1002577,cuerdas #95..#96 (después),7+3,2
+QU0140,KH0143,1,False,D1a,tramo_posterior,#98,10,G1002577,cuerdas #99..#101 (después),6+3+1,3
+QU0140,KH0143,1,False,D1a,tramo_anterior,#102,10,G1002577,cuerdas #99..#101 (antes),6+3+1,3
+QU0142,KH0145,1,False,D1b,colgante_igual_subsidiarias,#2,1,nivel_1->nivel_2,1 subsidiarias directas de #2,1,1
+QU0142,KH0145,1,False,D1b,colgante_igual_subsidiarias,#4,2,nivel_1->nivel_2,1 subsidiarias directas de #4,2,1
+QU0142,KH0145,1,False,D1b,colgante_igual_subsidiarias,#10,3,nivel_1->nivel_2,1 subsidiarias directas de #10,3,1
+QU0142,KH0145,1,False,D1b,colgante_igual_subsidiarias,#12,1,nivel_1->nivel_2,1 subsidiarias directas de #12,1,1
+QU0142,KH0145,1,False,D1b,colgante_igual_subsidiarias,#14,4,nivel_1->nivel_2,1 subsidiarias directas de #14,4,1
+QU0142,KH0145,1,False,D1b,colgante_igual_subsidiarias,#15,6,nivel_1->nivel_2,1 subsidiarias directas de #15,6,1
+QU0142,KH0145,1,False,D1b,colgante_igual_subsidiarias,#16,5,nivel_1->nivel_2,1 subsidiarias directas de #16,5,1
+QU0143,KH0147,1,False,D1a,grupo_okr,#124,11,G1002666,grupo G1002652 (#11..#12),3+8,2
+QU0143,KH0147,1,False,D1b,colgante_igual_subsidiarias,#73,12,nivel_1->nivel_2,1 subsidiarias directas de #73,12,1
+QU0143,KH0147,1,False,D1b,colgante_igual_subsidiarias,#104,18,nivel_1->nivel_2,1 subsidiarias directas de #104,18,1
+QU0143,KH0147,1,False,D2,subtotal_igual_cuerda,#124 (G1002666),11,G1002652,G1002652 (#11..#12),3+8,2
+QU0143,KH0147,1,False,D2,par_cierre_top10,#65/#86,174,top_10_pct,2 cuerdas iguales en el top 10% (12 mayores),174/174,2
+QU0145,KH0149,1,False,D1a,tramo_posterior,#15,210,G1002819,cuerdas #16..#17 (después),170+40,2
+QU0147,KH0151,1,False,D1a,tramo_posterior,#10,13,G1002834,cuerdas #11..#12 (después),7+6,2
+QU0147,KH0151,1,False,D1b,colgante_igual_subsidiarias,#13,1,nivel_1->nivel_2,1 subsidiarias directas de #13,1,1
+QU0148,KH0152,1,False,D1a,grupo_okr,#172,155,G1002856,grupo G1002849 (#101..#109),13+11+12+20+14+11+10+17+47,9
+QU0148,KH0152,1,False,D1a,tramo_posterior,#178,72,G1002857,cuerdas #179..#180 (después),60+12,2
+QU0148,KH0152,1,False,D2,subtotal_grupo_repetido,G1002853(#137..#145) = G1002854(#146..#154),137,"G1002853,G1002854",2 grupos completos suman 137,15+6+10+12+10+26+15+9+34 == 13+7+10+18+10+32+12+8+27,2
+QU0148,KH0152,1,False,D2,subtotal_igual_cuerda,#172 (G1002856),155,G1002849,G1002849 (#101..#109),13+11+12+20+14+11+10+17+47,9
+QU0150,KH0154,1,False,D2,par_cierre_top10,#12/#22/#23,450,top_10_pct,3 cuerdas iguales en el top 10% (4 mayores),450/450/450,3
+QU0152,KH0156,1,False,D1a,tramo_posterior,#6,14,G1004229,cuerdas #7..#8 (después),10+4,2
+QU0152,KH0156,1,False,D1a,tramo_posterior,#42,25,G1004233,cuerdas #43..#44 (después),18+7,2
+QU0152,KH0156,1,False,D1a,tramo_posterior,#109,53,G1004241,cuerdas #110..#113 (después),6+11+20+16,4
+QU0152,KH0156,1,False,D1a,tramo_anterior,#123,18,G1004242,cuerdas #121..#122 (antes),12+6,2
+QU0152,KH0156,1,False,D1a,tramo_anterior,#130,19,G1004243,cuerdas #128..#129 (antes),8+11,2
+QU0152,KH0156,1,False,D2,par_cierre_top10,#45/#81,98,top_10_pct,2 cuerdas iguales en el top 10% (18 mayores),98/98,2
+QU0152,KH0156,1,False,D2,par_cierre_top10,#9/#90,96,top_10_pct,2 cuerdas iguales en el top 10% (18 mayores),96/96,2
+QU0152,KH0156,1,False,D2,par_cierre_top10,#63/#72,93,top_10_pct,2 cuerdas iguales en el top 10% (18 mayores),93/93,2
+QU0153,KH0157,1,False,D2,subtotal_grupo_repetido,G1004261(#5..#6) = G1004263(#9..#10) = G1004264(#11..#12) = G1004265(#13..#14) = G1004266(#15..#16) = G1004267(#17..#18) = G1004268(#19..#20),44,"G1004261,G1004263,G1004264,G1004265,G1004266,G1004267,G1004268",7 grupos completos suman 44,22+22 == 22+22 == 22+22 == 22+22 == 22+22 == 22+22 == 22+22,7
+QU0154,KH0158,1,False,D2,par_cierre_top10,#8/#11,15,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),15/15,2
+QU0157,KH0161,1,False,D1a,grupo_okr,#10,23,G1004305,grupo G1004306 (#17..#23),1+1+6+5+1+1+8,7
+QU0157,KH0161,1,False,D1a,grupo_okr,#16,34,G1004305,grupo G1004304 (#3..#9),3+9+8+1+8+3+2,7
+QU0157,KH0161,1,False,D2,subtotal_igual_cuerda,#16 (G1004305),34,G1004304,G1004304 (#3..#9),3+9+8+1+8+3+2,7
+QU0157,KH0161,1,False,D2,subtotal_igual_cuerda,#10 (G1004305),23,G1004306,G1004306 (#17..#23),1+1+6+5+1+1+8,7
+QU0158,KH0162,1,False,D1a,tramo_posterior,#50,11,G1004314,cuerdas #51..#52 (después),4+7,2
+QU0158,KH0162,1,False,D1a,tramo_anterior,#53,11,G1004314,cuerdas #51..#52 (antes),4+7,2
+QU0158,KH0162,1,False,D1a,tramo_posterior,#55,14,G1004314,cuerdas #56..#58 (después),3+6+5,3
+QU0158,KH0162,1,False,D1a,tramo_anterior,#93,12,G1004318,cuerdas #89..#92 (antes),2+1+2+7,4
+QU0158,KH0162,1,False,D2,par_cierre_top10,#61/#67,16,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),16/16,2
+QU0158,KH0162,1,False,D2,par_cierre_top10,#19/#25,13,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),13/13,2
+QU0158,KH0162,1,False,D2,par_cierre_top10,#62/#93,12,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),12/12,2
+QU0161,KH0165,1,False,D2,subtotal_grupo_repetido,G1004354(#16..#19) = G1004355(#20..#23) = G1004356(#24..#27) = G1004357(#28..#31),6330,"G1004354,G1004355,G1004356,G1004357",4 grupos completos suman 6330,1430+670+3410+820 == 1430+670+3410+820 == 1430+670+3410+820 == 1430+670+3410+820,4
+QU0162,KH0166,1,False,D1a,tramo_posterior,#13,30,G1004378,cuerdas #14..#15 (después),2+28,2
+QU0163,KH0167,1,False,D1a,tramo_anterior,#18,26,G1004394,cuerdas #13..#17 (antes),6+5+5+5+5,5
+QU0163,KH0167,1,False,D1b,colgante_igual_subsidiarias,#9,5,nivel_1->nivel_2,2 subsidiarias directas de #9,2+3,2
+QU0163,KH0167,1,False,D2,par_cierre_top10,#18/#19,26,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),26/26,2
+QU0164,KH0168,1,False,D1a,tramo_posterior,#35,822,G1004426,cuerdas #36..#38 (después),332+245+245,3
+QU0164,KH0168,1,False,D1a,tramo_posterior,#70,369,G1004436,cuerdas #71..#74 (después),114+81+92+82,4
+QU0165,KH0169,1,False,D1b,colgante_igual_subsidiarias,#6,5,nivel_1->nivel_2,2 subsidiarias directas de #6,4+1,2
+QU0165,KH0169,1,False,D1b,colgante_igual_subsidiarias,#7,5,nivel_1->nivel_2,2 subsidiarias directas de #7,3+2,2
+QU0168,KH0172,1,False,D1a,grupo_okr,#22,60,G1004500,grupo G1004496 (#13..#14),20+40,2
+QU0168,KH0172,1,False,D1a,grupo_okr,#24,60,G1004501,grupo G1004496 (#13..#14),20+40,2
+QU0168,KH0172,1,False,D2,subtotal_grupo_repetido,G1004492(#5..#6) = G1004493(#7..#8),500,"G1004492,G1004493",2 grupos completos suman 500,140+360 == 140+360,2
+QU0168,KH0172,1,False,D2,subtotal_grupo_repetido,G1004500(#21..#22) = G1004501(#23..#24),100,"G1004500,G1004501",2 grupos completos suman 100,40+60 == 40+60,2
+QU0168,KH0172,1,False,D2,subtotal_grupo_repetido,G1004509(#38..#39) = G1004511(#42..#43) = G1004513(#46..#47) = G1004516(#52..#53) = G1004520(#60..#61) = G1004522(#64..#65),72,"G1004509,G1004511,G1004513,G1004516,G1004520,G1004522",6 grupos completos suman 72,20+52 == 20+52 == 20+52 == 20+52 == 20+52 == 20+52,6
+QU0168,KH0172,1,False,D2,subtotal_grupo_repetido,G1004510(#40..#41) = G1004512(#44..#45) = G1004514(#48..#49) = G1004518(#56..#57),71,"G1004510,G1004512,G1004514,G1004518",4 grupos completos suman 71,20+51 == 20+51 == 20+51 == 20+51,4
+QU0168,KH0172,1,False,D2,subtotal_grupo_repetido,G1004494(#9..#10) = G1004495(#11..#12) = G1004499(#19..#20) = G1004502(#25..#26) = G1004503(#27..#28) = G1004504(#29..#30) = G1004506(#33..#34) = G1004519(#58..#59) = G1004521(#62..#63),70,"G1004494,G1004495,G1004499,G1004502,G1004503,G1004504,G1004506,G1004519,G1004521",9 grupos completos suman 70,20+50 == 20+50 == 20+50 == 20+50 == 20+50 == 20+50 == 20+50 == 20+50 == 20+50,9
+QU0168,KH0172,1,False,D2,subtotal_grupo_repetido,G1004496(#13..#14) = G1004497(#15..#16) = G1004505(#31..#32) = G1004507(#35..#36),60,"G1004496,G1004497,G1004505,G1004507",4 grupos completos suman 60,20+40 == 20+40 == 20+40 == 20+40,4
+QU0168,KH0172,1,False,D2,subtotal_igual_cuerda,#22 (G1004500),60,G1004496,G1004496 (#13..#14),20+40,2
+QU0168,KH0172,1,False,D2,subtotal_igual_cuerda,#22 (G1004500),60,G1004497,G1004497 (#15..#16),20+40,2
+QU0168,KH0172,1,False,D2,subtotal_igual_cuerda,#22 (G1004500),60,G1004505,G1004505 (#31..#32),20+40,2
+QU0168,KH0172,1,False,D2,subtotal_igual_cuerda,#22 (G1004500),60,G1004507,G1004507 (#35..#36),20+40,2
+QU0168,KH0172,1,False,D2,par_cierre_top10,#6/#8,360,top_10_pct,2 cuerdas iguales en el top 10% (6 mayores),360/360,2
+QU0168,KH0172,1,False,D2,par_cierre_top10,#1/#3,160,top_10_pct,2 cuerdas iguales en el top 10% (6 mayores),160/160,2
+QU0169,KH0173,1,False,D1b,colgante_igual_subsidiarias,#5,2,nivel_1->nivel_2,1 subsidiarias directas de #5,2,1
+QU0171,KH0175,1,False,D1a,tramo_posterior,#16,25,G1002214,cuerdas #17..#22 (después),4+4+4+4+4+5,6
+QU0171,KH0175,1,False,D2,par_cierre_top10,#10/#16,25,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),25/25,2
+QU0172,KH0176,1,False,D2,par_cierre_top10,#3/#20,30,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),30/30,2
+QU0173,KH0177,1,False,D2,par_cierre_top10,#7/#8,50,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),50/50,2
+QU0174,KH0178,1,False,D2,subtotal_grupo_repetido,G1004547(#1..#5) = G1004549(#13..#14),16,"G1004547,G1004549",2 grupos completos suman 16,4+3+4+2+3 == 8+8,2
+QU0175,KH0180,1,False,D1a,grupo_okr,#1,105,G1004552,grupo G1004554 (#3..#14),18+21+18+12+9+9+5+4+3+2+2+2,12
+QU0175,KH0180,1,False,D1a,tramo_anterior,#15,13,G1004555,cuerdas #10..#14 (antes),4+3+2+2+2,5
+QU0175,KH0180,1,False,D1a,tramo_anterior,#16,15,G1004555,cuerdas #14..#15 (antes),2+13,2
+QU0175,KH0180,1,False,D1b,colgante_igual_subsidiarias,#2,5,nivel_1->nivel_2,1 subsidiarias directas de #2,5,1
+QU0175,KH0180,1,False,D2,subtotal_igual_cuerda,#1 (G1004552),105,G1004554,G1004554 (#3..#14),18+21+18+12+9+9+5+4+3+2+2+2,12
+QU0176,KH0181,1,False,D1a,tramo_anterior,#17,21,G1004560,cuerdas #14..#16 (antes),8+8+5,3
+QU0176,KH0181,1,False,D1b,colgante_igual_subsidiarias,#6,8,nivel_1->nivel_2,1 subsidiarias directas de #6,8,1
+QU0178,KH0183,1,False,D1b,colgante_igual_subsidiarias,#26,7,nivel_1->nivel_2,1 subsidiarias directas de #26,7,1
+QU0178,KH0183,1,False,D1b,colgante_igual_subsidiarias,#135,44,nivel_1->nivel_2,1 subsidiarias directas de #135,44,1
+QU0178,KH0183,1,False,D1b,colgante_igual_subsidiarias,#140,7,nivel_1->nivel_2,1 subsidiarias directas de #140,7,1
+QU0180,KH0185,1,False,D1a,grupo_okr,#3,70,G1004691,grupo G1004694 (#9..#10),30+40,2
+QU0180,KH0185,1,False,D2,subtotal_igual_cuerda,#3 (G1004691),70,G1004694,G1004694 (#9..#10),30+40,2
+QU0180,KH0185,1,False,D2,par_cierre_top10,#2/#14,100,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),100/100,2
+QU0181,KH0186,1,False,D2,subtotal_grupo_repetido,G1004700(#3..#6) = G1004705(#20..#23),10,"G1004700,G1004705",2 grupos completos suman 10,1+5+3+1 == 2+2+2+4,2
+QU0182,KH0187,1,False,D1a,tramo_posterior,#11,340,G1004710,cuerdas #12..#15 (después),67+33+133+107,4
+QU0182,KH0187,1,False,D1b,colgante_igual_subsidiarias,#33,20,nivel_1->nivel_2,1 subsidiarias directas de #33,20,1
+QU0183,KH0188,1,False,D1a,grupo_okr,#1,30,G1004749,grupo G1004751 (#5..#6),14+16,2
+QU0183,KH0188,1,False,D1a,grupo_okr,#4,25,G1004750,grupo G1004753 (#9..#10),10+15,2
+QU0183,KH0188,1,False,D2,subtotal_grupo_repetido,G1004753(#9..#10) = G1004757(#17..#18),25,"G1004753,G1004757",2 grupos completos suman 25,10+15 == 7+18,2
+QU0183,KH0188,1,False,D2,subtotal_igual_cuerda,#1 (G1004749),30,G1004751,G1004751 (#5..#6),14+16,2
+QU0183,KH0188,1,False,D2,subtotal_igual_cuerda,#4 (G1004750),25,G1004753,G1004753 (#9..#10),10+15,2
+QU0183,KH0188,1,False,D2,subtotal_igual_cuerda,#4 (G1004750),25,G1004757,G1004757 (#17..#18),7+18,2
+QU0184,KH0189,1,False,D1a,grupo_okr,#3,400,G1004763,grupo G1004768 (#19..#20),200+200,2
+QU0184,KH0189,1,False,D1a,grupo_okr,#10,1000,G1004766,grupo G1004763 (#3..#4),400+600,2
+QU0184,KH0189,1,False,D1a,grupo_okr,#11,1000,G1004766,grupo G1004763 (#3..#4),400+600,2
+QU0184,KH0189,1,False,D1a,grupo_okr,#13,400,G1004766,grupo G1004768 (#19..#20),200+200,2
+QU0184,KH0189,1,False,D1a,tramo_posterior,#21,20,G1004769,cuerdas #22..#23 (después),10+10,2
+QU0184,KH0189,1,False,D2,subtotal_igual_cuerda,#10 (G1004766),1000,G1004763,G1004763 (#3..#4),400+600,2
+QU0184,KH0189,1,False,D2,subtotal_igual_cuerda,#3 (G1004763),400,G1004768,G1004768 (#19..#20),200+200,2
+QU0186,KH0191,1,False,D1a,tramo_posterior,#7,16,G1002241,cuerdas #8..#9 (después),2+14,2
+QU0186,KH0191,1,False,D1a,tramo_posterior,#9,14,G1002242,cuerdas #10..#12 (después),3+10+1,3
+QU0186,KH0191,1,False,D1b,colgante_igual_subsidiarias,#6,3,nivel_1->nivel_2,1 subsidiarias directas de #6,3,1
+QU0186,KH0191,1,False,D2,subtotal_igual_cuerda,#7 (G1002241),16,G1002242,G1002242 (#8..#9),2+14,2
+QU0187,KH0192,1,False,D1a,grupo_okr,#37,129,G1004806,grupo G1004833 (#170..#174),6+3+54+50+16,5
+QU0187,KH0192,1,False,D1a,tramo_posterior,#42,139,G1004807,cuerdas #43..#46 (después),100+22+12+5,4
+QU0187,KH0192,1,False,D1b,colgante_igual_subsidiarias,#141,6,nivel_1->nivel_2,1 subsidiarias directas de #141,6,1
+QU0187,KH0192,1,False,D2,subtotal_igual_cuerda,#37 (G1004806),129,G1004833,G1004833 (#170..#174),6+3+54+50+16,5
+QU0187,KH0192,1,False,D2,par_cierre_top10,#110/#132,108,top_10_pct,2 cuerdas iguales en el top 10% (19 mayores),108/108,2
+QU0188,KH0193,1,False,D1a,tramo_posterior,#112,16,G1004964,cuerdas #113..#114 (después),10+6,2
+QU0188,KH0193,1,False,D1a,tramo_posterior,#217,11,G1004976,cuerdas #218..#219 (después),10+1,2
+QU0188,KH0193,1,False,D1b,colgante_igual_subsidiarias,#27,40,nivel_1->nivel_2,2 subsidiarias directas de #27,5+35,2
+QU0190,KH0195,1,False,D1a,tramo_posterior,#1,335,G1005034,cuerdas #2..#14 (después),60+10+10+30+60+20+20+30+30+10+10+30+15,13
+QU0190,KH0195,1,False,D2,par_cierre_top10,#2/#6,60,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),60/60,2
+QU0191,KH0196,1,False,D1a,grupo_okr,#22,50,G1005051,grupo G1005047 (#12..#13),23+27,2
+QU0191,KH0196,1,False,D2,subtotal_igual_cuerda,#22 (G1005051),50,G1005047,G1005047 (#12..#13),23+27,2
+QU0193,KH0198,1,False,D1a,grupo_okr,#29,14,G1018161,grupo G1018160 (#26..#27),10+4,2
+QU0193,KH0198,1,False,D1a,grupo_okr,#31,14,G1018162,grupo G1018160 (#26..#27),10+4,2
+QU0193,KH0198,1,False,D1a,tramo_posterior,#34,19,G1018164,cuerdas #35..#41 (después),6+1+3+4+1+2+2,7
+QU0193,KH0198,1,False,D2,subtotal_grupo_repetido,G1018159(#24..#25) = G1018161(#28..#29),39,"G1018159,G1018161",2 grupos completos suman 39,15+24 == 25+14,2
+QU0193,KH0198,1,False,D2,subtotal_grupo_repetido,G1018162(#30..#31) = G1018164(#34..#41),38,"G1018162,G1018164",2 grupos completos suman 38,24+14 == 19+6+1+3+4+1+2+2,2
+QU0193,KH0198,1,False,D2,subtotal_igual_cuerda,#29 (G1018161),14,G1018160,G1018160 (#26..#27),10+4,2
+QU0195,KH0201,1,False,D1a,tramo_anterior,#4,55,G1005144,cuerdas #2..#3 (antes),10+45,2
+QU0195,KH0201,1,False,D2,subtotal_grupo_repetido,G1005143(#1..#2) = G1005144(#3..#4),100,"G1005143,G1005144",2 grupos completos suman 100,90+10 == 45+55,2
+QU0197,KH0203,1,False,D1a,grupo_okr,#10,23,G1005157,grupo G1005159 (#19..#21),20+1+2,3
+QU0197,KH0203,1,False,D1a,tramo_posterior,#12,170,G1005158,cuerdas #13..#16 (después),120+3+40+7,4
+QU0197,KH0203,1,False,D2,subtotal_igual_cuerda,#10 (G1005157),23,G1005159,G1005159 (#19..#21),20+1+2,3
+QU0198,KH0204,1,False,D1b,colgante_igual_subsidiarias,#1,2,nivel_1->nivel_2,1 subsidiarias directas de #1,2,1
+QU0198,KH0204,1,False,D1b,colgante_igual_subsidiarias,#12,1,nivel_1->nivel_2,1 subsidiarias directas de #12,1,1
+QU0201,KH0207,1,False,D1a,tramo_posterior,#8,28,G1005200,cuerdas #9..#11 (después),9+13+6,3
+QU0201,KH0207,1,False,D1a,tramo_posterior,#17,10,G1005201,cuerdas #18..#20 (después),4+4+2,3
+QU0201,KH0207,1,False,D1b,colgante_igual_subsidiarias,#15,9,nivel_1->nivel_2,1 subsidiarias directas de #15,9,1
+QU0211,KH0217,1,False,D1a,tramo_anterior,#24,23,G1005223,cuerdas #21..#23 (antes),18+5,2
+QU0211,KH0217,1,False,D1a,tramo_anterior,#53,219,G1005231,cuerdas #47..#52 (antes),21+14+73+56+55,5
+QU0211,KH0217,1,False,D1a,tramo_anterior,#69,84,G1005235,cuerdas #67..#68 (antes),44+40,2
+QU0212,KH0218,1,False,D1a,tramo_anterior,#14,600,G1005248,cuerdas #2..#13 (antes),120+4+10+4+110+4+110+4+120+2+110+2,12
+QU0212,KH0218,1,False,D2,subtotal_grupo_repetido,G1005248(#13..#14) = G1005250(#17..#18),602,"G1005248,G1005250",2 grupos completos suman 602,2+600 == 2+600,2
+QU0212,KH0218,1,False,D2,subtotal_grupo_repetido,G1005244(#5..#6) = G1005245(#7..#8),114,"G1005244,G1005245",2 grupos completos suman 114,4+110 == 4+110,2
+QU0212,KH0218,1,False,D2,subtotal_grupo_repetido,G1005243(#3..#4) = G1005254(#24..#30),14,"G1005243,G1005254",2 grupos completos suman 14,4+10 == 2+2+2+2+2+2+2,2
+QU0212,KH0218,1,False,D2,par_cierre_top10,#14/#18,600,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),600/600,2
+QU0212,KH0218,1,False,D2,par_cierre_top10,#2/#10,120,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),120/120,2
+QU0213,KH0219,1,False,D1a,tramo_anterior,#9,14,G1001533,cuerdas #7..#8 (antes),8+6,2
+QU0218,KH0224,1,False,D1a,grupo_okr,#5,142,G1000522,grupo G1000523 (#7..#12),20+1+1+80+10+30,6
+QU0218,KH0224,1,False,D2,subtotal_igual_cuerda,#5 (G1000522),142,G1000523,G1000523 (#7..#12),20+1+1+80+10+30,6
+QU0219,KH0225,1,False,D1a,tramo_posterior,#57,10,G1001570,cuerdas #58..#59 (después),1+9,2
+QU0219,KH0225,1,False,D1a,grupo_okr,#156,90,G1001596,grupo G1001570 (#49..#57),10+10+10+10+10+10+10+10+10,9
+QU0219,KH0225,1,False,D1b,colgante_igual_subsidiarias,#116,2,nivel_1->nivel_2,1 subsidiarias directas de #116,2,1
+QU0219,KH0225,1,False,D2,subtotal_grupo_repetido,G1001571(#58..#63) = G1001572(#64..#69),30,"G1001571,G1001572",2 grupos completos suman 30,1+9+1+9+1+9 == 1+9+1+9+1+9,2
+QU0219,KH0225,1,False,D2,subtotal_igual_cuerda,#156 (G1001596),90,G1001570,G1001570 (#49..#57),10+10+10+10+10+10+10+10+10,9
+QU0219,KH0225,1,False,D2,par_cierre_top10,#24/#81,79,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),79/79,2
+QU0219,KH0225,1,False,D2,par_cierre_top10,#23/#83,13,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),13/13,2
+QU0220,KH0226,1,False,D1a,tramo_anterior,#10,19,G1001610,cuerdas #8..#9 (antes),9+10,2
+QU0221,KH0227,1,False,D2,par_cierre_top10,#7/#11,10,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),10/10,2
+QU0222,KH0228,1,False,D1a,tramo_anterior,#25,31,G1013876,cuerdas #21..#24 (antes),10+7+2+12,4
+QU0222,KH0228,1,False,D1a,tramo_anterior,#70,21,G1013879,cuerdas #65..#69 (antes),4+4+3+6+4,5
+QU0222,KH0228,1,False,D1a,tramo_anterior,#149,17,G1013887,cuerdas #146..#148 (antes),8+2+7,3
+QU0222,KH0228,1,False,D1a,tramo_posterior,#158,24,G1013889,cuerdas #159..#160 (después),11+13,2
+QU0222,KH0228,1,False,D1b,colgante_igual_subsidiarias,#4,1,nivel_1->nivel_2,1 subsidiarias directas de #4,1,1
+QU0222,KH0228,1,False,D1b,colgante_igual_subsidiarias,#6,7,nivel_1->nivel_2,1 subsidiarias directas de #6,7,1
+QU0222,KH0228,1,False,D1b,colgante_igual_subsidiarias,#53,4,nivel_1->nivel_2,1 subsidiarias directas de #53,4,1
+QU0222,KH0228,1,False,D1b,colgante_igual_subsidiarias,#96,2,nivel_1->nivel_2,1 subsidiarias directas de #96,2,1
+QU0222,KH0228,1,False,D1b,colgante_igual_subsidiarias,#98,4,nivel_1->nivel_2,1 subsidiarias directas de #98,4,1
+QU0222,KH0228,1,False,D1b,colgante_igual_subsidiarias,#112,5,nivel_1->nivel_2,1 subsidiarias directas de #112,5,1
+QU0222,KH0228,1,False,D1b,colgante_igual_subsidiarias,#117,4,nivel_1->nivel_2,1 subsidiarias directas de #117,4,1
+QU0222,KH0228,1,False,D2,par_cierre_top10,#88/#119/#127,50,top_10_pct,3 cuerdas iguales en el top 10% (13 mayores),50/50/50,3
+QU0224,KH0230,1,False,D1a,grupo_okr,#6,11,G1000597,grupo G1000596 (#1..#4),4+4+2+1,4
+QU0224,KH0230,1,False,D1a,tramo_posterior,#26,24,G1000600,cuerdas #27..#28 (después),1+23,2
+QU0224,KH0230,1,False,D2,subtotal_igual_cuerda,#6 (G1000597),11,G1000596,G1000596 (#1..#4),4+4+2+1,4
+QU0224,KH0230,1,False,D2,par_cierre_top10,#10/#22,40,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),40/40,2
+QU0225,KH0231,1,False,D1a,tramo_anterior,#28,37,G1001709,cuerdas #23..#27 (antes),6+7+8+9+7,5
+QU0225,KH0231,1,False,D1b,colgante_igual_subsidiarias,#4,1,nivel_1->nivel_2,1 subsidiarias directas de #4,1,1
+QU0225,KH0231,1,False,D2,par_cierre_top10,#1/#10,23,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),23/23,2
+QU0226,KH0232,1,False,D1a,grupo_okr,#5,18,G1001730,grupo G1001739 (#54..#58),4+4+4+4+2,5
+QU0226,KH0232,1,False,D1a,tramo_anterior,#11,19,G1001731,cuerdas #7..#10 (antes),3+7+4+5,4
+QU0226,KH0232,1,False,D1a,tramo_anterior,#32,70,G1001735,cuerdas #20..#31 (antes),2+12+6+7+3+4+7+8+5+6+8+2,12
+QU0226,KH0232,1,False,D1a,grupo_okr,#33,32,G1001735,grupo G1001733 (#21..#25),12+6+7+3+4,5
+QU0226,KH0232,1,False,D1a,tramo_posterior,#39,39,G1001735,cuerdas #40..#45 (después),4+6+4+3+3+19,6
+QU0226,KH0232,1,False,D1b,colgante_igual_subsidiarias,#60,2,nivel_1->nivel_2,1 subsidiarias directas de #60,2,1
+QU0226,KH0232,1,False,D1b,colgante_igual_subsidiarias,#67,1,nivel_1->nivel_2,1 subsidiarias directas de #67,1,1
+QU0226,KH0232,1,False,D2,subtotal_igual_cuerda,#33 (G1001735),32,G1001733,G1001733 (#21..#25),12+6+7+3+4,5
+QU0226,KH0232,1,False,D2,subtotal_igual_cuerda,#5 (G1001730),18,G1001739,G1001739 (#54..#58),4+4+4+4+2,5
+QU0226,KH0232,1,False,D2,par_cierre_top10,#2/#34,33,top_10_pct,2 cuerdas iguales en el top 10% (6 mayores),33/33,2
+QU0227,KH0233,1,False,D1b,colgante_igual_subsidiarias,#12,11,nivel_1->nivel_2,1 subsidiarias directas de #12,11,1
+QU0227,KH0233,1,False,D1b,colgante_igual_subsidiarias,#15,9,nivel_1->nivel_2,1 subsidiarias directas de #15,9,1
+QU0227,KH0233,1,False,D2,par_cierre_top10,#1/#3,16,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),16/16,2
+QU0228,KH0234,1,False,D1a,tramo_posterior,#10,10,G1001793,cuerdas #11..#12 (después),4+6,2
+QU0228,KH0234,1,False,D1a,tramo_anterior,#13,10,G1001793,cuerdas #11..#12 (antes),4+6,2
+QU0228,KH0234,1,False,D1a,grupo_okr,#19,15,G1001796,grupo G1001794 (#15..#16),10+5,2
+QU0228,KH0234,1,False,D2,subtotal_grupo_repetido,G1001791(#1..#2) = G1001792(#3..#8),43,"G1001791,G1001792",2 grupos completos suman 43,30+13 == 10+16+4+5+5+3,2
+QU0228,KH0234,1,False,D2,subtotal_igual_cuerda,#19 (G1001796),15,G1001794,G1001794 (#15..#16),10+5,2
+QU0229,KH0235,1,False,D1a,grupo_okr,#6,14,G1001805,grupo G1001808 (#13..#16),1+11+1+1,4
+QU0229,KH0235,1,False,D1a,tramo_anterior,#12,14,G1001807,cuerdas #9..#10 (antes),10+4,2
+QU0229,KH0235,1,False,D1a,tramo_posterior,#14,11,G1001808,cuerdas #15..#21 (después),1+1+1+5+1+1+1,7
+QU0229,KH0235,1,False,D1a,tramo_anterior,#22,10,G1001810,cuerdas #16..#21 (antes),1+1+5+1+1+1,6
+QU0229,KH0235,1,False,D2,subtotal_grupo_repetido,G1001808(#13..#16) = G1001810(#21..#24),14,"G1001808,G1001810",2 grupos completos suman 14,1+11+1+1 == 1+10+1+2,2
+QU0229,KH0235,1,False,D2,subtotal_igual_cuerda,#6 (G1001805),14,G1001808,G1001808 (#13..#16),1+11+1+1,4
+QU0229,KH0235,1,False,D2,subtotal_igual_cuerda,#6 (G1001805),14,G1001810,G1001810 (#21..#24),1+10+1+2,4
+QU0229,KH0235,1,False,D2,par_cierre_top10,#6/#12,14,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),14/14,2
+QU0230,KH0237,1,False,D1b,colgante_igual_subsidiarias,#22,1,nivel_1->nivel_2,1 subsidiarias directas de #22,1,1
+QU0230,KH0237,1,False,D1b,colgante_igual_subsidiarias,#303,1,nivel_1->nivel_2,1 subsidiarias directas de #303,1,1
+QU0230,KH0237,1,False,D1b,colgante_igual_subsidiarias,#320,1,nivel_1->nivel_2,1 subsidiarias directas de #320,1,1
+QU0230,KH0237,1,False,D1b,colgante_igual_subsidiarias,#321,1,nivel_1->nivel_2,1 subsidiarias directas de #321,1,1
+QU0230,KH0237,1,False,D1b,colgante_igual_subsidiarias,#331,1,nivel_1->nivel_2,1 subsidiarias directas de #331,1,1
+QU0230,KH0237,1,False,D1b,colgante_igual_subsidiarias,#337,1,nivel_1->nivel_2,1 subsidiarias directas de #337,1,1
+QU0230,KH0237,1,False,D1b,colgante_igual_subsidiarias,#392,1,nivel_1->nivel_2,1 subsidiarias directas de #392,1,1
+QU0232,KH0239,1,False,D1b,colgante_igual_subsidiarias,#31,1,nivel_1->nivel_2,1 subsidiarias directas de #31,1,1
+QU0232,KH0239,1,False,D1b,colgante_igual_subsidiarias,#54,1,nivel_1->nivel_2,1 subsidiarias directas de #54,1,1
+QU0232,KH0239,1,False,D1b,colgante_igual_subsidiarias,#68,1,nivel_1->nivel_2,1 subsidiarias directas de #68,1,1
+QU0232,KH0239,1,False,D1b,colgante_igual_subsidiarias,#109,1,nivel_1->nivel_2,1 subsidiarias directas de #109,1,1
+QU0232,KH0239,1,False,D1b,colgante_igual_subsidiarias,#172,1,nivel_1->nivel_2,1 subsidiarias directas de #172,1,1
+QU0232,KH0239,1,False,D1b,colgante_igual_subsidiarias,#206,1,nivel_1->nivel_2,1 subsidiarias directas de #206,1,1
+QU0232,KH0239,1,False,D1b,colgante_igual_subsidiarias,#222,1,nivel_1->nivel_2,1 subsidiarias directas de #222,1,1
+QU0232,KH0239,1,False,D1b,colgante_igual_subsidiarias,#255,1,nivel_1->nivel_2,1 subsidiarias directas de #255,1,1
+QU0233,KH0240,1,False,D1a,grupo_okr,#40,24,G1001047,grupo G1001075 (#233..#239),1+1+1+2+1+2+16,7
+QU0233,KH0240,1,False,D1a,grupo_okr,#104,24,G1001056,grupo G1001075 (#233..#239),1+1+1+2+1+2+16,7
+QU0233,KH0240,1,False,D1a,tramo_anterior,#211,27,G1001069,cuerdas #208..#210 (antes),3+17+7,3
+QU0233,KH0240,1,False,D1a,tramo_anterior,#285,17,G1001081,cuerdas #282..#284 (antes),1+2+14,3
+QU0233,KH0240,1,False,D1a,tramo_anterior,#396,23,G1001102,cuerdas #391..#395 (antes),5+10+1+6+1,5
+QU0233,KH0240,1,False,D1b,colgante_igual_subsidiarias,#42,7,nivel_1->nivel_2,1 subsidiarias directas de #42,7,1
+QU0233,KH0240,1,False,D1b,colgante_igual_subsidiarias,#378,1,nivel_1->nivel_2,1 subsidiarias directas de #378,1,1
+QU0233,KH0240,1,False,D1b,colgante_igual_subsidiarias,#401,1,nivel_1->nivel_2,1 subsidiarias directas de #401,1,1
+QU0233,KH0240,1,False,D1b,colgante_igual_subsidiarias,#429,1,nivel_1->nivel_2,1 subsidiarias directas de #429,1,1
+QU0233,KH0240,1,False,D1b,colgante_igual_subsidiarias,#430,1,nivel_1->nivel_2,1 subsidiarias directas de #430,1,1
+QU0233,KH0240,1,False,D2,subtotal_igual_cuerda,#40 (G1001047),24,G1001075,G1001075 (#233..#239),1+1+1+2+1+2+16,7
+QU0233,KH0240,1,False,D2,par_cierre_top10,#77/#196/#317/#319,97,top_10_pct,4 cuerdas iguales en el top 10% (34 mayores),97/97/97/97,4
+QU0233,KH0240,1,False,D2,par_cierre_top10,#73/#300,80,top_10_pct,2 cuerdas iguales en el top 10% (34 mayores),80/80,2
+QU0233,KH0240,1,False,D2,par_cierre_top10,#79/#117,79,top_10_pct,2 cuerdas iguales en el top 10% (34 mayores),79/79,2
+QU0235,KH0242,1,False,D1a,tramo_posterior,#10,13,G1001131,cuerdas #11..#15 (después),1+1+1+9+1,5
+QU0235,KH0242,1,False,D1a,tramo_posterior,#103,10,G1001146,cuerdas #104..#105 (después),3+7,2
+QU0235,KH0242,1,False,D1a,grupo_okr,#221,21,G1001156,grupo G1001168 (#339..#342),1+1+10+9,4
+QU0235,KH0242,1,False,D1a,tramo_posterior,#259,10,G1001160,cuerdas #260..#263 (después),1+7+1+1,4
+QU0235,KH0242,1,False,D1a,tramo_anterior,#268,15,G1001160,cuerdas #266..#267 (antes),10+5,2
+QU0235,KH0242,1,False,D1b,colgante_igual_subsidiarias,#8,1,nivel_1->nivel_2,1 subsidiarias directas de #8,1,1
+QU0235,KH0242,1,False,D1b,colgante_igual_subsidiarias,#13,1,nivel_1->nivel_2,1 subsidiarias directas de #13,1,1
+QU0235,KH0242,1,False,D1b,colgante_igual_subsidiarias,#56,1,nivel_1->nivel_2,1 subsidiarias directas de #56,1,1
+QU0235,KH0242,1,False,D1b,colgante_igual_subsidiarias,#128,1,nivel_1->nivel_2,1 subsidiarias directas de #128,1,1
+QU0235,KH0242,1,False,D1b,colgante_igual_subsidiarias,#333,3,nivel_1->nivel_2,1 subsidiarias directas de #333,3,1
+QU0235,KH0242,1,False,D1b,colgante_igual_subsidiarias,#339,1,nivel_1->nivel_2,1 subsidiarias directas de #339,1,1
+QU0235,KH0242,1,False,D1b,colgante_igual_subsidiarias,#340,1,nivel_1->nivel_2,1 subsidiarias directas de #340,1,1
+QU0235,KH0242,1,False,D1b,colgante_igual_subsidiarias,#407,2,nivel_1->nivel_2,1 subsidiarias directas de #407,2,1
+QU0235,KH0242,1,False,D1b,colgante_igual_subsidiarias,#429,1,nivel_1->nivel_2,1 subsidiarias directas de #429,1,1
+QU0235,KH0242,1,False,D2,subtotal_igual_cuerda,#221 (G1001156),21,G1001168,G1001168 (#339..#342),1+1+10+9,4
+QU0235,KH0242,1,False,D2,par_cierre_top10,#22/#41/#268,15,top_10_pct,3 cuerdas iguales en el top 10% (31 mayores),15/15/15,3
+QU0235,KH0242,1,False,D2,par_cierre_top10,#112/#291,14,top_10_pct,2 cuerdas iguales en el top 10% (31 mayores),14/14,2
+QU0235,KH0242,1,False,D2,par_cierre_top10,#10/#173/#238,13,top_10_pct,3 cuerdas iguales en el top 10% (31 mayores),13/13/13,3
+QU0235,KH0242,1,False,D2,par_cierre_top10,#62/#334/#362,11,top_10_pct,3 cuerdas iguales en el top 10% (31 mayores),11/11/11,3
+QU0235,KH0242,1,False,D2,par_cierre_top10,#58/#103/#243/#245/#259/#266/#335/#341,10,top_10_pct,8 cuerdas iguales en el top 10% (31 mayores),10/10/10/10/10/10/10/10,8
+QU0236,KH0243,1,False,D1b,colgante_igual_subsidiarias,#29,3,nivel_1->nivel_2,1 subsidiarias directas de #29,3,1
+QU0236,KH0243,1,False,D1b,colgante_igual_subsidiarias,#32,3,nivel_1->nivel_2,1 subsidiarias directas de #32,3,1
+QU0238,KH0245,1,False,D1a,tramo_posterior,#40,11,G1000822,cuerdas #41..#43 (después),3+1+7,3
+QU0238,KH0245,1,False,D1a,grupo_okr,#119,20,G1000830,grupo G1000811 (#8..#14),2+7+3+2+3+1+2,7
+QU0238,KH0245,1,False,D1a,grupo_okr,#121,20,G1000830,grupo G1000811 (#8..#14),2+7+3+2+3+1+2,7
+QU0238,KH0245,1,False,D1b,colgante_igual_subsidiarias,#13,1,nivel_1->nivel_2,1 subsidiarias directas de #13,1,1
+QU0238,KH0245,1,False,D1b,colgante_igual_subsidiarias,#19,1,nivel_1->nivel_2,1 subsidiarias directas de #19,1,1
+QU0238,KH0245,1,False,D1b,colgante_igual_subsidiarias,#68,3,nivel_1->nivel_2,1 subsidiarias directas de #68,3,1
+QU0238,KH0245,1,False,D1b,colgante_igual_subsidiarias,#88,1,nivel_1->nivel_2,1 subsidiarias directas de #88,1,1
+QU0238,KH0245,1,False,D2,subtotal_igual_cuerda,#119 (G1000830),20,G1000811,G1000811 (#8..#14),2+7+3+2+3+1+2,7
+QU0238,KH0245,1,False,D2,par_cierre_top10,#119/#121,20,top_10_pct,2 cuerdas iguales en el top 10% (9 mayores),20/20,2
+QU0238,KH0245,1,False,D2,par_cierre_top10,#40/#72,11,top_10_pct,2 cuerdas iguales en el top 10% (9 mayores),11/11,2
+QU0239,KH0246,1,False,D1a,tramo_anterior,#20,14,G1000045,cuerdas #18..#19 (antes),12+2,2
+QU0239,KH0246,1,False,D1a,grupo_okr,#34,20,G1000047,grupo G1000045 (#19..#21),2+14+4,3
+QU0239,KH0246,1,False,D1a,grupo_okr,#44,20,G1000049,grupo G1000045 (#19..#21),2+14+4,3
+QU0239,KH0246,1,False,D1a,grupo_okr,#47,40,G1000049,grupo G1000042 (#7..#9),32+5+3,3
+QU0239,KH0246,1,False,D1a,grupo_okr,#76,20,G1000053,grupo G1000045 (#19..#21),2+14+4,3
+QU0239,KH0246,1,False,D1a,tramo_posterior,#91,112,G1000055,cuerdas #92..#98 (después),2+40+48+6+6+5+5,7
+QU0239,KH0246,1,False,D1a,grupo_okr,#93,40,G1000056,grupo G1000042 (#7..#9),32+5+3,3
+QU0239,KH0246,1,False,D1a,tramo_anterior,#99,22,G1000057,cuerdas #95..#98 (antes),6+6+5+5,4
+QU0239,KH0246,1,False,D1a,tramo_anterior,#126,28,G1000062,cuerdas #124..#125 (antes),6+22,2
+QU0239,KH0246,1,False,D1a,grupo_okr,#135,20,G1000063,grupo G1000045 (#19..#21),2+14+4,3
+QU0239,KH0246,1,False,D1a,grupo_okr,#157,92,G1000067,grupo G1000063 (#133..#138),7+12+20+12+16+25,6
+QU0239,KH0246,1,False,D2,subtotal_grupo_repetido,G1000042(#7..#9) = G1000044(#13..#18),40,"G1000042,G1000044",2 grupos completos suman 40,32+5+3 == 2+2+11+9+4+12,2
+QU0239,KH0246,1,False,D2,subtotal_igual_cuerda,#47 (G1000049),40,G1000042,G1000042 (#7..#9),32+5+3,3
+QU0239,KH0246,1,False,D2,subtotal_igual_cuerda,#47 (G1000049),40,G1000044,G1000044 (#13..#18),2+2+11+9+4+12,6
+QU0239,KH0246,1,False,D2,subtotal_igual_cuerda,#34 (G1000047),20,G1000045,G1000045 (#19..#21),2+14+4,3
+QU0239,KH0246,1,False,D2,subtotal_igual_cuerda,#91 (G1000055),112,G1000056,G1000056 (#92..#98),2+40+48+6+6+5+5,7
+QU0239,KH0246,1,False,D2,subtotal_igual_cuerda,#157 (G1000067),92,G1000063,G1000063 (#133..#138),7+12+20+12+16+25,6
+QU0240,KH0247,1,False,D1a,tramo_anterior,#13,258,G1000157,cuerdas #11..#12 (antes),214+44,2
+QU0240,KH0247,1,False,D1b,colgante_igual_subsidiarias,#169,23,nivel_1->nivel_2,1 subsidiarias directas de #169,23,1
+QU0241,KH0248,1,False,D1a,tramo_posterior,#17,41,G1000318,cuerdas #18..#20 (después),23+11+7,3
+QU0242,KH0249,1,False,D1a,tramo_anterior,#6,50,G1000297,cuerdas #2..#5 (antes),2+14+1+33,4
+QU0242,KH0249,1,False,D1a,tramo_anterior,#14,66,G1000299,cuerdas #12..#13 (antes),10+56,2
+QU0244,KH0251,1,False,D1a,grupo_okr,#21,220,G1000393,grupo G1000396 (#52..#53),115+105,2
+QU0244,KH0251,1,False,D1a,grupo_okr,#57,2018,G1000397,grupo G1000394 (#40..#43),630+513+537+338,4
+QU0244,KH0251,1,False,D1a,grupo_okr,#60,220,G1000397,grupo G1000396 (#52..#53),115+105,2
+QU0244,KH0251,1,False,D2,subtotal_igual_cuerda,#57 (G1000397),2018,G1000394,G1000394 (#40..#43),630+513+537+338,4
+QU0244,KH0251,1,False,D2,subtotal_igual_cuerda,#21 (G1000393),220,G1000396,G1000396 (#52..#53),115+105,2
+QU0245,KH0252,1,False,D1a,tramo_posterior,#108,18,G1000612,cuerdas #109..#110 (después),3+15,2
+QU0245,KH0252,1,False,D1b,colgante_igual_subsidiarias,#20,3,nivel_1->nivel_2,2 subsidiarias directas de #20,1+2,2
+QU0245,KH0252,1,False,D1b,colgante_igual_subsidiarias,#36,3,nivel_1->nivel_2,2 subsidiarias directas de #36,1+2,2
+QU0245,KH0252,1,False,D1b,colgante_igual_subsidiarias,#121,1,nivel_1->nivel_2,1 subsidiarias directas de #121,1,1
+QU0245,KH0252,1,False,D1b,colgante_igual_subsidiarias,#162,1,nivel_1->nivel_2,1 subsidiarias directas de #162,1,1
+QU0245,KH0252,1,False,D1b,colgante_igual_subsidiarias,#205,3,nivel_1->nivel_2,2 subsidiarias directas de #205,2+1,2
+QU0245,KH0252,1,False,D1b,colgante_igual_subsidiarias,#208,8,nivel_1->nivel_2,1 subsidiarias directas de #208,8,1
+QU0245,KH0252,1,False,D2,par_cierre_top10,#127/#186,90,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),90/90,2
+QU0245,KH0252,1,False,D2,par_cierre_top10,#70/#107,70,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),70/70,2
+QU0245,KH0252,1,False,D2,par_cierre_top10,#29/#126,56,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),56/56,2
+QU0245,KH0252,1,False,D2,par_cierre_top10,#48/#69,55,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),55/55,2
+QU0246,KH0253,1,False,D1a,grupo_okr,#96,22,G1000922,grupo G1000921 (#90..#91),11+11,2
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#19,1,nivel_1->nivel_2,1 subsidiarias directas de #19,1,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#29,1,nivel_1->nivel_2,1 subsidiarias directas de #29,1,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#50,10,nivel_1->nivel_2,1 subsidiarias directas de #50,10,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#51,9,nivel_1->nivel_2,1 subsidiarias directas de #51,9,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#56,2,nivel_1->nivel_2,1 subsidiarias directas de #56,2,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#58,19,nivel_1->nivel_2,1 subsidiarias directas de #58,19,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#59,16,nivel_1->nivel_2,1 subsidiarias directas de #59,16,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#61,2,nivel_1->nivel_2,1 subsidiarias directas de #61,2,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#63,1,nivel_1->nivel_2,1 subsidiarias directas de #63,1,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#65,1,nivel_1->nivel_2,1 subsidiarias directas de #65,1,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#66,8,nivel_1->nivel_2,1 subsidiarias directas de #66,8,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#67,9,nivel_1->nivel_2,1 subsidiarias directas de #67,9,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#71,1,nivel_1->nivel_2,1 subsidiarias directas de #71,1,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#90,11,nivel_1->nivel_2,1 subsidiarias directas de #90,11,1
+QU0246,KH0253,1,False,D1b,colgante_igual_subsidiarias,#91,11,nivel_1->nivel_2,1 subsidiarias directas de #91,11,1
+QU0246,KH0253,1,False,D2,subtotal_igual_cuerda,#96 (G1000922),22,G1000921,G1000921 (#90..#91),11+11,2
+QU0250,KH0257,1,False,D1a,tramo_posterior,#94,10,G1001012,cuerdas #95..#96 (después),9+1,2
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#2,1,nivel_1->nivel_2,1 subsidiarias directas de #2,1,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#38,2,nivel_1->nivel_2,1 subsidiarias directas de #38,2,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#40,1,nivel_1->nivel_2,1 subsidiarias directas de #40,1,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#44,1,nivel_1->nivel_2,1 subsidiarias directas de #44,1,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#63,1,nivel_1->nivel_2,1 subsidiarias directas de #63,1,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#64,1,nivel_1->nivel_2,1 subsidiarias directas de #64,1,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#82,3,nivel_1->nivel_2,1 subsidiarias directas de #82,3,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#97,1,nivel_1->nivel_2,1 subsidiarias directas de #97,1,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#98,1,nivel_1->nivel_2,1 subsidiarias directas de #98,1,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#104,1,nivel_1->nivel_2,1 subsidiarias directas de #104,1,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#105,1,nivel_1->nivel_2,1 subsidiarias directas de #105,1,1
+QU0250,KH0257,1,False,D1b,colgante_igual_subsidiarias,#110,1,nivel_1->nivel_2,1 subsidiarias directas de #110,1,1
+QU0250,KH0257,1,False,D2,par_cierre_top10,#34/#36/#130,20,top_10_pct,3 cuerdas iguales en el top 10% (12 mayores),20/20/20,3
+QU0250,KH0257,1,False,D2,par_cierre_top10,#27/#53,14,top_10_pct,2 cuerdas iguales en el top 10% (12 mayores),14/14,2
+QU0250,KH0257,1,False,D2,par_cierre_top10,#125/#128,11,top_10_pct,2 cuerdas iguales en el top 10% (12 mayores),11/11,2
+QU0251,KH0258,1,False,D1a,tramo_posterior,#18,53,G1001924,cuerdas #19..#20 (después),16+37,2
+QU0251,KH0258,1,False,D1a,tramo_posterior,#234,20,G1001949,cuerdas #235..#238 (después),10+2+5+3,4
+QU0251,KH0258,1,False,D1a,tramo_posterior,#235,10,G1001949,cuerdas #236..#238 (después),2+5+3,3
+QU0251,KH0258,1,False,D1a,tramo_anterior,#239,10,G1001950,cuerdas #236..#238 (antes),2+5+3,3
+QU0251,KH0258,1,False,D1b,colgante_igual_subsidiarias,#192,4,nivel_1->nivel_2,1 subsidiarias directas de #192,4,1
+QU0251,KH0258,1,False,D2,par_cierre_top10,#10/#57,139,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),139/139,2
+QU0251,KH0258,1,False,D2,par_cierre_top10,#59/#223,114,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),114/114,2
+QU0251,KH0258,1,False,D2,par_cierre_top10,#12/#55,92,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),92/92,2
+QU0252,KH0259,1,False,D1b,colgante_igual_subsidiarias,#9,3,nivel_1->nivel_2,1 subsidiarias directas de #9,3,1
+QU0253,KH0260,1,False,D1b,colgante_igual_subsidiarias,#2,2,nivel_1->nivel_2,1 subsidiarias directas de #2,2,1
+QU0255,KH0262,1,False,D1b,colgante_igual_subsidiarias,#7,1,nivel_1->nivel_2,1 subsidiarias directas de #7,1,1
+QU0255,KH0262,1,False,D1b,colgante_igual_subsidiarias,#10,1,nivel_1->nivel_2,1 subsidiarias directas de #10,1,1
+QU0256,KH0263,1,False,D1b,colgante_igual_subsidiarias,#7,1,nivel_1->nivel_2,1 subsidiarias directas de #7,1,1
+QU0257,KH0264,1,False,D1b,colgante_igual_subsidiarias,#3,2,nivel_1->nivel_2,1 subsidiarias directas de #3,2,1
+QU0257,KH0264,1,False,D1b,colgante_igual_subsidiarias,#14,1,nivel_1->nivel_2,1 subsidiarias directas de #14,1,1
+QU0260,KH0267,1,False,D1a,grupo_okr,#9,15,G1013704,grupo G1013711 (#26..#27),10+5,2
+QU0260,KH0267,1,False,D1a,tramo_posterior,#23,20,G1013710,cuerdas #24..#25 (después),5+15,2
+QU0260,KH0267,1,False,D1a,tramo_posterior,#25,15,G1013710,cuerdas #26..#27 (después),10+5,2
+QU0260,KH0267,1,False,D1a,grupo_okr,#32,15,G1013713,grupo G1013711 (#26..#27),10+5,2
+QU0260,KH0267,1,False,D1a,tramo_anterior,#42,12,G1013720,cuerdas #40..#41 (antes),7+5,2
+QU0260,KH0267,1,False,D1a,tramo_posterior,#63,18,G1013728,cuerdas #64..#67 (después),4+3+5+6,4
+QU0260,KH0267,1,False,D1b,colgante_igual_subsidiarias,#22,6,nivel_1->nivel_2,1 subsidiarias directas de #22,6,1
+QU0260,KH0267,1,False,D1b,colgante_igual_subsidiarias,#26,10,nivel_1->nivel_2,1 subsidiarias directas de #26,10,1
+QU0260,KH0267,1,False,D1b,colgante_igual_subsidiarias,#52,10,nivel_1->nivel_2,1 subsidiarias directas de #52,10,1
+QU0260,KH0267,1,False,D1b,colgante_igual_subsidiarias,#54,10,nivel_1->nivel_2,1 subsidiarias directas de #54,10,1
+QU0260,KH0267,1,False,D1b,colgante_igual_subsidiarias,#66,5,nivel_1->nivel_2,2 subsidiarias directas de #66,4+1,2
+QU0260,KH0267,1,False,D2,subtotal_igual_cuerda,#9 (G1013704),15,G1013711,G1013711 (#26..#27),10+5,2
+QU0262,KH0269,1,False,D1a,grupo_okr,#5,27,G1012390,grupo G1012395 (#44..#55),2+2+2+2+2+2+2+2+4+4+2+1,12
+QU0262,KH0269,1,False,D1a,grupo_okr,#6,14,G1012390,grupo G1012397 (#67..#73),2+2+2+2+2+2+2,7
+QU0262,KH0269,1,False,D2,subtotal_igual_cuerda,#5 (G1012390),27,G1012395,G1012395 (#44..#55),2+2+2+2+2+2+2+2+4+4+2+1,12
+QU0262,KH0269,1,False,D2,subtotal_igual_cuerda,#6 (G1012390),14,G1012397,G1012397 (#67..#73),2+2+2+2+2+2+2,7
+QU0262,KH0269,1,False,D2,par_cierre_top10,#3/#81/#125,24,top_10_pct,3 cuerdas iguales en el top 10% (15 mayores),24/24/24,3
+QU0263,KH0270,1,False,D2,par_cierre_top10,#8/#27,7793,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),7793/7793,2
+QU0266,KH0274,1,False,D1a,tramo_posterior,#6,25,G1003922,cuerdas #7..#11 (después),4+3+5+9+4,5
+QU0267,KH0275,1,False,D1a,grupo_okr,#49,14,G1012433,grupo G1012425 (#29..#32),3+3+7+1,4
+QU0267,KH0275,1,False,D1a,grupo_okr,#69,14,G1012438,grupo G1012425 (#29..#32),3+3+7+1,4
+QU0267,KH0275,1,False,D1a,grupo_okr,#73,12,G1012439,grupo G1012436 (#59..#62),3+2+6+1,4
+QU0267,KH0275,1,False,D1a,grupo_okr,#75,12,G1012440,grupo G1012436 (#59..#62),3+2+6+1,4
+QU0267,KH0275,1,False,D1a,grupo_okr,#76,12,G1012440,grupo G1012436 (#59..#62),3+2+6+1,4
+QU0267,KH0275,1,False,D1a,grupo_okr,#77,10,G1012441,grupo G1012451 (#111..#114),3+4+2+1,4
+QU0267,KH0275,1,False,D1a,grupo_okr,#109,14,G1012450,grupo G1012425 (#29..#32),3+3+7+1,4
+QU0267,KH0275,1,False,D1a,grupo_okr,#118,16,G1012452,grupo G1012423 (#21..#24),4+3+8+1,4
+QU0267,KH0275,1,False,D1b,colgante_igual_subsidiarias,#17,1,nivel_1->nivel_2,1 subsidiarias directas de #17,1,1
+QU0267,KH0275,1,False,D1b,colgante_igual_subsidiarias,#99,2,nivel_1->nivel_2,1 subsidiarias directas de #99,2,1
+QU0267,KH0275,1,False,D1b,colgante_igual_subsidiarias,#103,2,nivel_1->nivel_2,1 subsidiarias directas de #103,2,1
+QU0267,KH0275,1,False,D1b,colgante_igual_subsidiarias,#111,3,nivel_1->nivel_2,1 subsidiarias directas de #111,3,1
+QU0267,KH0275,1,False,D1b,colgante_igual_subsidiarias,#117,3,nivel_1->nivel_2,1 subsidiarias directas de #117,3,1
+QU0267,KH0275,1,False,D2,subtotal_grupo_repetido,G1012439(#71..#74) = G1012450(#107..#110),22,"G1012439,G1012450",2 grupos completos suman 22,7+2+12+1 == 3+4+14+1,2
+QU0267,KH0275,1,False,D2,subtotal_grupo_repetido,G1012441(#77..#78) = G1012449(#103..#106),17,"G1012441,G1012449",2 grupos completos suman 17,10+7 == 2+3+11+1,2
+QU0267,KH0275,1,False,D2,subtotal_grupo_repetido,G1012436(#59..#62) = G1012447(#95..#98) = G1012448(#99..#102),12,"G1012436,G1012447,G1012448",3 grupos completos suman 12,3+2+6+1 == 2+2+7+1 == 2+2+7+1,3
+QU0267,KH0275,1,False,D2,subtotal_igual_cuerda,#118 (G1012452),16,G1012423,G1012423 (#21..#24),4+3+8+1,4
+QU0267,KH0275,1,False,D2,subtotal_igual_cuerda,#49 (G1012433),14,G1012425,G1012425 (#29..#32),3+3+7+1,4
+QU0267,KH0275,1,False,D2,subtotal_igual_cuerda,#73 (G1012439),12,G1012436,G1012436 (#59..#62),3+2+6+1,4
+QU0267,KH0275,1,False,D2,subtotal_igual_cuerda,#73 (G1012439),12,G1012447,G1012447 (#95..#98),2+2+7+1,4
+QU0267,KH0275,1,False,D2,subtotal_igual_cuerda,#73 (G1012439),12,G1012448,G1012448 (#99..#102),2+2+7+1,4
+QU0267,KH0275,1,False,D2,subtotal_igual_cuerda,#77 (G1012441),10,G1012451,G1012451 (#111..#114),3+4+2+1,4
+QU0267,KH0275,1,False,D2,par_cierre_top10,#49/#69/#109,14,top_10_pct,3 cuerdas iguales en el top 10% (8 mayores),14/14/14,3
+QU0267,KH0275,1,False,D2,par_cierre_top10,#75/#76,12,top_10_pct,2 cuerdas iguales en el top 10% (8 mayores),12/12,2
+QU0269,KH0277,1,False,D2,subtotal_grupo_repetido,G1006434(#9..#18) = G1006436(#20..#29) = G1006438(#31..#40),100,"G1006434,G1006436,G1006438",3 grupos completos suman 100,10+10+10+10+10+10+10+10+10+10 == 10+10+10+10+10+10+10+10+10+10 == 10+10+10+10+10+10+10+10+10+10,3
+QU0269,KH0277,1,False,D2,par_cierre_top10,#44/#45/#47,10,top_10_pct,3 cuerdas iguales en el top 10% (4 mayores),10/10/10,3
+QU0270,KH0278,1,False,D1a,grupo_okr,#16,15,G1006410,grupo G1006415 (#31..#34),3+2+9+1,4
+QU0270,KH0278,1,False,D1a,grupo_okr,#41,10,G1006417,grupo G1006414 (#27..#30),2+1+6+1,4
+QU0270,KH0278,1,False,D1a,grupo_okr,#43,10,G1006418,grupo G1006414 (#27..#30),2+1+6+1,4
+QU0270,KH0278,1,False,D1a,grupo_okr,#44,22,G1006419,grupo G1006416 (#35..#38),6+2+13+1,4
+QU0270,KH0278,1,False,D1a,grupo_okr,#45,10,G1006420,grupo G1006414 (#27..#30),2+1+6+1,4
+QU0270,KH0278,1,False,D1b,colgante_igual_subsidiarias,#22,158,nivel_1->nivel_2,6 subsidiarias directas de #22,7+48+8+67+8+20,6
+QU0270,KH0278,1,False,D2,subtotal_igual_cuerda,#41 (G1006417),10,G1006414,G1006414 (#27..#30),2+1+6+1,4
+QU0270,KH0278,1,False,D2,subtotal_igual_cuerda,#16 (G1006410),15,G1006415,G1006415 (#31..#34),3+2+9+1,4
+QU0270,KH0278,1,False,D2,subtotal_igual_cuerda,#44 (G1006419),22,G1006416,G1006416 (#35..#38),6+2+13+1,4
+QU0271,KH0279,1,False,D1a,grupo_okr,#135,45,G1006346,grupo G1006344 (#120..#122),12+13+20,3
+QU0271,KH0279,1,False,D1a,tramo_posterior,#187,18,G1006350,cuerdas #188..#189 (después),12+6,2
+QU0271,KH0279,1,False,D1b,colgante_igual_subsidiarias,#113,49,nivel_1->nivel_2,1 subsidiarias directas de #113,49,1
+QU0271,KH0279,1,False,D1b,colgante_igual_subsidiarias,#216,20,nivel_1->nivel_2,1 subsidiarias directas de #216,20,1
+QU0271,KH0279,1,False,D2,subtotal_igual_cuerda,#135 (G1006346),45,G1006344,G1006344 (#120..#122),12+13+20,3
+QU0271,KH0279,1,False,D2,par_cierre_top10,#89/#205,610,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),610/610,2
+QU0271,KH0279,1,False,D2,par_cierre_top10,#93/#94,530,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),530/530,2
+QU0273,KH0284,1,False,D1a,tramo_posterior,#19,32,G1006693,cuerdas #20..#21 (después),10+22,2
+QU0273,KH0284,1,False,D1b,colgante_igual_subsidiarias,#6,16,nivel_1->nivel_2,1 subsidiarias directas de #6,16,1
+QU0273,KH0284,1,False,D1b,colgante_igual_subsidiarias,#16,16,nivel_1->nivel_2,1 subsidiarias directas de #16,16,1
+QU0273,KH0284,1,False,D2,par_cierre_top10,#5/#7,63,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),63/63,2
+QU0274,KH0285,1,False,D1a,tramo_posterior,#45,25,G1006713,cuerdas #46..#47 (después),9+16,2
+QU0274,KH0285,1,False,D2,par_cierre_top10,#17/#20,63,top_10_pct,2 cuerdas iguales en el top 10% (6 mayores),63/63,2
+QU0275,KH0286,1,False,D1a,tramo_anterior,#19,131,G1006714,cuerdas #16..#18 (antes),86+26+19,3
+QU0276,KH0287,1,False,D1a,tramo_anterior,#49,17,G1006718,cuerdas #47..#48 (antes),14+3,2
+QU0276,KH0287,1,False,D1a,tramo_posterior,#65,14,G1006719,cuerdas #66..#67 (después),4+10,2
+QU0276,KH0287,1,False,D1b,colgante_igual_subsidiarias,#6,3,nivel_1->nivel_2,1 subsidiarias directas de #6,3,1
+QU0276,KH0287,1,False,D1b,colgante_igual_subsidiarias,#10,1,nivel_1->nivel_2,1 subsidiarias directas de #10,1,1
+QU0276,KH0287,1,False,D1b,colgante_igual_subsidiarias,#12,1,nivel_1->nivel_2,1 subsidiarias directas de #12,1,1
+QU0276,KH0287,1,False,D1b,colgante_igual_subsidiarias,#24,4,nivel_1->nivel_2,1 subsidiarias directas de #24,4,1
+QU0276,KH0287,1,False,D1b,colgante_igual_subsidiarias,#28,2,nivel_1->nivel_2,1 subsidiarias directas de #28,2,1
+QU0276,KH0287,1,False,D1b,colgante_igual_subsidiarias,#54,7,nivel_1->nivel_2,1 subsidiarias directas de #54,7,1
+QU0276,KH0287,1,False,D1b,colgante_igual_subsidiarias,#68,3,nivel_1->nivel_2,1 subsidiarias directas de #68,3,1
+QU0276,KH0287,1,False,D2,par_cierre_top10,#7/#15/#25,61,top_10_pct,3 cuerdas iguales en el top 10% (7 mayores),61/61/61,3
+QU0277,KH0290,1,False,D1a,tramo_anterior,#7,11,G1008111,cuerdas #4..#6 (antes),4+4+3,3
+QU0278,KH0291,1,False,D1a,tramo_posterior,#5,36,G1008120,cuerdas #6..#10 (después),4+10+4+15+3,5
+QU0280,KH0293,1,False,D1a,grupo_okr,#1,16,G1008521,grupo G1008523 (#10..#15),3+3+3+2+3+2,6
+QU0280,KH0293,1,False,D1a,grupo_okr,#2,16,G1008521,grupo G1008523 (#10..#15),3+3+3+2+3+2,6
+QU0280,KH0293,1,False,D1b,colgante_igual_subsidiarias,#3,20,nivel_1->nivel_2,1 subsidiarias directas de #3,20,1
+QU0280,KH0293,1,False,D1b,colgante_igual_subsidiarias,#6,3,nivel_1->nivel_2,1 subsidiarias directas de #6,3,1
+QU0280,KH0293,1,False,D1b,colgante_igual_subsidiarias,#8,3,nivel_1->nivel_2,1 subsidiarias directas de #8,3,1
+QU0280,KH0293,1,False,D1b,colgante_igual_subsidiarias,#9,3,nivel_1->nivel_2,1 subsidiarias directas de #9,3,1
+QU0280,KH0293,1,False,D1b,colgante_igual_subsidiarias,#11,3,nivel_1->nivel_2,1 subsidiarias directas de #11,3,1
+QU0280,KH0293,1,False,D1b,colgante_igual_subsidiarias,#13,2,nivel_1->nivel_2,1 subsidiarias directas de #13,2,1
+QU0280,KH0293,1,False,D1b,colgante_igual_subsidiarias,#16,3,nivel_1->nivel_2,1 subsidiarias directas de #16,3,1
+QU0280,KH0293,1,False,D2,subtotal_grupo_repetido,G1008523(#10..#15) = G1008524(#16..#21),16,"G1008523,G1008524",2 grupos completos suman 16,3+3+3+2+3+2 == 3+3+2+3+3+2,2
+QU0280,KH0293,1,False,D2,subtotal_igual_cuerda,#1 (G1008521),16,G1008523,G1008523 (#10..#15),3+3+3+2+3+2,6
+QU0280,KH0293,1,False,D2,subtotal_igual_cuerda,#1 (G1008521),16,G1008524,G1008524 (#16..#21),3+3+2+3+3+2,6
+QU0281,KH0294,1,False,D1b,colgante_igual_subsidiarias,#51,1,nivel_1->nivel_2,1 subsidiarias directas de #51,1,1
+QU0282,KH0295,1,False,D2,par_cierre_top10,#7/#8,21,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),21/21,2
+QU0283,KH0296,1,False,D1a,tramo_anterior,#99,12,G1013854,cuerdas #97..#98 (antes),10+2,2
+QU0283,KH0296,1,False,D1a,tramo_posterior,#104,12,G1013854,cuerdas #105..#109 (después),1+2+3+3+3,5
+QU0283,KH0296,1,False,D1a,grupo_okr,#128,30,G1013857,grupo G1013856 (#119..#125),4+7+4+7+2+2+4,7
+QU0283,KH0296,1,False,D1b,colgante_igual_subsidiarias,#29,1,nivel_1->nivel_2,1 subsidiarias directas de #29,1,1
+QU0283,KH0296,1,False,D2,subtotal_igual_cuerda,#128 (G1013857),30,G1013856,G1013856 (#119..#125),4+7+4+7+2+2+4,7
+QU0284,KH0297,1,False,D1a,tramo_posterior,#53,10,G1006671,cuerdas #54..#63 (después),1+1+1+1+1+1+1+1+1+1,10
+QU0284,KH0297,1,False,D1a,tramo_anterior,#86,16,G1006674,cuerdas #78..#85 (antes),1+2+2+2+3+3+1+2,8
+QU0284,KH0297,1,False,D2,subtotal_igual_cuerda,#86 (G1006674),16,G1006672,G1006672 (#69..#81),1+1+1+1+1+1+1+1+1+1+2+2+2,13
+QU0292,KH0305,1,False,D1a,grupo_okr,#73,13,G1006650,grupo G1006639 (#22..#25),8+1+3+1,4
+QU0292,KH0305,1,False,D2,subtotal_igual_cuerda,#73 (G1006650),13,G1006639,G1006639 (#22..#25),8+1+3+1,4
+QU0296,KH0309,1,False,D1a,tramo_posterior,#1,30,G1006499,cuerdas #2..#4 (después),4+14+12,3
+QU0296,KH0309,1,False,D1a,grupo_okr,#5,13,G1006500,grupo G1006508 (#44..#48),3+3+2+3+2,5
+QU0296,KH0309,1,False,D1a,tramo_anterior,#10,10,G1006501,cuerdas #8..#9 (antes),2+8,2
+QU0296,KH0309,1,False,D1a,grupo_okr,#11,13,G1006501,grupo G1006508 (#44..#48),3+3+2+3+2,5
+QU0296,KH0309,1,False,D1a,grupo_okr,#17,16,G1006502,grupo G1006505 (#32..#37),3+3+2+2+2+4,6
+QU0296,KH0309,1,False,D1a,grupo_okr,#18,10,G1006502,grupo G1006506 (#38..#41),2+3+2+3,4
+QU0296,KH0309,1,False,D1a,tramo_anterior,#22,14,G1006503,cuerdas #19..#21 (antes),4+4+6,3
+QU0296,KH0309,1,False,D1a,grupo_okr,#29,10,G1006504,grupo G1006506 (#38..#41),2+3+2+3,4
+QU0296,KH0309,1,False,D1a,tramo_anterior,#54,10,G1006511,cuerdas #51..#53 (antes),3+3+4,3
+QU0296,KH0309,1,False,D1a,tramo_anterior,#55,22,G1006511,cuerdas #50..#54 (antes),2+3+3+4+10,5
+QU0296,KH0309,1,False,D1b,colgante_igual_subsidiarias,#2,4,nivel_1->nivel_2,2 subsidiarias directas de #2,2+2,2
+QU0296,KH0309,1,False,D1b,colgante_igual_subsidiarias,#49,2,nivel_1->nivel_2,1 subsidiarias directas de #49,2,1
+QU0296,KH0309,1,False,D2,subtotal_grupo_repetido,G1006500(#2..#6) = G1006501(#7..#12),58,"G1006500,G1006501",2 grupos completos suman 58,4+14+12+13+15 == 3+2+8+10+13+22,2
+QU0296,KH0309,1,False,D2,subtotal_igual_cuerda,#17 (G1006502),16,G1006505,G1006505 (#32..#37),3+3+2+2+2+4,6
+QU0296,KH0309,1,False,D2,subtotal_igual_cuerda,#10 (G1006501),10,G1006506,G1006506 (#38..#41),2+3+2+3,4
+QU0296,KH0309,1,False,D2,subtotal_igual_cuerda,#5 (G1006500),13,G1006508,G1006508 (#44..#48),3+3+2+3+2,5
+QU0296,KH0309,1,False,D2,par_cierre_top10,#12/#55,22,top_10_pct,2 cuerdas iguales en el top 10% (6 mayores),22/22,2
+QU0297,KH0310,1,False,D1a,grupo_okr,#67,10,G1006529,grupo G1006518 (#1..#2),9+1,2
+QU0297,KH0310,1,False,D2,subtotal_igual_cuerda,#67 (G1006529),10,G1006518,G1006518 (#1..#2),9+1,2
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#12,1,nivel_1->nivel_2,1 subsidiarias directas de #12,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#13,1,nivel_1->nivel_2,1 subsidiarias directas de #13,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#14,1,nivel_1->nivel_2,1 subsidiarias directas de #14,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#15,1,nivel_1->nivel_2,1 subsidiarias directas de #15,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#16,1,nivel_1->nivel_2,1 subsidiarias directas de #16,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#17,1,nivel_1->nivel_2,1 subsidiarias directas de #17,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#55,1,nivel_1->nivel_2,1 subsidiarias directas de #55,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#56,1,nivel_1->nivel_2,1 subsidiarias directas de #56,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#57,1,nivel_1->nivel_2,1 subsidiarias directas de #57,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#58,1,nivel_1->nivel_2,1 subsidiarias directas de #58,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#59,1,nivel_1->nivel_2,1 subsidiarias directas de #59,1,1
+QU0298,KH0311,1,False,D1b,colgante_igual_subsidiarias,#60,1,nivel_1->nivel_2,1 subsidiarias directas de #60,1,1
+QU0298,KH0311,1,False,D2,par_cierre_top10,#21/#64,117,top_10_pct,2 cuerdas iguales en el top 10% (6 mayores),117/117,2
+QU0298,KH0311,1,False,D2,par_cierre_top10,#20/#63,82,top_10_pct,2 cuerdas iguales en el top 10% (6 mayores),82/82,2
+QU0300,KH0313,1,False,D2,subtotal_grupo_repetido,G1006581(#11..#15) = G1006582(#16..#20),14,"G1006581,G1006582",2 grupos completos suman 14,5+1+4+2+2 == 4+1+3+3+3,2
+QU0308,KH0321,1,False,D1a,tramo_anterior,#146,100,G1007383,cuerdas #144..#145 (antes),73+27,2
+QU0308,KH0321,1,False,D2,par_cierre_top10,#29/#142,1498,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),1498/1498,2
+QU0309,KH0322,1,False,D1a,grupo_okr,#4,22,G1012702,grupo G1012714 (#56..#59),3+2+15+2,4
+QU0309,KH0322,1,False,D1a,tramo_posterior,#12,897,G1012704,cuerdas #13..#20 (después),50+63+80+156+161+7+190+190,8
+QU0309,KH0322,1,False,D1a,tramo_posterior,#48,29,G1012711,cuerdas #49..#50 (después),26+3,2
+QU0309,KH0322,1,False,D1a,grupo_okr,#58,15,G1012714,grupo G1012716 (#63..#66),2+3+1+9,4
+QU0309,KH0322,1,False,D1a,tramo_posterior,#62,15,G1012715,cuerdas #63..#66 (después),2+3+1+9,4
+QU0309,KH0322,1,False,D1a,tramo_anterior,#75,53,G1012718,cuerdas #72..#74 (antes),10+26+17,3
+QU0309,KH0322,1,False,D1a,grupo_okr,#96,15,G1012721,grupo G1012716 (#63..#66),2+3+1+9,4
+QU0309,KH0322,1,False,D2,subtotal_igual_cuerda,#4 (G1012702),22,G1012714,G1012714 (#56..#59),3+2+15+2,4
+QU0309,KH0322,1,False,D2,subtotal_igual_cuerda,#58 (G1012714),15,G1012716,G1012716 (#63..#66),2+3+1+9,4
+QU0309,KH0322,1,False,D2,par_cierre_top10,#19/#20,190,top_10_pct,2 cuerdas iguales en el top 10% (9 mayores),190/190,2
+QU0310,KH0323,1,False,D1a,tramo_anterior,#7,15,G1006820,cuerdas #1..#6 (antes),1+1+10+1+1+1,6
+QU0310,KH0323,1,False,D1a,grupo_okr,#14,21,G1006822,grupo G1006863 (#201..#206),1+3+1+12+1+3,6
+QU0310,KH0323,1,False,D1a,tramo_anterior,#21,13,G1006824,cuerdas #17..#20 (antes),10+1+1+1,4
+QU0310,KH0323,1,False,D1a,tramo_anterior,#40,20,G1006828,cuerdas #33..#39 (antes),1+1+1+1+13+2+1,7
+QU0310,KH0323,1,False,D1a,tramo_anterior,#47,16,G1006830,cuerdas #43..#46 (antes),2+11+1+2,4
+QU0310,KH0323,1,False,D1a,grupo_okr,#143,21,G1006852,grupo G1006863 (#201..#206),1+3+1+12+1+3,6
+QU0310,KH0323,1,False,D1a,tramo_posterior,#167,22,G1006856,cuerdas #168..#175 (después),2+2+1+3+1+11+1+1,8
+QU0310,KH0323,1,False,D1a,tramo_anterior,#192,22,G1006861,cuerdas #186..#191 (antes),9+1+2+1+5+4,6
+QU0310,KH0323,1,False,D1a,tramo_posterior,#217,22,G1006866,cuerdas #218..#226 (después),1+1+1+3+1+12+1+1+1,9
+QU0310,KH0323,1,False,D1a,tramo_posterior,#242,23,G1006870,cuerdas #243..#251 (después),1+1+1+3+1+12+1+2+1,9
+QU0310,KH0323,1,False,D1a,tramo_anterior,#290,13,G1006874,cuerdas #286..#289 (antes),9+2+1+1,4
+QU0310,KH0323,1,False,D1a,grupo_okr,#304,15,G1006874,grupo G1006819 (#1..#6),1+1+10+1+1+1,6
+QU0310,KH0323,1,False,D1b,colgante_igual_subsidiarias,#50,1,nivel_1->nivel_2,1 subsidiarias directas de #50,1,1
+QU0310,KH0323,1,False,D1b,colgante_igual_subsidiarias,#64,1,nivel_1->nivel_2,1 subsidiarias directas de #64,1,1
+QU0310,KH0323,1,False,D1b,colgante_igual_subsidiarias,#73,1,nivel_1->nivel_2,1 subsidiarias directas de #73,1,1
+QU0310,KH0323,1,False,D1b,colgante_igual_subsidiarias,#78,1,nivel_1->nivel_2,1 subsidiarias directas de #78,1,1
+QU0310,KH0323,1,False,D1b,colgante_igual_subsidiarias,#97,2,nivel_1->nivel_2,1 subsidiarias directas de #97,2,1
+QU0310,KH0323,1,False,D1b,colgante_igual_subsidiarias,#212,1,nivel_1->nivel_2,1 subsidiarias directas de #212,1,1
+QU0310,KH0323,1,False,D2,subtotal_grupo_repetido,G1006827(#34..#39) = G1006867(#220..#225),19,"G1006827,G1006867",2 grupos completos suman 19,1+1+1+13+2+1 == 1+3+1+12+1+1,2
+QU0310,KH0323,1,False,D2,subtotal_grupo_repetido,G1006829(#41..#46) = G1006837(#69..#74) = G1006844(#96..#101) = G1006846(#103..#108) = G1006857(#170..#175) = G1006858(#176..#181),18,"G1006829,G1006837,G1006844,G1006846,G1006857,G1006858",6 grupos completos suman 18,1+1+2+11+1+2 == 1+3+1+11+1+1 == 1+2+1+12+1+1 == 1+2+1+12+1+1 == 1+3+1+11+1+1 == 1+3+1+11+1+1,6
+QU0310,KH0323,1,False,D2,subtotal_grupo_repetido,G1006821(#8..#13) = G1006825(#22..#27) = G1006839(#76..#81),16,"G1006821,G1006825,G1006839",3 grupos completos suman 16,1+1+11+1+1+1 == 1+1+11+1+1+1 == 1+1+1+11+1+1,3
+QU0310,KH0323,1,False,D2,subtotal_grupo_repetido,G1006819(#1..#6) = G1006823(#15..#20),15,"G1006819,G1006823",2 grupos completos suman 15,1+1+10+1+1+1 == 1+1+10+1+1+1,2
+QU0310,KH0323,1,False,D2,subtotal_igual_cuerda,#7 (G1006820),15,G1006819,G1006819 (#1..#6),1+1+10+1+1+1,6
+QU0310,KH0323,1,False,D2,subtotal_igual_cuerda,#47 (G1006830),16,G1006821,G1006821 (#8..#13),1+1+11+1+1+1,6
+QU0310,KH0323,1,False,D2,subtotal_igual_cuerda,#7 (G1006820),15,G1006823,G1006823 (#15..#20),1+1+10+1+1+1,6
+QU0310,KH0323,1,False,D2,subtotal_igual_cuerda,#47 (G1006830),16,G1006825,G1006825 (#22..#27),1+1+11+1+1+1,6
+QU0310,KH0323,1,False,D2,subtotal_igual_cuerda,#47 (G1006830),16,G1006839,G1006839 (#76..#81),1+1+1+11+1+1,6
+QU0310,KH0323,1,False,D2,subtotal_igual_cuerda,#14 (G1006822),21,G1006863,G1006863 (#201..#206),1+3+1+12+1+3,6
+QU0310,KH0323,1,False,D2,par_cierre_top10,#54/#167/#192/#217,22,top_10_pct,4 cuerdas iguales en el top 10% (27 mayores),22/22/22/22,4
+QU0310,KH0323,1,False,D2,par_cierre_top10,#14/#143,21,top_10_pct,2 cuerdas iguales en el top 10% (27 mayores),21/21,2
+QU0310,KH0323,1,False,D2,par_cierre_top10,#40/#61/#68/#119,20,top_10_pct,4 cuerdas iguales en el top 10% (27 mayores),20/20/20/20,4
+QU0310,KH0323,1,False,D2,par_cierre_top10,#7/#304,15,top_10_pct,2 cuerdas iguales en el top 10% (27 mayores),15/15,2
+QU0310,KH0323,1,False,D2,par_cierre_top10,#21/#37/#65/#92/#273/#290,13,top_10_pct,6 cuerdas iguales en el top 10% (27 mayores),13/13/13/13/13/13,6
+QU0310,KH0323,1,False,D2,par_cierre_top10,#229/#248/#265/#279,12,top_10_pct,4 cuerdas iguales en el top 10% (27 mayores),12/12/12/12,4
+QU0312,KH0325,1,False,D1a,tramo_anterior,#58,16,G1006962,cuerdas #53..#57 (antes),3+2+3+6+2,5
+QU0312,KH0325,1,False,D1a,tramo_anterior,#111,16,G1006964,cuerdas #108..#110 (antes),5+6+5,3
+QU0312,KH0325,1,False,D1a,tramo_anterior,#123,12,G1006964,cuerdas #120..#122 (antes),2+5+5,3
+QU0312,KH0325,1,False,D1b,colgante_igual_subsidiarias,#154,4,nivel_1->nivel_2,1 subsidiarias directas de #154,4,1
+QU0312,KH0325,1,False,D2,par_cierre_top10,#4/#186,60,top_10_pct,2 cuerdas iguales en el top 10% (17 mayores),60/60,2
+QU0312,KH0325,1,False,D2,par_cierre_top10,#10/#16/#180,58,top_10_pct,3 cuerdas iguales en el top 10% (17 mayores),58/58/58,3
+QU0312,KH0325,1,False,D2,par_cierre_top10,#89/#174,54,top_10_pct,2 cuerdas iguales en el top 10% (17 mayores),54/54,2
+QU0313,KH0326,1,False,D1a,tramo_anterior,#6,106,G1006936,cuerdas #4..#5 (antes),102+4,2
+QU0314,KH0327,1,False,D1a,tramo_posterior,#11,12,G1006787,cuerdas #12..#13 (después),8+4,2
+QU0314,KH0327,1,False,D2,par_cierre_top10,#22/#34,70,top_10_pct,2 cuerdas iguales en el top 10% (5 mayores),70/70,2
+QU0316,KH0329,1,False,D1a,tramo_posterior,#153,10,G1012034,cuerdas #154..#157 (después),2+1+6+1,4
+QU0316,KH0329,1,False,D1a,tramo_anterior,#172,10,G1012034,cuerdas #165..#171 (antes),2+2+1+1+1+1+2,7
+QU0316,KH0329,1,False,D1b,colgante_igual_subsidiarias,#40,36,nivel_1->nivel_2,8 subsidiarias directas de #40,3+8+1+5+10+2+1+6,8
+QU0316,KH0329,1,False,D1b,colgante_igual_subsidiarias,#196,1,nivel_1->nivel_2,1 subsidiarias directas de #196,1,1
+QU0316,KH0329,1,False,D2,par_cierre_top10,#117/#209,20,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),20/20,2
+QU0316,KH0329,1,False,D2,par_cierre_top10,#27/#178,15,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),15/15,2
+QU0316,KH0329,1,False,D2,par_cierre_top10,#103/#131/#153/#172/#207/#222,10,top_10_pct,6 cuerdas iguales en el top 10% (16 mayores),10/10/10/10/10/10,6
+QU0318,KH0331,1,False,D1a,tramo_anterior,#5,16,G1012762,cuerdas #3..#4 (antes),9+7,2
+QU0320,KH0333,1,False,D1a,tramo_posterior,#73,14,G1012808,cuerdas #74..#75 (después),7+7,2
+QU0320,KH0333,1,False,D1b,colgante_igual_subsidiarias,#8,4,nivel_1->nivel_2,2 subsidiarias directas de #8,1+3,2
+QU0325,KH0338,1,False,D1a,tramo_posterior,#14,31,G1013032,cuerdas #15..#20 (después),7+1+1+19+1+2,6
+QU0325,KH0338,1,False,D1a,grupo_okr,#58,24,G1013040,grupo G1013034 (#24..#27),1+3+18+2,4
+QU0325,KH0338,1,False,D1a,grupo_okr,#62,24,G1013041,grupo G1013034 (#24..#27),1+3+18+2,4
+QU0325,KH0338,1,False,D2,subtotal_igual_cuerda,#58 (G1013040),24,G1013034,G1013034 (#24..#27),1+3+18+2,4
+QU0326,KH0340,1,False,D1a,tramo_posterior,#8,23,G1013079,cuerdas #9..#11 (después),11+10+2,3
+QU0329,KH0343,1,False,D1a,tramo_posterior,#2,10,G1013094,cuerdas #3..#4 (después),5+5,2
+QU0329,KH0343,1,False,D1a,grupo_okr,#10,10,G1013096,grupo G1013104 (#21..#23),1+4+5,3
+QU0329,KH0343,1,False,D1a,tramo_anterior,#24,20,G1013105,cuerdas #17..#23 (antes),2+3+2+3+1+4+5,7
+QU0329,KH0343,1,False,D2,subtotal_igual_cuerda,#2 (G1013094),10,G1013104,G1013104 (#21..#23),1+4+5,3
+QU0332,KH0347,1,False,D2,par_cierre_top10,#48/#137,100,top_10_pct,2 cuerdas iguales en el top 10% (7 mayores),100/100,2
+QU0333,KH0349,1,False,D1a,tramo_posterior,#12,20,G1007727,cuerdas #13..#14 (después),10+10,2
+QU0333,KH0349,1,False,D1a,tramo_anterior,#133,20,G1007736,cuerdas #131..#132 (antes),10+10,2
+QU0333,KH0349,1,False,D1a,tramo_anterior,#141,110,G1007736,cuerdas #137..#140 (antes),20+20+10+60,4
+QU0333,KH0349,1,False,D1a,tramo_posterior,#142,20,G1007736,cuerdas #143..#144 (después),10+10,2
+QU0333,KH0349,1,False,D1a,grupo_okr,#146,25,G1007737,grupo G1007745 (#225..#227),10+5+10,3
+QU0333,KH0349,1,False,D1a,grupo_okr,#147,25,G1007737,grupo G1007745 (#225..#227),10+5+10,3
+QU0333,KH0349,1,False,D1a,grupo_okr,#148,25,G1007737,grupo G1007745 (#225..#227),10+5+10,3
+QU0333,KH0349,1,False,D1a,grupo_okr,#164,25,G1007739,grupo G1007745 (#225..#227),10+5+10,3
+QU0333,KH0349,1,False,D1a,grupo_okr,#165,25,G1007739,grupo G1007745 (#225..#227),10+5+10,3
+QU0333,KH0349,1,False,D1a,grupo_okr,#166,25,G1007739,grupo G1007745 (#225..#227),10+5+10,3
+QU0333,KH0349,1,False,D1a,tramo_posterior,#172,14,G1007739,cuerdas #173..#176 (después),6+5+2+1,4
+QU0333,KH0349,1,False,D1a,tramo_posterior,#203,12,G1007742,cuerdas #204..#205 (después),8+4,2
+QU0333,KH0349,1,False,D1a,tramo_anterior,#329,11,G1007755,cuerdas #327..#328 (antes),6+5,2
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#71,8,nivel_1->nivel_2,4 subsidiarias directas de #71,2+1+1+4,4
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#73,7,nivel_1->nivel_2,5 subsidiarias directas de #73,1+1+1+1+3,5
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#74,11,nivel_1->nivel_2,6 subsidiarias directas de #74,1+1+1+2+2+4,6
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#75,9,nivel_1->nivel_2,5 subsidiarias directas de #75,1+2+1+1+4,5
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#76,12,nivel_1->nivel_2,7 subsidiarias directas de #76,1+1+1+3+2+1+3,7
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#77,8,nivel_1->nivel_2,5 subsidiarias directas de #77,1+2+2+1+2,5
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#102,10,nivel_1->nivel_2,4 subsidiarias directas de #102,3+2+1+4,4
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#152,54,nivel_1->nivel_2,5 subsidiarias directas de #152,3+10+1+10+30,5
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#154,53,nivel_1->nivel_2,5 subsidiarias directas de #154,10+20+3+10+10,5
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#160,32,nivel_1->nivel_2,6 subsidiarias directas de #160,1+3+12+2+11+3,6
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#190,40,nivel_1->nivel_2,3 subsidiarias directas de #190,4+3+33,3
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#194,30,nivel_1->nivel_2,4 subsidiarias directas de #194,5+3+2+20,4
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#196,12,nivel_1->nivel_2,3 subsidiarias directas de #196,3+3+6,3
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#229,60,nivel_1->nivel_2,2 subsidiarias directas de #229,13+47,2
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#230,70,nivel_1->nivel_2,3 subsidiarias directas de #230,13+2+55,3
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#248,2,nivel_1->nivel_2,1 subsidiarias directas de #248,2,1
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#296,1,nivel_1->nivel_2,1 subsidiarias directas de #296,1,1
+QU0333,KH0349,1,False,D1b,colgante_igual_subsidiarias,#298,1,nivel_1->nivel_2,1 subsidiarias directas de #298,1,1
+QU0333,KH0349,1,False,D2,subtotal_igual_cuerda,#146 (G1007737),25,G1007745,G1007745 (#225..#227),10+5+10,3
+QU0333,KH0349,1,False,D2,par_cierre_top10,#25/#26/#27/#28/#29,220,top_10_pct,5 cuerdas iguales en el top 10% (27 mayores),220/220/220/220/220,5
+QU0333,KH0349,1,False,D2,par_cierre_top10,#30/#31/#32/#33,200,top_10_pct,4 cuerdas iguales en el top 10% (27 mayores),200/200/200/200,4
+QU0333,KH0349,1,False,D2,par_cierre_top10,#2/#332,150,top_10_pct,2 cuerdas iguales en el top 10% (27 mayores),150/150,2
+QU0334,KH0350,1,False,D1b,colgante_igual_subsidiarias,#23,4,nivel_1->nivel_2,1 subsidiarias directas de #23,4,1
+QU0334,KH0350,1,False,D1b,colgante_igual_subsidiarias,#44,6,nivel_1->nivel_2,1 subsidiarias directas de #44,6,1
+QU0334,KH0350,1,False,D2,par_cierre_top10,#43/#50,20,top_10_pct,2 cuerdas iguales en el top 10% (9 mayores),20/20,2
+QU0334,KH0350,1,False,D2,par_cierre_top10,#143/#155/#207,11,top_10_pct,3 cuerdas iguales en el top 10% (9 mayores),11/11/11,3
+QU0334,KH0350,1,False,D2,par_cierre_top10,#70/#142/#209,10,top_10_pct,3 cuerdas iguales en el top 10% (9 mayores),10/10/10,3
+QU0336,KH0352,1,False,D1b,colgante_igual_subsidiarias,#20,1,nivel_1->nivel_2,1 subsidiarias directas de #20,1,1
+QU0336,KH0352,1,False,D1b,colgante_igual_subsidiarias,#49,1,nivel_1->nivel_2,1 subsidiarias directas de #49,1,1
+QU0336,KH0352,1,False,D1b,colgante_igual_subsidiarias,#54,1,nivel_1->nivel_2,1 subsidiarias directas de #54,1,1
+QU0336,KH0352,1,False,D1b,colgante_igual_subsidiarias,#58,1,nivel_1->nivel_2,1 subsidiarias directas de #58,1,1
+QU0336,KH0352,1,False,D1b,colgante_igual_subsidiarias,#60,2,nivel_1->nivel_2,1 subsidiarias directas de #60,2,1
+QU0336,KH0352,1,False,D1b,colgante_igual_subsidiarias,#68,1,nivel_1->nivel_2,1 subsidiarias directas de #68,1,1
+QU0336,KH0352,1,False,D1b,colgante_igual_subsidiarias,#70,4,nivel_1->nivel_2,1 subsidiarias directas de #70,4,1
+QU0341,KH0357,1,False,D1a,tramo_anterior,#14,33,G1007723,cuerdas #11..#13 (antes),2+1+30,3
+QU0342,KH0358,1,False,D1a,tramo_posterior,#4,102,G1007973,cuerdas #5..#6 (después),49+53,2
+QU0342,KH0358,1,False,D1a,tramo_posterior,#30,46,G1007979,cuerdas #32..#33 (después),2+44,2
+QU0342,KH0358,1,False,D1b,colgante_igual_subsidiarias,#75,12,nivel_1->nivel_2,1 subsidiarias directas de #75,12,1
+QU0342,KH0358,1,False,D2,par_cierre_top10,#163/#164,375,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),375/375,2
+QU0343,KH0359,1,False,D1a,tramo_posterior,#52,416,G1012269,cuerdas #53..#58 (después),19+74+44+221+30+28,6
+QU0343,KH0359,1,False,D1a,tramo_posterior,#59,390,G1012271,cuerdas #60..#65 (después),19+84+14+222+28+23,6
+QU0343,KH0359,1,False,D1a,tramo_posterior,#66,406,G1012273,cuerdas #67..#72 (después),19+71+39+212+23+42,6
+QU0343,KH0359,1,False,D1a,tramo_posterior,#73,481,G1012275,cuerdas #74..#79 (después),19+106+51+226+41+38,6
+QU0343,KH0359,1,False,D1a,grupo_okr,#87,456,G1012279,grupo G1012301 (#161..#166),13+97+47+229+34+36,6
+QU0343,KH0359,1,False,D1a,tramo_anterior,#90,46,G1012280,cuerdas #88..#89 (antes),19+27,2
+QU0343,KH0359,1,False,D1a,tramo_posterior,#112,80,G1012286,cuerdas #113..#114 (después),44+36,2
+QU0343,KH0359,1,False,D2,subtotal_igual_cuerda,#52 (G1012269),416,G1012270,G1012270 (#53..#58),19+74+44+221+30+28,6
+QU0343,KH0359,1,False,D2,subtotal_igual_cuerda,#59 (G1012271),390,G1012272,G1012272 (#60..#65),19+84+14+222+28+23,6
+QU0343,KH0359,1,False,D2,subtotal_igual_cuerda,#66 (G1012273),406,G1012274,G1012274 (#67..#72),19+71+39+212+23+42,6
+QU0343,KH0359,1,False,D2,subtotal_igual_cuerda,#73 (G1012275),481,G1012276,G1012276 (#74..#79),19+106+51+226+41+38,6
+QU0343,KH0359,1,False,D2,subtotal_igual_cuerda,#87 (G1012279),456,G1012301,G1012301 (#161..#166),13+97+47+229+34+36,6
+QU0344,KH0360,1,False,D1a,grupo_okr,#10,30,G1012008,grupo G1012014 (#68..#69),10+20,2
+QU0344,KH0360,1,False,D2,subtotal_igual_cuerda,#10 (G1012008),30,G1012014,G1012014 (#68..#69),10+20,2
+QU0344,KH0360,1,False,D2,par_cierre_top10,#52/#53/#61,120,top_10_pct,3 cuerdas iguales en el top 10% (4 mayores),120/120/120,3
+QU0345,KH0361,1,False,D1a,tramo_posterior,#15,14,G1012149,cuerdas #16..#18 (después),11+1+2,3
+QU0349,KH0365,1,False,D2,par_cierre_top10,#4/#8,30,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),30/30,2
+QU0351,KH0367,1,False,D1a,tramo_posterior,#1,23,G1013685,cuerdas #2..#3 (después),15+8,2
+QU0353,KH0369,1,False,D1a,tramo_anterior,#18,20,G1011924,cuerdas #16..#17 (antes),10+10,2
+QU0356,KH0372,1,False,D1a,tramo_anterior,#58,22,G1008386,cuerdas #56..#57 (antes),2+20,2
+QU0360,KH0376,1,False,D1b,colgante_igual_subsidiarias,#1,39,nivel_1->nivel_2,1 subsidiarias directas de #1,39,1
+QU0360,KH0376,1,False,D1b,colgante_igual_subsidiarias,#2,79,nivel_1->nivel_2,1 subsidiarias directas de #2,79,1
+QU0367,KH0383,1,False,D1a,tramo_anterior,#16,69,G1013986,cuerdas #14..#15 (antes),23+46,2
+QU0368,KH0384,1,False,D1a,tramo_anterior,#11,11,sin_grupo,cuerdas #9..#10 (antes),7+4,2
+QU0368,KH0384,1,False,D2,par_cierre_top10,#23/#25/#27/#92,10,top_10_pct,4 cuerdas iguales en el top 10% (10 mayores),10/10/10/10,4
+QU0369,KH0385,1,False,D1a,tramo_anterior,#13,454,G1014362,cuerdas #7..#12 (antes),146+15+33+220+16+24,6
+QU0369,KH0385,1,False,D1a,grupo_okr,#14,150,G1014362,grupo G1014373 (#26..#27),32+118,2
+QU0369,KH0385,1,False,D1a,tramo_anterior,#20,515,G1014368,cuerdas #14..#19 (antes),150+33+40+224+24+44,6
+QU0369,KH0385,1,False,D2,subtotal_igual_cuerda,#14 (G1014362),150,G1014373,G1014373 (#26..#27),32+118,2
+QU0370,KH0386,1,False,D1a,tramo_anterior,#14,114,G1014416,cuerdas #8..#13 (antes),17+21+17+20+17+22,6
+QU0370,KH0386,1,False,D2,par_cierre_top10,#16/#21,1110,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),1110/1110,2
+QU0372,KH0388,1,False,D1b,colgante_igual_subsidiarias,#6,12,nivel_1->nivel_2,1 subsidiarias directas de #6,12,1
+QU0372,KH0388,1,False,D2,par_cierre_top10,#2/#6,12,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),12/12,2
+QU0377,KH0393,1,False,D1b,colgante_igual_subsidiarias,#8,10,nivel_1->nivel_2,1 subsidiarias directas de #8,10,1
+QU0379,KH0395,1,False,D1b,colgante_igual_subsidiarias,#3,30,nivel_1->nivel_2,1 subsidiarias directas de #3,30,1
+QU0384,KH0400,1,False,D1a,tramo_anterior,#10,44,G1013943,cuerdas #7..#9 (antes),14+23+7,3
+QU0384,KH0400,1,False,D1a,tramo_anterior,#16,26,G1013943,cuerdas #12..#15 (antes),7+5+7+7,4
+QU0388,KH0404,1,False,D1b,colgante_igual_subsidiarias,#59,10,nivel_1->nivel_2,1 subsidiarias directas de #59,10,1
+QU0388,KH0404,1,False,D1b,colgante_igual_subsidiarias,#76,8,nivel_1->nivel_2,2 subsidiarias directas de #76,5+3,2
+QU0389,KH0405,1,False,D1a,tramo_anterior,#5,658,G1016096,cuerdas #1..#4 (antes),38+273+258+89,4
+QU0389,KH0405,1,False,D1a,tramo_posterior,#11,612,G1016099,cuerdas #12..#15 (después),38+169+319+86,4
+QU0389,KH0405,1,False,D1a,tramo_anterior,#20,805,G1016102,cuerdas #16..#19 (antes),56+250+365+134,4
+QU0389,KH0405,1,False,D1a,tramo_posterior,#26,17,G1016105,cuerdas #27..#29 (después),1+6+10,3
+QU0389,KH0405,1,False,D2,subtotal_igual_cuerda,#5 (G1016096),658,G1016095,G1016095 (#1..#4),38+273+258+89,4
+QU0389,KH0405,1,False,D2,subtotal_igual_cuerda,#11 (G1016099),612,G1016100,G1016100 (#12..#15),38+169+319+86,4
+QU0389,KH0405,1,False,D2,subtotal_igual_cuerda,#20 (G1016102),805,G1016101,G1016101 (#16..#19),56+250+365+134,4
+QU0392,KH0408,1,False,D1a,tramo_posterior,#5,70,G1015682,cuerdas #6..#10 (después),43+2+6+13+6,5
+QU0392,KH0408,1,False,D1b,colgante_igual_subsidiarias,#9,13,nivel_1->nivel_2,4 subsidiarias directas de #9,3+2+6+2,4
+QU0392,KH0408,1,False,D1b,colgante_igual_subsidiarias,#22,4,nivel_1->nivel_2,2 subsidiarias directas de #22,1+3,2
+QU0392,KH0408,1,False,D1b,colgante_igual_subsidiarias,#40,4,nivel_1->nivel_2,3 subsidiarias directas de #40,1+2+1,3
+QU0392,KH0408,1,False,D1b,colgante_igual_subsidiarias,#41,7,nivel_1->nivel_2,3 subsidiarias directas de #41,1+5+1,3
+QU0392,KH0408,1,False,D2,subtotal_grupo_repetido,G1015688(#32..#36) = G1015689(#37..#41),23,"G1015688,G1015689",2 grupos completos suman 23,5+2+4+5+7 == 4+4+4+4+7,2
+QU0393,KH0409,1,False,D2,par_cierre_top10,#58/#59/#65/#66,70,top_10_pct,4 cuerdas iguales en el top 10% (5 mayores),70/70/70/70,4
+QU0394,KH0410,1,False,D2,subtotal_grupo_repetido,G1015803(#3..#4) = G1015804(#5..#6),14,"G1015803,G1015804",2 grupos completos suman 14,7+7 == 10+4,2
+QU0396,KH0412,1,False,D1a,tramo_posterior,#1,26,G1015820,cuerdas #2..#3 (después),6+20,2
+QU0398,KH0414,1,False,D1b,colgante_igual_subsidiarias,#5,2,nivel_1->nivel_2,1 subsidiarias directas de #5,2,1
+QU0398,KH0414,1,False,D2,par_cierre_top10,#2/#4,26,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),26/26,2
+QU0400,KH0415,1,False,D1a,tramo_posterior,#14,22,G1015962,cuerdas #15..#19 (después),12+2+4+2+2,5
+QU0400,KH0415,1,False,D1a,tramo_anterior,#27,39,G1015962,cuerdas #18..#26 (antes),2+2+3+5+2+5+16+2+2,9
+QU0400,KH0415,1,False,D1b,colgante_igual_subsidiarias,#21,5,nivel_1->nivel_2,2 subsidiarias directas de #21,2+3,2
+QU0407,KH0422,1,False,D1a,tramo_anterior,#13,11,G1015854,cuerdas #11..#12 (antes),7+4,2
+QU0407,KH0422,1,False,D1a,tramo_posterior,#16,79,G1015854,cuerdas #17..#20 (después),33+3+38+5,4
+QU0407,KH0422,1,False,D1b,colgante_igual_subsidiarias,#3,1,nivel_1->nivel_2,1 subsidiarias directas de #3,1,1
+QU0409,KH0424,1,False,D1a,tramo_posterior,#34,13,G1016117,cuerdas #35..#36 (después),10+3,2
+QU0409,KH0424,1,False,D1a,tramo_anterior,#58,596,G1016123,cuerdas #52..#57 (antes),134+81+251+97+19+14,6
+QU0409,KH0424,1,False,D2,subtotal_igual_cuerda,#58 (G1016123),596,G1016122,G1016122 (#52..#57),134+81+251+97+19+14,6
+QU0411,KH0426,1,False,D1a,tramo_posterior,#62,24072,G1016272,cuerdas #63..#64 (después),868+23204,2
+QU0412,KH0427,1,False,D1a,tramo_anterior,#16,16,G1016331,cuerdas #11..#15 (antes),5+4+4+2+1,5
+QU0412,KH0427,1,False,D1a,tramo_anterior,#17,23,G1016331,cuerdas #13..#16 (antes),4+2+1+16,4
+QU0412,KH0427,1,False,D1b,colgante_igual_subsidiarias,#33,3,nivel_1->nivel_2,1 subsidiarias directas de #33,3,1
+QU0413,KH0428,1,False,D1a,tramo_anterior,#10,10,G1016400,cuerdas #8..#9 (antes),5+5,2
+QU0413,KH0428,1,False,D1a,tramo_posterior,#11,10,G1016400,cuerdas #12..#13 (después),5+5,2
+QU0413,KH0428,1,False,D1a,tramo_posterior,#27,10,G1016403,cuerdas #28..#29 (después),5+5,2
+QU0413,KH0428,1,False,D1a,grupo_okr,#36,15,G1016403,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,tramo_anterior,#55,10,G1016406,cuerdas #53..#54 (antes),5+5,2
+QU0413,KH0428,1,False,D1a,tramo_posterior,#56,10,G1016406,cuerdas #57..#58 (después),5+5,2
+QU0413,KH0428,1,False,D1a,tramo_anterior,#81,20,G1016408,cuerdas #79..#80 (antes),10+10,2
+QU0413,KH0428,1,False,D1a,grupo_okr,#84,12,G1016409,grupo G1016398 (#1..#5),2+2+1+1+6,5
+QU0413,KH0428,1,False,D1a,tramo_anterior,#99,10,G1016409,cuerdas #97..#98 (antes),5+5,2
+QU0413,KH0428,1,False,D1a,tramo_posterior,#107,20,G1016410,cuerdas #108..#109 (después),10+10,2
+QU0413,KH0428,1,False,D1a,tramo_posterior,#130,10,G1016412,cuerdas #131..#132 (después),5+5,2
+QU0413,KH0428,1,False,D1a,tramo_anterior,#163,20,G1016413,cuerdas #161..#162 (antes),10+10,2
+QU0413,KH0428,1,False,D1a,tramo_posterior,#166,20,G1016413,cuerdas #167..#168 (después),10+10,2
+QU0413,KH0428,1,False,D1a,grupo_okr,#170,40,G1016413,grupo G1016400 (#10..#15),10+10+5+5+5+5,6
+QU0413,KH0428,1,False,D1a,grupo_okr,#174,15,G1016413,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,grupo_okr,#178,15,G1016413,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,grupo_okr,#179,15,G1016413,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,tramo_anterior,#198,20,G1016414,cuerdas #196..#197 (antes),10+10,2
+QU0413,KH0428,1,False,D1a,tramo_posterior,#200,10,G1016414,cuerdas #201..#202 (después),5+5,2
+QU0413,KH0428,1,False,D1a,grupo_okr,#207,15,G1016414,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,grupo_okr,#208,15,G1016414,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,grupo_okr,#213,15,G1016414,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,tramo_posterior,#234,10,G1016415,cuerdas #235..#236 (después),5+5,2
+QU0413,KH0428,1,False,D1a,grupo_okr,#242,15,G1016415,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,grupo_okr,#243,15,G1016415,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,tramo_anterior,#261,10,G1016415,cuerdas #256..#260 (antes),2+2+2+2+2,5
+QU0413,KH0428,1,False,D1a,tramo_anterior,#276,34,G1016416,cuerdas #274..#275 (antes),1+33,2
+QU0413,KH0428,1,False,D1a,grupo_okr,#278,15,G1016416,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,grupo_okr,#284,15,G1016416,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,tramo_anterior,#297,10,G1016416,cuerdas #290..#296 (antes),1+1+1+2+2+2+1,7
+QU0413,KH0428,1,False,D1a,tramo_posterior,#298,12,G1016416,cuerdas #299..#300 (después),6+6,2
+QU0413,KH0428,1,False,D1a,grupo_okr,#314,15,G1016417,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,grupo_okr,#315,15,G1016417,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,tramo_posterior,#357,20,G1016418,cuerdas #358..#359 (después),10+10,2
+QU0413,KH0428,1,False,D1a,grupo_okr,#362,15,G1016418,grupo G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D1a,tramo_posterior,#381,40,G1016419,cuerdas #382..#383 (después),30+10,2
+QU0413,KH0428,1,False,D1a,tramo_posterior,#382,30,G1016419,cuerdas #383..#384 (después),10+20,2
+QU0413,KH0428,1,False,D2,subtotal_igual_cuerda,#84 (G1016409),12,G1016398,G1016398 (#1..#5),2+2+1+1+6,5
+QU0413,KH0428,1,False,D2,subtotal_igual_cuerda,#170 (G1016413),40,G1016400,G1016400 (#10..#15),10+10+5+5+5+5,6
+QU0413,KH0428,1,False,D2,subtotal_igual_cuerda,#36 (G1016403),15,G1016402,G1016402 (#22..#25),3+4+3+5,4
+QU0413,KH0428,1,False,D2,par_cierre_top10,#140/#141/#175/#177,47,top_10_pct,4 cuerdas iguales en el top 10% (34 mayores),47/47/47/47,4
+QU0413,KH0428,1,False,D2,par_cierre_top10,#139/#176/#395,46,top_10_pct,3 cuerdas iguales en el top 10% (34 mayores),46/46/46,3
+QU0413,KH0428,1,False,D2,par_cierre_top10,#32/#37/#38/#245,43,top_10_pct,4 cuerdas iguales en el top 10% (34 mayores),43/43/43/43,4
+QU0413,KH0428,1,False,D2,par_cierre_top10,#390/#391/#392/#393/#394,42,top_10_pct,5 cuerdas iguales en el top 10% (34 mayores),42/42/42/42/42,5
+QU0413,KH0428,1,False,D2,par_cierre_top10,#170/#381,40,top_10_pct,2 cuerdas iguales en el top 10% (34 mayores),40/40,2
+QU0413,KH0428,1,False,D2,par_cierre_top10,#34/#111/#134/#206/#239/#276/#318,34,top_10_pct,7 cuerdas iguales en el top 10% (34 mayores),34/34/34/34/34/34/34,7
+QU0413,KH0428,1,False,D2,par_cierre_top10,#241/#275/#277/#311/#312/#317,33,top_10_pct,6 cuerdas iguales en el top 10% (34 mayores),33/33/33/33/33/33,6
+QU0415,KH0430,1,False,D2,par_cierre_top10,#11/#14/#15,70,top_10_pct,3 cuerdas iguales en el top 10% (3 mayores),70/70/70,3
+QU0416,KH0431,1,False,D1a,tramo_posterior,#41,120,G1016468,cuerdas #42..#43 (después),61+59,2
+QU0416,KH0431,1,False,D1a,grupo_okr,#43,59,G1016468,grupo G1016470 (#97..#98),21+38,2
+QU0416,KH0431,1,False,D1b,colgante_igual_subsidiarias,#65,18,nivel_1->nivel_2,1 subsidiarias directas de #65,18,1
+QU0416,KH0431,1,False,D2,subtotal_igual_cuerda,#43 (G1016468),59,G1016470,G1016470 (#97..#98),21+38,2
+QU0416,KH0431,1,False,D2,par_cierre_top10,#19/#48,110,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),110/110,2
+QU0417,KH0432,1,False,D1a,tramo_anterior,#4,19,G1016473,cuerdas #2..#3 (antes),5+14,2
+QU0417,KH0432,1,False,D2,par_cierre_top10,#10/#29,53,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),53/53,2
+QU0418,KH0433,1,False,D1a,tramo_posterior,#72,15,G1016536,cuerdas #73..#75 (después),12+1+2,3
+QU0418,KH0433,1,False,D1a,tramo_anterior,#83,20,G1016538,cuerdas #75..#82 (antes),2+4+1+2+4+2+4+1,8
+QU0418,KH0433,1,False,D1a,tramo_posterior,#92,24,G1016539,cuerdas #93..#94 (después),19+5,2
+QU0418,KH0433,1,False,D1a,tramo_posterior,#93,19,G1016539,cuerdas #94..#97 (después),5+6+5+3,4
+QU0418,KH0433,1,False,D1b,colgante_igual_subsidiarias,#7,2,nivel_1->nivel_2,1 subsidiarias directas de #7,2,1
+QU0418,KH0433,1,False,D1b,colgante_igual_subsidiarias,#9,3,nivel_1->nivel_2,1 subsidiarias directas de #9,3,1
+QU0418,KH0433,1,False,D1b,colgante_igual_subsidiarias,#11,2,nivel_1->nivel_2,1 subsidiarias directas de #11,2,1
+QU0418,KH0433,1,False,D1b,colgante_igual_subsidiarias,#23,2,nivel_1->nivel_2,1 subsidiarias directas de #23,2,1
+QU0418,KH0433,1,False,D1b,colgante_igual_subsidiarias,#31,2,nivel_1->nivel_2,1 subsidiarias directas de #31,2,1
+QU0418,KH0433,1,False,D1b,colgante_igual_subsidiarias,#75,2,nivel_1->nivel_2,1 subsidiarias directas de #75,2,1
+QU0418,KH0433,1,False,D1b,colgante_igual_subsidiarias,#78,2,nivel_1->nivel_2,1 subsidiarias directas de #78,2,1
+QU0418,KH0433,1,False,D1b,colgante_igual_subsidiarias,#80,2,nivel_1->nivel_2,1 subsidiarias directas de #80,2,1
+QU0418,KH0433,1,False,D2,subtotal_grupo_repetido,G1016520(#20..#23) = G1016537(#74..#82),21,"G1016520,G1016537",2 grupos completos suman 21,7+2+10+2 == 1+2+4+1+2+4+2+4+1,2
+QU0418,KH0433,1,False,D2,subtotal_grupo_repetido,G1016530(#54..#56) = G1016533(#63..#65),13,"G1016530,G1016533",2 grupos completos suman 13,2+1+10 == 2+1+10,2
+QU0418,KH0433,1,False,D2,par_cierre_top10,#85/#86/#87/#88/#89/#91,20,top_10_pct,6 cuerdas iguales en el top 10% (11 mayores),20/20/20/20/20/20,6
+QU0419,KH0434,1,False,D1a,tramo_posterior,#9,16,G1016592,cuerdas #10..#11 (después),12+4,2
+QU0419,KH0434,1,False,D1b,colgante_igual_subsidiarias,#49,1,nivel_1->nivel_2,1 subsidiarias directas de #49,1,1
+QU0419,KH0434,1,False,D2,par_cierre_top10,#2/#9,16,top_10_pct,2 cuerdas iguales en el top 10% (5 mayores),16/16,2
+QU0420,KH0435,1,False,D1a,tramo_posterior,#177,60,G1016666,cuerdas #178..#180 (después),20+20+20,3
+QU0420,KH0435,1,False,D1b,colgante_igual_subsidiarias,#83,1,nivel_1->nivel_2,1 subsidiarias directas de #83,1,1
+QU0420,KH0435,1,False,D1b,colgante_igual_subsidiarias,#93,2,nivel_1->nivel_2,1 subsidiarias directas de #93,2,1
+QU0420,KH0435,1,False,D1b,colgante_igual_subsidiarias,#105,2,nivel_1->nivel_2,1 subsidiarias directas de #105,2,1
+QU0420,KH0435,1,False,D1b,colgante_igual_subsidiarias,#120,2,nivel_1->nivel_2,1 subsidiarias directas de #120,2,1
+QU0420,KH0435,1,False,D1b,colgante_igual_subsidiarias,#168,10,nivel_1->nivel_2,1 subsidiarias directas de #168,10,1
+QU0420,KH0435,1,False,D1b,colgante_igual_subsidiarias,#211,1,nivel_1->nivel_2,1 subsidiarias directas de #211,1,1
+QU0420,KH0435,1,False,D2,par_cierre_top10,#80/#86,140,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),140/140,2
+QU0421,KH0436,1,False,D1a,grupo_okr,#3,20,G1016691,grupo G1016697 (#25..#28),2+2+14+2,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#7,17,G1016692,grupo G1016698 (#29..#32),1+2+12+2,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#23,14,G1016696,grupo G1016695 (#17..#20),1+2+10+1,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#27,14,G1016697,grupo G1016695 (#17..#20),1+2+10+1,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#43,17,G1016701,grupo G1016698 (#29..#32),1+2+12+2,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#54,14,G1016704,grupo G1016695 (#17..#20),1+2+10+1,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#58,14,G1016705,grupo G1016695 (#17..#20),1+2+10+1,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#62,14,G1016706,grupo G1016695 (#17..#20),1+2+10+1,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#66,14,G1016707,grupo G1016695 (#17..#20),1+2+10+1,4
+QU0421,KH0436,1,False,D1a,tramo_anterior,#82,13,G1016709,cuerdas #78..#81 (antes),3+1+4+5,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#112,19,G1016712,grupo G1016700 (#37..#40),1+3+13+2,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#148,14,G1016715,grupo G1016695 (#17..#20),1+2+10+1,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#172,18,G1016716,grupo G1016704 (#52..#55),1+1+14+2,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#184,19,G1016717,grupo G1016700 (#37..#40),1+3+13+2,4
+QU0421,KH0436,1,False,D1a,grupo_okr,#249,20,G1017014,grupo G1016697 (#25..#28),2+2+14+2,4
+QU0421,KH0436,1,False,D1b,colgante_igual_subsidiarias,#47,4,nivel_1->nivel_2,1 subsidiarias directas de #47,4,1
+QU0421,KH0436,1,False,D1b,colgante_igual_subsidiarias,#69,1,nivel_1->nivel_2,1 subsidiarias directas de #69,1,1
+QU0421,KH0436,1,False,D1b,colgante_igual_subsidiarias,#75,1,nivel_1->nivel_2,1 subsidiarias directas de #75,1,1
+QU0421,KH0436,1,False,D1b,colgante_igual_subsidiarias,#134,1,nivel_1->nivel_2,1 subsidiarias directas de #134,1,1
+QU0421,KH0436,1,False,D1b,colgante_igual_subsidiarias,#159,1,nivel_1->nivel_2,1 subsidiarias directas de #159,1,1
+QU0421,KH0436,1,False,D1b,colgante_igual_subsidiarias,#183,1,nivel_1->nivel_2,1 subsidiarias directas de #183,1,1
+QU0421,KH0436,1,False,D1b,colgante_igual_subsidiarias,#239,3,nivel_1->nivel_2,2 subsidiarias directas de #239,2+1,2
+QU0421,KH0436,1,False,D2,subtotal_grupo_repetido,G1016701(#41..#44) = G1016705(#56..#59),22,"G1016701,G1016705",2 grupos completos suman 22,1+2+17+2 == 1+3+14+4,2
+QU0421,KH0436,1,False,D2,subtotal_grupo_repetido,G1016695(#17..#20) = G1016708(#73..#78),14,"G1016695,G1016708",2 grupos completos suman 14,1+2+10+1 == 1+1+1+6+2+3,2
+QU0421,KH0436,1,False,D2,subtotal_igual_cuerda,#23 (G1016696),14,G1016695,G1016695 (#17..#20),1+2+10+1,4
+QU0421,KH0436,1,False,D2,subtotal_igual_cuerda,#3 (G1016691),20,G1016697,G1016697 (#25..#28),2+2+14+2,4
+QU0421,KH0436,1,False,D2,subtotal_igual_cuerda,#7 (G1016692),17,G1016698,G1016698 (#29..#32),1+2+12+2,4
+QU0421,KH0436,1,False,D2,subtotal_igual_cuerda,#112 (G1016712),19,G1016700,G1016700 (#37..#40),1+3+13+2,4
+QU0421,KH0436,1,False,D2,subtotal_igual_cuerda,#172 (G1016716),18,G1016704,G1016704 (#52..#55),1+1+14+2,4
+QU0421,KH0436,1,False,D2,subtotal_igual_cuerda,#23 (G1016696),14,G1016708,G1016708 (#73..#78),1+1+1+6+2+3,6
+QU0421,KH0436,1,False,D2,par_cierre_top10,#196/#208/#214,23,top_10_pct,3 cuerdas iguales en el top 10% (20 mayores),23/23/23,3
+QU0421,KH0436,1,False,D2,par_cierre_top10,#3/#249,20,top_10_pct,2 cuerdas iguales en el top 10% (20 mayores),20/20,2
+QU0421,KH0436,1,False,D2,par_cierre_top10,#112/#184,19,top_10_pct,2 cuerdas iguales en el top 10% (20 mayores),19/19,2
+QU0421,KH0436,1,False,D2,par_cierre_top10,#7/#43,17,top_10_pct,2 cuerdas iguales en el top 10% (20 mayores),17/17,2
+QU0421,KH0436,1,False,D2,par_cierre_top10,#54/#58/#62/#66/#148,14,top_10_pct,5 cuerdas iguales en el top 10% (20 mayores),14/14/14/14/14,5
+QU0422,KH0437,1,False,D1a,grupo_okr,#109,55,G1016744,grupo G1016728 (#27..#31),4+7+33+3+8,5
+QU0422,KH0437,1,False,D2,subtotal_grupo_repetido,G1016726(#17..#21) = G1016727(#22..#26),58,"G1016726,G1016727",2 grupos completos suman 58,5+8+33+4+8 == 5+9+33+3+8,2
+QU0422,KH0437,1,False,D2,subtotal_igual_cuerda,#109 (G1016744),55,G1016728,G1016728 (#27..#31),4+7+33+3+8,5
+QU0422,KH0437,1,False,D2,par_cierre_top10,#46/#117/#124,68,top_10_pct,3 cuerdas iguales en el top 10% (10 mayores),68/68/68,3
+QU0422,KH0437,1,False,D2,par_cierre_top10,#38/#42,56,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),56/56,2
+QU0425,KH0440,1,False,D1a,tramo_anterior,#52,20,G1016813,cuerdas #50..#51 (antes),10+10,2
+QU0425,KH0440,1,False,D1a,tramo_posterior,#65,50,G1016815,cuerdas #66..#69 (después),20+10+10+10,4
+QU0425,KH0440,1,False,D1a,tramo_posterior,#66,20,G1016815,cuerdas #67..#68 (después),10+10,2
+QU0425,KH0440,1,False,D1b,colgante_igual_subsidiarias,#26,10,nivel_1->nivel_2,1 subsidiarias directas de #26,10,1
+QU0425,KH0440,1,False,D1b,colgante_igual_subsidiarias,#34,10,nivel_1->nivel_2,1 subsidiarias directas de #34,10,1
+QU0425,KH0440,1,False,D1b,colgante_igual_subsidiarias,#46,20,nivel_1->nivel_2,1 subsidiarias directas de #46,20,1
+QU0425,KH0440,1,False,D1b,colgante_igual_subsidiarias,#50,10,nivel_1->nivel_2,1 subsidiarias directas de #50,10,1
+QU0425,KH0440,1,False,D1b,colgante_igual_subsidiarias,#67,10,nivel_1->nivel_2,1 subsidiarias directas de #67,10,1
+QU0426,KH0441,1,False,D1a,tramo_anterior,#66,29,G1016860,cuerdas #64..#65 (antes),21+8,2
+QU0426,KH0441,1,False,D2,par_cierre_top10,#11/#19,45,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),45/45,2
+QU0426,KH0441,1,False,D2,par_cierre_top10,#10/#25,42,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),42/42,2
+QU0426,KH0441,1,False,D2,par_cierre_top10,#32/#79,39,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),39/39,2
+QU0427,KH0442,1,False,D1a,grupo_okr,#2,40,G1017101,grupo G1017102 (#5..#6),4+36,2
+QU0427,KH0442,1,False,D1a,grupo_okr,#3,40,G1017101,grupo G1017102 (#5..#6),4+36,2
+QU0427,KH0442,1,False,D1a,grupo_okr,#8,18,G1017103,grupo G1017108 (#17..#18),10+8,2
+QU0427,KH0442,1,False,D1a,tramo_anterior,#20,30,G1017110,cuerdas #17..#19 (antes),10+8+12,3
+QU0427,KH0442,1,False,D1b,colgante_igual_subsidiarias,#4,17,nivel_1->nivel_2,2 subsidiarias directas de #4,3+14,2
+QU0427,KH0442,1,False,D1b,colgante_igual_subsidiarias,#14,3,nivel_1->nivel_2,1 subsidiarias directas de #14,3,1
+QU0427,KH0442,1,False,D1b,colgante_igual_subsidiarias,#16,6,nivel_1->nivel_2,1 subsidiarias directas de #16,6,1
+QU0427,KH0442,1,False,D1b,colgante_igual_subsidiarias,#17,10,nivel_1->nivel_2,1 subsidiarias directas de #17,10,1
+QU0427,KH0442,1,False,D1b,colgante_igual_subsidiarias,#23,2,nivel_1->nivel_2,1 subsidiarias directas de #23,2,1
+QU0427,KH0442,1,False,D1b,colgante_igual_subsidiarias,#24,50,nivel_1->nivel_2,1 subsidiarias directas de #24,50,1
+QU0427,KH0442,1,False,D2,subtotal_igual_cuerda,#2 (G1017101),40,G1017102,G1017102 (#5..#6),4+36,2
+QU0427,KH0442,1,False,D2,subtotal_igual_cuerda,#8 (G1017103),18,G1017108,G1017108 (#17..#18),10+8,2
+QU0427,KH0442,1,False,D2,par_cierre_top10,#9/#10/#24,50,top_10_pct,3 cuerdas iguales en el top 10% (3 mayores),50/50/50,3
+QU0428,KH0443,1,False,D1a,tramo_anterior,#8,10,G1017147,cuerdas #6..#7 (antes),1+9,2
+QU0428,KH0443,1,False,D1b,colgante_igual_subsidiarias,#8,10,nivel_1->nivel_2,1 subsidiarias directas de #8,10,1
+QU0430,KH0445,1,False,D1a,tramo_anterior,#37,80,G1017178,cuerdas #35..#36 (antes),3+77,2
+QU0430,KH0445,1,False,D1b,colgante_igual_subsidiarias,#108,11,nivel_1->nivel_2,2 subsidiarias directas de #108,6+5,2
+QU0431,KH0446,1,False,D1a,tramo_anterior,#17,70,G1017233,cuerdas #15..#16 (antes),50+20,2
+QU0431,KH0446,1,False,D1b,colgante_igual_subsidiarias,#16,20,nivel_1->nivel_2,1 subsidiarias directas de #16,20,1
+QU0431,KH0446,1,False,D1b,colgante_igual_subsidiarias,#66,10,nivel_1->nivel_2,1 subsidiarias directas de #66,10,1
+QU0431,KH0446,1,False,D1b,colgante_igual_subsidiarias,#86,10,nivel_1->nivel_2,1 subsidiarias directas de #86,10,1
+QU0431,KH0446,1,False,D1b,colgante_igual_subsidiarias,#96,10,nivel_1->nivel_2,1 subsidiarias directas de #96,10,1
+QU0431,KH0446,1,False,D1b,colgante_igual_subsidiarias,#101,10,nivel_1->nivel_2,1 subsidiarias directas de #101,10,1
+QU0431,KH0446,1,False,D2,par_cierre_top10,#6/#69,130,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),130/130,2
+QU0432,KH0447,1,False,D1a,tramo_posterior,#65,50,G1017311,cuerdas #66..#67 (después),30+20,2
+QU0432,KH0447,1,False,D1a,tramo_anterior,#70,50,G1017312,cuerdas #68..#69 (antes),20+30,2
+QU0432,KH0447,1,False,D1a,tramo_anterior,#71,200,G1017312,cuerdas #65..#70 (antes),50+30+20+20+30+50,6
+QU0432,KH0447,1,False,D2,par_cierre_top10,#65/#70,50,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),50/50,2
+QU0434,KH0449,1,False,D1a,grupo_okr,#15,20,G1017351,grupo G1017364 (#81..#82),10+10,2
+QU0434,KH0449,1,False,D1a,tramo_posterior,#17,20,G1017351,cuerdas #18..#19 (después),10+10,2
+QU0434,KH0449,1,False,D1a,grupo_okr,#27,20,G1017354,grupo G1017364 (#81..#82),10+10,2
+QU0434,KH0449,1,False,D1a,grupo_okr,#28,20,G1017354,grupo G1017364 (#81..#82),10+10,2
+QU0434,KH0449,1,False,D1a,grupo_okr,#44,20,G1017357,grupo G1017364 (#81..#82),10+10,2
+QU0434,KH0449,1,False,D1a,grupo_okr,#47,20,G1017357,grupo G1017364 (#81..#82),10+10,2
+QU0434,KH0449,1,False,D1a,grupo_okr,#49,20,G1017357,grupo G1017364 (#81..#82),10+10,2
+QU0434,KH0449,1,False,D1a,tramo_anterior,#66,40,G1017361,cuerdas #62..#65 (antes),10+10+10+10,4
+QU0434,KH0449,1,False,D1a,tramo_anterior,#88,40,G1017366,cuerdas #84..#87 (antes),10+10+10+10,4
+QU0434,KH0449,1,False,D1a,grupo_okr,#89,30,G1017366,grupo G1017353 (#23..#25),10+10+10,3
+QU0434,KH0449,1,False,D1a,grupo_okr,#90,30,G1017366,grupo G1017353 (#23..#25),10+10+10,3
+QU0434,KH0449,1,False,D1a,grupo_okr,#92,30,G1017366,grupo G1017353 (#23..#25),10+10+10,3
+QU0434,KH0449,1,False,D1a,grupo_okr,#94,30,G1017366,grupo G1017353 (#23..#25),10+10+10,3
+QU0434,KH0449,1,False,D2,subtotal_grupo_repetido,G1017362(#67..#73) = G1017363(#74..#80),70,"G1017362,G1017363",2 grupos completos suman 70,10+10+10+10+10+10+10 == 10+10+10+10+10+10+10,2
+QU0434,KH0449,1,False,D2,subtotal_grupo_repetido,G1017353(#23..#25) = G1017355(#33..#35),30,"G1017353,G1017355",2 grupos completos suman 30,10+10+10 == 10+10+10,2
+QU0434,KH0449,1,False,D2,subtotal_igual_cuerda,#89 (G1017366),30,G1017353,G1017353 (#23..#25),10+10+10,3
+QU0434,KH0449,1,False,D2,subtotal_igual_cuerda,#89 (G1017366),30,G1017355,G1017355 (#33..#35),10+10+10,3
+QU0434,KH0449,1,False,D2,subtotal_igual_cuerda,#15 (G1017351),20,G1017364,G1017364 (#81..#82),10+10,2
+QU0434,KH0449,1,False,D2,par_cierre_top10,#1/#4,1120,top_10_pct,2 cuerdas iguales en el top 10% (8 mayores),1120/1120,2
+QU0434,KH0449,1,False,D2,par_cierre_top10,#29/#43/#46,1110,top_10_pct,3 cuerdas iguales en el top 10% (8 mayores),1110/1110/1110,3
+QU0435,KH0450,1,False,D1a,tramo_posterior,#47,17,G1017372,cuerdas #48..#49 (después),10+7,2
+QU0435,KH0450,1,False,D1a,tramo_posterior,#85,11,G1017375,cuerdas #86..#87 (después),4+7,2
+QU0435,KH0450,1,False,D1a,tramo_posterior,#88,15,G1017375,cuerdas #89..#90 (después),10+5,2
+QU0435,KH0450,1,False,D1a,tramo_posterior,#100,14,G1017377,cuerdas #101..#102 (después),11+3,2
+QU0435,KH0450,1,False,D1a,tramo_anterior,#125,22,G1017378,cuerdas #120..#124 (antes),9+6+3+3+1,5
+QU0435,KH0450,1,False,D1a,tramo_posterior,#184,25,G1017383,cuerdas #185..#186 (después),9+16,2
+QU0436,KH0451,1,False,D1a,tramo_posterior,#38,32,G1017388,cuerdas #39..#40 (después),13+19,2
+QU0436,KH0451,1,False,D1a,grupo_okr,#79,381,G1017391,grupo G1017388 (#35..#43),16+42+140+32+13+19+34+41+44,9
+QU0436,KH0451,1,False,D2,subtotal_igual_cuerda,#79 (G1017391),381,G1017388,G1017388 (#35..#43),16+42+140+32+13+19+34+41+44,9
+QU0437,KH0452,1,False,D1a,tramo_posterior,#14,15,G1017441,cuerdas #15..#16 (después),10+5,2
+QU0438,KH0453,1,False,D1a,tramo_posterior,#22,13,G1017443,cuerdas #23..#25 (después),3+8+2,3
+QU0438,KH0453,1,False,D1a,tramo_posterior,#77,36,G1017443,cuerdas #78..#82 (después),1+2+10+3+20,5
+QU0438,KH0453,1,False,D1a,tramo_posterior,#116,30,G1017443,cuerdas #117..#128 (después),4+1+4+6+5+3+1+1+1+2+1+1,12
+QU0438,KH0453,1,False,D1a,tramo_anterior,#135,22,G1017443,cuerdas #132..#134 (antes),8+2+12,3
+QU0438,KH0453,1,False,D1b,colgante_igual_subsidiarias,#34,20,nivel_1->nivel_2,1 subsidiarias directas de #34,20,1
+QU0438,KH0453,1,False,D1b,colgante_igual_subsidiarias,#40,2,nivel_1->nivel_2,1 subsidiarias directas de #40,2,1
+QU0438,KH0453,1,False,D1b,colgante_igual_subsidiarias,#59,1,nivel_1->nivel_2,1 subsidiarias directas de #59,1,1
+QU0438,KH0453,1,False,D1b,colgante_igual_subsidiarias,#84,2,nivel_1->nivel_2,2 subsidiarias directas de #84,1+1,2
+QU0438,KH0453,1,False,D1b,colgante_igual_subsidiarias,#117,4,nivel_1->nivel_2,1 subsidiarias directas de #117,4,1
+QU0438,KH0453,1,False,D2,par_cierre_top10,#21/#116,30,top_10_pct,2 cuerdas iguales en el top 10% (11 mayores),30/30,2
+QU0438,KH0453,1,False,D2,par_cierre_top10,#5/#15/#92,23,top_10_pct,3 cuerdas iguales en el top 10% (11 mayores),23/23/23,3
+QU0440,KH0455,1,False,D1a,tramo_anterior,#68,355,G1017620,cuerdas #64..#67 (antes),20+112+86+137,4
+QU0440,KH0455,1,False,D1b,colgante_igual_subsidiarias,#67,137,nivel_1->nivel_2,1 subsidiarias directas de #67,137,1
+QU0441,KH0456,1,False,D1a,tramo_posterior,#34,36,G1017654,cuerdas #35..#36 (después),14+22,2
+QU0441,KH0456,1,False,D1a,tramo_posterior,#40,36,G1017654,cuerdas #41..#42 (después),14+22,2
+QU0442,KH0457,1,False,D2,par_cierre_top10,#10/#12/#13/#19,100,top_10_pct,4 cuerdas iguales en el top 10% (6 mayores),100/100/100/100,4
+QU0443,KH0458,1,False,D2,par_cierre_top10,#4/#5,50,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),50/50,2
+QU0445,KH0460,1,False,D1a,tramo_posterior,#1,17,G1017665,cuerdas #2..#7 (después),6+4+1+2+1+3,6
+QU0445,KH0460,1,False,D1a,grupo_okr,#43,40,G1017674,grupo G1017673 (#38..#39),10+30,2
+QU0445,KH0460,1,False,D1b,colgante_igual_subsidiarias,#24,2,nivel_1->nivel_2,1 subsidiarias directas de #24,2,1
+QU0445,KH0460,1,False,D2,subtotal_igual_cuerda,#1 (G1017665),17,G1017666,G1017666 (#2..#7),6+4+1+2+1+3,6
+QU0445,KH0460,1,False,D2,subtotal_igual_cuerda,#43 (G1017674),40,G1017673,G1017673 (#38..#39),10+30,2
+QU0449,KH0464,1,False,D1a,grupo_okr,#3,40,G1017723,grupo G1017729 (#14..#15),30+10,2
+QU0449,KH0464,1,False,D1a,grupo_okr,#11,60,G1017727,grupo G1017733 (#22..#23),30+30,2
+QU0449,KH0464,1,False,D1a,grupo_okr,#17,40,G1017730,grupo G1017729 (#14..#15),30+10,2
+QU0449,KH0464,1,False,D1a,grupo_okr,#18,40,G1017731,grupo G1017729 (#14..#15),30+10,2
+QU0449,KH0464,1,False,D1a,grupo_okr,#19,60,G1017731,grupo G1017733 (#22..#23),30+30,2
+QU0449,KH0464,1,False,D2,subtotal_grupo_repetido,G1017724(#4..#5) = G1017726(#8..#9),80,"G1017724,G1017726",2 grupos completos suman 80,30+50 == 30+50,2
+QU0449,KH0464,1,False,D2,subtotal_igual_cuerda,#3 (G1017723),40,G1017729,G1017729 (#14..#15),30+10,2
+QU0449,KH0464,1,False,D2,subtotal_igual_cuerda,#11 (G1017727),60,G1017733,G1017733 (#22..#23),30+30,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#3,70,G1017737,grupo G1017742 (#13..#14),60+10,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#4,20,G1017737,grupo G1017741 (#11..#12),10+10,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#5,70,G1017738,grupo G1017742 (#13..#14),60+10,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#6,60,G1017738,grupo G1017751 (#30..#31),30+30,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#9,90,G1017740,grupo G1017737 (#3..#4),70+20,2
+QU0450,KH0465,1,False,D1a,tramo_posterior,#10,90,G1017740,cuerdas #11..#14 (después),10+10+60+10,4
+QU0450,KH0465,1,False,D1a,grupo_okr,#13,60,G1017742,grupo G1017751 (#30..#31),30+30,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#15,60,G1017743,grupo G1017751 (#30..#31),30+30,2
+QU0450,KH0465,1,False,D1a,tramo_posterior,#16,60,G1017743,cuerdas #17..#19 (después),10+10+40,3
+QU0450,KH0465,1,False,D1a,grupo_okr,#19,40,G1017745,grupo G1017759 (#47..#48),20+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#20,40,G1017745,grupo G1017759 (#47..#48),20+20,2
+QU0450,KH0465,1,False,D1a,tramo_anterior,#22,90,G1017746,cuerdas #19..#21 (antes),40+40+10,3
+QU0450,KH0465,1,False,D1a,grupo_okr,#23,60,G1017747,grupo G1017751 (#30..#31),30+30,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#26,30,G1017749,grupo G1017758 (#45..#46),10+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#27,40,G1017749,grupo G1017759 (#47..#48),20+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#28,30,G1017750,grupo G1017758 (#45..#46),10+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#30,30,G1017751,grupo G1017758 (#45..#46),10+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#31,30,G1017751,grupo G1017758 (#45..#46),10+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#32,40,G1017752,grupo G1017759 (#47..#48),20+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#34,30,G1017752,grupo G1017758 (#45..#46),10+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#36,20,G1017753,grupo G1017741 (#11..#12),10+10,2
+QU0450,KH0465,1,False,D1a,tramo_posterior,#37,40,G1017754,cuerdas #38..#39 (después),30+10,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#38,30,G1017754,grupo G1017758 (#45..#46),10+20,2
+QU0450,KH0465,1,False,D1a,tramo_posterior,#41,50,G1017756,cuerdas #42..#43 (después),30+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#42,30,G1017756,grupo G1017758 (#45..#46),10+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#43,20,G1017757,grupo G1017741 (#11..#12),10+10,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#46,20,G1017758,grupo G1017741 (#11..#12),10+10,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#47,20,G1017759,grupo G1017741 (#11..#12),10+10,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#48,20,G1017759,grupo G1017741 (#11..#12),10+10,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#50,40,G1017760,grupo G1017759 (#47..#48),20+20,2
+QU0450,KH0465,1,False,D1a,grupo_okr,#54,30,G1017762,grupo G1017758 (#45..#46),10+20,2
+QU0450,KH0465,1,False,D2,subtotal_grupo_repetido,G1017739(#7..#8) = G1017746(#21..#22),100,"G1017739,G1017746",2 grupos completos suman 100,50+50 == 10+90,2
+QU0450,KH0465,1,False,D2,subtotal_grupo_repetido,G1017745(#19..#20) = G1017756(#41..#42),80,"G1017745,G1017756",2 grupos completos suman 80,40+40 == 50+30,2
+QU0450,KH0465,1,False,D2,subtotal_grupo_repetido,G1017742(#13..#14) = G1017747(#23..#24) = G1017749(#26..#27) = G1017753(#35..#36) = G1017754(#37..#38),70,"G1017742,G1017747,G1017749,G1017753,G1017754",5 grupos completos suman 70,60+10 == 60+10 == 30+40 == 50+20 == 40+30,5
+QU0450,KH0465,1,False,D2,subtotal_grupo_repetido,G1017741(#11..#12) = G1017744(#17..#18),20,"G1017741,G1017744",2 grupos completos suman 20,10+10 == 10+10,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#9 (G1017740),90,G1017737,G1017737 (#3..#4),70+20,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#4 (G1017737),20,G1017741,G1017741 (#11..#12),10+10,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#3 (G1017737),70,G1017742,G1017742 (#13..#14),60+10,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#4 (G1017737),20,G1017744,G1017744 (#17..#18),10+10,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#3 (G1017737),70,G1017747,G1017747 (#23..#24),60+10,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#3 (G1017737),70,G1017749,G1017749 (#26..#27),30+40,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#6 (G1017738),60,G1017751,G1017751 (#30..#31),30+30,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#3 (G1017737),70,G1017753,G1017753 (#35..#36),50+20,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#3 (G1017737),70,G1017754,G1017754 (#37..#38),40+30,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#26 (G1017749),30,G1017758,G1017758 (#45..#46),10+20,2
+QU0450,KH0465,1,False,D2,subtotal_igual_cuerda,#19 (G1017745),40,G1017759,G1017759 (#47..#48),20+20,2
+QU0450,KH0465,1,False,D2,par_cierre_top10,#9/#10/#22,90,top_10_pct,3 cuerdas iguales en el top 10% (4 mayores),90/90/90,3
+QU0451,KH0466,1,False,D1a,tramo_anterior,#55,10,G1017778,cuerdas #53..#54 (antes),7+3,2
+QU0451,KH0466,1,False,D1a,tramo_posterior,#84,35,G1017781,cuerdas #85..#86 (después),34+1,2
+QU0451,KH0466,1,False,D1a,tramo_anterior,#93,22,G1017782,cuerdas #91..#92 (antes),12+10,2
+QU0451,KH0466,1,False,D2,par_cierre_top10,#1/#12,153,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),153/153,2
+QU0452,KH0467,1,False,D1a,tramo_posterior,#16,27,G1017799,cuerdas #17..#18 (después),16+11,2
+QU0452,KH0467,1,False,D1a,tramo_posterior,#22,21,G1017799,cuerdas #23..#24 (después),13+8,2
+QU0452,KH0467,1,False,D1a,tramo_posterior,#33,13,G1017801,cuerdas #34..#35 (después),7+6,2
+QU0453,KH0468,1,False,D1a,tramo_posterior,#425,13,G1017854,cuerdas #426..#427 (después),5+8,2
+QU0454,KH0469,1,False,D1a,tramo_posterior,#71,50,G1017997,cuerdas #72..#74 (después),28+10+12,3
+QU0454,KH0469,1,False,D2,par_cierre_top10,#23/#29,100,top_10_pct,2 cuerdas iguales en el top 10% (8 mayores),100/100,2
+QU0455,KH0470,1,False,D1a,tramo_posterior,#52,139,G1018026,cuerdas #53..#56 (después),100+22+12+5,4
+QU0455,KH0470,1,False,D1a,grupo_okr,#62,10,G1018028,grupo G1018029 (#67..#68),5+5,2
+QU0455,KH0470,1,False,D1a,grupo_okr,#98,10,G1018035,grupo G1018029 (#67..#68),5+5,2
+QU0455,KH0470,1,False,D1a,grupo_okr,#104,10,G1018036,grupo G1018029 (#67..#68),5+5,2
+QU0455,KH0470,1,False,D1a,grupo_okr,#109,10,G1018037,grupo G1018029 (#67..#68),5+5,2
+QU0455,KH0470,1,False,D2,subtotal_igual_cuerda,#62 (G1018028),10,G1018029,G1018029 (#67..#68),5+5,2
+QU0455,KH0470,1,False,D2,par_cierre_top10,#52/#124,139,top_10_pct,2 cuerdas iguales en el top 10% (9 mayores),139/139,2
+QU0455,KH0470,1,False,D2,par_cierre_top10,#17/#106,120,top_10_pct,2 cuerdas iguales en el top 10% (9 mayores),120/120,2
+QU0456,KH0471,1,False,D2,par_cierre_top10,#57/#84,3159,top_10_pct,2 cuerdas iguales en el top 10% (7 mayores),3159/3159,2
+QU0457,KH0472,1,False,D1b,colgante_igual_subsidiarias,#80,2,nivel_1->nivel_2,1 subsidiarias directas de #80,2,1
+QU0457,KH0472,1,False,D1b,colgante_igual_subsidiarias,#92,3,nivel_1->nivel_2,1 subsidiarias directas de #92,3,1
+QU0458,KH0473,1,False,D1a,grupo_okr,#26,28,G1018335,grupo G1018329 (#6..#7),10+18,2
+QU0458,KH0473,1,False,D2,subtotal_igual_cuerda,#26 (G1018335),28,G1018329,G1018329 (#6..#7),10+18,2
+QU0459,KH0474,1,False,D1b,colgante_igual_subsidiarias,#5,2,nivel_1->nivel_2,2 subsidiarias directas de #5,1+1,2
+QU0459,KH0474,1,False,D1b,colgante_igual_subsidiarias,#16,1,nivel_1->nivel_2,1 subsidiarias directas de #16,1,1
+QU0459,KH0474,1,False,D1b,colgante_igual_subsidiarias,#30,1,nivel_1->nivel_2,1 subsidiarias directas de #30,1,1
+QU0463,KH0478,1,False,D1a,tramo_anterior,#10,87,G1018225,cuerdas #2..#9 (antes),6+5+4+37+1+2+30+2,8
+QU0463,KH0478,1,False,D1a,tramo_anterior,#19,75,G1018226,cuerdas #11..#18 (antes),2+9+1+38+7+2+15+1,8
+QU0463,KH0478,1,False,D1a,grupo_okr,#23,59,G1018226,grupo G1018240 (#177..#184),3+4+2+32+2+3+12+1,8
+QU0463,KH0478,1,False,D1a,tramo_anterior,#32,23,G1018226,cuerdas #29..#31 (antes),9+10+4,3
+QU0463,KH0478,1,False,D1a,tramo_anterior,#37,82,G1018226,cuerdas #29..#36 (antes),9+10+4+23+6+8+20+2,8
+QU0463,KH0478,1,False,D1a,tramo_anterior,#46,87,G1018226,cuerdas #38..#45 (antes),8+3+2+39+8+5+20+2,8
+QU0463,KH0478,1,False,D1a,grupo_okr,#50,71,G1018226,grupo G1018231 (#105..#112),9+4+4+30+7+15+1+1,8
+QU0463,KH0478,1,False,D1a,tramo_anterior,#55,136,G1018226,cuerdas #47..#54 (antes),6+4+7+71+8+12+26+2,8
+QU0463,KH0478,1,False,D1a,tramo_anterior,#64,170,G1018226,cuerdas #56..#63 (antes),13+9+2+80+5+15+43+3,8
+QU0463,KH0478,1,False,D1a,grupo_okr,#180,32,G1018240,grupo G1018244 (#202..#206),7+6+4+13+2,5
+QU0463,KH0478,1,False,D1a,tramo_posterior,#183,12,G1018240,cuerdas #184..#185 (después),1+11,2
+QU0463,KH0478,1,False,D1b,colgante_igual_subsidiarias,#13,1,nivel_1->nivel_2,1 subsidiarias directas de #13,1,1
+QU0463,KH0478,1,False,D2,subtotal_igual_cuerda,#50 (G1018226),71,G1018231,G1018231 (#105..#112),9+4+4+30+7+15+1+1,8
+QU0463,KH0478,1,False,D2,subtotal_igual_cuerda,#23 (G1018226),59,G1018240,G1018240 (#177..#184),3+4+2+32+2+3+12+1,8
+QU0463,KH0478,1,False,D2,subtotal_igual_cuerda,#180 (G1018240),32,G1018244,G1018244 (#202..#206),7+6+4+13+2,5
+QU0463,KH0478,1,False,D2,par_cierre_top10,#10/#46,87,top_10_pct,2 cuerdas iguales en el top 10% (18 mayores),87/87,2
+QU0465,KH0480,1,False,D1a,grupo_okr,#18,25,G1018400,grupo G1018403 (#33..#40),1+8+1+1+9+2+2+1,8
+QU0465,KH0480,1,False,D1a,tramo_posterior,#21,20,G1018401,cuerdas #22..#29 (después),2+3+3+1+5+1+1+4,8
+QU0465,KH0480,1,False,D1a,tramo_anterior,#45,13,G1018404,cuerdas #40..#44 (antes),1+1+5+3+3,5
+QU0465,KH0480,1,False,D2,subtotal_igual_cuerda,#18 (G1018400),25,G1018403,G1018403 (#33..#40),1+8+1+1+9+2+2+1,8
+QU0465,KH0480,1,False,D2,par_cierre_top10,#5/#21,20,top_10_pct,2 cuerdas iguales en el top 10% (7 mayores),20/20,2
+QU0467,KH0482,1,False,D1a,tramo_anterior,#25,288,G1018414,cuerdas #17..#24 (antes),8+91+6+7+147+9+11+9,8
+QU0467,KH0482,1,False,D1a,tramo_anterior,#33,18,G1018415,cuerdas #31..#32 (antes),11+7,2
+QU0467,KH0482,1,False,D2,subtotal_igual_cuerda,#25 (G1018414),288,G1018413,G1018413 (#17..#24),8+91+6+7+147+9+11+9,8
+QU0471,KH0486,1,False,D1a,tramo_anterior,#16,10,G1018439,cuerdas #14..#15 (antes),5+5,2
+QU0471,KH0486,1,False,D1a,tramo_anterior,#19,10,G1018440,cuerdas #17..#18 (antes),5+5,2
+QU0471,KH0486,1,False,D2,subtotal_grupo_repetido,G1018439(#14..#16) = G1018440(#17..#19),20,"G1018439,G1018440",2 grupos completos suman 20,5+5+10 == 5+5+10,2
+QU0471,KH0486,1,False,D2,par_cierre_top10,#16/#19,10,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),10/10,2
+QU0472,KH0487,1,False,D1b,colgante_igual_subsidiarias,#25,5,nivel_1->nivel_2,1 subsidiarias directas de #25,5,1
+QU0473,KH0488,1,False,D1b,colgante_igual_subsidiarias,#6,1,nivel_1->nivel_2,1 subsidiarias directas de #6,1,1
+QU0473,KH0488,1,False,D1b,colgante_igual_subsidiarias,#47,1,nivel_1->nivel_2,1 subsidiarias directas de #47,1,1
+QU0473,KH0488,1,False,D2,par_cierre_top10,#12/#22,14,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),14/14,2
+QU0474,KH0489,1,False,D1a,tramo_anterior,#25,17,G1018847,cuerdas #21..#24 (antes),4+6+6+1,4
+QU0474,KH0489,1,False,D1a,tramo_posterior,#55,21,G1018853,cuerdas #56..#57 (después),6+15,2
+QU0474,KH0489,1,False,D1b,colgante_igual_subsidiarias,#34,1,nivel_1->nivel_2,1 subsidiarias directas de #34,1,1
+QU0474,KH0489,1,False,D2,par_cierre_top10,#9/#28,40,top_10_pct,2 cuerdas iguales en el top 10% (5 mayores),40/40,2
+QU0475,KH0490,1,False,D1a,tramo_anterior,#7,30,G1018856,cuerdas #4..#6 (antes),10+10+10,3
+QU0475,KH0490,1,False,D1b,colgante_igual_subsidiarias,#7,30,nivel_1->nivel_2,2 subsidiarias directas de #7,22+8,2
+QU0475,KH0490,1,False,D2,par_cierre_top10,#7/#8,30,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),30/30,2
+QU0476,KH0491,1,False,D1a,tramo_posterior,#51,141,G1018913,cuerdas #52..#53 (después),126+15,2
+QU0476,KH0491,1,False,D1a,tramo_posterior,#54,127,G1018914,cuerdas #55..#56 (después),112+15,2
+QU0476,KH0491,1,False,D1a,tramo_posterior,#57,110,G1018915,cuerdas #58..#59 (después),95+15,2
+QU0476,KH0491,1,False,D1a,tramo_posterior,#60,148,G1018916,cuerdas #61..#62 (después),133+15,2
+QU0476,KH0491,1,False,D1a,tramo_posterior,#64,201,G1018918,cuerdas #65..#66 (después),186+15,2
+QU0476,KH0491,1,False,D1a,tramo_posterior,#67,70,G1018921,cuerdas #68..#69 (después),55+15,2
+QU0476,KH0491,1,False,D1a,tramo_posterior,#74,66,G1018923,cuerdas #75..#76 (después),51+15,2
+QU0476,KH0491,1,False,D1a,tramo_posterior,#84,124,G1018926,cuerdas #85..#86 (después),109+15,2
+QU0476,KH0491,1,False,D2,par_cierre_top10,#33/#47,187,top_10_pct,2 cuerdas iguales en el top 10% (6 mayores),187/187,2
+QU0477,KH0492,1,False,D1a,tramo_posterior,#68,357,G1018936,cuerdas #69..#70 (después),347+10,2
+QU0477,KH0492,1,False,D1a,tramo_posterior,#83,601,G1018940,cuerdas #84..#86 (después),580+10+11,3
+QU0477,KH0492,1,False,D1a,tramo_posterior,#88,535,G1018941,cuerdas #89..#90 (después),525+10,2
+QU0477,KH0492,1,False,D1a,tramo_posterior,#91,603,G1018942,cuerdas #92..#93 (después),593+10,2
+QU0477,KH0492,1,False,D1a,tramo_posterior,#104,394,G1018947,cuerdas #105..#106 (después),384+10,2
+QU0477,KH0492,1,False,D1a,tramo_posterior,#107,329,G1018948,cuerdas #108..#109 (después),319+10,2
+QU0477,KH0492,1,False,D1a,tramo_posterior,#113,518,G1018950,cuerdas #114..#115 (después),508+10,2
+QU0477,KH0492,1,False,D1a,tramo_posterior,#116,153,G1018951,cuerdas #117..#118 (después),143+10,2
+QU0479,KH0494,1,False,D1a,grupo_okr,#1,347,G1018953,grupo G1018954 (#3..#14),34+30+27+40+35+40+30+18+29+26+19+19,12
+QU0479,KH0494,1,False,D1b,colgante_igual_subsidiarias,#32,11,nivel_1->nivel_2,1 subsidiarias directas de #32,11,1
+QU0479,KH0494,1,False,D2,subtotal_igual_cuerda,#1 (G1018953),347,G1018954,G1018954 (#3..#14),34+30+27+40+35+40+30+18+29+26+19+19,12
+QU0481,KH0496,1,False,D1a,grupo_okr,#14,19,G1018963,grupo G1018962 (#1..#12),1+2+1+1+1+2+3+1+1+2+1+3,12
+QU0481,KH0496,1,False,D1a,grupo_okr,#23,19,G1018963,grupo G1018962 (#1..#12),1+2+1+1+1+2+3+1+1+2+1+3,12
+QU0481,KH0496,1,False,D1b,colgante_igual_subsidiarias,#9,1,nivel_1->nivel_2,1 subsidiarias directas de #9,1,1
+QU0481,KH0496,1,False,D2,subtotal_igual_cuerda,#14 (G1018963),19,G1018962,G1018962 (#1..#12),1+2+1+1+1+2+3+1+1+2+1+3,12
+QU0483,KH0498,1,False,D1a,tramo_posterior,#99,130,G1018974,cuerdas #100..#101 (después),110+20,2
+QU0483,KH0498,1,False,D1a,tramo_posterior,#133,26,G1018975,cuerdas #134..#135 (después),4+22,2
+QU0483,KH0498,1,False,D1b,colgante_igual_subsidiarias,#71,54,nivel_1->nivel_2,1 subsidiarias directas de #71,54,1
+QU0484,KH0499,1,False,D1a,tramo_posterior,#8,12,G1018981,cuerdas #9..#12 (después),9+1+1+1,4
+QU0484,KH0499,1,False,D1a,grupo_okr,#14,10,G1018983,grupo G1018986 (#23..#25),4+5+1,3
+QU0484,KH0499,1,False,D1a,grupo_okr,#75,12,G1019003,grupo G1018990 (#36..#38),5+6+1,3
+QU0484,KH0499,1,False,D1a,grupo_okr,#187,14,G1019029,grupo G1018996 (#50..#52),4+9+1,3
+QU0484,KH0499,1,False,D2,subtotal_grupo_repetido,G1018990(#36..#38) = G1019006(#83..#85),12,"G1018990,G1019006",2 grupos completos suman 12,5+6+1 == 5+6+1,2
+QU0484,KH0499,1,False,D2,subtotal_igual_cuerda,#14 (G1018983),10,G1018986,G1018986 (#23..#25),4+5+1,3
+QU0484,KH0499,1,False,D2,subtotal_igual_cuerda,#8 (G1018981),12,G1018990,G1018990 (#36..#38),5+6+1,3
+QU0484,KH0499,1,False,D2,subtotal_igual_cuerda,#187 (G1019029),14,G1018996,G1018996 (#50..#52),4+9+1,3
+QU0484,KH0499,1,False,D2,subtotal_igual_cuerda,#8 (G1018981),12,G1019006,G1019006 (#83..#85),5+6+1,3
+QU0484,KH0499,1,False,D2,par_cierre_top10,#90/#124/#138/#196,13,top_10_pct,4 cuerdas iguales en el top 10% (12 mayores),13/13/13/13,4
+QU0484,KH0499,1,False,D2,par_cierre_top10,#8/#75,12,top_10_pct,2 cuerdas iguales en el top 10% (12 mayores),12/12,2
+QU0484,KH0499,1,False,D2,par_cierre_top10,#108/#158,11,top_10_pct,2 cuerdas iguales en el top 10% (12 mayores),11/11,2
+QU0485,KH0500,1,False,D1a,grupo_okr,#26,74,G1019044,grupo G1019069 (#167..#172),20+10+20+4+10+10,6
+QU0485,KH0500,1,False,D1a,grupo_okr,#64,51,G1019050,grupo G1019065 (#153..#155),13+23+15,3
+QU0485,KH0500,1,False,D1a,grupo_okr,#82,61,G1019053,grupo G1019073 (#183..#186),15+16+10+20,4
+QU0485,KH0500,1,False,D1a,tramo_anterior,#104,40,G1019056,cuerdas #101..#103 (antes),1+34+5,3
+QU0485,KH0500,1,False,D1a,tramo_anterior,#183,15,G1019073,cuerdas #181..#182 (antes),10+5,2
+QU0485,KH0500,1,False,D2,subtotal_grupo_repetido,G1019066(#156..#159) = G1019067(#160..#163),185,"G1019066,G1019067",2 grupos completos suman 185,154+2+20+9 == 110+2+57+16,2
+QU0485,KH0500,1,False,D2,subtotal_igual_cuerda,#64 (G1019050),51,G1019065,G1019065 (#153..#155),13+23+15,3
+QU0485,KH0500,1,False,D2,subtotal_igual_cuerda,#26 (G1019044),74,G1019069,G1019069 (#167..#172),20+10+20+4+10+10,6
+QU0485,KH0500,1,False,D2,subtotal_igual_cuerda,#82 (G1019053),61,G1019073,G1019073 (#183..#186),15+16+10+20,4
+QU0485,KH0500,1,False,D2,par_cierre_top10,#55/#60,180,top_10_pct,2 cuerdas iguales en el top 10% (15 mayores),180/180,2
+QU0485,KH0500,1,False,D2,par_cierre_top10,#68/#108,112,top_10_pct,2 cuerdas iguales en el top 10% (15 mayores),112/112,2
+QU0485,KH0500,1,False,D2,par_cierre_top10,#32/#148,90,top_10_pct,2 cuerdas iguales en el top 10% (15 mayores),90/90,2
+QU0487,KH0502,1,False,D1a,tramo_posterior,#3,3618,G1019090,cuerdas #4..#6 (después),47+1364+2207,3
+QU0487,KH0502,1,False,D1a,tramo_posterior,#124,1765,G1019122,cuerdas #125..#126 (después),1718+47,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#1,106,G1019126,cuerdas #2..#3 (después),15+91,2
+QU0488,KH0503,1,False,D1a,grupo_okr,#9,140,G1019128,grupo G1019148 (#62..#64),70+15+55,3
+QU0488,KH0503,1,False,D1a,tramo_posterior,#11,206,G1019130,cuerdas #12..#13 (después),15+191,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#14,238,G1019131,cuerdas #15..#16 (después),15+223,2
+QU0488,KH0503,1,False,D1a,tramo_anterior,#33,95,G1019138,cuerdas #31..#32 (antes),15+80,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#37,215,G1019139,cuerdas #38..#39 (después),15+200,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#40,157,G1019140,cuerdas #41..#42 (después),15+142,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#43,187,G1019141,cuerdas #44..#45 (después),15+172,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#46,141,G1019142,cuerdas #47..#48 (después),15+126,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#49,127,G1019143,cuerdas #50..#51 (después),15+112,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#52,110,G1019144,cuerdas #53..#54 (después),15+95,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#55,149,G1019145,cuerdas #56..#57 (después),15+134,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#58,201,G1019146,cuerdas #59..#60 (después),15+186,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#62,70,G1019148,cuerdas #63..#64 (después),15+55,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#71,34,G1019151,cuerdas #72..#73 (después),15+19,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#74,44,G1019152,cuerdas #75..#76 (después),15+29,2
+QU0488,KH0503,1,False,D1a,tramo_posterior,#77,124,G1019153,cuerdas #78..#79 (después),109+15,2
+QU0488,KH0503,1,False,D2,subtotal_grupo_repetido,G1019137(#30..#32) = G1019142(#46..#48),282,"G1019137,G1019142",2 grupos completos suman 282,187+15+80 == 141+15+126,2
+QU0488,KH0503,1,False,D2,subtotal_igual_cuerda,#9 (G1019128),140,G1019148,G1019148 (#62..#64),70+15+55,3
+QU0489,KH0504,1,False,D1a,tramo_posterior,#58,613,G1019167,cuerdas #59..#60 (después),10+603,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#61,328,G1019168,cuerdas #62..#63 (después),10+318,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#64,660,G1019169,cuerdas #65..#66 (después),10+650,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#67,601,G1019170,cuerdas #68..#69 (después),10+591,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#71,535,G1019171,cuerdas #72..#73 (después),10+525,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#74,603,G1019172,cuerdas #75..#76 (después),10+593,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#77,284,G1019173,cuerdas #78..#79 (después),10+274,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#80,321,G1019174,cuerdas #81..#82 (después),10+311,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#83,543,G1019175,cuerdas #84..#85 (después),10+533,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#86,394,G1019176,cuerdas #87..#88 (después),10+384,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#89,329,G1019177,cuerdas #90..#91 (después),10+319,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#95,518,G1019179,cuerdas #96..#97 (después),10+508,2
+QU0489,KH0504,1,False,D1a,tramo_posterior,#101,121,G1019181,cuerdas #102..#103 (después),111+10,2
+QU0489,KH0504,1,False,D2,par_cierre_top10,#8/#64,660,top_10_pct,2 cuerdas iguales en el top 10% (9 mayores),660/660,2
+QU0490,KH0505,1,False,D1a,tramo_posterior,#107,9793,G1019207,cuerdas #108..#109 (después),208+9585,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#64,1827,G1019234,cuerdas #65..#66 (después),1780+47,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#67,2214,G1019235,cuerdas #68..#69 (después),2168+46,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#99,2675,G1019248,cuerdas #100..#101 (después),2629+46,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#137,2518,G1019263,cuerdas #138..#139 (después),2474+44,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#140,662,G1019264,cuerdas #141..#142 (después),637+25,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#144,1505,G1019266,cuerdas #145..#146 (después),1458+47,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#161,2468,G1019273,cuerdas #162..#163 (después),2422+46,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#164,2362,G1019275,cuerdas #165..#166 (después),2316+46,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#174,2797,G1019279,cuerdas #175..#176 (después),2751+46,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#177,2561,G1019280,cuerdas #178..#179 (después),2515+46,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#183,522,G1019282,cuerdas #184..#185 (después),497+25,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#203,1130,G1019290,cuerdas #204..#205 (después),1083+47,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#209,2399,G1019292,cuerdas #210..#211 (después),2353+46,2
+QU0491,KH0506,1,False,D1a,tramo_anterior,#212,2399,G1019293,cuerdas #210..#211 (antes),2353+46,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#234,2236,G1019302,cuerdas #235..#236 (después),2190+46,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#271,270,G1019316,cuerdas #272..#273 (después),250+20,2
+QU0491,KH0506,1,False,D1a,tramo_posterior,#274,1665,G1019317,cuerdas #275..#276 (después),47+1618,2
+QU0491,KH0506,1,False,D1b,colgante_igual_subsidiarias,#36,110,nivel_1->nivel_2,2 subsidiarias directas de #36,30+80,2
+QU0491,KH0506,1,False,D2,par_cierre_top10,#73/#121,2810,top_10_pct,2 cuerdas iguales en el top 10% (19 mayores),2810/2810,2
+QU0491,KH0506,1,False,D2,par_cierre_top10,#70/#74,2700,top_10_pct,2 cuerdas iguales en el top 10% (19 mayores),2700/2700,2
+QU0492,KH0507,1,False,D1a,tramo_posterior,#37,200,G1019331,cuerdas #38..#39 (después),100+100,2
+QU0492,KH0507,1,False,D1a,tramo_anterior,#41,200,G1019331,cuerdas #39..#40 (antes),100+100,2
+QU0492,KH0507,1,False,D1a,tramo_posterior,#42,200,G1019331,cuerdas #43..#44 (después),100+100,2
+QU0492,KH0507,1,False,D1a,tramo_anterior,#88,200,G1019339,cuerdas #86..#87 (antes),100+100,2
+QU0492,KH0507,1,False,D1a,tramo_anterior,#150,132,G1019348,cuerdas #148..#149 (antes),96+36,2
+QU0492,KH0507,1,False,D2,par_cierre_top10,#32/#33/#157,240,top_10_pct,3 cuerdas iguales en el top 10% (14 mayores),240/240/240,3
+QU0492,KH0507,1,False,D2,par_cierre_top10,#46/#144,239,top_10_pct,2 cuerdas iguales en el top 10% (14 mayores),239/239,2
+QU0493,KH0508,1,False,D1b,colgante_igual_subsidiarias,#20,2,nivel_1->nivel_2,1 subsidiarias directas de #20,2,1
+QU0493,KH0508,1,False,D1b,colgante_igual_subsidiarias,#31,2,nivel_1->nivel_2,1 subsidiarias directas de #31,2,1
+QU0493,KH0508,1,False,D2,par_cierre_top10,#6/#7/#8,1760,top_10_pct,3 cuerdas iguales en el top 10% (3 mayores),1760/1760/1760,3
+QU0494,KH0509,1,False,D1a,tramo_anterior,#7,54,G1019357,cuerdas #5..#6 (antes),6+48,2
+QU0494,KH0509,1,False,D1a,tramo_anterior,#79,15,G1019370,cuerdas #76..#78 (antes),5+3+7,3
+QU0494,KH0509,1,False,D1a,grupo_okr,#130,30,G1019375,grupo G1019356 (#1..#5),6+9+4+5+6,5
+QU0494,KH0509,1,False,D1a,tramo_posterior,#132,11,G1019376,cuerdas #133..#135 (después),2+5+4,3
+QU0494,KH0509,1,False,D1a,tramo_posterior,#153,22,G1019378,cuerdas #154..#155 (después),10+12,2
+QU0494,KH0509,1,False,D1b,colgante_igual_subsidiarias,#53,2,nivel_1->nivel_2,1 subsidiarias directas de #53,2,1
+QU0494,KH0509,1,False,D1b,colgante_igual_subsidiarias,#144,4,nivel_1->nivel_2,1 subsidiarias directas de #144,4,1
+QU0494,KH0509,1,False,D1b,colgante_igual_subsidiarias,#158,6,nivel_1->nivel_2,1 subsidiarias directas de #158,6,1
+QU0494,KH0509,1,False,D2,subtotal_igual_cuerda,#130 (G1019375),30,G1019356,G1019356 (#1..#5),6+9+4+5+6,5
+QU0496,KH0511,1,False,D1a,tramo_anterior,#43,40,G1019426,cuerdas #41..#42 (antes),17+23,2
+QU0497,KH0512,1,False,D1a,tramo_posterior,#67,143,G1019479,cuerdas #68..#69 (después),113+30,2
+QU0498,KH0513,1,False,D1a,tramo_posterior,#66,1402,G1019505,cuerdas #67..#68 (después),1385+17,2
+QU0498,KH0513,1,False,D1a,tramo_posterior,#69,1300,G1019506,cuerdas #70..#71 (después),1283+17,2
+QU0499,KH0514,1,False,D1a,tramo_posterior,#34,4273,G1019526,cuerdas #35..#40 (después),47+260+393+472+391+2710,6
+QU0499,KH0514,1,False,D1a,tramo_posterior,#45,3096,G1019528,cuerdas #46..#49 (después),47+107+46+2896,4
+QU0499,KH0514,1,False,D1a,tramo_posterior,#78,2106,G1019534,cuerdas #79..#81 (después),47+460+1599,3
+QU0499,KH0514,1,False,D1a,tramo_posterior,#82,1653,G1019535,cuerdas #83..#84 (después),47+1606,2
+QU0499,KH0514,1,False,D1a,tramo_posterior,#85,1737,G1019536,cuerdas #86..#87 (después),47+1690,2
+QU0499,KH0514,1,False,D1a,tramo_posterior,#91,1780,G1019538,cuerdas #92..#93 (después),47+1733,2
+QU0499,KH0514,1,False,D1a,tramo_posterior,#94,1891,G1019539,cuerdas #95..#96 (después),47+1844,2
+QU0499,KH0514,1,False,D1a,tramo_posterior,#97,2247,G1019540,cuerdas #98..#99 (después),47+2200,2
+QU0499,KH0514,1,False,D1a,tramo_posterior,#103,1505,G1019542,cuerdas #104..#105 (después),47+1458,2
+QU0499,KH0514,1,False,D1a,tramo_posterior,#106,1907,G1019543,cuerdas #107..#108 (después),47+1860,2
+QU0500,KH0515,1,False,D1b,colgante_igual_subsidiarias,#1,8,nivel_1->nivel_2,2 subsidiarias directas de #1,4+4,2
+QU0501,KH0516,1,False,D1a,tramo_posterior,#107,20,G1019563,cuerdas #108..#109 (después),2+18,2
+QU0501,KH0516,1,False,D2,subtotal_grupo_repetido,G1019553(#16..#23) = G1019554(#24..#34),199,"G1019553,G1019554",2 grupos completos suman 199,32+22+30+33+26+11+21+24 == 22+22+17+20+20+14+19+20+15+12+18,2
+QU0502,KH0517,1,False,D2,par_cierre_top10,#100/#101,537,top_10_pct,2 cuerdas iguales en el top 10% (27 mayores),537/537,2
+QU0502,KH0517,1,False,D2,par_cierre_top10,#114/#115,481,top_10_pct,2 cuerdas iguales en el top 10% (27 mayores),481/481,2
+QU0502,KH0517,1,False,D2,par_cierre_top10,#91/#92,448,top_10_pct,2 cuerdas iguales en el top 10% (27 mayores),448/448,2
+QU0502,KH0517,1,False,D2,par_cierre_top10,#74/#78,446,top_10_pct,2 cuerdas iguales en el top 10% (27 mayores),446/446,2
+QU0502,KH0517,1,False,D2,par_cierre_top10,#103/#104,438,top_10_pct,2 cuerdas iguales en el top 10% (27 mayores),438/438,2
+QU0502,KH0517,1,False,D2,par_cierre_top10,#96/#98,436,top_10_pct,2 cuerdas iguales en el top 10% (27 mayores),436/436,2
+QU0502,KH0517,1,False,D2,par_cierre_top10,#37/#102,427,top_10_pct,2 cuerdas iguales en el top 10% (27 mayores),427/427,2
+QU0505,KH0520,1,False,D1a,tramo_posterior,#12,10,G1019759,cuerdas #13..#14 (después),5+5,2
+QU0505,KH0520,1,False,D1a,tramo_posterior,#19,20,G1019760,cuerdas #20..#21 (después),10+10,2
+QU0505,KH0520,1,False,D2,par_cierre_top10,#18/#19,20,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),20/20,2
+QU0506,KH0521,1,False,D1a,tramo_anterior,#32,11,G1019768,cuerdas #30..#31 (antes),1+10,2
+QU0506,KH0521,1,False,D1a,tramo_posterior,#33,11,G1019768,cuerdas #34..#42 (después),1+1+1+2+1+1+1+2+1,9
+QU0506,KH0521,1,False,D1a,tramo_anterior,#44,10,G1019768,cuerdas #41..#43 (antes),2+1+7,3
+QU0506,KH0521,1,False,D1a,tramo_anterior,#142,400,G1019775,cuerdas #139..#141 (antes),220+100+80,3
+QU0506,KH0521,1,False,D1a,tramo_anterior,#163,80,G1019777,cuerdas #161..#162 (antes),40+40,2
+QU0506,KH0521,1,False,D1a,tramo_anterior,#180,10,G1019779,cuerdas #177..#179 (antes),1+1+8,3
+QU0506,KH0521,1,False,D1b,colgante_igual_subsidiarias,#25,3,nivel_1->nivel_2,1 subsidiarias directas de #25,3,1
+QU0506,KH0521,1,False,D1b,colgante_igual_subsidiarias,#34,1,nivel_1->nivel_2,1 subsidiarias directas de #34,1,1
+QU0506,KH0521,1,False,D2,subtotal_grupo_repetido,G1019768(#31..#46) = G1019770(#66..#78),128,"G1019768,G1019770",2 grupos completos suman 128,10+11+11+1+1+1+2+1+1+1+2+1+7+10+8+60 == 10+10+10+9+10+8+9+10+9+11+17+8+7,2
+QU0506,KH0521,1,False,D2,par_cierre_top10,#154/#155,2910,top_10_pct,2 cuerdas iguales en el top 10% (17 mayores),2910/2910,2
+QU0506,KH0521,1,False,D2,par_cierre_top10,#142/#143/#146/#147/#148/#149/#150,400,top_10_pct,7 cuerdas iguales en el top 10% (17 mayores),400/400/400/400/400/400/400,7
+QU0506,KH0521,1,False,D2,par_cierre_top10,#139/#151,220,top_10_pct,2 cuerdas iguales en el top 10% (17 mayores),220/220,2
+QU0507,KH0522,1,False,D1a,grupo_okr,#5,96,G1019781,grupo G1019786 (#21..#22),46+50,2
+QU0507,KH0522,1,False,D2,subtotal_igual_cuerda,#5 (G1019781),96,G1019786,G1019786 (#21..#22),46+50,2
+QU0510,KH0525,1,False,D2,par_cierre_top10,#53/#54,14550,top_10_pct,2 cuerdas iguales en el top 10% (4 mayores),14550/14550,2
+QU0514,KH0529,1,False,D1a,tramo_anterior,#8,41,G1019811,cuerdas #5..#7 (antes),20+10+11,3
+QU0514,KH0529,1,False,D1b,colgante_igual_subsidiarias,#16,4,nivel_1->nivel_2,1 subsidiarias directas de #16,4,1
+QU0514,KH0529,1,False,D1b,colgante_igual_subsidiarias,#18,6,nivel_1->nivel_2,2 subsidiarias directas de #18,3+3,2
+QU0514,KH0529,1,False,D1b,colgante_igual_subsidiarias,#40,2,nivel_1->nivel_2,1 subsidiarias directas de #40,2,1
+QU0514,KH0529,1,False,D1b,colgante_igual_subsidiarias,#53,5,nivel_1->nivel_2,2 subsidiarias directas de #53,3+2,2
+QU0514,KH0529,1,False,D1b,colgante_igual_subsidiarias,#124,4,nivel_1->nivel_2,1 subsidiarias directas de #124,4,1
+QU0514,KH0529,1,False,D2,par_cierre_top10,#102/#135,300,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),300/300,2
+QU0514,KH0529,1,False,D2,par_cierre_top10,#8/#11,41,top_10_pct,2 cuerdas iguales en el top 10% (10 mayores),41/41,2
+QU0515,KH0530,1,False,D1b,colgante_igual_subsidiarias,#37,1,nivel_1->nivel_2,1 subsidiarias directas de #37,1,1
+QU0522,KH0537,1,False,D1b,colgante_igual_subsidiarias,#16,1,nivel_1->nivel_2,1 subsidiarias directas de #16,1,1
+QU0530,KH0545,1,False,D2,par_cierre_top10,#2/#8,90,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),90/90,2
+QU0531,KH0546,1,False,D1b,colgante_igual_subsidiarias,#18,2,nivel_1->nivel_2,1 subsidiarias directas de #18,2,1
+QU0534,KH0549,1,False,D2,par_cierre_top10,#29/#36/#43,100,top_10_pct,3 cuerdas iguales en el top 10% (8 mayores),100/100/100,3
+QU0535,KH0550,1,False,D1a,tramo_posterior,#1,88,G1015007,cuerdas #2..#5 (después),83+1+1+3,4
+QU0537,KH0552,1,False,D1b,colgante_igual_subsidiarias,#11,2,nivel_1->nivel_2,1 subsidiarias directas de #11,2,1
+QU0539,KH0554,1,False,D1a,tramo_posterior,#7,25,G1015038,cuerdas #8..#9 (después),4+21,2
+QU0550,KH0565,1,False,D2,par_cierre_top10,#2/#5,16,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),16/16,2
+QU0551,KH0566,1,False,D1a,tramo_anterior,#76,117,G1018451,cuerdas #73..#75 (antes),42+32+43,3
+QU0554,KH0569,1,False,D1a,tramo_anterior,#85,67,G1018881,cuerdas #82..#84 (antes),31+29+7,3
+QU0555,KH0570,1,False,D1a,tramo_anterior,#18,12,G1018534,cuerdas #14..#17 (antes),2+4+3+3,4
+QU0558,KH0573,1,False,D1b,colgante_igual_subsidiarias,#14,2,nivel_1->nivel_2,1 subsidiarias directas de #14,2,1
+QU0559,KH0574,1,False,D1a,tramo_anterior,#16,35,G1018612,cuerdas #14..#15 (antes),14+21,2
+QU0559,KH0574,1,False,D2,par_cierre_top10,#19/#28,100,top_10_pct,2 cuerdas iguales en el top 10% (2 mayores),100/100,2
+QU0560,KH0575,1,False,D1b,colgante_igual_subsidiarias,#12,3,nivel_1->nivel_2,1 subsidiarias directas de #12,3,1
+QU0560,KH0575,1,False,D1b,colgante_igual_subsidiarias,#13,3,nivel_1->nivel_2,1 subsidiarias directas de #13,3,1
+QU0561,KH0576,1,False,D1b,colgante_igual_subsidiarias,#3,4,nivel_1->nivel_2,1 subsidiarias directas de #3,4,1
+QU0566,KH0581,1,False,D1a,tramo_posterior,#3,17,G1018705,cuerdas #4..#5 (después),14+3,2
+QU0566,KH0581,1,False,D1a,tramo_anterior,#19,12,G1018707,cuerdas #16..#18 (antes),4+4+4,3
+QU0566,KH0581,1,False,D1a,tramo_anterior,#24,20,G1018710,cuerdas #22..#23 (antes),10+10,2
+QU0567,KH0582,1,False,D2,subtotal_grupo_repetido,G1018715(#3..#5) = G1018716(#6..#8) = G1018717(#9..#11) = G1018718(#12..#14) = G1018720(#18..#20) = G1018721(#21..#23) = G1018722(#24..#26) = G1018724(#30..#32),15,"G1018715,G1018716,G1018717,G1018718,G1018720,G1018721,G1018722,G1018724",8 grupos completos suman 15,2+3+10 == 3+2+10 == 2+3+10 == 3+10+2 == 3+10+2 == 3+2+10 == 3+2+10 == 10+3+2,8
+QU0567,KH0582,1,False,D2,par_cierre_top10,#1/#34,20,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),20/20,2
+QU0568,KH0583,1,False,D1a,grupo_okr,#3,40,G1018727,grupo G1018732 (#8..#9),20+20,2
+QU0568,KH0583,1,False,D1a,tramo_anterior,#7,40,G1018731,cuerdas #5..#6 (antes),20+20,2
+QU0568,KH0583,1,False,D1a,tramo_anterior,#12,70,G1018734,cuerdas #8..#11 (antes),20+20+10+20,4
+QU0568,KH0583,1,False,D1a,grupo_okr,#15,40,G1018737,grupo G1018732 (#8..#9),20+20,2
+QU0568,KH0583,1,False,D1a,grupo_okr,#16,40,G1018738,grupo G1018732 (#8..#9),20+20,2
+QU0568,KH0583,1,False,D1a,grupo_okr,#17,70,G1018738,grupo G1018727 (#1..#3),20+10+40,3
+QU0568,KH0583,1,False,D1a,grupo_okr,#18,40,G1018738,grupo G1018732 (#8..#9),20+20,2
+QU0568,KH0583,1,False,D1a,grupo_okr,#20,30,G1018738,grupo G1018733 (#10..#11),10+20,2
+QU0568,KH0583,1,False,D1a,grupo_okr,#21,70,G1018739,grupo G1018727 (#1..#3),20+10+40,3
+QU0568,KH0583,1,False,D1a,grupo_okr,#24,30,G1018742,grupo G1018733 (#10..#11),10+20,2
+QU0568,KH0583,1,False,D1a,grupo_okr,#25,30,G1018743,grupo G1018733 (#10..#11),10+20,2
+QU0568,KH0583,1,False,D1a,grupo_okr,#28,30,G1018746,grupo G1018733 (#10..#11),10+20,2
+QU0568,KH0583,1,False,D1a,grupo_okr,#29,40,G1018747,grupo G1018732 (#8..#9),20+20,2
+QU0568,KH0583,1,False,D1a,tramo_anterior,#30,70,G1018748,cuerdas #28..#29 (antes),30+40,2
+QU0568,KH0583,1,False,D1a,grupo_okr,#32,30,G1018750,grupo G1018733 (#10..#11),10+20,2
+QU0568,KH0583,1,False,D2,subtotal_igual_cuerda,#12 (G1018734),70,G1018727,G1018727 (#1..#3),20+10+40,3
+QU0568,KH0583,1,False,D2,subtotal_igual_cuerda,#3 (G1018727),40,G1018732,G1018732 (#8..#9),20+20,2
+QU0568,KH0583,1,False,D2,subtotal_igual_cuerda,#20 (G1018738),30,G1018733,G1018733 (#10..#11),10+20,2
+QU0568,KH0583,1,False,D2,par_cierre_top10,#17/#21/#30,70,top_10_pct,3 cuerdas iguales en el top 10% (3 mayores),70/70/70,3
+QU0569,KH0584,1,False,D1a,tramo_posterior,#31,80,G1018762,cuerdas #32..#35 (después),10+20+30+20,4
+QU0569,KH0584,1,False,D1a,tramo_anterior,#34,30,G1018762,cuerdas #32..#33 (antes),10+20,2
+QU0569,KH0584,1,False,D2,par_cierre_top10,#36/#40,140,top_10_pct,2 cuerdas iguales en el top 10% (3 mayores),140/140,2
+QU0571,KH0586,1,False,D2,par_cierre_top10,#27/#64,1078,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),1078/1078,2
+QU0572,KH0587,1,False,D1a,grupo_okr,#1,55,G1018806,grupo G1018818 (#91..#98),2+10+19+2+4+8+6+4,8
+QU0572,KH0587,1,False,D1a,grupo_okr,#12,45,G1018807,grupo G1018810 (#38..#46),1+8+7+4+4+3+5+5+8,9
+QU0572,KH0587,1,False,D1a,tramo_anterior,#55,16,G1018811,cuerdas #52..#54 (antes),6+7+3,3
+QU0572,KH0587,1,False,D1a,tramo_anterior,#76,19,G1018814,cuerdas #74..#75 (antes),6+13,2
+QU0572,KH0587,1,False,D1a,tramo_posterior,#116,16,G1018821,cuerdas #117..#120 (después),1+8+3+4,4
+QU0572,KH0587,1,False,D2,subtotal_grupo_repetido,G1018810(#38..#46) = G1018811(#47..#55),45,"G1018810,G1018811",2 grupos completos suman 45,1+8+7+4+4+3+5+5+8 == 2+2+3+4+2+6+7+3+16,2
+QU0572,KH0587,1,False,D2,subtotal_igual_cuerda,#12 (G1018807),45,G1018810,G1018810 (#38..#46),1+8+7+4+4+3+5+5+8,9
+QU0572,KH0587,1,False,D2,subtotal_igual_cuerda,#12 (G1018807),45,G1018811,G1018811 (#47..#55),2+2+3+4+2+6+7+3+16,9
+QU0572,KH0587,1,False,D2,subtotal_igual_cuerda,#1 (G1018806),55,G1018818,G1018818 (#91..#98),2+10+19+2+4+8+6+4,8
+QU0572,KH0587,1,False,D2,par_cierre_top10,#13/#73/#150/#160,68,top_10_pct,4 cuerdas iguales en el top 10% (16 mayores),68/68/68/68,4
+QU0572,KH0587,1,False,D2,par_cierre_top10,#90/#147,57,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),57/57,2
+QU0572,KH0587,1,False,D2,par_cierre_top10,#146/#151,56,top_10_pct,2 cuerdas iguales en el top 10% (16 mayores),56/56,2
+QU0573,KH0588,1,False,D1b,colgante_igual_subsidiarias,#17,4,nivel_1->nivel_2,1 subsidiarias directas de #17,4,1
+QU0573,KH0588,1,False,D1b,colgante_igual_subsidiarias,#19,1,nivel_1->nivel_2,1 subsidiarias directas de #19,1,1
