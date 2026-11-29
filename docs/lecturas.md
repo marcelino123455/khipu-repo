@@ -93,7 +93,7 @@ Lo que muestra la tabla y no estaba explícito en nuestras notas:
 | II | UR064, UR068 y el #9 (perdido) | QU0288, QU0292 |
 | III | UR066, UR067 (par) | QU0290, QU0291 |
 
-En el corpus, UR064, UR066 y UR067 tienen procedencia "Huaquerones", no "Puruchuco". El control que usaron try-3 y try-4 (los 4 quipus "Puruchuco": UR063, UR068, UR073 y UR077) **no era el publicado**.
+En el corpus, UR064, UR066 y UR067 tienen procedencia "Huaquerones", no "Puruchuco". El control que usaron try-3 y try-4 (los 4 quipus "Puruchuco": UR063, UR068, UR073 y UR077) **no era el publicado**. try-3 ya usa la jerarquía publicada (28-nov); try-4 sigue sin corregir.
 
 **Las relaciones publicadas:**
 - **Suma por posiciones, de UR068 a UR067.** UR068 tiene tres subdivisiones (A, B y C) de 20 cuerdas cada una, con la misma seriación de color. Si se suman posición por posición dan UR067. Solo hay dos discrepancias: 2.904 frente a 2.908 y 161 frente a 162.

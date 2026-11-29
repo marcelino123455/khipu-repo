@@ -20,7 +20,7 @@
   - **QU0136** (Márquez): TDA, firma 2 + 4 y unidad del 1 %.
   - **QU0269↔QU0434**: un par de quipus con los mismos números en dos museos.
   - **QU0131** (Ica): un reparto proporcional exacto.
-  - **QU0492** (Incahuasi): QuipuBLAST y unidad del 1 %.
+  - **QU0492** (Incahuasi): árbol de sumas (try-3), QuipuBLAST y unidad del 1 %.
 
 ## 2. Qué piden las fuentes (los criterios con los que juzgamos)
 
@@ -42,7 +42,7 @@
 | --- | --- | --- | --- | --- |
 | try-1 | Motivo `[A][B](relleno)[c1][c2]` | ✗ Depende del cierre c1/c2, que en la costa no se espera | 199 permutaciones, BH, test global p = 0,005 | Superado |
 | try-2 | 9 rasgos, KMeans y distancia | ✗ `cierre_grande` pesa 0,64 | 1000 permutaciones en el top, BH | Superado |
-| try-3 (oficial) | Árbol de sumas: pares, subtotales, mitades y cierre | ✓ Pares y subtotales son composición. ✗ La regla R4 (cierre) no aplica en la costa, y el control de Puruchuco usa un conjunto equivocado | 499 permutaciones, BH, test global p = 0,004 | Ranking útil si se corrige R4 y el control |
+| try-3 (oficial) | Árbol de sumas: pares, subtotales y mitades (el cierre ya no puntúa) | ✓ Pares y subtotales son composición. Corregido el 28-nov: quitamos R4 y usamos el control de Puruchuco publicado. ✗ Su R5 no recupera Puruchuco, porque las relaciones publicadas son entre quipus | 4999 permutaciones por ficha, BH, test global p = 0,002 | Ranking útil: 9 fichas con q ≤ 0,10 |
 | try-4 | TDA (picos, periodicidad y bloques) con Wasserstein | ✓ No depende de la escala, mira la forma. ✗ Cuesta explicarlo con las fuentes | 199 permutaciones en el top 25, BH | Complemento |
 | try-5 | Grupos → tramos de color → valor (6 categorías, niveles N1–N4) | ✓✓ Es el formato de la charla, aunque exige alternancia exacta | 200 barajados por ficha | **Negativo honesto:** N4 = 0, y los reales quedan por debajo de los barajados |
 | try-6 | Firma 2 + 4 | ✓ El espaciado manda sobre el color y los colores son intercambiables. ✗ Exige 2 + 4, y la charla acepta 6 tramos en un grupo o 6 grupos | Ninguna (filtro determinista) | Filtro de formato que hay que generalizar |
@@ -89,10 +89,11 @@
    - try-7 (análisis C): que haya 6 series alternas no supera al barajado de cuerdas (96 frente a 139,7), y solo supera al barajado de tramos (96 frente a 58,3).
    - try-6: 27 fichas tienen 2 + 4 exactamente una vez, y 11 sin valores ausentes.
 7. **Consenso entre métodos** (`scripts/consenso.py`):
-   - 19 quipus tienen apoyo en 2 o más métodos; por azar se esperarían 8,4.
-   - **4 tienen 3 apoyos** (QU0136, QU0118, QU0269 y QU0434); por azar se esperarían 0,41 (P ≈ 0,0003).
+   - 18 quipus tienen apoyo en 2 o más métodos; por azar se esperarían 8,8 (P ≈ 0,0004).
+   - **5 tienen 3 apoyos** (QU0136, QU0118, QU0269, QU0434 y QU0492); por azar se esperarían 0,43 (P ≈ 0,0001).
+   - Al quitar el cierre de try-3, QU0329, QU0150, QU0051 y QU0007 pierden ese apoyo, y lo ganan QU0076, QU0450, QU0506 y QU0492.
    - Es orientativo: los métodos no son independientes, y el par QU0269↔QU0434 cuenta dos veces.
-8. **Incahuasi se repite** en métodos distintos: QU0492 (try-8 y try-9), QU0501 y QU0485 (try-7) y QU0502 (try-3). Fue un centro administrativo inca.
+8. **Incahuasi se repite** en métodos distintos: QU0492 (try-3, try-8 y try-9), QU0502 (try-3), y QU0501 y QU0485 (try-7). Fue un centro administrativo inca.
 9. **Márquez se repite:** QU0136 y QU0118, ambos en Berlín, están entre los cuatro con 3 apoyos.
 
 ## 6. Fichas de los candidatos
@@ -103,10 +104,10 @@
 | **QU0269** (UR047, Museo Larco, Pueblo Libre) **↔ QU0434** (UR211, Berlín, Ica/Pisco) | QU0269: try-1, try-8, try-9 · QU0434: try-1, try-6, try-9 | Las 43 cuerdas de QU0269 reaparecen en QU0434 (cuerdas 48–90): 32 iguales, 5 distintas y 6 NULL (try-9, p 0,005). | Los **colores no coinciden** (35 % con la mejor correspondencia). Más que el mismo objeto catalogado dos veces, parecen quipus gemelos (Urton 2005, *duplicate accounts*). Hay que verificarlo en el Khipu Field Guide. |
 | **QU0118** (UR1107 / AS107, Márquez, Berlín) | try-4, try-5 (N3), try-6 | Tiene el formato 2 + 4 y la alternancia LB/YB | Muchos NULL: la composición no se puede evaluar |
 | **QU0131** (UR1120 / AS120, Ica, Berlín) | try-9 (suma y reparto, p 0,005) | Un total con tres partes proporcionales constantes (§5.3) | Solo un método. La suma ya estaba en Ascher |
-| **QU0492** (UR270, Incahuasi) | try-8, try-9 unidad (p_U 0,071) | Un tramo de 4.034 ≈ 4.000 con u₁ = 40 (8 múltiplos), pares 240/240 y 200/200, un grupo de 1.300 exacto | No es significativo con N3c |
-| **QU0329** (UR107, Temple Radicati) | try-2, try-3 (n.º 1 oficial) | Cierre 20/21, mitades 133/104, subtotales 39 ≈ 41 | Se apoya en el cierre (R4), que la charla descarta en la costa |
+| **QU0492** (UR270, Incahuasi) | try-3 (q 0,013), try-8, try-9 unidad (p_U 0,071) | Un tramo de 4.034 ≈ 4.000 con u₁ = 40 (8 múltiplos), pares 240/240 y 200/200, un grupo de 1.300 exacto | No es significativo con N3c |
+| **QU0329** (UR107, Temple Radicati) | try-2 (era el n.º 1 de try-3 cuando puntuaba el cierre) | Cierre 20/21, mitades 133/104, subtotales 39 ≈ 41 | Dependía del cierre (R4), que la charla descarta en la costa. Sin R4 sigue con score alto (0,94), pero p = 0,039 y q = 0,26 |
 | **QU0552** (Huacho) | try-4, try-6 | Unidad propia de 133; 40 40 40 40; pares 266/266 y 667/667 | Los 40 caen en tramos distintos. Tiene cierre 500/500, raro en la costa |
-| **QU0150** (Ica, Berlín) | try-3, try-4 | Subtotales alternos 573 · 1.210 · 660 · 1.215 · 696; cierre 183/183 | Es un registro tipo tabla (5 × 6), no 6 categorías |
+| **QU0150** (Ica, Berlín) | try-4 (try-3 lo apoyaba solo con el cierre; sin R4, q = 0,25) | Subtotales alternos 573 · 1.210 · 660 · 1.215 · 696; cierre 183/183 | Es un registro tipo tabla (5 × 6), no 6 categorías |
 
 ## 7. Qué no se sostiene (no lo afirmamos)
 
@@ -124,7 +125,15 @@
    - **Opcional:** una parte estatal separada por un espacio mayor. **Sin exigir** el cierre 500/500.
    - **Referencia:** QU1001 depurado (sin G5 ni subsidiarias).
    - **Validación:** N3c (conserva el redondeo), barajado de tramos (conserva los tramos de color), controles positivos sintéticos (QU1001 insertado con ruido, como en try-8) y Puruchuco para las relaciones.
-2. **Corregir try-3:** quitar R4 o darle peso 0 en la costa, y usar el control de Puruchuco correcto (QU0287, QU0297, QU0288, QU0292, QU0290, QU0291). Rehacer el ranking y la diapositiva de `try-3/docs/presentacion.tex` que dice que el control "no discrimina".
+2. ~~**Corregir try-3**~~ (hecho el 28-nov):
+   - **El score ya no usa R4.** Usa R1–R3 y necesita al menos 2 evaluables. R4 se reporta como columna informativa. Las fichas evaluables pasan de 132 a 201, porque antes quedaban fuera las que no tenían un cierre evaluable.
+   - **Hay 4999 permutaciones por ficha, dentro del script.** El paso fino de 4999 en el top 20 se había hecho fuera del script y no era reproducible. Resultado: 9 fichas con q ≤ 0,10 y test global p = 0,002.
+   - **El control usa la jerarquía publicada** (QU0287, QU0297, QU0288, QU0292, QU0290, QU0291). R5 aparece en 2 de 6 frente al 18 % del resto (P = 0,28), así que no discrimina. Las relaciones publicadas son entre quipus y try-3 no las mide; las recupera try-9. La diapositiva ya lo dice así.
+   - **Límites pendientes:**
+     - 8 de los 9 candidatos se puntúan solo con R1 y R2, porque R3 necesita las sumas completas de todos los grupos del cuerpo.
+     - La referencia todavía arrastra el cierre: R2 de QU1001 cuenta G6 = G7 = 500, y R3 deja fuera los 2 últimos grupos de cada ficha.
+     - Sensibilidad, hecha fuera del repo: con QU1001 sin G6–G7 y R3 sobre todos los grupos (999 permutaciones), 5 de los 7 candidatos coinciden (QU0076, QU0506, QU0420, QU0492 y QU0502).
+   - **try-4** también usaba el conjunto de Puruchuco equivocado y no se ha corregido.
 3. **Investigar los candidatos** en el Khipu Field Guide (`khipufieldguide.com/catalog/<KH>.html`) y en los databooks de Ascher:
    - QU0136/AS124 (¿dónde está el resto del registro?) y QU0118/AS107;
    - el par QU0269/UR047 ↔ QU0434/UR211;

@@ -5,7 +5,7 @@ docs/consenso_metodos.csv. Cada intento aporta un "apoyo" según su propio corte
 
   t1  try-1 reglas del motivo      q_bh ≤ 0,10, los 10 de mayor score
   t2  try-2 rasgos + distancia     q_bh ≤ 0,05 en permutaciones_top.csv (versión completa)
-  t3  try-3 árbol de sumas         q_fino ≤ 0,10
+  t3  try-3 árbol de sumas         q_bh ≤ 0,10 (4999 permutaciones por ficha, sin la regla del cierre)
   t4  try-4 TDA                    q_bh ≤ 0,05
   t5  try-5 grupos → color → valor nivel ≥ 3
   t6  try-6 firma 2 + 4            seleccionado (2 + 4 exactamente una vez)
@@ -47,9 +47,9 @@ def main():
     r = leer("try-2/out/completa/permutaciones_top.csv")
     x = r[r.q_bh <= 0.05]
     add("t2", x.quipu_id, [f"q {q:.3f}" for q in x.q_bh])
-    r = leer("try-3/out/top20_p_fino.csv")
-    x = r[r.q_fino <= 0.10]
-    add("t3", x.quipu_id, [f"q {q:.3f}" for q in x.q_fino])
+    r = leer("try-3/out/ranking.csv")
+    x = r[r.q_bh <= 0.10]
+    add("t3", x.quipu_id, [f"q {q:.3f}" for q in x.q_bh])
     r = leer("try-4/out/ranking.csv")
     x = r[r.q_bh <= 0.05]
     add("t4", x.quipu_id, [f"q {q:.3f}" for q in x.q_bh])

@@ -6,29 +6,37 @@ Idea (simple): Huánuco es "partes que suman un todo", organizado en grupos de c
       800         700                  800                580          148      500   500
     Estatal = G1+G2 (+G6) = 1500 (+500)    Local = G3+G4 (+G7) = 1380 (+500)
 
-Unidad = el GRUPO (posición > valor > color, como pidió el jurado). Cuatro reglas,
-cada una de 0 a 1, todas comparadas contra lo que da QU1001 con el mismo código:
+Unidad = el GRUPO (posición > valor > color, como pidió el jurado). Tres reglas que
+puntúan, cada una de 0 a 1, todas comparadas contra lo que da QU1001 con el mismo código:
 
   R1 pares        cuerdas vecinas del mismo grupo con igual valor   (400/400, 150/150, 200/200)
   R2 subtotales   grupos que tienen otro grupo con igual suma         (G1 = G3 = 800, G6 = G7 = 500)
   R3 mitades      el cuerpo (sin los 2 grupos finales) se parte EN UN LÍMITE DE GRUPO
                   en dos mitades de suma parecida                     (1500 vs 1528)
-  R4 cierre       las 2 últimas cuerdas son iguales y dominan al cuerpo (500/500 > todo)
 
-Score = media de las reglas evaluables (mín. 3 de 4). Además se reporta, SIN puntuar:
+Score = media de las reglas evaluables (mín. 2 de 3). Además se reportan, SIN puntuar:
+  R4 cierre       las 2 últimas cuerdas son iguales y dominan al cuerpo (500/500 > todo).
+                  Puntuaba hasta el 28-nov. Se quitó del score porque Alejo Rojas, en la charla de
+                  etnohistoria, dice que en la costa (el 90-98 % del corpus) no se espera el cierre:
+                  "En los quipus de la costa no deberían estar esas dos categorías (guerra y
+                  agricultores del cierre)" (docs/fuentes/yt-vid/transcripcion-limpia.md).
   R5 cuerda-suma  alguna cuerda = suma exacta de un grupo entero (contabilidad tipo Puruchuco;
-                  QU1001 no la tiene: sus totales son implícitos). Sirve de control positivo.
+                  QU1001 no la tiene: sus totales son implícitos). Se compara en el control de
+                  Puruchuco, con la jerarquía publicada por Urton y Brezine (docs/lecturas.md §3).
 
 Datos: NULL != 0 (un grupo con faltantes no tiene suma), orden por recorded_order,
 ficha = (quipu_id, record_index), QU1001 no compite. Relaciones con valores < MIN_VAL
 no cuentan (con valores de 1-9 "iguales" o "suma" ocurre por azar; QU1001 usa >= 40).
 
 Validación: se barajan las cuerdas de cada ficha (valor y color juntos) manteniendo los
-tamaños de los grupos, N_PERM veces, semilla fija; p por ficha, BH, y test global.
+tamaños de los grupos, N_PERM = 4999 veces, semilla fija; p por ficha, BH sobre todas las fichas
+evaluables, y test global. (Hasta el 28-nov eran 499 permutaciones y un paso fino de 4999 solo en
+el top 20, hecho fuera del script; con 499, p no baja de 1/500 y BH no deja pasar a nadie.)
 
 Uso (desde la raíz del repo):  python try-3/arbol.py
 """
 import sqlite3
+from math import comb
 from pathlib import Path
 
 import numpy as np
@@ -40,13 +48,19 @@ OUT = ROOT / "out"
 OUT.mkdir(exist_ok=True)
 
 SEED = 2026
-N_PERM = 499
+N_PERM = 4999
 MIN_CORDS = 8
 MIN_VAL = 10      # una relación (par, subtotal, cierre, suma) solo cuenta si los valores son >= 10
 TOL = 0.05        # "igual" = diferencia <= 5 % (y al menos 1 unidad)
 TOP = 20
-RULES = ["R1_pares", "R2_subtotales", "R3_mitades", "R4_cierre"]
-PURUCHUCO = ["QU0287", "QU0292", "QU0297", "QU0301"]
+RULES = ["R1_pares", "R2_subtotales", "R3_mitades"]   # las que puntúan
+INFO = ["R4_cierre"]                                    # se calcula y se reporta, no puntúa
+MIN_RULES = 2
+# Jerarquía publicada de Puruchuco (Urton y Brezine 2005, 2007; docs/lecturas.md §3). En el corpus,
+# UR064, UR066 y UR067 figuran como "Huaquerones", y UR077 (QU0301) no es parte de la jerarquía.
+PURUCHUCO = {"QU0287": "UR063 · nivel I", "QU0297": "UR073 · nivel I",
+             "QU0288": "UR064 · nivel II", "QU0292": "UR068 · nivel II",
+             "QU0290": "UR066 · nivel III", "QU0291": "UR067 · nivel III"}
 
 SQL = """SELECT quipu_id, record_index, recorded_order, total_value, color_pattern,
                 okr_group_id, group_spacing_cm
@@ -68,8 +82,9 @@ def group_bounds(gid):
     return b
 
 
-def rules(v, bounds):
-    """v: valores (NaN = desconocido); bounds: grupos. Devuelve dict de reglas crudas."""
+def rules(v, bounds, info=True):
+    """v: valores (NaN = desconocido); bounds: grupos. Devuelve dict de reglas crudas.
+    Con info=False solo calcula lo que puntúa (R1-R3): es lo que usan las permutaciones."""
     S = [v[a:b].sum() if not np.isnan(v[a:b]).any() else np.nan for a, b in bounds]
     r = {}
 
@@ -100,8 +115,10 @@ def rules(v, bounds):
         r["_corte_tras_grupo"] = int(np.argmax(1 - np.abs(2 * c - sum(body)))) + 1
     else:
         r["R3_mitades"] = np.nan
+    if not info:
+        return r
 
-    # R4 cierre: 2 últimas cuerdas iguales, >= MIN_VAL, y dominan al cuerpo
+    # R4 cierre (informativo, no puntúa): 2 últimas cuerdas iguales, >= MIN_VAL, y dominan al cuerpo
     a, b = v[-2], v[-1]
     rest = v[:-2][~np.isnan(v[:-2])]
     if np.isnan(a) or np.isnan(b) or len(rest) < 3:
@@ -128,7 +145,15 @@ def rules(v, bounds):
 def score(r, ref):
     """Cada regla normalizada contra QU1001 (1 = tan Huánuco como Huánuco)."""
     vals = [min(r[k] / ref[k], 1.0) if ref[k] > 0 else np.nan for k in RULES if not np.isnan(r[k])]
-    return float(np.mean(vals)) if len(vals) >= 3 else np.nan
+    return float(np.mean(vals)) if len(vals) >= MIN_RULES else np.nan
+
+
+def p_perm(v, bounds, s, ref, n, rng):
+    """Barajar cuerdas con los tamaños de grupo fijos; devuelve (p, nulo sin NaN)."""
+    null = np.array([score(rules(v[p], bounds, info=False), ref)
+                     for p in (rng.permutation(len(v)) for _ in range(n))])
+    null = null[~np.isnan(null)]
+    return (1 + (null >= s).sum()) / (1 + len(null)), null
 
 
 # ------------------------------------------------------------------ datos
@@ -157,7 +182,7 @@ def bh(p):
 def main():
     hv, hb = huanuco()
     ref = rules(hv, hb)
-    print("QU1001 (referencia):", {k: round(ref[k], 3) for k in RULES},
+    print("QU1001 (referencia):", {k: round(float(ref[k]), 3) for k in RULES + INFO},
           "| sumas por grupo:", ref["_sumas_grupo"], "| corte tras G", ref["_corte_tras_grupo"])
     print("Control: score de QU1001 contra sí mismo =", round(score(ref, ref), 3))
 
@@ -179,18 +204,16 @@ def main():
         s = score(r, ref)
         row = {"quipu_id": q, "record_index": ri, "n_cuerdas": len(v), "n_grupos": len(bounds),
                "cobertura_valor": round(float((~np.isnan(v)).mean()), 3),
-               **{k: r[k] for k in RULES}, "score": s,
+               **{k: r[k] for k in RULES + INFO}, "score": s,
                "R5_cuerda_suma": r["R5_cuerda_suma"], "sumas_grupo": r["_sumas_grupo"],
                "corte_tras_grupo": r.get("_corte_tras_grupo")}
         if np.isnan(s):
-            row["no_evaluable"] = "menos de 3 reglas evaluables (faltantes o valores < %d)" % MIN_VAL
+            row["no_evaluable"] = (f"menos de {MIN_RULES} de {len(RULES)} reglas evaluables "
+                                   f"(faltantes o valores < {MIN_VAL})")
         else:
             # permutación: barajar cuerdas, grupos (tamaños) fijos
-            null = np.array([score(rules(v[p], bounds), ref)
-                             for p in (rng.permutation(len(v)) for _ in range(N_PERM))])
-            null = null[~np.isnan(null)]
+            row["p"], null = p_perm(v, bounds, s, ref, N_PERM, rng)
             row["perm_media"] = float(null.mean()) if len(null) else np.nan
-            row["p"] = (1 + (null >= s).sum()) / (1 + len(null))
             row["_null"] = null
         rows.append(row)
 
@@ -209,7 +232,7 @@ def main():
 
     E = E.sort_values(["score", "p"], ascending=[False, True])
     cols = ["quipu_id", "alias", "provenance", "n_cuerdas", "n_grupos", "cobertura_valor",
-            *RULES, "score", "perm_media", "p", "q_bh", "R5_cuerda_suma"]
+            *RULES, "score", "perm_media", "p", "q_bh", *INFO, "R5_cuerda_suma"]
     E.drop(columns="_null").to_csv(OUT / "ranking.csv", index=False)
     D[D.no_evaluable.notna()].drop(columns="_null", errors="ignore").to_csv(OUT / "no_evaluables.csv", index=False)
 
@@ -218,16 +241,26 @@ def main():
     pd.set_option("display.max_colwidth", 40)
     print(f"\nTop {TOP} por score (todas):")
     print(E[cols].head(TOP).round(3).to_string(index=False))
-    print(f"\nCandidatos con q <= 0.10 ({len(best)}):")
+    print(f"\nCandidatos con q <= 0.10 ({len(best)}; {N_PERM} permutaciones por ficha, semilla {SEED}):")
     print(best[cols].head(TOP).round(3).to_string(index=False))
 
-    # control positivo: Puruchuco debería mostrar contabilidad jerárquica (R5)
-    P = D[D.quipu_id.isin(PURUCHUCO)]
-    print("\nControl positivo Puruchuco (R5 cuerda-suma):")
-    print(P[["quipu_id", "n_cuerdas", "score", "R5_cuerda_suma", "no_evaluable"]].to_string(index=False))
+    # control positivo: la jerarquía publicada de Puruchuco debería mostrar contabilidad (R5).
+    # Mismo denominador en los dos lados: fichas con >= MIN_CORDS cuerdas, donde R5 se calcula.
+    P = D[D.quipu_id.isin(list(PURUCHUCO))].assign(nivel=lambda x: x.quipu_id.map(PURUCHUCO))
+    print("\nControl positivo Puruchuco, jerarquía de Urton y Brezine (R5 cuerda-suma):")
+    print(P[["quipu_id", "nivel", "provenance", "n_cuerdas", "score", "R5_cuerda_suma",
+             "no_evaluable"]].to_string(index=False))
+    con_r5 = D.n_cuerdas >= MIN_CORDS
     r5 = D.R5_cuerda_suma.fillna("").astype(bool)
-    print(f"R5 en Puruchuco: {r5[D.quipu_id.isin(PURUCHUCO)].mean():.0%} | resto del corpus: "
-          f"{r5[~D.quipu_id.isin(PURUCHUCO) & D.no_evaluable.isna()].mean():.0%}")
+    es_p = D.quipu_id.isin(list(PURUCHUCO))
+    k1, n1 = int(r5[es_p & con_r5].sum()), int((es_p & con_r5).sum())
+    k0, n0 = int(r5[~es_p & con_r5].sum()), int((~es_p & con_r5).sum())
+    f0 = k0 / n0   # cola binomial: ¿cuántas fichas de Puruchuco con R5 saldrían a la tasa del resto?
+    p_bin = sum(comb(n1, k) * f0 ** k * (1 - f0) ** (n1 - k) for k in range(k1, n1 + 1))
+    print(f"R5 en Puruchuco: {k1}/{n1} ({k1 / n1:.0%}) | resto del corpus: {k0}/{n0} ({k0 / n0:.0%}) "
+          f"| P(>= {k1} de {n1} a la tasa del resto) = {p_bin:.2f}")
+    print("Las relaciones publicadas de Puruchuco son ENTRE quipus (sumas posición por posición, "
+          "duplicados);\ntry-3 solo mira dentro de cada ficha y no las mide. Las recupera try-9.")
 
     # procedencia: ¿los candidatos se concentran en centros administrativos incas?
     E["top"] = E.score >= thr

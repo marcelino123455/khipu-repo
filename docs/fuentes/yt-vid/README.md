@@ -57,7 +57,7 @@ Estas son reconstrucciones suyas, no datos de la fuente. **No conviene exigirlas
 | **try-6 (firma 2 + 4)** | Grupos por espaciado y tramos por cambio de color, sin importar qué color | ✅ Coincide: espaciado > color y colores intercambiables | Mantener. Agregar la variante "**6 grupos separados por espacio**", que es la solución sin colores |
 | Reparto 2 + 4 | Exigido tal cual | El reparto en G3 y G4 no lo menciona; sí la **secuencia continua de 6** y el **contraste grande estatal/local** | Aceptar también **6 tramos en un grupo** o **6 grupos seguidos**, no solo 2 + 4 |
 | Valores | Comparar escalas y sumas con Huánuco | ❌ "No pensar en valores absolutos" | Comparar **proporciones y patrones** (pares, 2 : 1, 10 : 1, múltiplos de una unidad), no 800, 700 ni 500 |
-| Cierre 500 / 500 | Regla R4 de try-3; rasgo fuerte de try-1 y try-2 | ❌ En la costa (casi todo el corpus) **no debería estar** | **Quitarle peso.** Su ausencia en quipus de Lima e Ica es lo esperado |
+| Cierre 500 / 500 | Regla R4 de try-3; rasgo fuerte de try-1 y try-2 | ❌ En la costa (casi todo el corpus) **no debería estar** | **Quitarle peso.** Su ausencia en quipus de Lima e Ica es lo esperado. Hecho en try-3 el 28-nov: R4 ya no puntúa |
 | Colores alternados | En try-5, alternancia AB/W | ✅ "Dos colores alternados" es la solución andina, pero el orden da igual | Medir alternancia de **2 colores cualesquiera** |
 | Orden de las categorías | No se usaba | ✅ Es fijo y estándar | Las categorías pueden identificarse por **posición ordinal** (1.ª = extractores…) |
 | Cuerdas añadidas o residuales | 68, 40, 40 (G5) dentro del cálculo | Fuera del modelo básico | Excluir G5 de Huánuco al comparar (como la versión "depurada" de try-2) |

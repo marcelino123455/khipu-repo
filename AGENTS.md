@@ -54,11 +54,11 @@ try-2/                     ← intento 2: features + clustering + árbol de regl
   pipeline.py              ← todo el pipeline (el docstring explica los cambios de la v2)
   tmp_6locales.py          ← prueba de la firma de las 6 categorías locales (color + proporciones)
   out/                     ← ranking.csv, no_evaluables.csv, permutaciones_top.csv, permutaciones.png, reglas_arbol.txt
-try-3/                     ← intento 3 (el oficial): árbol de sumas, 4 reglas R1–R4 sobre grupos + permutaciones
-  arbol.py                 ← reglas, score, permutaciones (499, semilla 2026), BH, test global y control Puruchuco
+try-3/                     ← intento 3 (el oficial): árbol de sumas, 3 reglas R1–R3 sobre grupos + permutaciones (el cierre R4 se reporta, pero no puntúa)
+  arbol.py                 ← reglas, score, permutaciones (4999 por ficha, semilla 2026), BH, test global y control Puruchuco
   dibujar.py, explicar.py  ← dibujo de los quipus candidatos y lámina que explica las reglas
   docs/                    ← presentación (presentacion.tex y .pdf)
-  out/                     ← ranking.csv, top20_p_fino.csv, no_evaluables.csv y figuras
+  out/                     ← ranking.csv, no_evaluables.csv y figuras
 try-4/                     ← intento 4: análisis topológico (TDA) con homología persistente y distancia de Wasserstein
   README.md, tda.py
   out/                     ← ranking.csv, no_evaluables.csv, diagramas.png, mapa_tda.png
@@ -163,9 +163,13 @@ En el `README.md` raíz todavía faltan dos cosas antes del cierre: confirmar la
   - tiene verificación independiente;
   - mide la "composición" que pide la charla.
 - **try-9 no mide el formato de 6 categorías.** Eso lo hacen try-5 y try-6, que no tienen una validación fuerte. El siguiente paso es un **try-10** que una formato y composición (`docs/hallazgos.md` §8).
-- **Consenso** (`scripts/consenso.py`): QU0136, QU0118, QU0269 y QU0434 tienen 3 apoyos, cuando por azar se esperarían 0,41. Otros candidatos son QU0131 (reparto proporcional) y QU0492 (Incahuasi, unidad 40).
+- **Consenso** (`scripts/consenso.py`): QU0136, QU0118, QU0269, QU0434 y QU0492 (Incahuasi) tienen 3 apoyos, cuando por azar se esperarían 0,43. Otro candidato es QU0131 (reparto proporcional).
 - **Pregunta recomendada:** principal 3 (evidencia) y secundaria 1. Está por confirmar en el `README.md`.
-- **try-3 (el oficial)** debe quitar R4 (el cierre 500/500 no se espera en la costa) y usar el conjunto de Puruchuco correcto.
+- **try-3 (el oficial) ya está corregido (28-nov):**
+  - R4 (el cierre 500/500) ya no puntúa, porque en la costa no se espera.
+  - El control usa la jerarquía publicada de Puruchuco, en la que R5 no discrimina (2/6 frente al 18 %, P = 0,28).
+  - Pasa a 4999 permutaciones por ficha.
+  - Queda un resto del cierre en la referencia (R2 cuenta G6 = G7 = 500, y R3 deja fuera los 2 últimos grupos). Ver `docs/hallazgos.md` §8.
 
 Hay nueve intentos, y la tabla con el resultado de cada uno está en el `README.md` raíz («Uso del corpus»):
 - try-3 es el oficial (árbol de sumas).

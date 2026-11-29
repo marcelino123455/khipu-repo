@@ -1,11 +1,12 @@
-"""Dibuja QU1001 y los candidatos de try-3 como quipus, marcando las 4 reglas.
+"""Dibuja QU1001 y los candidatos de try-3 como quipus, marcando las 3 reglas que puntúan.
 
   - cuerda colgante: largo ~ raíz del valor, color = código Ascher (":" = jaspeado)
   - separación entre grupos = hueco; debajo de cada grupo, su suma
   - R1 pares    : arco verde entre vecinas iguales del mismo grupo
   - R2 subtotal : sumas de grupo iguales comparten el mismo color de recuadro
   - R3 mitades  : línea roja punteada donde el cuerpo se parte en dos mitades
-  - R4 cierre   : las 2 últimas cuerdas en recuadro naranja
+El cierre (R4) ya no puntúa (en la costa no se espera) y no se marca.
+Candidatos: los CUANTOS de mayor score con q_bh <= 0,10 en out/ranking.csv (corre antes arbol.py).
 
 Uso (desde la raíz del repo):  python try-3/dibujar.py
 """
@@ -13,10 +14,11 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import pandas as pd
 
 from arbol import DATA, OUT, MIN_VAL, RULES, eq, group_bounds, huanuco, load, rules, score
 
-CANDIDATOS = ["QU0329", "QU0051", "QU0502", "QU0150"]
+CUANTOS = 4
 COL = {"W": "#efe6cf", "AB": "#c99a5b", "MB": "#8a5a2c", "KB": "#3d2616", "LB": "#d9b98a",
        "B": "#6b4423", "DB": "#4a2e17", "BL": "#2a5db0", "GG": "#7a9a3a", "G": "#3f8f3f",
        "R": "#b83a2e", "RB": "#8e3b2a", "Y": "#e0c040", "GR": "#8c8c8c", "BG": "#9a8a6a",
@@ -91,10 +93,6 @@ def dibujar(ax, titulo, v, colores, bounds):
         ax.plot([xc, xc], [.6, ymin - 1.0], color="#d62728", ls="--", lw=1.5)
         body = [s for s in S[:-2]]
         ax.text(xc, .75, f"{sum(body[:g])} | {sum(body[g:])}", ha="center", color="#d62728", fontsize=8)
-    # R4 cierre
-    if np.isfinite(r["R4_cierre"]) and r["R4_cierre"] > 0:
-        ax.add_patch(plt.Rectangle((xs[-2] - .5, -L(np.nanmax(v[-2:])) - .9), 2.0,
-                                   L(np.nanmax(v[-2:])) + 1.1, fill=False, ec="#ff7f0e", lw=2))
 
     ref = rules(*huanuco())
     sc = score(r, ref)
@@ -111,8 +109,10 @@ def main():
     h = load(DATA / "huanuco/quipus.sqlite")
     fichas = [("QU1001 Huánuco (referencia)", hv, h.color_pattern.fillna("").tolist(), hb)]
     corpus = load(DATA / "medium/quipus.sqlite")
-    for q in CANDIDATOS:
-        g = corpus[(corpus.quipu_id == q) & (corpus.record_index == 1)]
+    rk = pd.read_csv(OUT / "ranking.csv")
+    cand = rk[rk.q_bh <= 0.10].sort_values("score", ascending=False).head(CUANTOS)
+    for q, ri in zip(cand.quipu_id, cand.record_index):
+        g = corpus[(corpus.quipu_id == q) & (corpus.record_index == ri)]
         fichas.append((q, g.total_value.to_numpy(float), g.color_pattern.fillna("").tolist(),
                        group_bounds(g.okr_group_id.to_numpy())))
 
@@ -120,7 +120,7 @@ def main():
     for ax, f in zip(axes, fichas):
         dibujar(ax, *f)
     fig.text(.01, .005, "verde = par igual (R1) · recuadros del mismo color = grupos con igual suma (R2) · "
-             "rojo = corte en mitades (R3) · naranja = cierre (R4) · ? = valor desconocido",
+             "rojo = corte en mitades (R3) · ? = valor desconocido · el cierre ya no puntúa",
              fontsize=9)
     fig.tight_layout(rect=(0, .015, 1, 1))
     fig.savefig(OUT / "quipus_dibujados.png", dpi=130)

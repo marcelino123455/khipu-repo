@@ -1,5 +1,7 @@
-"""Lámina didáctica: las 4 reglas de try-3, una por fila, Huánuco vs QU0150.
+"""Lámina didáctica: las 3 reglas de try-3, una por fila, Huánuco vs QU0006.
 En cada fila solo se pinta lo que mira esa regla; el resto queda en gris.
+QU0006 es el único candidato (q_bh <= 0,10) en el que se pueden evaluar las 3 reglas.
+El cierre (R4) ya no puntúa: en la costa no se espera (charla de etnohistoria).
 
 Uso (desde la raíz del repo):  python try-3/explicar.py
 """
@@ -91,30 +93,24 @@ def r3(ax, v, b):
             ha="center", fontsize=20, color=ROJO)
 
 
-def r4(ax, v, b):
-    col = [GRIS] * len(v)
-    col[-1] = col[-2] = ROJO
-    base(ax, v, b, col)
-
-
 FILAS = [
     (r1, "1. PARES", "¿Hay cuerdas vecinas\ncon el MISMO número?"),
     (r2, "2. SUBTOTALES", "¿Hay grupos que\nSUMAN LO MISMO?"),
     (r3, "3. MITADES", "¿El quipu se parte en\nDOS MITADES iguales?"),
-    (r4, "4. CIERRE", "¿Termina con 2 cuerdas\nIGUALES y GRANDES?"),
 ]
+EJEMPLO = "QU0006"
 
 
 def main():
     hv, hb = huanuco()
     c = load(DATA / "medium/quipus.sqlite")
-    g = c[(c.quipu_id == "QU0150") & (c.record_index == 1)]
+    g = c[(c.quipu_id == EJEMPLO) & (c.record_index == 1)]
     qv, qb = g.total_value.to_numpy(float), group_bounds(g.okr_group_id.to_numpy())
 
-    fig = plt.figure(figsize=(20, 17))
-    gs = fig.add_gridspec(4, 3, width_ratios=[1.1, 3, 3.6], hspace=.25, wspace=.04)
-    fig.text(.39, .965, "HUÁNUCO (el modelo)", ha="center", fontsize=18, fontweight="bold")
-    fig.text(.75, .965, "QU0150 (candidato, Ica)", ha="center", fontsize=18, fontweight="bold")
+    fig = plt.figure(figsize=(20, 13))
+    gs = fig.add_gridspec(len(FILAS), 3, width_ratios=[1.1, 3, 3.6], hspace=.25, wspace=.04)
+    fig.text(.39, .955, "HUÁNUCO (el modelo)", ha="center", fontsize=18, fontweight="bold")
+    fig.text(.75, .955, f"{EJEMPLO} (candidato)", ha="center", fontsize=18, fontweight="bold")
     for row, (fn, nombre, preg) in enumerate(FILAS):
         t = fig.add_subplot(gs[row, 0]); t.axis("off")
         t.text(0, .62, nombre, fontsize=17, fontweight="bold")
@@ -122,8 +118,9 @@ def main():
         fn(fig.add_subplot(gs[row, 1]), hv, hb)
         fn(fig.add_subplot(gs[row, 2]), qv, qb)
     fig.text(.5, .02, "Cada palito es una cuerda (más largo = número más grande). Los huecos separan grupos. "
-             "Gris = no importa para esa pregunta.  Si el candidato responde SÍ a las 4 preguntas "
-             "como Huánuco → se parece.", ha="center", fontsize=13)
+             "Gris = no importa para esa pregunta.\nSi el candidato responde SÍ a las 3 preguntas "
+             "como Huánuco → se parece. El cierre 500/500 ya no puntúa: en la costa no se espera.",
+             ha="center", fontsize=13)
     fig.savefig(OUT / "reglas_explicadas.png", dpi=110)
     print("->", OUT / "reglas_explicadas.png")
 

@@ -17,8 +17,8 @@ bash scripts/descargar_recursos.sh       # descarga data/ (no versionado) y veri
 
 cd try-1 && python run.py && cd ..       # intento 1: reglas del motivo
 python try-2/pipeline.py                 # intento 2: rasgos + clustering + árbol de decisión
-python try-3/arbol.py                    # intento 3: árbol de sumas por grupos
-python try-3/dibujar.py                  # dibujos de los quipus candidatos
+python try-3/arbol.py                    # intento 3: árbol de sumas por grupos (~2,5 min)
+python try-3/dibujar.py                  # dibujos de los quipus candidatos (después de arbol.py)
 python try-4/tda.py                      # intento 4: análisis topológico (TDA)
 python try-5/grupos_color.py             # intento 5: grupos → color → valor (6 categorías locales)
 python try-6/dos_cuatro.py               # intento 6: firma «2 + 4»
@@ -72,7 +72,7 @@ Cada carpeta `try-*` deja sus resultados en `results/` o `out/`. try-7, try-8 y 
 | --- | --- | --- | --- | --- |
 | `try-1` | Reglas del motivo `[A][B](relleno)[c1][c2]` | 233 | 199 permutaciones por ficha, BH, test global | Top 5: QU0055, QU0226, QU0298, QU0458, QU0219 |
 | `try-2` | 9 rasgos → KMeans → árbol de decisión → distancia a QU1001 | 498 | 1000 permutaciones en el top, BH | QU0329, QU0300, QU0375, QU0175 |
-| `try-3` | Árbol de sumas por grupos: pares, subtotales, mitades y cierre | 132 | 499 permutaciones (4999 en el top), BH, test global (p = 0,004) | QU0329, QU0051, QU0502 |
+| `try-3` | Árbol de sumas por grupos: pares, subtotales y mitades. El cierre 500/500 ya no puntúa, porque en la costa no se espera | 201 | 4999 permutaciones por ficha, BH, test global (p = 0,002) | 9 con q ≤ 0,10. Los de mayor score son QU0076, QU0450 y QU0006; también salen QU0492 y QU0502 (Incahuasi) y QU0420 (Pachacamac) |
 | `try-4` | TDA: picos (H0), periodicidad (H1, ventanas deslizantes) y bloques (H0 Rips); distancia de Wasserstein; KMeans | 251 | 199 permutaciones en el top 25, BH | QU0136, QU0552, QU0150 (q ≤ 0,05) |
 | `try-5` | Grupos → tramos de color → patrón de valores: firma de las 6 categorías locales en 4 niveles | No se reporta | 200 barajados por ficha, semilla 2026 | Ningún quipu llega al nivel 4 (Huánuco sí); en todos los niveles los reales quedan por debajo de los barajados |
 | `try-6` | Firma «2 + 4»: un grupo con 2 tramos de color seguido de otro con 4, una sola vez | 587 | Filtro determinista, sin barajado | 27 seleccionados (11 sin faltantes); los más cercanos son QU0136, QU0101, QU0226 y QU0239 |
@@ -87,18 +87,18 @@ Cada carpeta `try-*` deja sus resultados en `results/` o `out/`. try-7, try-8 y 
   - Mide la composición que pide la charla: totales que se dividen en partes iguales o proporcionales.
   - No mide el formato de 6 categorías. El análisis completo y los próximos pasos están en [docs/hallazgos.md](docs/hallazgos.md).
 - **Ningún quipu del corpus reproduce Huánuco completo, pero hay consenso parcial** (`scripts/consenso.py`):
-  - QU0136, QU0118, QU0269 y QU0434 tienen apoyo en 3 métodos, cuando por azar se esperarían 0,41 (P ≈ 0,0003);
-  - 19 quipus tienen 2 o más apoyos, frente a 8,4 esperados.
+  - QU0136, QU0118, QU0269, QU0434 y QU0492 tienen apoyo en 3 métodos, cuando por azar se esperarían 0,43 (P ≈ 0,0001);
+  - 18 quipus tienen 2 o más apoyos, frente a 8,8 esperados.
   - Es orientativo: los métodos no son independientes.
 - **QU0269↔QU0434 tienen los mismos números en dos museos** (try-9: 32 valores iguales). Sus colores no coinciden, así que más que un duplicado de catálogo parecen quipus gemelos (*duplicate accounts*, Urton 2005).
 - **QU0131 es un reparto exacto** (try-9). Un bloque total se divide en tres partes con la misma proporción en las 8 posiciones (33,9 %, 42,6 % y 23,5 %), como el reparto de Lupaca que describe Julien (1988).
-- **La charla de etnohistoria cambia el criterio** ([docs/fuentes/yt-vid/README.md](docs/fuentes/yt-vid/README.md)). Hay que buscar el formato, no los valores, y en los quipus de la costa no se espera el cierre 500/500. Por eso pierden peso las reglas de cierre de try-1, try-2 y try-3.
-- **QU0150 aparece en 3 de los 4 primeros intentos**, pero es un registro tipo **tabla** (5 grupos × 6 columnas de color fijas), no las 6 categorías locales de Huánuco.
+- **La charla de etnohistoria cambia el criterio** ([docs/fuentes/yt-vid/README.md](docs/fuentes/yt-vid/README.md)). Hay que buscar el formato, no los valores, y en los quipus de la costa no se espera el cierre 500/500. Por eso try-3 ya no puntúa el cierre (R4), y try-1 y try-2, que dependen de él, quedan superados.
+- **QU0150 aparecía en 3 de los 4 primeros intentos.** Sin la regla del cierre, try-3 ya no lo apoya (q = 0,25). Además es un registro tipo **tabla** (5 grupos × 6 columnas de color fijas), no las 6 categorías locales de Huánuco.
 - **QU0136 aparece en 3 intentos con métodos distintos:** try-4 (TDA), try-6 (firma 2 + 4) y try-9 (un total de 19.585 ≈ 20.000 con unidad 200, p_U = 0,016, que no sobrevive a BH).
 - **El control positivo de Puruchuco funciona** (try-9). La búsqueda genérica, sin fichas codificadas a mano, recupera que A + B + C de UR068 (QU0292) es igual a UR067 (QU0291) y a UR066 (QU0290), con p_hit = 0,005.
 - **En el corpus hay más aritmética entre bloques paralelos que por azar** (try-9): sumas, duplicados y repartos superan a un nulo que conserva todo menos la aritmética (p entre 0,005 y 0,015).
 - **Gran parte de la señal aritmética viene del redondeo de las cuerdas.** Cuando el nulo lo conserva (N3 en try-7, N3c en try-9), desaparece el exceso de subtotales redondos. En Huánuco, lo único significativo es la unidad del 1 % (40 = 4.000 / 100).
-- **Varios candidatos vienen de Incahuasi**, un centro administrativo inca: QU0492 (try-8 y try-9), QU0501 y QU0485 (try-7) y QU0502 (try-3).
+- **Varios candidatos vienen de Incahuasi**, un centro administrativo inca: QU0492 (try-3, try-8 y try-9), QU0502 (try-3), y QU0501 y QU0485 (try-7).
 - **QU0552 es el más compatible en la contabilidad:**
   - tiene una unidad base propia de 133 (133, 266, 666, 1334), equivalente al 40 de Huánuco;
   - tiene una serie 40 40 40 40, pares iguales (266/266, 667/667) y un cierre 500/500;
