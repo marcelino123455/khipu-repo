@@ -966,7 +966,7 @@ def top5():
     t = t.head(10)
     cols = [("forma_orden", "Forma y\norden"), ("contabilidad", "Contabilidad\n(con nulos)"),
             ("kfg_sumas", "Sumas del\nKFG"), ("robusto_R3_u_orden_mayor", "Robusto a\nroturas / orden")]
-    fig, ax = plt.subplots(figsize=(7.0, 3.9))
+    fig, ax = plt.subplots(figsize=(7.0, 4.3))
     for i, (_, r) in enumerate(t.iterrows()):
         yy = len(t) - 1 - i
         top = i < 5
@@ -974,11 +974,13 @@ def top5():
             v = r[c]
             on = (isinstance(v, str) and v.strip() != "") or (not isinstance(v, str) and bool(v) and not pd.isna(v)
                                                               and (v is True or (isinstance(v, (int, float)) and v > 0)))
-            ax.add_patch(plt.Rectangle((j + 0.12, yy + 0.14), 0.76, 0.72,
+            ax.add_patch(plt.Rectangle((j + 0.06, yy + 0.08), 0.88, 0.84,
                                        color=(ACENTO if top else INK) if on else GRIS_MUY_CLARO, lw=0))
             if on and c in ("forma_orden", "contabilidad"):
-                ax.text(j + 0.5, yy + 0.5, " · ".join(ETIQ.get(k, k) for k in str(v).split())[:22],
-                        ha="center", va="center", color="white", fontsize=7)
+                # una etiqueta por línea: en una sola línea, el texto desbordaba la celda y se perdía
+                etiquetas = [ETIQ.get(k, k) for k in str(v).split()]
+                ax.text(j + 0.5, yy + 0.5, "\n".join(etiquetas), ha="center", va="center", color="white",
+                        fontsize=7 if len(etiquetas) == 1 else 6, linespacing=1.0)
             if on and c == "kfg_sumas":
                 ax.text(j + 0.5, yy + 0.5, f"{int(v)}", ha="center", va="center", color="white", fontsize=8)
         nombre = f"{r.quipu_id} · {str(r.alias).split(';')[0]}"

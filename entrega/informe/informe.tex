@@ -40,7 +40,7 @@
 \usepackage{graphicx}
 \usepackage{enumitem}
 \setlist{itemsep=0.15em, topsep=0.45em, parsep=0pt, leftmargin=1.5em}
-\usepackage[locale=DE, group-separator={.}, group-minimum-digits=4,
+\usepackage[locale=DE, group-separator={.}, group-minimum-digits=4, group-digits=integer,
   output-decimal-marker={,}]{siunitx}
 \usepackage[labelfont={bf,sf}, labelsep=period, font={small}, justification=raggedright,
   singlelinecheck=false, skip=6pt]{caption}
@@ -475,13 +475,17 @@ Los intentos anteriores (try-1 a try-8) y la línea try-1-m a try-3-m tienen su 
 
 % ----------------------------------------------------------------------------
 \section{Declaración de uso de IA}
-Usamos tres herramientas de IA y cada salida se verificó antes de aceptarla.
+Usamos tres herramientas de IA, de forma sustancial, y cada salida se verificó antes de aceptarla. En las tres usamos la versión más reciente disponible durante la hackatón.
 \begin{itemize}
-  \item \textbf{Claude (Anthropic, Claude Code):} escribió las especificaciones (\texttt{SPEC.md}) y las notas de lectura a partir de las fuentes; supervisó cada intento y lo verificó de forma independiente con código propio (\texttt{VERIFICACION*.md}); redactó la documentación de \texttt{docs/}, \texttt{scripts/consenso.py}, las figuras, las slides y este informe.
-  \item \textbf{OpenAI Codex:} implementó try-5-m, try-8, try-9a (\texttt{bloques.py}), try-10a (\texttt{formato.py}) y try-11 (\texttt{orden.py}).
-  \item \textbf{Antigravity (Gemini, \texttt{agy}):} implementó try-7, try-9b (\texttt{totales.py}), try-10b (\texttt{posicion.py}) y try-12 (\texttt{sumas.py}).
+  \item \textbf{Claude (Anthropic, Claude Code):} escribió las especificaciones (\texttt{SPEC.md}) y las notas de lectura a partir de las fuentes; supervisó cada intento y lo verificó de forma independiente con código propio (\texttt{VERIFICACION*.md}); redactó la documentación de \texttt{docs/}, \texttt{scripts/consenso.py}, \texttt{scripts/top5.py}, la extracción del Khipu Field Guide, la línea try-4-m, las figuras, las slides, este informe y la demo web (\texttt{web/}). También se usó en try-1 a try-6 y fue la única herramienta del compañero en la línea try-1-m a try-3-m.
+  \item \textbf{OpenAI Codex (CLI v0.172.0, modelo \texttt{gpt-6.2-sol}):} implementó try-5-m, try-8, try-9a (\texttt{bloques.py}), try-10a (\texttt{formato.py}) y try-11 (\texttt{orden.py}).
+  \item \textbf{Antigravity (Gemini, \texttt{agy}):} implementó try-7, try-9b (\texttt{totales.py}), try-10b (\texttt{posicion.py}) y try-12 (\texttt{kfg.py} y \texttt{sumas.py}). Sus registros no guardan el identificador del modelo.
 \end{itemize}
-El patrón de trabajo fue una especificación escrita con todo el contexto, una implementación delegada, una verificación independiente con código propio y, como mucho, una ronda de corrección. El equipo revisó los resultados y puede explicar cada módulo con sus propias palabras; el código se creó durante la hackatón. La declaración de cada integrante se completa en el README del repositorio.
+El patrón de trabajo fue una especificación escrita con todo el contexto, una implementación delegada, una verificación independiente con código propio y, como mucho, una ronda de corrección.
+
+\paragraph{La dirección fue humana.} Las herramientas escribieron código, especificaciones y texto; el rumbo lo marcó el equipo. Cada intento nuevo nació de corregir o mejorar los anteriores, o de información nueva que llegó de los mentores, los libros o las grabaciones, y en cada caso decidimos qué se descartaba y qué se conservaba. La charla de etnohistoria de Rojas nos hizo retirar el cierre 500/500 y dejó superados try-1 y try-2; Puruchuco~\cite{urton2007} y Urton~\cite{urton2025} dieron forma a try-9 y try-10; las respuestas del mentor (M1 a M13), a try-11; y el Khipu Field Guide, a try-12. La regla del top 5 se escribió antes de ver los resultados de los dos últimos enfoques.
+
+El equipo revisó los resultados y puede explicar cada módulo con sus propias palabras; el código se creó durante la hackatón. La declaración completa está también en el README del repositorio.
 
 % ----------------------------------------------------------------------------
 \begin{thebibliography}{99}\small

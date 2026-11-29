@@ -6,7 +6,7 @@
 %
 % Paleta de la marca del evento (docs/marca.md): papel, tinta y terracota.
 %   - Terracota (#AA4935) solo como acento: la línea bajo el título, el marcador
-%     del «tracker», las cifras clave y el borde de la caja «Qué significa».
+%     del «tracker», las cifras clave y el rótulo de la caja «Qué significa».
 %   - Tipografía: IM Fell English (títulos, de la marca) + Fira Sans (cuerpo,
 %     cifras tabulares). IM Fell se carga desde ../fonts/ (ver \hqfontdir).
 %
@@ -16,7 +16,7 @@
 %   \figura[opciones]{ruta}                           imagen escalada al área de contenido
 %   \begin{figpuntos}[0.56]{ruta} \item … \end{figpuntos}   figura + viñetas (2 columnas)
 %   \begin{cifras}[n] \cifra{87\,\%}{texto} … \end{cifras} n cifras grandes (n = 3 por defecto)
-%   \begin{significa}[Qué significa] … \end{significa}      caja con borde izquierdo terracota
+%   \begin{significa}[Qué significa] … \end{significa}      caja de fondo claro, sin borde
 %   \destacar{texto}   énfasis en terracota (con moderación)
 %   \nota{texto}       nota pequeña en gris;  \encabezado{texto}  cabecera de tabla en gris;  \lin{1001}  cifras alineadas dentro de un título
 %   \hqtabla           ajusta tamaño e interlineado antes de un tabular booktabs
@@ -106,7 +106,8 @@
 \addtobeamertemplate{frame begin}{\gdef\hq@tracker{}\gdef\hq@fuente{}}{}
 
 \newcommand{\fuente}[1]{\gdef\hq@fuente{#1}}
-\newcommand{\accion}[2]{\gdef\hq@tracker{#2}\frametitle{#1}}
+% \accion va primero en cada slide: aquí se vacía la fuente para que no se arrastre a la siguiente.
+\newcommand{\accion}[2]{\gdef\hq@fuente{}\gdef\hq@tracker{#2}\frametitle{#1}}
 
 % ---------------------------------------------------------------- Título de acción + tracker
 % Mayúsculas seguras: expande primero el argumento (\insertinstitute, tracker con «·»…)
@@ -227,11 +228,11 @@
     {\fontsize{9.5}{12.4}\selectfont\color{hqtinta}\raggedright #2\par}%
   \end{minipage}}
 
-% significa: caja con borde izquierdo terracota y rótulo en versalitas
+% significa: caja de fondo claro, sin borde, y rótulo en versalitas
 \newtcolorbox{significa}[1][Qué significa]{%
   enhanced, frame hidden, boxrule=0pt, arc=0pt, outer arc=0pt,
   before skip=1.6mm, after skip=0pt,
-  colback=hqfondo, borderline west={1.8pt}{0pt}{hqterracota},
+  colback=hqfondo,
   left=3.8mm, right=3.2mm, top=1.8mm, bottom=1.9mm,
   before upper={{\hq@trackerstyle\color{hqterracota}\MakeUppercase{#1}}\par\vskip 1.4mm},
   fontupper=\fontsize{9.5}{12.6}\selectfont}

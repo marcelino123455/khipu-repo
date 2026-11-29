@@ -95,7 +95,7 @@ try-5-m/                   ← línea -m: formas C (Pareto) y D (evidencia contr
 try-11/                    ← enfoque final 1: el orden como evidencia (mentor M1–M13, cero verificado, hueco medido); orden.py, SPEC.md
 try-12/                    ← enfoque final 2: sumas de Ascher con el Khipu Field Guide como control externo; kfg.py, sumas.py, SPEC.md
                              (kfg_cache/ no se versiona: tablas públicas del KFG)
-entrega/                   ← slides (beamer) e informe (LaTeX), figuras.py → figuras/; `make -C entrega todo`
+entrega/                   ← slides (beamer: 5 principales + respaldo), guion.md (guion del pitch), informe (LaTeX), figuras.py → figuras/; `make -C entrega todo`
 web/                       ← demo estática (lee el corpus en vivo de open-quipu/quipus@00f56d7); desplegada en diegorandolp.github.io/hack-quipu-demo
 scripts/top5.py            ← top 5 con la regla preregistrada de docs/hallazgos.md §9 → docs/top5_final.csv
 scripts/exportar_web.py    ← resultados derivados para la demo → web/data/resultados.json
@@ -110,7 +110,7 @@ data/                      ← NO versionado (ver §8 de las bases)
 
 Si falta `data/`, ejecuta `bash scripts/descargar_recursos.sh`.
 
-En el `README.md` raíz ya está declarada la pregunta (principal 3, secundaria 1). Falta que cada miembro complete la declaración de uso de IA (hay un borrador).
+En el `README.md` raíz ya está declarada la pregunta (principal 3, secundaria 1). La declaración de uso de IA está completa (29-nov): Claude Code, OpenAI Codex y Antigravity (Gemini); el compañero solo usó Claude. Si cambias algo, mantén el README, el informe (§8) y las slides de respaldo coherentes.
 
 ### Qué leer según la tarea
 | Tarea | Lee |

@@ -174,13 +174,26 @@ Las notas del modelo (árbol de sumas, los dos 500, las 6 categorías) están en
 
 ## Declaración de uso de IA
 
-Obligatoria según §9 de las bases. Usamos asistentes de IA de forma sustancial; el equipo revisó cada salida y puede explicar cada módulo con sus palabras.
+Obligatoria según §9 de las bases. Usamos tres asistentes de IA de forma sustancial, y los declaramos todos: **Claude Code, OpenAI Codex y Antigravity (Gemini)**. El equipo revisó cada salida y puede explicar cada módulo con sus palabras.
 
 | Herramienta | Dónde |
 | --- | --- |
 | Claude (Claude Code) | Documentación de `docs/` (incluidos `fuentes/mentoria.md` y `lecturas.md` §9), especificaciones (`SPEC.md` de try-7 a try-12 y try-5-m), supervisión y verificación independiente con código propio (`VERIFICACION*.md`), `scripts/consenso.py`, `scripts/top5.py`, la línea -m (try-4-m, el README de try-4-m y la SPEC de try-5-m; el análisis y los criterios de try-1-m a try-3-m son del compañero), la extracción del Khipu Field Guide, las figuras (`entrega/figuras.py`), las slides y el informe (`entrega/`) y la demo web (`web/`, `scripts/exportar_web.py`) |
 | OpenAI Codex (CLI) | Implementación de try-8, try-9a (`bloques.py`), try-10a (`formato.py`), try-5-m (`formas.py`) y try-11 (`orden.py`) |
 | Antigravity (Gemini, CLI `agy`) | Implementación de try-7, try-9b (`totales.py`), try-10b (`posicion.py`) y try-12 (`kfg.py`, `sumas.py`) |
-| *(cada miembro confirma antes de la entrega)* | Asistentes usados en try-1 a try-6 y en try-1-m a try-3-m |
+| Claude (Claude Code), también en la línea del compañero | try-1 a try-6 y la línea -m del compañero (try-1-m a try-3-m: filtro de 6 unidades, composición sin barajado, filtrado final y tipo de cuenta). Fue la única herramienta de IA que usó el compañero |
+
+**Versiones.** En las tres herramientas usamos la versión más reciente disponible durante la hackatón (27 a 29 de noviembre de 2026). Los registros de Codex dejan constancia de la suya (CLI v0.172.0, modelo `gpt-6.2-sol`); los de Antigravity no guardan el identificador del modelo Gemini.
+
+### La dirección de la investigación fue humana
+
+Las herramientas escribieron código, especificaciones y texto; el rumbo lo marcamos nosotros. Cada intento nuevo nació de **corregir o mejorar los anteriores**, o de **información nueva** que llegó de los mentores, los libros o las grabaciones, y en cada caso decidimos qué se descartaba, qué se conservaba y por qué:
+
+- **La charla de etnohistoria** de Alejo Rojas nos hizo retirar el cierre 500/500 como criterio (en la costa no se espera): dejamos superados try-1 y try-2 y corregimos try-3.
+- **Puruchuco** (Urton y Brezine) como control positivo publicado dio forma a try-9, y **Urton (2025)**, que encontramos por nuestra cuenta, aportó QU0131 como control dentro de la ficha y dio forma a try-10.
+- **Las respuestas del mentor** (M1 a M13) nos llevaron a try-11: el orden mayor como evidencia, el cero verificado y el hueco medido.
+- **El Khipu Field Guide** como control externo dio forma a try-12.
+- **La regla del top 5** la escribimos antes de ver los resultados de try-11 y try-12 (`docs/hallazgos.md` §9), para no elegir candidatos a posteriori.
+- **Los errores que fuimos hallando**, como los de `group_spacing_cm` o los duplicados de QU0458, quedaron registrados en `AGENTS.md` para no repetirlos.
 
 Los registros de los agentes están en `try-*/logs/` (los `*.log` no se versionan). Las cifras de los informes salen de las salidas de los scripts, no de los modelos.
