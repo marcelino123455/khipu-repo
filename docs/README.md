@@ -21,6 +21,8 @@ Información extraída de https://hackatonquipu.com y de sus recursos oficiales 
 | `huanuco-presentacion-alejo-rojas.pdf` | 8 diapositivas del modelo (visita de 1549, protocolo y diagrama) |
 | `huanuco-diagrama.png` | Diagrama del orden, las ramas, el color y el espaciado de QU1001 |
 | `open-quipu-README.md` | README del repo de datos open-quipu/quipus |
+| `facebook-vid/` | Inauguración: guía (`README.md`) y transcripción limpia |
+| `yt-vid/` | Charla "Etnohistoria del quipu de Huánuco" de Alejo Rojas: guía con lo relevante para el reto (`README.md`), transcripción limpia y transcripción en bruto. Responde si importa el orden de las 6 categorías, qué pesa más entre espaciado y sumas, y si hay que buscar las mismas cifras |
 | `sitio-*.txt` | Texto plano de la portada, las bases y la página de marca, tal como estaban al extraerlos |
 
 Los PDF, PNG y `data/` no se versionan (ver `.gitignore`). Para recuperarlos: `bash scripts/descargar_recursos.sh`.
