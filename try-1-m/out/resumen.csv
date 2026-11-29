@@ -1,0 +1,6 @@
+variante,fichas_con_hallazgo,fichas_sin_duplicado,fichas_sin_duplicado_ni_faltantes,control_QU1001,control_QU0287,control_QU0297
+V1_2+4,31,30,12,True,False,False
+V2_espacio,63,63,12,False,True,False
+V3_alterna,19,18,3,True,False,False
+V4_serie,2,2,0,False,True,False
+CUALQUIERA,100,99,25,True,True,False

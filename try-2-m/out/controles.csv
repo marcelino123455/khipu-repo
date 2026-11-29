@@ -1,0 +1,10 @@
+control,quipu_id,zona_cuerdas,C1_unidad,unidad,C2_proporciones,C2_detalle,C3_particion,pares_iguales,C4_cuerda_suma,C4_detalle,C5_contraste,espacio_previo_cm,C6_cierre_reportado,faltantes_zona,no_evaluable,criterios_cumplidos,esperado,valor,pasa
+"QU1001 Huánuco, zona G3+G4",QU1001,15.0,1.0,40.0,1.0,2:1+10:1+sola-grande+serie>=3,1.0,10/25,0.0,,1.0,4.0,1.0,0.0,,4.0,"C1 (u=40), C2=1, C3 y C5 sí; C4 no (totales implícitos); C6 sí (sierra)",,
+UR68 = QU0292 suma ≈ 3.500 (Urton & Brezine 2007 p. 373),QU0292,,,,,,,,,,,,,,,,,3501 conocidos + 22 cuerdas sin valor,
+UR67 = QU0291 contiene 2.904 y 161 (p. 368),QU0291,,,,,,,,,,,,,,,,,True/True,True
+Puruchuco QU0287 (ficha completa),QU0287,111.0,,,,zona de 111 cuerdas > 40,0.0,0/1,0.0,,,,,54.0,"C1_unidad,C2_proporciones,C5_contraste",0.0,archivo contable de costa: C4 y C3 plausibles; C6 no,,
+Puruchuco QU0297 (ficha completa),QU0297,74.0,,,,zona de 74 cuerdas > 40,0.0,0/1,1.0,c67=10~G1(10),,,,38.0,"C1_unidad,C2_proporciones,C5_contraste",0.0,archivo contable de costa: C4 y C3 plausibles; C6 no,,
+Puruchuco QU0292 (ficha completa),QU0292,73.0,,,,zona de 73 cuerdas > 40,0.0,0/9,1.0,c73=13~G6(13),,,0.0,22.0,"C1_unidad,C2_proporciones,C5_contraste",0.0,archivo contable de costa: C4 y C3 plausibles; C6 no,,
+Puruchuco QU0291 (ficha completa),QU0291,32.0,0.0,,0.25,sola-grande,0.0,0/5,0.0,,,,0.0,14.0,C5_contraste,0.0,archivo contable de costa: C4 y C3 plausibles; C6 no,,
+Puruchuco QU0290 (ficha completa),QU0290,32.0,0.0,,0.25,sola-grande,0.0,0/3,0.0,,,,,13.0,C5_contraste,0.0,archivo contable de costa: C4 y C3 plausibles; C6 no,,
+Puruchuco QU0288 (ficha completa),QU0288,71.0,,,,zona de 71 cuerdas > 40,0.0,0/8,0.0,,,,,24.0,"C1_unidad,C2_proporciones,C5_contraste",0.0,archivo contable de costa: C4 y C3 plausibles; C6 no,,
