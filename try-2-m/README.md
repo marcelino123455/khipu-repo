@@ -134,3 +134,42 @@ QU0136, el más parecido visualmente según try-6, queda en el **puesto 26**: so
   Este intento solo compara **proporciones y forma de componer**, nunca el contenido. **Que un quipu de costa tenga exactamente 6 unidades es una suposición** con apoyo parcial (Alejo y Puruchuco), no un hecho probado.
 - **Cómo leer el resultado.** Un candidato como QU0552 **comparte la forma de componer** la parte local de Huánuco: unidad propia, pares 2 : 1 y 10 : 1, partes iguales. **No** se afirma que registre las mismas 6 categorías ni los mismos servicios. Una coincidencia es "estructura compatible", nunca una traducción ([AGENTS.md](../AGENTS.md), regla 7).
 - **Proporción costa/sierra.** El corpus es 46 % costa, 16 % sierra u otro y 38 % desconocido. Entre las 20 zonas con 2 o más criterios hay 9 de costa (45 %), 5 de sierra u otro (25 %) y 6 desconocidas. Es decir, **no hay sesgo hacia la costa**: los mejores son costeños porque la base lo es. La clasificación sale del texto de `provenance` y es aproximada (por ejemplo, Incahuasi, en el valle de Cañete, quedó como "otro").
+
+---
+
+## C7: ¿qué tipo de registro es? Valores calculados frente a valores contados
+
+`python try-2-m/c7_calculados.py` genera tres archivos:
+- `out/c7_corpus.csv`: el resultado para todo el corpus.
+- `out/puntajes_c7.csv`: el ranking de composición con el tipo de cada quipu.
+
+**C7 no mide parecido con Huánuco**, así que no suma al puntaje. Lo que mide es el **tipo de registro**.
+
+**Fuentes:**
+- Urton y Brezine 2007, p. 371: las instrucciones del Estado tienen "even decimal values or calculations of values in standard proportional shares"; las cuentas locales tienen valores irregulares.
+- Julien 1988, p. 264: la asignación de Huánuco se calculó con porcentajes de 4.000.
+
+**Cómo se mide** (en cada ficha; las cuerdas sin valor no se cuentan):
+- **redondos:** la fracción de valores de 10 o más que son múltiplos de 10.
+- **repartos:** si aparecen las **dos formas de redondear** un total redondo dividido en k partes. Por ejemplo, 133 y 134 salen de 400 ÷ 3, y 666 y 667 de 2.000 ÷ 3. Se usan k = 3, 6, 7 o 9.
+- **C7 = 1** si se cumplen las tres condiciones siguientes. Los tres topes son suposiciones del equipo:
+  - hay **al menos 2 repartos distintos**;
+  - los repartos son de **100 o más**;
+  - explican **al menos la mitad** de los pares de números consecutivos (n, n+1) de 100 o más que tiene la ficha.
+
+**Primera versión descartada:** sin esos topes, C7 marcaba 106 fichas. Casi todas eran 11/12 (100 ÷ 9), 14/15 (100 ÷ 7) y 33/34 (100 ÷ 3), que aparecen solos en quipus con muchos valores chicos.
+
+**Resultados en el corpus** (441 fichas con al menos 4 valores de 10 o más):
+
+| Tipo | Fichas |
+| --- | --- |
+| Irregular (menos del 50 % redondos): cuenta local o de ejecución | 318 |
+| Mixto | 85 |
+| **Redondo** (80 % o más redondos): asignación, **como Huánuco** (QU1001: 96 %) | **35** (sobre todo Pachacamac, Ica y Pisco) |
+| **Calculado por repartos** | **3**: **QU0552** (400/3, 800/3, 2000/3), QU0231 (Leymebamba; 700/6, 400/3) y QU0440 (Ocucaje; 1000/9, 5000/9) |
+
+**En el ranking de composición:**
+- **QU0552** (1.º) es el **único del top con valores calculados por repartos**. Es una señal fuerte de que es un registro de asignación, del mismo tipo que Huánuco, aunque ninguna fuente habla de este quipu.
+- **QU0506** (2.º) es **mixto** (60 % redondos).
+- Los demás del top 10 son **irregulares**, es decir, cuentas locales o de ejecución.
+- Hay 6 quipus de tipo "redondo" entre los candidatos de try-1-m: QU0009, QU0051, QU0184, QU0431, QU0434 y QU0567.
