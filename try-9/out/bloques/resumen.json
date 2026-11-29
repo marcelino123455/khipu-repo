@@ -1,0 +1,47 @@
+{
+  "quick": false,
+  "sensibilidad_p5_p6": true,
+  "replicas": 200,
+  "semilla": 2026,
+  "segundos": 765.6781472620205,
+  "referencia": {
+    "suma": 0,
+    "dup": 0,
+    "prop": 0
+  },
+  "globales": [
+    {
+      "tipo": "R-SUMA",
+      "real": 15,
+      "media_nulo": 1.85,
+      "percentil_2_5": 0.0,
+      "percentil_97_5": 6.025000000000006,
+      "p": 0.009950248756218905,
+      "n_hallazgos_p_min": 6,
+      "mayor_I_real": 65.616270551775,
+      "mayor_I_nulo": 11.081559658398
+    },
+    {
+      "tipo": "R-DUP",
+      "real": 103,
+      "media_nulo": 19.24,
+      "percentil_2_5": 10.975000000000001,
+      "percentil_97_5": 28.025000000000006,
+      "p": 0.004975124378109453,
+      "n_hallazgos_p_min": 3,
+      "mayor_I_real": 119.308883295446,
+      "mayor_I_nulo": 34.780548493939
+    },
+    {
+      "tipo": "R-PROP",
+      "real": 20,
+      "media_nulo": 1.555,
+      "percentil_2_5": 0.0,
+      "percentil_97_5": 8.050000000000011,
+      "p": 0.014925373134328358,
+      "n_hallazgos_p_min": 8,
+      "mayor_I_real": 34.252803638309,
+      "mayor_I_nulo": 16.57794681265
+    }
+  ]
+}

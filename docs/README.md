@@ -11,6 +11,7 @@ Información extraída de https://hackatonquipu.com y de sus recursos oficiales 
 | [datos.md](datos.md) | Corpus Open Quipu: ediciones, esquema, campos, códigos de color, estadísticas y consultas SQL verificadas | Se escriba código o SQL contra el corpus |
 | [bases-resumen.md](bases-resumen.md) | Reglas: datos y licencias, IA, entregables, rúbrica, desempates, descalificación | Se prepare la entrega o haya dudas de cumplimiento |
 | [marca.md](marca.md) | Colores, tipografías y logos oficiales | Se hagan las slides o la UI de la demo |
+| [lecturas.md](lecturas.md) | Visita de 1549, Julien (1988), Urton y Brezine (2005, 2007), *Textos andinos*: el género de la asignación, la jerarquía de Puruchuco verificada en nuestros datos y el NULL de `no_knots` | Se argumente la coherencia etnohistórica o se use Puruchuco como control positivo |
 
 ## `fuentes/` (originales)
 
@@ -26,6 +27,8 @@ Información extraída de https://hackatonquipu.com y de sus recursos oficiales 
 | `sitio-*.txt` | Texto plano de la portada, las bases y la página de marca, tal como estaban al extraerlos |
 
 Los PDF, PNG y `data/` no se versionan (ver `.gitignore`). Para recuperarlos: `bash scripts/descargar_recursos.sh`.
+
+`books/`, con los artículos que resume `lecturas.md`, tampoco se versiona porque tienen derechos de autor. Solo existe en las copias locales.
 
 ---
 

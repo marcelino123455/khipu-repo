@@ -12,7 +12,10 @@ Reto: usar el **modelo etnohistórico del Quipu de Huánuco** (Alejo Rojas) para
 
 ```
 AGENTS.md                  ← este archivo: contexto y reglas para agentes
-.gitignore                 ← excluye data/, los PDF/PNG de docs/fuentes, .venv/, __pycache__/, .env
+README.md                  ← README de la entrega: pregunta, reproducción, estructura, uso del corpus, IA
+LICENSE                    ← MIT
+requirements.txt           ← dependencias de Python de todos los intentos
+.gitignore                 ← excluye data/, *.sqlite, los PDF/PNG de docs/fuentes, docs/books/, *.log, .venv/, __pycache__/, .env
 scripts/
   descargar_recursos.sh    ← descarga los datos y materiales oficiales y verifica los SHA-256
 docs/                      ← documentación de consulta (léela antes de trabajar)
@@ -24,6 +27,9 @@ docs/                      ← documentación de consulta (léela antes de traba
   datos.md                 ← corpus: ediciones, esquema, campos, colores Ascher, SQL de ejemplo
   bases-resumen.md         ← reglas: datos y licencias, IA, entregables, rúbrica, descalificación
   marca.md                 ← colores, tipografías y logos para slides y UI
+  lecturas.md              ← fuentes etnohistóricas (visita de 1549, Julien, Urton y Brezine, Textos andinos) y control Puruchuco
+  img/                     ← huanuco-arbol-sumas.png (figura de docs/README.md)
+  books/                   ← NO versionado: PDF de los artículos que resume lecturas.md (derechos de autor)
   fuentes/                 ← originales
     bases-y-reglas.md      ← bases oficiales completas (el texto que manda)
     open-quipu-README.md   ← README del repo de datos open-quipu/quipus
@@ -32,6 +38,9 @@ docs/                      ← documentación de consulta (léela antes de traba
       README.md            ← guía destilada: variables prioritarias, pistas de Alejo Rojas, qué quiere el jurado
       transcripcion-limpia.md        ← transcripción en párrafos con marcas de tiempo
       𝗛𝗔𝗖𝗞𝗔𝗧𝗢́𝗡 … 𝟮𝟬𝟮𝟲.txt          ← transcripción automática en bruto (nombre con Unicode "negrita")
+    yt-vid/                ← charla "Etnohistoria del quipu de Huánuco" de Alejo Rojas
+      README.md            ← guía: orden de las 6 categorías, espaciado frente a sumas, si buscar las mismas cifras
+      transcripcion-limpia.md, trans-etohistoria-quipu-huanuco.txt   ← transcripción limpia y en bruto
     *.pdf, *.png           ← NO versionados: guía para reconstruir un quipu, presentación y diagrama de Huánuco
 try-1/                     ← intento 1: firma por reglas + permutaciones (ver "Estado del trabajo")
   README.md                ← método, cómo correrlo, resultados y límites
@@ -40,7 +49,37 @@ try-1/                     ← intento 1: firma por reglas + permutaciones (ver 
   results/                 ← reporte.md, ranking.csv, resumen.json, top5.png, validacion.png
 try-2/                     ← intento 2: features + clustering + árbol de reglas + distancia
   pipeline.py              ← todo el pipeline (el docstring explica los cambios de la v2)
+  tmp_6locales.py          ← prueba de la firma de las 6 categorías locales (color + proporciones)
   out/                     ← ranking.csv, no_evaluables.csv, permutaciones_top.csv, permutaciones.png, reglas_arbol.txt
+try-3/                     ← intento 3 (el oficial): árbol de sumas, 4 reglas R1–R4 sobre grupos + permutaciones
+  arbol.py                 ← reglas, score, permutaciones (499, semilla 2026), BH, test global y control Puruchuco
+  dibujar.py, explicar.py  ← dibujo de los quipus candidatos y lámina que explica las reglas
+  docs/                    ← presentación (presentacion.tex y .pdf)
+  out/                     ← ranking.csv, top20_p_fino.csv, no_evaluables.csv y figuras
+try-4/                     ← intento 4: análisis topológico (TDA) con homología persistente y distancia de Wasserstein
+  README.md, tda.py
+  out/                     ← ranking.csv, no_evaluables.csv, diagramas.png, mapa_tda.png
+try-5/                     ← intento 5: grupos → tramos de color → valor (6 categorías locales, niveles N1–N4)
+  README.md, grupos_color.py
+  out/                     ← hallazgos.csv, resumen.csv, dos_mas_cuatro.csv, seis_tramos_libre.csv
+try-6/                     ← intento 6: firma «2 + 4» (un grupo de 2 tramos de color seguido de uno de 4)
+  README.md, dos_cuatro.py
+  out/                     ← hallazgos.csv, resumen.csv, diagramas.txt
+  docs/                    ← presentación (presentacion.tex, cuerpo.tex, generar_figuras.py, figs/)
+try-7/                     ← intento 7 (antes try-4): contabilidad jerárquica, detectores D1–D7 con nulos N1/N2/N3
+  README.md, SPEC.md, VERIFICACION.md, contabilidad.py
+  out/                     ← top5.md, perfiles.csv, relaciones_suma.csv, seis_categorias.csv, enlaces_entre_fichas.csv y figuras
+  logs/                    ← registros de los agentes implementadores (los *.log no se versionan)
+try-8/                     ← intento 8 (antes try-5 y, antes aún, «try-3a»): QuipuBLAST, alineamiento de QU1001 con E-values
+  README.md, SPEC.md, VERIFICACION.md, quipublast.py
+  out/                     ← hits.csv, top5.md y figuras; quick/ con la corrida --quick
+  logs/
+try-9/                     ← intento 9 (antes try-6): bloques paralelos (control Puruchuco) y firma de la asignación
+  README.md, SPEC.md, bloques.py, totales.py
+  BLOQUES.md, TOTALES.md   ← informes completos de cada módulo
+  VERIFICACION_BLOQUES.md, VERIFICACION_TOTALES.md
+  out/bloques/, out/totales/
+  logs/
 data/                      ← NO versionado (ver §8 de las bases)
   small/  quipus.sqlite, cords.csv, quipus.csv   (37.526 cuerdas de nivel 1)
   medium/ quipus.sqlite, cords.csv, quipus.csv   (600 quipus, 52.706 cuerdas, con subsidiarias)
@@ -51,19 +90,21 @@ data/                      ← NO versionado (ver §8 de las bases)
 
 Si falta `data/`, ejecuta `bash scripts/descargar_recursos.sh`.
 
-**Todavía no existen** el `README.md` raíz de la entrega, el archivo `LICENSE` (MIT o Apache-2.0) ni un archivo de dependencias (`requirements.txt` o `pyproject.toml`). Hay que crearlos antes del cierre.
+En el `README.md` raíz todavía faltan dos cosas antes del cierre: confirmar la pregunta principal y completar la declaración de uso de IA.
 
 ### Qué leer según la tarea
 | Tarea | Lee |
 | --- | --- |
 | Escribir SQL o código sobre el corpus | `docs/datos.md` y luego `docs/huanuco.md` |
 | Definir reglas de "compatibilidad con el modelo" | `docs/huanuco.md`, `docs/reto.md` y `docs/fuentes/facebook-vid/README.md` (§3–§4) |
+| Argumentar la coherencia etnohistórica o usar Puruchuco como control positivo | `docs/lecturas.md` (resumen de las fuentes de `docs/books/`, que no se versionan) |
 | Saber qué valora el jurado o preparar el pitch | `docs/fuentes/facebook-vid/README.md` (§9–§10) |
-| Continuar o comparar los análisis ya hechos | `try-1/README.md`, `try-1/results/reporte.md` y el docstring de `try-2/pipeline.py` |
+| Continuar o comparar los análisis ya hechos | La tabla de intentos del `README.md` raíz y luego el `README.md` de cada `try-*` (en try-1, también `results/reporte.md`; en try-2, el docstring de `pipeline.py`; en try-3, `docs/presentacion.tex`) |
 | Preparar README, entrega o slides | `docs/bases-resumen.md` (§8, §9, §11, §13) y `docs/marca.md` |
 | Dudas de horario o logística | `docs/cronograma.md` y `docs/evento.md` |
 | Una duda de reglas no resuelta | `docs/fuentes/bases-y-reglas.md`, que es el texto oficial y prevalece sobre los resúmenes |
 | Verificar una cita textual de la inauguración | `docs/fuentes/facebook-vid/transcripcion-limpia.md` |
+| Verificar una cita textual de la charla de etnohistoria | `docs/fuentes/yt-vid/transcripcion-limpia.md` |
 
 ## Las 3 preguntas guía (el equipo declara una como principal)
 1. **Patrones:** ¿qué quipus del corpus tienen patrones estructurales, numéricos y cromáticos compatibles con el modelo?
@@ -103,7 +144,12 @@ Si falta `data/`, ejecuta `bash scripts/descargar_recursos.sh`.
 - Demo: una URL desplegada o una ejecución en vivo. Basta con una app pequeña o un notebook reproducible, siempre que muestre la evidencia.
 
 ## Estado del trabajo (28-nov)
-Hay dos enfoques independientes. Los dos leen `data/medium` y `data/huanuco`, usan como unidad la ficha (`quipu_id` + `record_index`, solo cuerdas de nivel 1) y dejan fuera a QU1001.
+Hay nueve intentos, y la tabla con el resultado de cada uno está en el `README.md` raíz («Uso del corpus»):
+- try-3 es el oficial (árbol de sumas).
+- try-4, try-5 y try-6 se hicieron en este repo: TDA, grupos y color, y la firma 2 + 4.
+- try-7, try-8 y try-9 vienen del repo anterior del equipo, donde se llamaban try-4, try-5 y try-6: contabilidad, QuipuBLAST, y bloques paralelos con asignación (con el control positivo de Puruchuco verificado). En esas carpetas, `SPEC*.md`, `VERIFICACION*.md` y `logs/` conservan las rutas antiguas, y los títulos de las figuras de try-7 dicen «try-4» hasta que se vuelva a correr el script.
+
+La tabla de abajo compara los dos primeros enfoques. Los dos leen `data/medium` y `data/huanuco`, usan como unidad la ficha (`quipu_id` + `record_index`, solo cuerdas de nivel 1) y dejan fuera a QU1001.
 
 | | `try-1/` | `try-2/` |
 | --- | --- | --- |
@@ -116,7 +162,7 @@ Hay dos enfoques independientes. Los dos leen `data/medium` y `data/huanuco`, us
 
 - Los dos top 5 **no coinciden**. Hay que conciliarlos o elegir uno y justificarlo antes del checkpoint 3.
 - En try-2, el árbol se apoya sobre todo en `cierre_grande` (0,64 de importancia). QU0175, que encabeza su ranking, no tiene ningún rasgo de cierre evaluable.
-- Los comandos de los docstrings y de `try-1/README.md` usan rutas de Windows (`../../../.venv/Scripts/python`) de un entorno fuera del repo. En Linux o macOS basta con `python try-1/run.py` y `python try-2/pipeline.py` desde la raíz del repo, ya que los scripts encuentran `data/` por su propia ruta.
+- Todos los scripts encuentran `data/` por su propia ruta y se corren desde la raíz del repo con `python try-N/<script>.py` (los comandos están en el `README.md` raíz). Los README de try-7, try-8 y try-9 usan `.venv/bin/python`, que equivale a lo mismo con un entorno virtual en la raíz.
 
 ## Rúbrica (100 puntos)
 Resultados y respuesta a la pregunta **35** (primer desempate) · Coherencia etnohistórica **25** (segundo desempate) · Solución computacional **25** · Validación, documentación, transparencia y presentación **15**.

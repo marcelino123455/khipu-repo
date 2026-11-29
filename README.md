@@ -20,9 +20,41 @@ python try-2/pipeline.py                 # intento 2: rasgos + clustering + árb
 python try-3/arbol.py                    # intento 3: árbol de sumas por grupos
 python try-3/dibujar.py                  # dibujos de los quipus candidatos
 python try-4/tda.py                      # intento 4: análisis topológico (TDA)
+python try-5/grupos_color.py             # intento 5: grupos → color → valor (6 categorías locales)
+python try-6/dos_cuatro.py               # intento 6: firma «2 + 4»
+python try-7/contabilidad.py             # intento 7: contabilidad jerárquica D1–D7 (~85 s; --quick ≈ 32 s)
+python try-8/quipublast.py               # intento 8: QuipuBLAST (~57 s; --quick para una corrida corta)
+python try-9/bloques.py                  # intento 9a: bloques paralelos (~13 min; --quick ≈ 15 s)
+python try-9/totales.py                  # intento 9b: firma de la asignación (~15 s)
 ```
 
-Cada carpeta `try-*` deja sus resultados en `results/` o `out/`.
+Cada carpeta `try-*` deja sus resultados en `results/` o `out/`. try-7, try-8 y try-9 se desarrollaron en el repo anterior del equipo como try-4, try-5 y try-6, y se renombraron porque aquí esos nombres ya estaban ocupados. Cada README explica el cambio.
+
+## Estructura del repositorio
+
+```
+.
+├── README.md · LICENSE · requirements.txt   entrega, licencia MIT y dependencias
+├── AGENTS.md                   contexto y reglas para agentes de IA
+├── scripts/
+│   └── descargar_recursos.sh   descarga data/ y verifica los SHA-256
+├── docs/                       documentación del reto (índice: docs/README.md)
+│   ├── lecturas.md             fuentes etnohistóricas y control positivo de Puruchuco
+│   ├── img/                    figuras de las notas del modelo
+│   ├── fuentes/                bases oficiales, sitio y charlas (facebook-vid/, yt-vid/)
+│   └── books/                  NO versionado: PDF de las lecturas (derechos de autor)
+├── try-1/   reglas del motivo           firma.py, run.py → results/
+├── try-2/   rasgos + KMeans + árbol     pipeline.py, tmp_6locales.py → out/
+├── try-3/   árbol de sumas              arbol.py, dibujar.py, explicar.py → out/ · docs/ (presentación)
+├── try-4/   TDA                         tda.py → out/
+├── try-5/   grupos → color → valor      grupos_color.py → out/
+├── try-6/   firma «2 + 4»               dos_cuatro.py → out/ · docs/ (presentación)
+├── try-7/   contabilidad D1–D7          contabilidad.py → out/ · SPEC.md, VERIFICACION.md, logs/
+├── try-8/   QuipuBLAST                  quipublast.py → out/ · SPEC.md, VERIFICACION.md, logs/
+├── try-9/   bloques y asignación        bloques.py, totales.py → out/bloques/, out/totales/
+│                                        · SPEC.md, BLOQUES.md, TOTALES.md, VERIFICACION_*.md, logs/
+└── data/                       NO versionado: small/, medium/, large/, huanuco/ (se descarga con el script)
+```
 
 ## Uso del corpus
 
@@ -41,10 +73,20 @@ Cada carpeta `try-*` deja sus resultados en `results/` o `out/`.
 | `try-2` | 9 rasgos → KMeans → árbol de decisión → distancia a QU1001 | 498 | 1000 permutaciones en el top, BH | QU0329, QU0300, QU0375, QU0175 |
 | `try-3` | Árbol de sumas por grupos: pares, subtotales, mitades y cierre | 132 | 499 permutaciones (4999 en el top), BH, test global (p = 0,004) | QU0329, QU0051, QU0502 |
 | `try-4` | TDA: picos (H0), periodicidad (H1, ventanas deslizantes) y bloques (H0 Rips); distancia de Wasserstein; KMeans | 251 | 199 permutaciones en el top 25, BH | QU0136, QU0552, QU0150 (q ≤ 0,05) |
+| `try-5` | Grupos → tramos de color → patrón de valores: firma de las 6 categorías locales en 4 niveles | No se reporta | 200 barajados por ficha, semilla 2026 | Ningún quipu llega al nivel 4 (Huánuco sí); en todos los niveles los reales quedan por debajo de los barajados |
+| `try-6` | Firma «2 + 4»: un grupo con 2 tramos de color seguido de otro con 4, una sola vez | 587 | Filtro determinista, sin barajado | 27 seleccionados (11 sin faltantes); los más cercanos son QU0136, QU0101, QU0226 y QU0239 |
+| `try-7` | Contabilidad jerárquica: detectores D1–D7 (sumas, subtotales, unidad base, 6 series de color, pares, enlaces) con nulos N1, N2 y N3 | 482 | B = 999 por ficha, semilla 2026, BH, controles negativos y Puruchuco | Top 5 G_N3: QU0413, QU0163, QU0125, QU0501, QU0485 (la aritmética de sumas se debilita con N3) |
+| `try-8` | QuipuBLAST: alineamiento local de QU1001 contra cada ficha, con E-values por ficha | 498 | 200 corpus nulos (p global = 0,005), consultas invertida y señuelo, controles positivos y negativo | QU0333, QU0110, QU0193, QU0492, QU0191; solo QU0333 tiene E ≤ 0,05, y depende de la escala |
+| `try-9` | Contabilidad administrativa: bloques paralelos (sumas, duplicados, repartos) y firma de la asignación (unidad del 1 %) | 587 (bloques), 214 (totales) | 200 réplicas N1v (bloques); B = 999 con N3c y N2 (totales); semilla 2026, BH | Recupera la contabilidad publicada de Puruchuco; hits QU0131 y QU0048; asignación: QU0492 y QU0136 (no sobreviven a BH) |
 
 **Qué evidencia obtuvimos:**
 - **No hay consenso entre métodos.** Ningún quipu del corpus reproduce Huánuco completo.
-- **QU0150 aparece en 3 de los 4 intentos**, pero es un registro tipo **tabla** (5 grupos × 6 columnas de color fijas), no las 6 categorías locales de Huánuco.
+- **QU0150 aparece en 3 de los 4 primeros intentos**, pero es un registro tipo **tabla** (5 grupos × 6 columnas de color fijas), no las 6 categorías locales de Huánuco.
+- **QU0136 aparece en 3 intentos con métodos distintos:** try-4 (TDA), try-6 (firma 2 + 4) y try-9 (un total de 19.585 ≈ 20.000 con unidad 200, p_U = 0,016, que no sobrevive a BH).
+- **El control positivo de Puruchuco funciona** (try-9). La búsqueda genérica, sin fichas codificadas a mano, recupera que A + B + C de UR068 (QU0292) es igual a UR067 (QU0291) y a UR066 (QU0290), con p_hit = 0,005.
+- **En el corpus hay más aritmética entre bloques paralelos que por azar** (try-9): sumas, duplicados y repartos superan a un nulo que conserva todo menos la aritmética (p entre 0,005 y 0,015).
+- **Gran parte de la señal aritmética viene del redondeo de las cuerdas.** Cuando el nulo lo conserva (N3 en try-7, N3c en try-9), desaparece el exceso de subtotales redondos. En Huánuco, lo único significativo es la unidad del 1 % (40 = 4.000 / 100).
+- **Varios candidatos vienen de Incahuasi**, un centro administrativo inca: QU0492 (try-8 y try-9), QU0501 y QU0485 (try-7) y QU0502 (try-3).
 - **QU0552 es el más compatible en la contabilidad:**
   - tiene una unidad base propia de 133 (133, 266, 666, 1334), equivalente al 40 de Huánuco;
   - tiene una serie 40 40 40 40, pares iguales (266/266, 667/667) y un cierre 500/500;
@@ -62,6 +104,7 @@ Las notas del modelo (árbol de sumas, los dos 500, las 6 categorías) están en
 ## Datos y licencias
 
 - El corpus y los materiales oficiales **no se redistribuyen** (§8 de las bases): `data/` está en `.gitignore` y se descarga con el script.
+- Los artículos de `docs/books/` tienen derechos de autor y tampoco se versionan. En el repo solo va su resumen, `docs/lecturas.md`.
 - Open Quipu tiene licencia MIT y se basa en Open Khipu Repository 2.1.0.
 - El código de este repositorio tiene licencia [MIT](LICENSE).
 

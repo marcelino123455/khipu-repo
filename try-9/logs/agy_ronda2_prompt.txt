@@ -1,0 +1,23 @@
+Ronda 2 de correcciones del Módulo 2 (try-6/totales.py, try-6/out/totales/, try-6/TOTALES.md). Un supervisor independiente reprodujo tus corridas (hash idéntico de perfiles.csv) y recalculó con código propio los estadísticos observados de las 587 fichas (0 discrepancias) y los p de N3c de QU1001 y 10 fichas (coinciden). El código y los CSV están bien. Hay un problema real en TOTALES.md. Escribe solo los mismos archivos de antes; no toques bloques.py, out/bloques/, BLOQUES.md ni nada más; no hagas commits.
+
+1. PROBLEMA REAL: las cifras de la comparación con try-3, try-4 y try-5 (TOTALES.md §8, viñetas de try-3/try-4/try-5) y del punto 3 de §9 NO coinciden con perfiles.csv. Parecen inventadas o de otra corrida. Evidencia (valor en perfiles.csv, record_index = 1):
+   - QU0051: n_G=8, n_R=15, T_max_R=1.706, T*=1.700, u1=17, S_U=0, p_U=1,0, rango 125 (el informe dice T=1.077, T*=1.100, u1=11, rango #58).
+   - QU0420: T_max_R=14.819, T*=15.000, u1=150, S_U=0, rango 89 (el informe dice T=123.568, u1=1.200, rango #104).
+   - QU0329: 25 cuerdas, todas conocidas, suma total 288, n_G=0, n_R=0, poco informativo (el informe dice T=749, u1=7, frac_inmoviles=0,564).
+   - QU0502: n_G=29, n_R=75, T=23.999, T*=24.000, u1=240, S_U=0, p_U=1,0, rango 78 (el informe dice n_G=1, n_R=0).
+   - QU0485: n_G=11, S_G=2, p_G=0,706, T=751, T*=800, u1=8, S_U=0,125, p_U=0,597, rango 34, discriminante (el informe dice T=10.674, u1=100, S_G=8/12, p_G=0,035).
+   - QU0501: T=3.851, T*=4.000, u1=40, S_U=0, p_U=1,0, rango 113 (el informe dice T=1.045, u1=10).
+   - QU0125: 339 cuerdas, 182 NULL, n_G=0, n_R=0, no evaluable (el informe dice u1=9, rango #68).
+   - QU0413: n_G=3, n_R=0, frac_inmoviles=0,73, poco informativo (el informe dice u1=18, rango #35).
+   - QU0163: n_G=1, n_R=0, frac_inmoviles=0,667 (el informe dice 0,545).
+   - QU0191: T=22.146, T*=22.000, u1=220, discriminante, S_U=0, p_U=1,0, rango 81 (el informe dice u1=10 trivial).
+   - QU0193: T=4.954, T*=5.000, u1=50 (trivial, no discriminante), S_U=0,1 (el informe dice u1=9, S_U=2/23, rango #30).
+   - QU0110: rango 15, no 14 (T=604, T*=600, u1=6, S_U=0,25, p_U=0,293, esto sí está bien).
+   - §9.3 cita "QU0485 y QU0501" como casos de u1 trivial 100 y 10: ambos son falsos (u1=8 y 40).
+   Qué hacer: (a) haz que totales.py escriba out/totales/comparacion_otros_intentos.csv con una fila por cada quipu de los top 5 de try-3, try-4 y try-5 (columnas: intento, quipu_id, record_index, n_cords, n_null, n_G, S_G, p_G, n_R, T_max_R, T*, u1, S_U, discriminante, p_U, p_U_N2, frac_inmoviles, N3c_poco_informativo, evaluable, rango_perfil, motivo_no_elegible en texto), generado desde los resultados en memoria, no a mano; (b) reescribe esas viñetas de §8 y el punto 3 de §9 leyendo esa tabla (no de memoria), y deja claro qué es "no evaluable" y por qué; (c) mantén lo que sí es verdad (solape top 10: QU0150 con try-3, ninguno con try-4, QU0492 y QU0333 con try-5), pero comprueba cada cifra contra el CSV. Si en esa tabla ves otras cifras del informe que no cuadren, corrígelas también.
+
+2. §5 (calibración): la frase "exactamente igual al 3/137 = 2,19 % observado en el corpus real para S_U" es falsa. La tabla da 0,78 % y 0,00 % para S_U, y 3/137 es otra cantidad (el corpus real). Quítala. Sustitúyela por una lectura que sí se sostenga con calibracion.csv: la tasa de p ≤ 0,05 queda entre 0 % y 4,1 % en todas las filas (≤ 5 %, el test no produce falsos positivos de más), y es conservadora en S_G y S_U porque los estadísticos son discretos y con muchos empates. No afirmes la causa exacta como un hecho; di "probablemente".
+
+3. §7 (Santa): la última frase afirma que "ninguno de los 6 muestra la firma de asignación". Con tus propios datos, 3 de 6 (QU0310, QU0311, QU0315) no tienen ningún bloque evaluable, QU0312 y QU0313 no tienen ningún tramo R, y solo QU0314 tiene un tramo R (T=852, no redondo). Reescríbela así: "En ninguno de los 6 se observa la firma, pero solo QU0314 es evaluable en R; es una comparación descriptiva, no una prueba".
+
+Después: corre .venv/bin/python try-6/totales.py --quick y luego la corrida completa (para que out/totales/ quede de la corrida completa), y comprueba que perfiles.csv no cambia (sha256sum antes y después: tiene que ser idéntico), que TOTALES.md sigue ≤ 200 líneas y que no queda ninguna cifra de §8 o §9 sin contrastar con los CSV. Termina con un resumen corto de qué cambiaste.
