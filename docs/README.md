@@ -42,6 +42,8 @@ Los PDF, PNG y `data/` no se versionan (ver `.gitignore`). Para recuperarlos: `b
 
 ![Árbol de sumatorias y diagrama de QU1001](img/huanuco-arbol-sumas.png)
 
+*Fuente de la figura:* Rojas, A. (2026). «Protocolo del quipu de Huánuco (1549)», diapositiva 5 de la presentación del modelo ([`fuentes/huanuco-presentacion-alejo-rojas.pdf`](fuentes/huanuco-presentacion-alejo-rojas.pdf)), mostrada en la inauguración (27-nov) y en la charla de etnohistoria (28-nov). Los valores vienen de la visita de 1549 (Helmer 1955–56, pp. 39–42). La organización en estatal y local, las 6 categorías, los colores, las sumas y los totales son una reconstrucción de Rojas (ver [`lecturas.md`](lecturas.md) §1b). En la tabla, oro 120 y plata 60 encabezan a los extractores, pero en la visita vienen de una pregunta aparte sobre las minas (Helmer pp. 40–41).
+
 Cada nivel del quipu suma exactamente el nivel inferior: **partes que suman un todo**.
 
 ```

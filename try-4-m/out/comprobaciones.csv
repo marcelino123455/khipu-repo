@@ -1,0 +1,7 @@
+﻿comprobacion,resultado,detalle
+V1 una vez = seleccionados de try-6,True,27 vs 27
+tipo de ficha = C7 de try-2-m (mismos parámetros),True,0 fichas distintas de 587
+QU1001 supera los 4 pasos de A,True,
+QU1001 supera los 4 pasos de B,True,
+A con el tipo medido en la ficha = B (los filtros duros conmutan),True,A_ficha [] / B []
+ningún paso usa el cierre 500/500,True,cierre_500_500_info es solo una columna

@@ -1,0 +1,8 @@
+﻿quipu_id,publicado_como,procedencia,n_cuerdas,nulos,formas_detectadas(veces),zonas_unicas,mejor_zona_A,pasos_A,comp_zona,tipo_ficha,pasos_B,suma_posicional_info,que_publicaron
+QU0287,UR063 (nivel I),Puruchuco,111,54,V2_espacio:1; V4_serie:1,2,1-111,1,no evaluable();no evaluable(),falla,0,,sumas y duplicados ENTRE quipus (Urton y Brezine 2007 pp. 366-375)
+QU0297,"UR073 (nivel I, roto)",Puruchuco,74,38,,0,,0,,falla,0,,sumas y duplicados ENTRE quipus (Urton y Brezine 2007 pp. 366-375)
+QU0288,UR064 (nivel II),Huaquerones,71,24,,0,,0,,falla,0,,sumas y duplicados ENTRE quipus (Urton y Brezine 2007 pp. 366-375)
+QU0292,UR068 (nivel II),Puruchuco,73,22,,0,,0,,falla,0,,sumas y duplicados ENTRE quipus (Urton y Brezine 2007 pp. 366-375)
+QU0290,UR066 (nivel III),Huaquerones,32,13,,0,,0,,falla,0,,sumas y duplicados ENTRE quipus (Urton y Brezine 2007 pp. 366-375)
+QU0291,UR067 (nivel III),Huaquerones,32,14,,0,,0,,falla,0,,sumas y duplicados ENTRE quipus (Urton y Brezine 2007 pp. 366-375)
+QU0131,UR1120/AS120 (suma interna publicada),Ica,32,0,,0,,0,,falla,0,"G1 = suma de G1-G4 sin él: 7 exactas, 8 aprox. de 8",G2+G3+G4 = G1 posición por posición (Urton 2025 pp. 68-70)

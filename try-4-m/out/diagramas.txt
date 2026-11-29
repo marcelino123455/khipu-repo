@@ -1,0 +1,94 @@
+# Diagramas de try-4-m
+# ┊ = cambio de grupo (espaciado) · | = cambio de unidad (tramo de color o grupo) · ┊…┊ = cuerdas intrusas saltadas
+# Referencia: Rojas, diapositiva 5 (docs/img/huanuco-arbol-sumas.png)
+
+### QU1001 Huánuco (referencia, no compite) [V1_2+4]
+grupos: G3 (c7-12)  G4 (c13-21)   tipos par+2:1+10:1+serie3 · unidad zona 20
+cuerda:   7   8    9  10 |   11  12 ┊   13 |  14  15  16  17 |  18 |  19  20  21
+valor : 120  60  120  60 |  400  40 ┊  240 |  40  40  40  60 |  40 |  40  40  40
+color :  AB  AB   AB  AB |    W   W ┊   AB |   W   W   W   W |  AB |   W   W   W
+        └───────U1──────┘   └──U2──┘   └U3┘   └──────U4─────┘    U5   └────U6───┘
+
+## Top 5 de la forma A
+
+### A1. QU0552 (PE037) [V2_espacio]
+grupos: G1 (c1-4)  G2 (c5-6)  G3 (c7-8)  G4 (c9-12)  G5 (c13-14)  G6 (c15-16)
+cuerda:   1    2    3     4 ┊     5   6 ┊   7     8 ┊   9  10  11    12 ┊   13    14 ┊    15   16
+valor : 134  133  266  1334 ┊  1434  40 ┊  20   133 ┊  40  40  40    40 ┊  133   267 ┊   266  266
+color :   W   MB   BG    AB ┊     W  MB ┊  MB  W:MB ┊  R0  RL  BG  W:RM ┊   MB  W:MB ┊  W:AB   AB
+        └────────U1────────┘   └───U2──┘   └───U3──┘   └───────U4──────┘   └───U5───┘   └───U6───┘
+Costa Central, Huacho [costa] · composición par+2:1+serie3 (falla) · tipo ficha asignación (repartos) u=20.0 · tipo zona asignación (repartos) · color falla · cae en: A2a valor: composición de la zona (falla)
+
+### A2. QU0136 (UR1124DETAIL1;AS124DETAIL1) [V1_2+4]
+grupos: G2 (c12-13)  G3 (c14-21)
+cuerda:  12 |   13 ┊    14 |   15   16 |   17 |   18   19    20   21
+valor : 980 |  838 ┊  2800 |  400  530 |  447 |  300  600  1200  300
+color :  DB |   YG ┊     W |   DB   DB |   YG |   DB   DB    DB   DB
+        └U1┘   └U2┘   └─U3┘   └───U4──┘   └U5┘   └────────U6────────┘
+Marquez [costa] · composición 2:1 (falla) · tipo ficha asignación (unidad propia) u=100.0 · tipo zona asignación (unidad propia) · color falla · cae en: A2a valor: composición de la zona (falla)
+
+### A3. QU0184 (AS172) [V2_espacio]
+grupos: G1 (c1-2)  G2 (c3-4)  G3 (c5-6)  G4 (c7-8)  G5 (c9-13)  G6 (c14-18)
+cuerda:     1      2 ┊    3    4 ┊     5     6 ┊     7    8 ┊    9    10    11   12   13 ┊   14   15   16   17   18
+valor : 14430  23500 ┊  400  600 ┊  1210  1110 ┊  1200  820 ┊  820  1000  1000  920  400 ┊  620  620  920  500  500
+color :     W     MB ┊    W   MB ┊     W     W ┊     W    W ┊    W     W     W    W    W ┊    W    W    W    W    W
+        └─────U1────┘   └───U2──┘   └────U3───┘   └───U4───┘   └───────────U5───────────┘   └──────────U6──────────┘
+Pachacamac [costa] · composición par (falla) · tipo ficha asignación (unidad propia) u=10.0 · tipo zona asignación (unidad propia) · color falla · cae en: A2a valor: composición de la zona (falla)
+
+### A4. QU0370 (UR146) [V3_alterna]
+grupos: G9 (c23-29)  G10 (c30-30)
+cuerda: 23 |  24  25 |  26 |  27  28 |   29 ┊  30
+valor : 17 |  13  15 |  32 |  30  10 |  150 ┊  70
+color : MB |  AB  AB |  MB |  AB  AB |   MB ┊  AB
+         U1   └──U2─┘    U3   └──U4─┘   └U5┘    U6
+Donation from the collection Belli [desconocida] · composición - (falla) · tipo ficha sin unidad (posible ejecución) u=10.0 · tipo zona sin unidad (posible ejecución) · color pasa · cae en: A2a valor: composición de la zona (falla)
+
+### A5. QU0120 (UR1109;AS109) [V1_2+4]
+grupos: G51 (c227-228)  G52 (c229-232)
+cuerda:    227 |  228 ┊  229 |  230 |     231 |  232
+valor :    150 |  140 ┊   60 |  200 |     100 |  150
+color : DB -CB |   DB ┊   YG |   DB |  DB -CB |   YG
+        └──U1─┘   └U2┘   └U3┘   └U4┘   └──U5─┘   └U6┘
+Ica [costa] · composición 2:1 (falla) · tipo ficha asignación (unidad propia) u=10.0 · tipo zona sin unidad (posible ejecución) · color falla · cae en: A2a valor: composición de la zona (falla)
+
+## Top 5 de la forma B
+
+### B1. QU0552 (PE037) [V2_espacio]
+grupos: G1 (c1-4)  G2 (c5-6)  G3 (c7-8)  G4 (c9-12)  G5 (c13-14)  G6 (c15-16)
+cuerda:   1    2    3     4 ┊     5   6 ┊   7     8 ┊   9  10  11    12 ┊   13    14 ┊    15   16
+valor : 134  133  266  1334 ┊  1434  40 ┊  20   133 ┊  40  40  40    40 ┊  133   267 ┊   266  266
+color :   W   MB   BG    AB ┊     W  MB ┊  MB  W:MB ┊  R0  RL  BG  W:RM ┊   MB  W:MB ┊  W:AB   AB
+        └────────U1────────┘   └───U2──┘   └───U3──┘   └───────U4──────┘   └───U5───┘   └───U6───┘
+Costa Central, Huacho [costa] · composición par+2:1+serie3 (falla) · tipo ficha asignación (repartos) u=20.0 · tipo zona asignación (repartos) · color falla · cae en: B2 valor: composición de la zona (falla)
+
+### B2. QU0136 (UR1124DETAIL1;AS124DETAIL1) [V1_2+4]
+grupos: G2 (c12-13)  G3 (c14-21)
+cuerda:  12 |   13 ┊    14 |   15   16 |   17 |   18   19    20   21
+valor : 980 |  838 ┊  2800 |  400  530 |  447 |  300  600  1200  300
+color :  DB |   YG ┊     W |   DB   DB |   YG |   DB   DB    DB   DB
+        └U1┘   └U2┘   └─U3┘   └───U4──┘   └U5┘   └────────U6────────┘
+Marquez [costa] · composición 2:1 (falla) · tipo ficha asignación (unidad propia) u=100.0 · tipo zona asignación (unidad propia) · color falla · cae en: B2 valor: composición de la zona (falla)
+
+### B3. QU0184 (AS172) [V2_espacio]
+grupos: G1 (c1-2)  G2 (c3-4)  G3 (c5-6)  G4 (c7-8)  G5 (c9-13)  G6 (c14-18)
+cuerda:     1      2 ┊    3    4 ┊     5     6 ┊     7    8 ┊    9    10    11   12   13 ┊   14   15   16   17   18
+valor : 14430  23500 ┊  400  600 ┊  1210  1110 ┊  1200  820 ┊  820  1000  1000  920  400 ┊  620  620  920  500  500
+color :     W     MB ┊    W   MB ┊     W     W ┊     W    W ┊    W     W     W    W    W ┊    W    W    W    W    W
+        └─────U1────┘   └───U2──┘   └────U3───┘   └───U4───┘   └───────────U5───────────┘   └──────────U6──────────┘
+Pachacamac [costa] · composición par (falla) · tipo ficha asignación (unidad propia) u=10.0 · tipo zona asignación (unidad propia) · color falla · cae en: B2 valor: composición de la zona (falla)
+
+### B4. QU0120 (UR1109;AS109) [V1_2+4]
+grupos: G51 (c227-228)  G52 (c229-232)
+cuerda:    227 |  228 ┊  229 |  230 |     231 |  232
+valor :    150 |  140 ┊   60 |  200 |     100 |  150
+color : DB -CB |   DB ┊   YG |   DB |  DB -CB |   YG
+        └──U1─┘   └U2┘   └U3┘   └U4┘   └──U5─┘   └U6┘
+Ica [costa] · composición 2:1 (falla) · tipo ficha asignación (unidad propia) u=10.0 · tipo zona sin unidad (posible ejecución) · color falla · cae en: B2 valor: composición de la zona (falla)
+
+### B5. QU0051 (AS041) [V1_2+4]
+grupos: G3 (c9-10)  G4 (c11-14)
+cuerda:  9 |  10 ┊  11 |  12 |  13 |    14
+valor :  1 |  70 ┊   9 |   4 |   8 |    70
+color : LD |  RL ┊  LD |  RL |  MB |  LD:W
+         U1    U2    U3    U4    U5   └─U6┘
+nan [desconocida] · composición - (falla) · tipo ficha asignación (unidad propia) u=10.0 · tipo zona no evaluable · color falla · cae en: B2 valor: composición de la zona (falla)

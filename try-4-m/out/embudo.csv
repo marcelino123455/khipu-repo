@@ -1,0 +1,13 @@
+﻿forma,paso,entran,pasan,no_evaluables,fallan,QU1001_pasa_este_paso,tasa_base_ficha_por_separado
+A,"A1 posición: forma de 6 unidades, una vez",587,92,0,495,True,92/587 = 0.157
+A,A2a valor: composición de la zona,92,0,70,22,True,2/559 = 0.004
+A,A2b valor: tipo de cuenta de la ZONA = asignación,0,0,0,0,True,solo existe dentro de una zona
+A,A3 color: alternancia exacta de 2 colores,0,0,0,0,True,16/587 = 0.027
+B,B0 tipo de cuenta de la FICHA = asignación,587,38,146,403,True,38/441 = 0.086
+B,"B1 posición: forma de 6 unidades, una vez",38,11,0,27,True,92/587 = 0.157
+B,B2 valor: composición de la zona,11,0,6,5,True,2/559 = 0.004
+B,B3 color: alternancia exacta de 2 colores,0,0,0,0,True,16/587 = 0.027
+A_ficha,A1 posición,587,92,0,495,True,92/587 = 0.157
+A_ficha,A2a composición,92,0,70,22,True,2/559 = 0.004
+A_ficha,A2b tipo de cuenta de la FICHA,0,0,0,0,True,38/441 = 0.086
+A_ficha,A3 color,0,0,0,0,True,16/587 = 0.027

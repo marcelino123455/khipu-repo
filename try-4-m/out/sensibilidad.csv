@@ -1,0 +1,22 @@
+﻿parametro,valor,A_por_paso,B_por_paso,final_A,final_B,fichas_final_A,fichas_final_B,QU1001_pasa_A,QU1001_pasa_B,umbral_comp
+base,,92-0-0-0,38-11-0-0,0,0,,,True,True,0.00037
+intrusas,0,101-0-0-0,38-13-0-0,0,0,,,True,True,0.00037
+intrusas,1,85-0-0-0,38-11-0-0,0,0,,,True,True,0.00037
+intrusas,2,90-0-0-0,38-10-0-0,0,0,,,True,True,0.00037
+unicidad,firma,99-0-0-0,38-12-0-0,0,0,,,True,True,0.00037
+unicidad,ninguna,100-0-0-0,38-12-0-0,0,0,,,True,True,0.00037
+min_val,1,92-0-0-0,38-11-0-0,0,0,,,True,True,0.00614
+comp,1,92-29-3-0,38-11-8-0,0,0,,,True,True,0.00037
+comp,2,92-11-1-0,38-11-3-0,0,0,,,True,True,0.00037
+comp,3,92-4-1-0,38-11-2-0,0,0,,,True,True,0.00037
+comp,4,92-1-0-0,38-11-1-0,0,0,,,True,True,0.00037
+alfa,0.05,92-0-0-0,55-13-0-0,0,0,,,True,True,0.00037
+alfa,0.01,92-0-0-0,48-11-0-0,0,0,,,True,True,0.00037
+decimales,False,92-0-0-0,21-8-0-0,0,0,,,True,True,0.00037
+min_reparto,10,92-0-0-0,48-13-0-0,0,0,,,True,True,0.00037
+min_repartos,1,92-0-0-0,45-13-0-0,0,0,,,True,True,0.00037
+color,sin_color_V2,92-0-0-0,38-11-0-0,0,0,,,True,True,0.00037
+color,economia,92-0-0-0,38-11-0-0,0,0,,,True,True,0.00037
+variantes,"('V1_2+4',)",27-0-0-0,38-6-0-0,0,0,,,True,True,0.00037
+variantes,"('V1_2+4', 'V3_alterna')",40-0-0-0,38-6-0-0,0,0,,,True,True,0.00037
+variantes,"('V1_2+4', 'V2_espacio', 'V3_alterna')",92-0-0-0,38-11-0-0,0,0,,,True,True,0.00037
