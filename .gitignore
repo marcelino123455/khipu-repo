@@ -39,3 +39,6 @@ node_modules/
 
 # Caché de tablas públicas del Khipu Field Guide (se descarga con try-12/kfg.py)
 **/kfg_cache/
+
+# Resultados derivados de la demo (sin datos del corpus)
+!web/data/

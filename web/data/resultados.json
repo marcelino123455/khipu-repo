@@ -1,0 +1,2579 @@
+{
+ "generado": "2026-11-29 06:44",
+ "nota": "Solo resultados derivados del equipo (ids, p-valores y descripciones). Ningún dato del corpus Open Quipu.",
+ "cifras_clave": [
+  {
+   "valor": "87 %",
+   "texto": "del formato de Huánuco insertado en fichas reales se detecta (potencia medida)",
+   "fuente": "try-10/out/formato/potencia.csv"
+  },
+  {
+   "valor": "p = 0,005",
+   "texto": "recupera la contabilidad publicada de Puruchuco (UR068 = UR067) sin codificarla",
+   "fuente": "try-9/out/bloques/hits_suma.csv"
+  },
+  {
+   "valor": "9 de 131",
+   "texto": "bloques de 6 unidades «tipo Huánuco» frente a 6,55 por redondeo (p = 0,21): no hay formato completo",
+   "fuente": "try-10/out/formato/global.csv"
+  },
+  {
+   "valor": "6 y 14",
+   "texto": "sumas internas (azar 0,02) y cuerdas Locke (azar 1,64): sí aparece contabilidad",
+   "fuente": "try-10/out/posicion/*_global.csv"
+  },
+  {
+   "valor": "r = 0,89",
+   "texto": "entre nuestras sumas y las del Khipu Field Guide en 585 fichas (Spearman, control externo)",
+   "fuente": "try-12/out/validacion_resumen.csv"
+  }
+ ],
+ "controles": [
+  {
+   "id": "puruchuco-QU0291",
+   "clave": "Puruchuco",
+   "titulo": "UR068 (QU0292) A + B + C = UR067 (QU0291)",
+   "entre_fichas": true,
+   "detalle": "Suma posición por posición 14–33 + 34–53 + 54–73 → QU0291: iguales/cercanas/distintas/sin valor = 11/2/0/7. Búsqueda genérica, sin codificar la ficha.",
+   "iguales": 11,
+   "cercanas": 2,
+   "distintas": 0,
+   "nulos": 7,
+   "p": 0.004975124378109453,
+   "puesto": 3,
+   "fuente": "try-9/out/bloques/hits_suma.csv",
+   "publicado": "Urton y Brezine (2005, 2007)"
+  },
+  {
+   "id": "puruchuco-QU0290",
+   "clave": "Puruchuco",
+   "titulo": "UR068 (QU0292) A + B + C = UR066 (QU0290)",
+   "entre_fichas": true,
+   "detalle": "Suma posición por posición 14–33 + 34–53 + 54–73 → QU0290: iguales/cercanas/distintas/sin valor = 13/1/0/6. Búsqueda genérica, sin codificar la ficha.",
+   "iguales": 13,
+   "cercanas": 1,
+   "distintas": 0,
+   "nulos": 6,
+   "p": 0.004975124378109453,
+   "puesto": 4,
+   "fuente": "try-9/out/bloques/hits_suma.csv",
+   "publicado": "Urton y Brezine (2005, 2007)"
+  },
+  {
+   "id": "qu0131",
+   "clave": "QU0131",
+   "titulo": "QU0131 (Ica): G2 + G3 + G4 = G1 dentro de la misma ficha",
+   "entre_fichas": false,
+   "detalle": "9–16 + 17–24 + 25–32 suman 1–8: exactas 7, cercanas 1 de 8 posiciones; reparto constante 34,0% / 42,9% / 23,1%.",
+   "iguales": 7,
+   "cercanas": 1,
+   "distintas": 0,
+   "nulos": 0,
+   "p": 0.0001,
+   "fuente": "try-10/out/posicion/sumas_internas.csv",
+   "publicado": "Urton (2025), fig. 34"
+  },
+  {
+   "id": "qu0287",
+   "clave": "QU0287",
+   "titulo": "QU0287 (UR063): las 6 columnas publicadas",
+   "entre_fichas": false,
+   "detalle": "El detector de formato por espaciado devuelve unidades de tamaños 20–15–3–3–15–20 · 20–18–18–20–20–15 sin conocer la ficha.",
+   "p": null,
+   "fuente": "try-10/out/formato/bloques_formato.csv",
+   "publicado": "Urton y Brezine (2007): UR063 en 6 columnas"
+  },
+  {
+   "id": "qu0067",
+   "clave": "QU0067",
+   "titulo": "QU0067: grupos consecutivos en razón 1:2 (el quipu «real» de Urton)",
+   "entre_fichas": false,
+   "detalle": "42 pares de grupos vecinos 1:2 frente a 21,84 esperados al barajar el orden de los grupos.",
+   "real": 42.0,
+   "azar": 21.8426,
+   "p": 1e-05,
+   "q": 0.00318,
+   "fuente": "try-10/out/posicion/proporcional.csv",
+   "publicado": "Urton (2025)"
+  },
+  {
+   "id": "qu1001",
+   "clave": "QU1001",
+   "titulo": "QU1001: el bloque local (cuerdas 7-21) como 6 tramos de color",
+   "entre_fichas": false,
+   "detalle": "Tamaños de las 6 unidades: 4–2–1–4–1–3.",
+   "p": null,
+   "fuente": "try-10/out/formato/bloques_formato.csv",
+   "publicado": "Ficha oficial del reto"
+  }
+ ],
+ "potencia": {
+  "barras": [
+   {
+    "etiqueta": "Sin insertar nada",
+    "valor": 0.01,
+    "n": 100
+   },
+   {
+    "etiqueta": "Señuelo (mismo bloque, unidades barajadas)",
+    "valor": 0.55,
+    "n": 100
+   },
+   {
+    "etiqueta": "Bloque local de Huánuco insertado",
+    "valor": 0.87,
+    "n": 100
+   }
+  ],
+  "deteccion_formato": 0.87,
+  "nulo": "N3c (conserva el redondeo), estadístico S_ADJ, p ≤ 0,05",
+  "por_escala": [
+   {
+    "escala": "1",
+    "n3c": 0.87,
+    "n3c_evaluables": 87.0,
+    "n1v": 0.8
+   },
+   {
+    "escala": "1/10",
+    "n3c": 0.86,
+    "n3c_evaluables": 87.0,
+    "n1v": 0.77
+   }
+  ]
+ },
+ "escalera": [
+  {
+   "id": "positivos",
+   "titulo": "Lo que sí supera al azar",
+   "items": [
+    {
+     "etiqueta": "Sumas posición por posición entre bloques",
+     "real": 15.0,
+     "azar": 1.85,
+     "p": 0.009950248756218905,
+     "fuente": "try-9/out/bloques/resumen.json",
+     "nulo": "N1v, 200 réplicas"
+    },
+    {
+     "etiqueta": "Bloques duplicados",
+     "real": 103.0,
+     "azar": 19.24,
+     "p": 0.004975124378109453,
+     "fuente": "try-9/out/bloques/resumen.json",
+     "nulo": "N1v, 200 réplicas"
+    },
+    {
+     "etiqueta": "Repartos proporcionales",
+     "real": 20.0,
+     "azar": 1.555,
+     "p": 0.014925373134328358,
+     "fuente": "try-9/out/bloques/resumen.json",
+     "nulo": "N1v, 200 réplicas"
+    },
+    {
+     "etiqueta": "Regla de Locke (cuerda superior = suma de colgantes)",
+     "real": 14.0,
+     "azar": 1.6356,
+     "p": 0.0001,
+     "fuente": "try-10/out/posicion/locke_global.csv",
+     "nulo": "9.999 réplicas"
+    },
+    {
+     "etiqueta": "Sumas internas (una parte de la ficha suma a otra)",
+     "real": 6.0,
+     "azar": 0.0197,
+     "p": 0.0001,
+     "fuente": "try-10/out/posicion/sumas_internas_global.csv",
+     "nulo": "9.999 réplicas"
+    }
+   ]
+  },
+  {
+   "id": "redondeo",
+   "titulo": "Nulos que conservan el redondeo",
+   "items": [
+    {
+     "etiqueta": "Subtotales de grupo redondos (nulo N3c)",
+     "real": 371.0,
+     "azar": 358.7977977977978,
+     "p": 0.206,
+     "fuente": "try-9/out/totales/resumen_totales.json",
+     "nota": "Con N3c (conserva el redondeo de cada cuerda) el exceso desaparece."
+    },
+    {
+     "etiqueta": "Subtotales de grupo redondos (nulo N2)",
+     "real": 371.0,
+     "azar": 286.47447447447445,
+     "p": 0.001,
+     "fuente": "try-9/out/totales/resumen_totales.json",
+     "nota": "Con N2 (no conserva el redondeo) parece significativo: es el redondeo."
+    },
+    {
+     "etiqueta": "Pares/2:1/10:1 en bloques de 6 unidades (N1v)",
+     "real": 38.0,
+     "azar": 9.8,
+     "p": 7.307904298428627e-13,
+     "n": 196.0,
+     "fuente": "try-10/out/formato/global.csv",
+     "nota": "Fichas con p ≤ 0,05 frente a las esperadas."
+    },
+    {
+     "etiqueta": "Ídem, barajando dentro del grupo (N1g)",
+     "real": 19.0,
+     "azar": 9.05,
+     "p": 0.0019407441351683861,
+     "n": 181.0,
+     "fuente": "try-10/out/formato/global.csv",
+     "nota": "Fichas con p ≤ 0,05 frente a las esperadas."
+    },
+    {
+     "etiqueta": "Ídem, conservando el redondeo (N3c)",
+     "real": 9.0,
+     "azar": 6.550000000000001,
+     "p": 0.20985766909673803,
+     "n": 131.0,
+     "fuente": "try-10/out/formato/global.csv",
+     "nota": "Fichas con p ≤ 0,05 frente a las esperadas."
+    }
+   ]
+  },
+  {
+   "id": "negativos",
+   "titulo": "Resultados negativos que reportamos",
+   "items": [
+    {
+     "etiqueta": "Firma completa de las 6 categorías (try-5, nivel 4)",
+     "real": 0.0,
+     "azar": 0.7,
+     "p": 1.0,
+     "fuente": "try-5/out/resumen.csv",
+     "nota": "Ningún quipu llega al nivel 4; Huánuco sí."
+    },
+    {
+     "etiqueta": "1:2 en número de cuerdas, en todo el corpus",
+     "real": 196.0,
+     "azar": 190.0999,
+     "p": 0.29622,
+     "fuente": "try-10/out/posicion/proporcional_global.csv",
+     "nota": "Solo QU0067 destaca; no es un patrón regional."
+    }
+   ]
+  }
+ ],
+ "consenso": {
+  "n_quipus": 122,
+  "n_3_apoyos": 11,
+  "n_2_o_mas": 32,
+  "azar_3_apoyos": 1.39,
+  "azar_2_o_mas": 18.1,
+  "p_3_apoyos": 0.0,
+  "p_2_o_mas": 5e-05,
+  "azar_fuente": "scripts/consenso.py (misma línea base: 587 fichas, tamaños de cada método leídos de docs/consenso_metodos.csv)",
+  "nota": "Orientativo: los métodos no son independientes (todos leen la misma estructura)."
+ },
+ "try3": {
+  "candidatos_q10": 8,
+  "p_global": 0.005
+ },
+ "metodos": [
+  {
+   "id": "t1",
+   "intento": "try-1",
+   "nombre": "Reglas del motivo"
+  },
+  {
+   "id": "t2",
+   "intento": "try-2",
+   "nombre": "Rasgos + distancia"
+  },
+  {
+   "id": "t3",
+   "intento": "try-3",
+   "nombre": "Árbol de sumas"
+  },
+  {
+   "id": "t4",
+   "intento": "try-4",
+   "nombre": "TDA"
+  },
+  {
+   "id": "t5",
+   "intento": "try-5",
+   "nombre": "Grupos y color"
+  },
+  {
+   "id": "t6",
+   "intento": "try-6",
+   "nombre": "Firma 2 + 4"
+  },
+  {
+   "id": "t7",
+   "intento": "try-7",
+   "nombre": "Contabilidad"
+  },
+  {
+   "id": "t8",
+   "intento": "try-8",
+   "nombre": "QuipuBLAST"
+  },
+  {
+   "id": "t9b",
+   "intento": "try-9",
+   "nombre": "Bloques paralelos"
+  },
+  {
+   "id": "t9u",
+   "intento": "try-9",
+   "nombre": "Unidad del 1 %"
+  },
+  {
+   "id": "t10f",
+   "intento": "try-10",
+   "nombre": "Formato + composición"
+  },
+  {
+   "id": "t10p",
+   "intento": "try-10",
+   "nombre": "Posición y sumas"
+  },
+  {
+   "id": "t5mD",
+   "intento": "try-5-m",
+   "nombre": "forma D (línea -m)"
+  },
+  {
+   "id": "t11",
+   "intento": "try-11",
+   "nombre": "orden mayor"
+  },
+  {
+   "id": "t12",
+   "intento": "try-12",
+   "nombre": "sumas de Ascher (KFG)"
+  }
+ ],
+ "candidatos": [
+  {
+   "id": "QU0076",
+   "apoyos": 4,
+   "procedencia": null,
+   "museo": "Óscar Núñez del Prado, Cuzco, Peru",
+   "celdas": {
+    "t3": "q 0.011",
+    "t9b": "suma prop",
+    "t5mD": "qD 0.000",
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0094",
+   "apoyos": 3,
+   "procedencia": null,
+   "museo": "Musée du quai Branly - Jacques Chirac, Paris, France",
+   "celdas": {
+    "t9b": "dup",
+    "t10f": "score 2.50",
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0101",
+   "apoyos": 3,
+   "procedencia": null,
+   "museo": "Museum Fünf Kontinente, Munich, Germany",
+   "celdas": {
+    "t6": "2+4",
+    "t5mD": "qD 0.000",
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0118",
+   "apoyos": 3,
+   "procedencia": "Marquez",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t4": "q 0.021",
+    "t5": "N3",
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0136",
+   "apoyos": 3,
+   "procedencia": "Marquez",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t4": "q 0.036",
+    "t6": "2+4",
+    "t9u": "pU 0.016"
+   }
+  },
+  {
+   "id": "QU0191",
+   "apoyos": 3,
+   "procedencia": "Ica",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t7": "G_N3 1.71",
+    "t8": "E 0.88",
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0269",
+   "apoyos": 3,
+   "procedencia": "Pueblo Libre, Lima, Peru",
+   "museo": "Museo Larco, Lima, Peru",
+   "celdas": {
+    "t1": "score 0.75",
+    "t8": "E 0.45",
+    "t9b": "dup"
+   }
+  },
+  {
+   "id": "QU0413",
+   "apoyos": 3,
+   "procedencia": "Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",
+   "museo": "Musée du quai Branly - Jacques Chirac, Paris, France",
+   "celdas": {
+    "t1": "score 0.77",
+    "t7": "G_N3 1.97",
+    "t10f": "score 4.00"
+   }
+  },
+  {
+   "id": "QU0434",
+   "apoyos": 3,
+   "procedencia": "Ica/Pisco",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t1": "score 0.77",
+    "t6": "2+4",
+    "t9b": "dup"
+   }
+  },
+  {
+   "id": "QU0492",
+   "apoyos": 3,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t3": "q 0.017",
+    "t8": "E 0.66",
+    "t9u": "pU 0.071"
+   }
+  },
+  {
+   "id": "QU0506",
+   "apoyos": 3,
+   "procedencia": "Huaca San Pedro, Armatambo",
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t3": "q 0.084",
+    "t6": "2+4",
+    "t10f": "score 4.00"
+   }
+  },
+  {
+   "id": "QU0006",
+   "apoyos": 2,
+   "procedencia": null,
+   "museo": "National Museum of the American Indian, New York, NY; Washington D.C., USA",
+   "celdas": {
+    "t10p": "Locke",
+    "t11": "q 0.078"
+   }
+  },
+  {
+   "id": "QU0007",
+   "apoyos": 2,
+   "procedencia": null,
+   "museo": "National Museum of the American Indian, New York, NY; Washington D.C., USA",
+   "celdas": {
+    "t9u": "pU 0.039",
+    "t10p": "Locke"
+   }
+  },
+  {
+   "id": "QU0048",
+   "apoyos": 2,
+   "procedencia": "Costa Sur",
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t9b": "suma dup",
+    "t10p": "suma"
+   }
+  },
+  {
+   "id": "QU0055",
+   "apoyos": 2,
+   "procedencia": null,
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t1": "score 0.82",
+    "t5": "N3"
+   }
+  },
+  {
+   "id": "QU0080",
+   "apoyos": 2,
+   "procedencia": "Mollepampa",
+   "museo": "Percy Dauelsberg, Arica, Chile",
+   "celdas": {
+    "t9u": "pU 0.064",
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0120",
+   "apoyos": 2,
+   "procedencia": "Ica",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t6": "2+4",
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0131",
+   "apoyos": 2,
+   "procedencia": "Ica",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t9b": "suma prop",
+    "t10p": "suma"
+   }
+  },
+  {
+   "id": "QU0150",
+   "apoyos": 2,
+   "procedencia": "Ica",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t3": "q 0.011",
+    "t4": "q 0.021"
+   }
+  },
+  {
+   "id": "QU0184",
+   "apoyos": 2,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t4": "q 0.021",
+    "t8": "E 1.3"
+   }
+  },
+  {
+   "id": "QU0193",
+   "apoyos": 2,
+   "procedencia": null,
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t6": "2+4",
+    "t8": "E 0.12"
+   }
+  },
+  {
+   "id": "QU0226",
+   "apoyos": 2,
+   "procedencia": null,
+   "museo": "Joslyn Art Museum, Omaha, NE, USA",
+   "celdas": {
+    "t1": "score 0.82",
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0298",
+   "apoyos": 2,
+   "procedencia": "Huaquerones",
+   "museo": "Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",
+   "celdas": {
+    "t1": "score 0.81",
+    "t5": "N3"
+   }
+  },
+  {
+   "id": "QU0316",
+   "apoyos": 2,
+   "procedencia": null,
+   "museo": "Biblioteca Museo Temple Radicati, Lima, Peru",
+   "celdas": {
+    "t10f": "score 3.10",
+    "t5mD": "qD 0.065"
+   }
+  },
+  {
+   "id": "QU0333",
+   "apoyos": 2,
+   "procedencia": "Nazca",
+   "museo": "Världskulturmuseet, Gothenburg, Sweden",
+   "celdas": {
+    "t8": "E 0.047",
+    "t9u": "pU 0.075"
+   }
+  },
+  {
+   "id": "QU0343",
+   "apoyos": 2,
+   "procedencia": "Paracas",
+   "museo": "Världskulturmuseet, Gothenburg, Sweden",
+   "celdas": {
+    "t10p": "Locke",
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0389",
+   "apoyos": 2,
+   "procedencia": "Huando, Chancay, Peru (Gaffron Collection)",
+   "museo": "American Museum of Natural History, New York, NY, USA",
+   "celdas": {
+    "t10p": "Locke",
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0450",
+   "apoyos": 2,
+   "procedencia": "Pisco",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t1": "score 0.77",
+    "t3": "q 0.084"
+   }
+  },
+  {
+   "id": "QU0491",
+   "apoyos": 2,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t9b": "prop",
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0551",
+   "apoyos": 2,
+   "procedencia": "Ullujaya, Ocucaje, Ica",
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t8": "E 0.12",
+    "t12": "pOM 0.030"
+   }
+  },
+  {
+   "id": "QU0552",
+   "apoyos": 2,
+   "procedencia": "Costa Central, Huacho",
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t4": "q 0.021",
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0560",
+   "apoyos": 2,
+   "procedencia": null,
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t5": "N3",
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0001",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "National Museum of the American Indian, New York, NY; Washington D.C., USA",
+   "celdas": {
+    "t10p": "Locke"
+   }
+  },
+  {
+   "id": "QU0004",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "National Museum of the American Indian, New York, NY; Washington D.C., USA",
+   "celdas": {
+    "t10p": "Locke"
+   }
+  },
+  {
+   "id": "QU0005",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "National Museum of the American Indian, New York, NY; Washington D.C., USA",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0008",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Pitt Rivers Museum, University of Oxford, Oxford, England",
+   "celdas": {
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0041",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Smithsonian National Museum of Natural History, Washington D.C., USA",
+   "celdas": {
+    "t7": "G_N3 1.74"
+   }
+  },
+  {
+   "id": "QU0051",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0067",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",
+   "celdas": {
+    "t10p": "1:2"
+   }
+  },
+  {
+   "id": "QU0078",
+   "apoyos": 1,
+   "procedencia": "Monte de Cacatilla, Valle de Nazca",
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0079",
+   "apoyos": 1,
+   "procedencia": "Lluta Valley",
+   "museo": "Percy Dauelsberg, Arica, Chile",
+   "celdas": {
+    "t12": "pOM 0.005"
+   }
+  },
+  {
+   "id": "QU0083",
+   "apoyos": 1,
+   "procedencia": "Rancho San Juan, Ica Valley",
+   "museo": "Rancho San Juan, Ica, Peru",
+   "celdas": {
+    "t7": "G_N3 3.00"
+   }
+  },
+  {
+   "id": "QU0085",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Musée du quai Branly - Jacques Chirac, Paris, France",
+   "celdas": {
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0088",
+   "apoyos": 1,
+   "procedencia": "Hacienda Copara, Nazca",
+   "museo": "Musée du quai Branly - Jacques Chirac, Paris, France",
+   "celdas": {
+    "t4": "q 0.047"
+   }
+  },
+  {
+   "id": "QU0089",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Musée du quai Branly - Jacques Chirac, Paris, France",
+   "celdas": {
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0098",
+   "apoyos": 1,
+   "procedencia": "Huacho",
+   "museo": "Museum Fünf Kontinente, Munich, Germany",
+   "celdas": {
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0100",
+   "apoyos": 1,
+   "procedencia": "Peru",
+   "museo": "Museum Fünf Kontinente, Munich, Germany",
+   "celdas": {
+    "t8": "E 1.2"
+   }
+  },
+  {
+   "id": "QU0110",
+   "apoyos": 1,
+   "procedencia": "Ica",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t8": "E 0.094"
+   }
+  },
+  {
+   "id": "QU0125",
+   "apoyos": 1,
+   "procedencia": "Between Ica and Pisco",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t7": "G_N3 1.85"
+   }
+  },
+  {
+   "id": "QU0129",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t9b": "dup"
+   }
+  },
+  {
+   "id": "QU0132",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0137",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t9b": "dup"
+   }
+  },
+  {
+   "id": "QU0140",
+   "apoyos": 1,
+   "procedencia": "Nazca",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t5mD": "qD 0.065"
+   }
+  },
+  {
+   "id": "QU0155",
+   "apoyos": 1,
+   "procedencia": "Ica",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t9b": "prop"
+   }
+  },
+  {
+   "id": "QU0162",
+   "apoyos": 1,
+   "procedencia": "Ica",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t5": "N3"
+   }
+  },
+  {
+   "id": "QU0163",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t7": "G_N3 1.87"
+   }
+  },
+  {
+   "id": "QU0175",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t2": "q 0.040"
+   }
+  },
+  {
+   "id": "QU0201",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t4": "q 0.021"
+   }
+  },
+  {
+   "id": "QU0202",
+   "apoyos": 1,
+   "procedencia": "Ica",
+   "museo": "American Museum of Natural History, New York, NY, USA",
+   "celdas": {
+    "t7": "G_N3 3.00"
+   }
+  },
+  {
+   "id": "QU0219",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Museum of Science, Buffalo, NY, USA",
+   "celdas": {
+    "t1": "score 0.80"
+   }
+  },
+  {
+   "id": "QU0222",
+   "apoyos": 1,
+   "procedencia": "Huaura Valley, near Lima, on Santa Rosalia Hacienda",
+   "museo": "Weltmuseum Wien, Vienna, Austria",
+   "celdas": {
+    "t11": "q 0.050"
+   }
+  },
+  {
+   "id": "QU0223",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Royal Ontario Museum, Toronto, Ontario, Canada",
+   "celdas": {
+    "t12": "pOM 0.045"
+   }
+  },
+  {
+   "id": "QU0228",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Hood Museum of Art, Hanover, NH, USA",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0230",
+   "apoyos": 1,
+   "procedencia": "Leymebamba",
+   "museo": "Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",
+   "celdas": {
+    "t5": "N3"
+   }
+  },
+  {
+   "id": "QU0239",
+   "apoyos": 1,
+   "procedencia": "Leymebamba",
+   "museo": "Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0240",
+   "apoyos": 1,
+   "procedencia": "Leymebamba",
+   "museo": "Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",
+   "celdas": {
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0250",
+   "apoyos": 1,
+   "procedencia": "Leymebamba",
+   "museo": "Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",
+   "celdas": {
+    "t1": "score 0.79"
+   }
+  },
+  {
+   "id": "QU0260",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Museo de la Nación, Lima, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0263",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Museo Amano, Lima, Peru",
+   "celdas": {
+    "t2": "q 0.045"
+   }
+  },
+  {
+   "id": "QU0265",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",
+   "celdas": {
+    "t5": "N3"
+   }
+  },
+  {
+   "id": "QU0267",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Museo Larco, Lima, Peru",
+   "celdas": {
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0271",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Museo Larco, Lima, Peru",
+   "celdas": {
+    "t8": "E 0.55"
+   }
+  },
+  {
+   "id": "QU0290",
+   "apoyos": 1,
+   "procedencia": "Huaquerones",
+   "museo": "Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",
+   "celdas": {
+    "t9b": "suma dup"
+   }
+  },
+  {
+   "id": "QU0291",
+   "apoyos": 1,
+   "procedencia": "Huaquerones",
+   "museo": "Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",
+   "celdas": {
+    "t9b": "suma dup"
+   }
+  },
+  {
+   "id": "QU0292",
+   "apoyos": 1,
+   "procedencia": "Puruchuco",
+   "museo": "Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",
+   "celdas": {
+    "t9b": "suma"
+   }
+  },
+  {
+   "id": "QU0294",
+   "apoyos": 1,
+   "procedencia": "Huaquerones",
+   "museo": "Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0296",
+   "apoyos": 1,
+   "procedencia": "Huaquerones",
+   "museo": "Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0300",
+   "apoyos": 1,
+   "procedencia": "Huaquerones",
+   "museo": "Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",
+   "celdas": {
+    "t2": "q 0.030"
+   }
+  },
+  {
+   "id": "QU0308",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Biblioteca Museo Temple Radicati, Lima, Peru",
+   "celdas": {
+    "t3": "q 0.011"
+   }
+  },
+  {
+   "id": "QU0317",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Biblioteca Museo Temple Radicati, Lima, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0329",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Biblioteca Museo Temple Radicati, Lima, Peru",
+   "celdas": {
+    "t2": "q 0.045"
+   }
+  },
+  {
+   "id": "QU0334",
+   "apoyos": 1,
+   "procedencia": "Nazca",
+   "museo": "Världskulturmuseet, Gothenburg, Sweden",
+   "celdas": {
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0335",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Världskulturmuseet, Gothenburg, Sweden",
+   "celdas": {
+    "t5": "N3"
+   }
+  },
+  {
+   "id": "QU0346",
+   "apoyos": 1,
+   "procedencia": "Nazca",
+   "museo": "Världskulturmuseet, Gothenburg, Sweden",
+   "celdas": {
+    "t9b": "dup prop"
+   }
+  },
+  {
+   "id": "QU0373",
+   "apoyos": 1,
+   "procedencia": "Hacienda Ullujalla y Callengo",
+   "museo": "Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",
+   "celdas": {
+    "t10p": "suma"
+   }
+  },
+  {
+   "id": "QU0375",
+   "apoyos": 1,
+   "procedencia": "Valle de Ica Hacienda Callango Ocucaje",
+   "museo": "Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",
+   "celdas": {
+    "t2": "q 0.045"
+   }
+  },
+  {
+   "id": "QU0393",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "American Museum of Natural History, New York, NY, USA",
+   "celdas": {
+    "t10f": "score 2.11"
+   }
+  },
+  {
+   "id": "QU0398",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "American Museum of Natural History, New York, NY, USA",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0405",
+   "apoyos": 1,
+   "procedencia": "Chuquitanta",
+   "museo": "American Museum of Natural History, New York, NY, USA",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0418",
+   "apoyos": 1,
+   "procedencia": "Huacho",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0420",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t3": "q 0.086"
+   }
+  },
+  {
+   "id": "QU0421",
+   "apoyos": 1,
+   "procedencia": "Santa Clara, Nazca",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0422",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0428",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0441",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t9b": "dup"
+   }
+  },
+  {
+   "id": "QU0451",
+   "apoyos": 1,
+   "procedencia": "Ica",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0452",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t5": "N3"
+   }
+  },
+  {
+   "id": "QU0456",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t11": "q 0.095"
+   }
+  },
+  {
+   "id": "QU0457",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t9b": "suma"
+   }
+  },
+  {
+   "id": "QU0458",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t1": "score 0.80"
+   }
+  },
+  {
+   "id": "QU0468",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Ethnologisches Museum, Berlin, Germany",
+   "celdas": {
+    "t9b": "dup"
+   }
+  },
+  {
+   "id": "QU0473",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "GRASSI Museum für Völkerkunde, Leipzig, Germany",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0483",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t5": "N3"
+   }
+  },
+  {
+   "id": "QU0485",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t7": "G_N3 1.79"
+   }
+  },
+  {
+   "id": "QU0487",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t11": "q 0.064"
+   }
+  },
+  {
+   "id": "QU0490",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0494",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t5": "N3"
+   }
+  },
+  {
+   "id": "QU0495",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0496",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t11": "q 0.027"
+   }
+  },
+  {
+   "id": "QU0497",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0498",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t11": "q 0.056"
+   }
+  },
+  {
+   "id": "QU0499",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0501",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t7": "G_N3 1.79"
+   }
+  },
+  {
+   "id": "QU0502",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t3": "q 0.011"
+   }
+  },
+  {
+   "id": "QU0504",
+   "apoyos": 1,
+   "procedencia": "Incahuasi",
+   "museo": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0510",
+   "apoyos": 1,
+   "procedencia": "Armatambo, Huaca San Pedro",
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t7": "G_N3 1.75"
+   }
+  },
+  {
+   "id": "QU0516",
+   "apoyos": 1,
+   "procedencia": "Armatambo, Huaca San Pedro",
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t9u": "pU 0.042"
+   }
+  },
+  {
+   "id": "QU0542",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  },
+  {
+   "id": "QU0548",
+   "apoyos": 1,
+   "procedencia": "Pachacamac",
+   "museo": "Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",
+   "celdas": {
+    "t10f": "score 2.92"
+   }
+  },
+  {
+   "id": "QU0555",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t4": "q 0.021"
+   }
+  },
+  {
+   "id": "QU0571",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t9b": "dup"
+   }
+  },
+  {
+   "id": "QU0572",
+   "apoyos": 1,
+   "procedencia": null,
+   "museo": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+   "celdas": {
+    "t6": "2+4"
+   }
+  }
+ ],
+ "evidencia": {
+  "QU0571": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 37 cuerdas, score 0,91; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0131": [
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "suma 9–16 + 17–24 + 25–32: iguales/cercanas/distintas/sin valor = 7/1/0/0 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "reparto 1–8: iguales/cercanas/distintas/sin valor = 0/8/0/0 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "reparto 1–8: iguales/cercanas/distintas/sin valor = 0/7/1/0 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "reparto 9–16: iguales/cercanas/distintas/sin valor = 0/7/1/0 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "reparto 17–24: iguales/cercanas/distintas/sin valor = 0/7/1/0 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · sumas internas",
+    "texto": "9–16 + 17–24 + 25–32 suman 1–8: exactas 7, cercanas 1 de 8 posiciones (p = 0,0001); partes 34,0% / 42,9% / 23,1%.",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0078": [
+   {
+    "fuente": "try-10 · sumas internas",
+    "texto": "117–122 + 123–128 + 129–134 + 135–140 + 141–146 suman 111–116: exactas 1, cercanas 3 de 5 posiciones (p = 0,0001); partes 31,2% / 24,0% / 16,9% / 18,4% / 15,2%.",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0240": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 31 cuerdas, score 0,95; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0373": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 27 cuerdas, score 0,28; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   },
+   {
+    "fuente": "try-10 · sumas internas",
+    "texto": "120–128 + 129–137 suman 111–119: exactas 7, cercanas 0 de 8 posiciones (p = 0,0001); partes 60,1% / 33,4%.",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0101": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 18 cuerdas, score 1,46; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0506": [
+   {
+    "fuente": "try-3 · árbol de sumas",
+    "texto": "score 0,75, 2 reglas evaluables, p = 0,003, q = 0,084 (BH).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0502": [
+   {
+    "fuente": "try-3 · árbol de sumas",
+    "texto": "score 0,57, 2 reglas evaluables, p = 0,0002, q = 0,011 (BH).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 34 cuerdas, score 0,16; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0007": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 23 cuerdas, score 0,20; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   },
+   {
+    "fuente": "try-10 · regla de Locke",
+    "texto": "2 cuerda(s) superior(es) igualan la suma de sus colgantes vecinas (p_ficha = 0,0006).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0483": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-COL de 22 cuerdas, score 0,01; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0290": [
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "duplicado 1–32 → QU0291: iguales/cercanas/distintas/sin valor = 16/0/0/16 (p_hit = 0,045).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 32 cuerdas, score 0,18; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0076": [
+   {
+    "fuente": "try-3 · árbol de sumas",
+    "texto": "score 1,00, 2 reglas evaluables, p = 0,0002, q = 0,011 (BH).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "suma 100–108 + 109–116 + 118–125 + 127–135 + 136–143 + 145–152 → QU0457: iguales/cercanas/distintas/sin valor = 2/2/1/3 (p_hit = 0,01).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "reparto 82–90: iguales/cercanas/distintas/sin valor = 5/2/1/0 (p_hit = 0,01).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 24 cuerdas, score 2,72; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0458": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 30 cuerdas, score 0,59; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0346": [
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "reparto 1–18: iguales/cercanas/distintas/sin valor = 1/3/1/13 (p_hit = 0,01).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0265": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-COL de 6 cuerdas, score -0,00; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0005": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 40 cuerdas, score 0,23; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0485": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 23 cuerdas, score 1,47; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0292": [
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "suma 14–33 + 34–53 + 54–73 → QU0291: iguales/cercanas/distintas/sin valor = 11/2/0/7 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "suma 14–33 + 34–53 + 54–73 → QU0290: iguales/cercanas/distintas/sin valor = 13/1/0/6 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "suma 10–29 + 30–49 + 50–69 → QU0290: iguales/cercanas/distintas/sin valor = 11/0/1/8 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "suma 10–29 + 30–49 + 50–69 → QU0291: iguales/cercanas/distintas/sin valor = 9/0/1/10 (p_hit = 0,005).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0389": [
+   {
+    "fuente": "try-10 · regla de Locke",
+    "texto": "1 cuerda(s) superior(es) igualan la suma de sus colgantes vecinas (p_ficha = 0,003).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0193": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 13 cuerdas, score 0,02; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0118": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 29 cuerdas, score 0,46; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0048": [
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "suma 19–36 + 37–54: iguales/cercanas/distintas/sin valor = 14/1/0/3 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "duplicado 55–108 → QU0346: iguales/cercanas/distintas/sin valor = 28/4/8/14 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · sumas internas",
+    "texto": "19–36 + 37–54 suman 1–18: exactas 14, cercanas 1 de 15 posiciones (p = 0,0001); partes 60,9% / 39,1%.",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0498": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 19 cuerdas, score 0,02; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0129": [
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "duplicado 1–15 → QU0441: iguales/cercanas/distintas/sin valor = 8/1/2/4 (p_hit = 0,025).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0499": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 30 cuerdas, score 0,00; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0006": [
+   {
+    "fuente": "docs/top5_final.csv · regla de docs/hallazgos.md §9",
+    "texto": "Top 5 final, puesto 5: señal en 3 familias de evidencia independientes; advertencia: sin datos de terminación en okr_cord (as1_as9); sin hueco medido en okr_cord_cluster.",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · regla de Locke",
+    "texto": "3 cuerda(s) superior(es) igualan la suma de sus colgantes vecinas (p_ficha = 0,0001).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0080": [
+   {
+    "fuente": "docs/top5_final.csv · regla de docs/hallazgos.md §9",
+    "texto": "Top 5 final, puesto 2: señal en 3 familias de evidencia independientes.",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0497": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 18 cuerdas, score 0,06; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0162": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-COL de 11 cuerdas, score -0,00; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0184": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 18 cuerdas, score 1,14; robusto al nulo N1g.",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0226": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 35 cuerdas, score 0,17; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0228": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 20 cuerdas, score 0,42; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0137": [
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "duplicado 1–15 → QU0468: iguales/cercanas/distintas/sin valor = 14/0/1/0 (p_hit = 0,005).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0120": [
+   {
+    "fuente": "try-10 · sumas internas",
+    "texto": "164–183 + 184–203 suman 265–284: exactas 0, cercanas 5 de 5 posiciones (p = 0,0001); partes 49,5% / 49,5%.",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0260": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 16 cuerdas, score 0,40; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0452": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 36 cuerdas, score 0,13; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0191": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 15 cuerdas, score 0,04; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0308": [
+   {
+    "fuente": "try-3 · árbol de sumas",
+    "texto": "score 0,52, 2 reglas evaluables, p = 0,0002, q = 0,011 (BH).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0420": [
+   {
+    "fuente": "try-3 · árbol de sumas",
+    "texto": "score 0,68, 2 reglas evaluables, p = 0,003, q = 0,086 (BH).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 34 cuerdas, score 0,05; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0004": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 19 cuerdas, score 0,64; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   },
+   {
+    "fuente": "try-10 · regla de Locke",
+    "texto": "1 cuerda(s) superior(es) igualan la suma de sus colgantes vecinas (p_ficha = 0,0002).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0494": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 40 cuerdas, score 0,46; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0298": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-COL de 6 cuerdas, score 0,52; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0552": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 16 cuerdas, score 2,08; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0450": [
+   {
+    "fuente": "try-3 · árbol de sumas",
+    "texto": "score 0,97, 2 reglas evaluables, p = 0,003, q = 0,084 (BH).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0155": [
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "reparto 6–9: iguales/cercanas/distintas/sin valor = 0/4/0/0 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 30 cuerdas, score 0,11; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0287": [
+   {
+    "fuente": "try-10 · formato por espaciado",
+    "texto": "bloque de 1 a 76 cuerdas con unidades de tamaños 20–15–3–3–15–20 (control: 6 columnas de UR063).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · formato por espaciado",
+    "texto": "bloque de 1 a 111 cuerdas con unidades de tamaños 20–18–18–20–20–15 (control: 6 columnas de UR063).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0343": [
+   {
+    "fuente": "docs/top5_final.csv · regla de docs/hallazgos.md §9",
+    "texto": "Top 5 final, puesto 1: señal en 3 familias de evidencia independientes.",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · regla de Locke",
+    "texto": "4 cuerda(s) superior(es) igualan la suma de sus colgantes vecinas (p_ficha = 0,0001).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0487": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 20 cuerdas, score -0,00; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0421": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 24 cuerdas, score 0,74; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0434": [
+   {
+    "fuente": "try-10 · sumas internas",
+    "texto": "67–73 + 74–80 + 81–87 suman 88–94: exactas 4, cercanas 0 de 5 posiciones (p = 0,0004); partes 31,7% / 31,7% / 31,7%.",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0051": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 32 cuerdas, score 0,50; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0418": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-COL de 6 cuerdas, score 0,45; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0555": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 22 cuerdas, score 2,51; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0150": [
+   {
+    "fuente": "try-3 · árbol de sumas",
+    "texto": "score 0,81, 3 reglas evaluables, p = 0,0002, q = 0,011 (BH).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0422": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 27 cuerdas, score 0,02; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0094": [
+   {
+    "fuente": "docs/top5_final.csv · regla de docs/hallazgos.md §9",
+    "texto": "Top 5 final, puesto 3: señal en 3 familias de evidencia independientes.",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "duplicado 50–75 → QU0571: iguales/cercanas/distintas/sin valor = 15/1/4/6 (p_hit = 0,015).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0504": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 37 cuerdas, score 0,27; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0269": [
+   {
+    "fuente": "docs/top5_final.csv · regla de docs/hallazgos.md §9",
+    "texto": "Top 5 final, puesto 4: señal en 3 familias de evidencia independientes; advertencia: duplicado físico de QU0434.",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "duplicado 1–47 → QU0434: iguales/cercanas/distintas/sin valor = 32/0/5/6 (p_hit = 0,005).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0491": [
+   {
+    "fuente": "try-9 · bloques paralelos",
+    "texto": "reparto 70–75: iguales/cercanas/distintas/sin valor = 0/4/0/2 (p_hit = 0,005).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 22 cuerdas, score 0,00; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0001": [
+   {
+    "fuente": "try-10 · regla de Locke",
+    "texto": "1 cuerda(s) superior(es) igualan la suma de sus colgantes vecinas (p_ficha = 0,035).",
+    "tipo": "positivo"
+   }
+  ],
+  "QU0492": [
+   {
+    "fuente": "try-3 · árbol de sumas",
+    "texto": "score 0,59, 2 reglas evaluables, p = 0,0004, q = 0,017 (BH).",
+    "tipo": "positivo"
+   },
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 40 cuerdas, score 0,94; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0163": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-COL de 18 cuerdas, score 2,07; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0560": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-COL de 15 cuerdas, score 0,51; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0055": [
+   {
+    "fuente": "try-10 · formato + composición",
+    "texto": "mejor bloque F-ESP de 16 cuerdas, score 0,68; no robusto al nulo N1g.",
+    "tipo": "cautela"
+   }
+  ],
+  "QU0067": [
+   {
+    "fuente": "try-10 · 1:2 en cuerdas",
+    "texto": "S_12 = 42 (azar 21,84), p = 0,00001, q = 0,003.",
+    "tipo": "positivo"
+   }
+  ]
+ },
+ "huanuco": {
+  "unidad1pct": "18 de 26 cuerdas son múltiplos de 40 (p ≈ 5·10⁻⁵)",
+  "puruchuco_discrepancias": "2.904/2.908 y 161/162"
+ },
+ "cifras_manuales": {
+  "try3_p_global": {
+   "valor": 0.005,
+   "fuente": "README.md raíz, fila try-3 (test global p = 0,005). try-3/arbol.py solo lo imprime en consola y no queda en ningún CSV."
+  },
+  "puruchuco_discrepancias": {
+   "valor": "2.904/2.908 y 161/162",
+   "fuente": "docs/hallazgos.md §4 y try-9/BLOQUES.md: son las discrepancias que publica el artículo de Urton y Brezine."
+  },
+  "unidad1pct_qu1001": {
+   "valor": "18 de 26 cuerdas son múltiplos de 40 (p ≈ 5·10⁻⁵)",
+   "fuente": "docs/hallazgos.md §4 (try-9/TOTALES.md); resumen_totales.json solo trae S_U y p_U_N3c = 0,001."
+  },
+  "formato_n1g_p": {
+   "valor": 0.002,
+   "fuente": "docs/hallazgos.md §5.10: global.csv trae p_binomial = 0,0019; se redondea igual."
+  },
+  "huanuco_potencia_nota": {
+   "valor": "Bloque local de QU1001 (cuerdas 7-21) insertado en 100 fichas reales, escala 1, sin ruido, nulo N3c.",
+   "fuente": "try-10/README.md y try-10/out/formato/potencia.csv (fila escala 1, ruido 0,0, S_ADJ_N3c)."
+  }
+ },
+ "kfg": {
+  "reglas": [
+   {
+    "regla": "R0",
+    "nombre": "NULL ≠ 0",
+    "n_fichas": 585,
+    "spearman": 0.8787,
+    "recall_mapeadas": 0.8391,
+    "recall_global": 0.7191,
+    "precision": 0.5261,
+    "kfg_sumas": 5583,
+    "nuestras_sumas": 7632,
+    "recuperadas": 4015
+   },
+   {
+    "regla": "R2",
+    "nombre": "cero verificado (principal)",
+    "n_fichas": 585,
+    "spearman": 0.8909,
+    "recall_mapeadas": 0.9048,
+    "recall_global": 0.7858,
+    "precision": 0.5249,
+    "kfg_sumas": 5583,
+    "nuestras_sumas": 8358,
+    "recuperadas": 4387
+   },
+   {
+    "regla": "R3",
+    "nombre": "estricta (sin cuerdas rotas)",
+    "n_fichas": 585,
+    "spearman": 0.8195,
+    "recall_mapeadas": 0.705,
+    "recall_global": 0.6163,
+    "precision": 0.5295,
+    "kfg_sumas": 5583,
+    "nuestras_sumas": 6498,
+    "recuperadas": 3441
+   }
+  ],
+  "principal": "R2",
+  "fuente": "try-12/out/validacion_resumen.csv",
+  "direccion": {
+   "real": 0.5483,
+   "nulos": [
+    {
+     "id": "N1g",
+     "etiqueta": "Barajar dentro del grupo",
+     "media": 0.5356,
+     "sd": 0.0038,
+     "p": 0.005
+    },
+    {
+     "id": "N_orden_mayor",
+     "etiqueta": "Permutar grupos completos",
+     "media": 0.5025,
+     "sd": 0.0061,
+     "p": 0.005
+    },
+    {
+     "id": "N1v",
+     "etiqueta": "Barajar toda la ficha",
+     "media": 0.4978,
+     "sd": 0.0052,
+     "p": 0.005
+    }
+   ],
+   "fichas_q10": 0,
+   "n_fichas": 585,
+   "replicas": 199,
+   "fuente": "try-12/out/global.csv (regla R2, región TODAS)"
+  },
+  "auditoria": {
+   "n": 40,
+   "con_advertencias": 13,
+   "duplicados": 3,
+   "mas_de_la_mitad_rotas": 4,
+   "fuente": "try-12/out/auditoria.csv"
+  }
+ },
+ "cero": {
+  "puruchuco": [
+   {
+    "regla": "R0",
+    "nombre": "R0 · NULL ≠ 0",
+    "posiciones": 40,
+    "iguales": 24,
+    "cercanas": 3,
+    "distintas": 0,
+    "no_evaluables": 13
+   },
+   {
+    "regla": "R1",
+    "nombre": "R1 · todo «sin nudos» = 0",
+    "posiciones": 40,
+    "iguales": 34,
+    "cercanas": 3,
+    "distintas": 2,
+    "no_evaluables": 1
+   },
+   {
+    "regla": "R2",
+    "nombre": "R2 · cero solo en cuerdas enteras",
+    "posiciones": 40,
+    "iguales": 28,
+    "cercanas": 3,
+    "distintas": 0,
+    "no_evaluables": 9
+   }
+  ],
+  "corpus": {
+   "R0": {
+    "ceros": 0,
+    "fichas_ganan_grupo": 0,
+    "grupos_ganados": 0,
+    "n_fichas": 587
+   },
+   "R1": {
+    "ceros": 12628,
+    "fichas_ganan_grupo": 466,
+    "grupos_ganados": 3903,
+    "n_fichas": 587
+   },
+   "R2": {
+    "ceros": 7962,
+    "fichas_ganan_grupo": 309,
+    "grupos_ganados": 1898,
+    "n_fichas": 587
+   },
+   "R3": {
+    "ceros": 7962,
+    "fichas_ganan_grupo": 283,
+    "grupos_ganados": 1752,
+    "n_fichas": 587
+   }
+  },
+  "fuente": "try-11/out/cero_resumen.csv"
+ },
+ "orden_mayor_menor": {
+  "items": [
+   {
+    "id": "E_forma",
+    "etiqueta": "Pares de grupos vecinos del mismo tamaño",
+    "orden": "mayor",
+    "z": 14.3,
+    "observados": 1989.0,
+    "esperados": 1692.5,
+    "p": 0.0001,
+    "n": 478,
+    "fichas_p05": 53,
+    "fichas_p05_esperadas": 4.5
+   },
+   {
+    "id": "E_prop",
+    "etiqueta": "Grupos vecinos en razón 1:1, 2:1 o 10:1",
+    "orden": "mayor",
+    "z": 8.62,
+    "observados": 120.0,
+    "esperados": 64.6,
+    "p": 0.0001,
+    "n": 373,
+    "fichas_p05": 10,
+    "fichas_p05_esperadas": 1.1
+   },
+   {
+    "id": "E_total",
+    "etiqueta": "Un grupo igual a la suma de 2–6 grupos contiguos",
+    "orden": "mayor",
+    "z": 1.6,
+    "observados": 557.0,
+    "esperados": 529.5,
+    "p": 0.0556,
+    "n": 353,
+    "fichas_p05": 9,
+    "fichas_p05_esperadas": 3.8
+   },
+   {
+    "id": "e_prop",
+    "etiqueta": "Cuerdas vecinas en esas razones (dentro del grupo)",
+    "orden": "menor",
+    "z": 10.58,
+    "observados": 994.0,
+    "esperados": 806.9,
+    "p": 0.0001,
+    "n": 456,
+    "fichas_p05": 20,
+    "fichas_p05_esperadas": 4.4
+   }
+  ],
+  "permutaciones": 9999,
+  "fuente": "try-11/out/orden_mayor_menor.csv (regla R2, todas las regiones)"
+ },
+ "orden_categorias": {
+  "items": [
+   {
+    "etiqueta": "Tamaños, orden canónico",
+    "real": 2.0,
+    "azar": 2.04,
+    "p": 0.6118544255320993,
+    "n": 120,
+    "canonico": true
+   },
+   {
+    "etiqueta": "Tamaños, orden invertido",
+    "real": 3.0,
+    "azar": 2.04,
+    "p": 0.33556564024744995,
+    "n": 120,
+    "canonico": false
+   },
+   {
+    "etiqueta": "Sumas, orden canónico",
+    "real": 5.0,
+    "azar": 2.04,
+    "p": 0.052369656913723306,
+    "n": 50,
+    "canonico": true
+   },
+   {
+    "etiqueta": "Sumas, orden invertido",
+    "real": 1.0,
+    "azar": 2.04,
+    "p": 0.876737043868739,
+    "n": 50,
+    "canonico": false
+   }
+  ],
+  "fuente": "try-11/out/orden_global.csv (R2, hueco principal, variante «todas», α = 0,05)"
+ },
+ "linea_m": {
+  "formas": [
+   {
+    "forma": "A",
+    "nombre": "embudo posición > valor > color",
+    "decide": "Filtro duro en cada paso",
+    "criterio": "todos los pasos",
+    "n_fichas_ranking": 92,
+    "n_fichas_finales": 0,
+    "n_fichas_finales_cero": 0,
+    "qu1001_pasa": true,
+    "cifra_de_azar": "tasa de composición por tramos del mismo largo y binomial de unidad; la independencia se coteja en un análisis aparte"
+   },
+   {
+    "forma": "B",
+    "nombre": "tipo de cuenta primero",
+    "decide": "Filtro duro, empieza por «asignación»",
+    "criterio": "todos los pasos",
+    "n_fichas_ranking": 92,
+    "n_fichas_finales": 0,
+    "n_fichas_finales_cero": 0,
+    "qu1001_pasa": true,
+    "cifra_de_azar": "tasa de composición por tramos del mismo largo y binomial de unidad; la independencia se coteja en un análisis aparte"
+   },
+   {
+    "forma": "C",
+    "nombre": "Pareto, sin pesos",
+    "decide": "Frente no dominado",
+    "criterio": "frente de Pareto 1",
+    "n_fichas_ranking": 100,
+    "n_fichas_finales": 34,
+    "n_fichas_finales_cero": 31,
+    "qu1001_pasa": true,
+    "cifra_de_azar": "mid-p por criterio en la dominancia"
+   },
+   {
+    "forma": "D",
+    "nombre": "evidencia contra el azar",
+    "decide": "Fisher de mid-p exactos por zona, Bonferroni por ficha, BH entre fichas",
+    "criterio": "q_D ≤ 0,10",
+    "n_fichas_ranking": 97,
+    "n_fichas_finales": 4,
+    "n_fichas_finales_cero": 3,
+    "qu1001_pasa": true,
+    "cifra_de_azar": "mid-p por criterio, p Fisher, q BH y observado vs esperado"
+   }
+  ],
+  "elegida": "D",
+  "q_qu1001": 0.012,
+  "fuente": "try-5-m/out/comparacion_formas.csv y try-4-m/README.md (sección «Por qué la línea try-4-m / try-5-m»)"
+ },
+ "top5": {
+  "filas": [
+   {
+    "puesto": 1,
+    "id": "QU0343",
+    "alias": "UR119",
+    "region": "costa",
+    "procedencia": "Paracas",
+    "familias": 3,
+    "forma_orden": [
+     "try-11 · orden mayor"
+    ],
+    "contabilidad": [
+     "try-10 · Posición y sumas"
+    ],
+    "kfg_sumas": 69,
+    "robusto_r3": true,
+    "frac_rotas": 0.035,
+    "apoyos_consenso": 2,
+    "duplicado_de": null,
+    "advertencias": null
+   },
+   {
+    "puesto": 2,
+    "id": "QU0080",
+    "alias": "AS070;UR035",
+    "region": "otra",
+    "procedencia": "Mollepampa",
+    "familias": 3,
+    "forma_orden": [
+     "try-11 · orden mayor"
+    ],
+    "contabilidad": [
+     "try-9 · Unidad del 1 %"
+    ],
+    "kfg_sumas": 18,
+    "robusto_r3": true,
+    "frac_rotas": 0.0,
+    "apoyos_consenso": 2,
+    "duplicado_de": null,
+    "advertencias": null
+   },
+   {
+    "puesto": 3,
+    "id": "QU0094",
+    "alias": "UR1084;AS084",
+    "region": "desconocida",
+    "procedencia": null,
+    "familias": 3,
+    "forma_orden": [
+     "try-10 · Formato + composición",
+     "try-11 · orden mayor"
+    ],
+    "contabilidad": [
+     "try-9 · Bloques paralelos"
+    ],
+    "kfg_sumas": 84,
+    "robusto_r3": true,
+    "frac_rotas": 0.175,
+    "apoyos_consenso": 3,
+    "duplicado_de": null,
+    "advertencias": null
+   },
+   {
+    "puesto": 4,
+    "id": "QU0269",
+    "alias": "UR047",
+    "region": "costa",
+    "procedencia": "Pueblo Libre, Lima, Peru",
+    "familias": 3,
+    "forma_orden": [
+     "try-6 · Firma 2 + 4"
+    ],
+    "contabilidad": [
+     "try-9 · Bloques paralelos"
+    ],
+    "kfg_sumas": 7,
+    "robusto_r3": false,
+    "frac_rotas": 0.023,
+    "apoyos_consenso": 3,
+    "duplicado_de": "QU0434",
+    "advertencias": "duplicado físico de QU0434"
+   },
+   {
+    "puesto": 5,
+    "id": "QU0006",
+    "alias": "AS006",
+    "region": "desconocida",
+    "procedencia": null,
+    "familias": 3,
+    "forma_orden": [
+     "try-11 · orden mayor"
+    ],
+    "contabilidad": [
+     "try-10 · Posición y sumas"
+    ],
+    "kfg_sumas": 14,
+    "robusto_r3": false,
+    "frac_rotas": null,
+    "apoyos_consenso": 2,
+    "duplicado_de": null,
+    "advertencias": "sin datos de terminación en okr_cord (as1_as9); sin hueco medido en okr_cord_cluster"
+   }
+  ],
+  "regla": "preregistrada el 29-nov a las 03:55, antes de ver try-11 y try-12",
+  "n_filas_csv": 56,
+  "fuente": "docs/top5_final.csv",
+  "regla_fuente": "docs/hallazgos.md §9"
+ },
+ "mentor": {
+  "filas": [
+   {
+    "id": "M5",
+    "tema": "La función la da el orden, no los bloques",
+    "respuesta": "La gran mayoría de quipus se esperan sean de ejecución. Los bloques iguales o desiguales no determinan la función. Lo que determina la función es el orden.",
+    "como": "Regla: el tipo de cuenta (asignación frente a ejecución) no es filtro de género; solo calificador. Lo que se prueba es el orden",
+    "resultado": "El tipo de cuenta (asignación o ejecución) deja de ser filtro. La forma B, que empezaba por él, queda con 0 fichas y se descarta; la forma D (evidencia contra el azar) deja 4 con q ≤ 0,10."
+   },
+   {
+    "id": "M6",
+    "tema": "El orden mayor es más determinante",
+    "respuesta": "El orden mayor es más determinante.",
+    "como": "Regla: el nulo principal del orden permuta unidades o grupos completos (orden mayor), conservando su contenido",
+    "resultado": "El nulo principal permuta grupos completos. En el orden mayor, los pares de grupos del mismo tamaño dan z = 14,3 (1.989 frente a 1.692 esperados). Las sumas cambian de dirección solo si se permutan los grupos: 54,8 % real frente a 50,2 % con el nulo de orden mayor."
+   },
+   {
+    "id": "M10",
+    "tema": "Sin nudos = 0",
+    "respuesta": "Sin nudos=0.",
+    "como": "Regla (cero verificado, §2): no_knots en cuerda entera = 0; en cuerda rota sigue siendo NULL",
+    "resultado": "R2 verifica 7.962 ceros. En Puruchuco recupera 4 posiciones exactas más que R0 y evita los 2 errores que introduce R1. Con el KFG, el recall sobre sumas mapeadas pasa de 83,9 % a 90,5 %."
+   },
+   {
+    "id": "M13",
+    "tema": "Color local, orden estándar",
+    "respuesta": "Colores no, es relativo a cada localidad. Orden sí, eso es estándar. Notación de nudos sí, es estándar. Servicios sí, es estándar.",
+    "como": "Regla: el color solo vale como frontera (qué color sea da igual); el orden de las categorías es estándar y se puede comparar entre quipus",
+    "resultado": "El color solo marca fronteras y el orden se compara entre quipus. Tamaños: 2 canónicos y 3 invertidos (2,0 esperados). Sumas: 5 canónicas y 1 invertidas (p = 0,052)."
+   },
+   {
+    "id": "M8",
+    "tema": "Los pares 400+400 son de plan serrano",
+    "respuesta": "400+400... es típico de un plan inca de la sierra. El dataset sería de quipus de ejecución de la Costa, excepto los de Leymebamba y Arica.",
+    "como": "Los pares iguales son de plan serrano: en la costa no se exigen (solo informan)",
+    "resultado": "Los pares iguales no se exigen en la costa (solo informan). La forma A, que los exigía, deja 0 fichas de 92 con forma."
+   },
+   {
+    "id": "M3",
+    "tema": "500 = 500 viene de un plan estatal",
+    "respuesta": "500=500 es resultado de una división de un quipu de planificación estatal inca. Los valores altos en casos estructurales.",
+    "como": "Confirma que el cierre no es criterio (error 1 de AGENTS.md)",
+    "resultado": "El cierre 500/500 no puntúa en ningún método. try-3 sin cierre deja 8 candidatos con q ≤ 0,10."
+   }
+  ],
+  "fuente": "docs/fuentes/mentoria.md (tabla de respuestas) y las salidas de try-3, try-5-m, try-11 y try-12"
+ },
+ "zonas": {
+  "QU0320|1": [
+   {
+    "inicio": 1,
+    "fin": 58,
+    "p_tam": 0.03888888888888889,
+    "variante": "V2_espacio"
+   }
+  ],
+  "QU0463|1": [
+   {
+    "inicio": 153,
+    "fin": 168,
+    "p_tam": 0.03333333333333333,
+    "variante": "V3_alterna"
+   }
+  ],
+  "QU1001|1": [
+   {
+    "inicio": 7,
+    "fin": 21,
+    "p_tam": 0.005555555555555556,
+    "variante": "V1_2+4|V3_alterna"
+   }
+  ]
+ }
+}
