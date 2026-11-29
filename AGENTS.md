@@ -18,7 +18,7 @@ requirements.txt           ← dependencias de Python de todos los intentos
 .gitignore                 ← excluye data/, *.sqlite, los PDF/PNG de docs/fuentes, docs/books/, *.log, .venv/, __pycache__/, .env
 scripts/
   descargar_recursos.sh    ← descarga los datos y materiales oficiales y verifica los SHA-256
-  consenso.py              ← cruza las salidas de try-1 … try-9 y escribe docs/consenso_metodos.csv (con línea base por azar)
+  consenso.py              ← cruza las salidas de try-1 … try-10 y escribe docs/consenso_metodos.csv (con línea base por azar)
 docs/                      ← documentación de consulta (léela antes de trabajar)
   README.md                ← índice: qué hay en cada archivo y cuándo consultarlo
   evento.md                ← logística, equipos, premios, personas, FAQ, enlaces
@@ -83,6 +83,13 @@ try-9/                     ← intento 9 (antes try-6): bloques paralelos (contr
   VERIFICACION_BLOQUES.md, VERIFICACION_TOTALES.md
   out/bloques/, out/totales/
   logs/
+try-10/                    ← intento 10 (29-nov): formato de 6 unidades + composición, y lo de Urton 2025
+  README.md, SPEC.md, VERIFICACION.md
+  formato.py, FORMATO.md   ← Módulo A (codex): F-COL / F-ESP + S_ADJ / S_UNI con N1v, N3c, N1g; potencia
+  posicion.py, POSICION.md ← Módulo B (agy): 1:2 en cuerdas (QU0067), regla de Locke, sumas internas (QU0131)
+  out/formato/, out/posicion/
+  logs/
+try-1-m/, try-2-m/         ← compañero: filtro de 6 unidades (4 variantes) y composición sin barajado
 data/                      ← NO versionado (ver §8 de las bases)
   small/  quipus.sqlite, cords.csv, quipus.csv   (37.526 cuerdas de nivel 1)
   medium/ quipus.sqlite, cords.csv, quipus.csv   (600 quipus, 52.706 cuerdas, con subsidiarias)
@@ -93,7 +100,7 @@ data/                      ← NO versionado (ver §8 de las bases)
 
 Si falta `data/`, ejecuta `bash scripts/descargar_recursos.sh`.
 
-En el `README.md` raíz todavía faltan dos cosas antes del cierre: confirmar la pregunta principal y completar la declaración de uso de IA.
+En el `README.md` raíz ya está declarada la pregunta (principal 3, secundaria 1). Falta que cada miembro complete la declaración de uso de IA (hay un borrador).
 
 ### Qué leer según la tarea
 | Tarea | Lee |
@@ -172,16 +179,18 @@ Estos errores aparecieron en intentos anteriores y se corrigieron el 28-nov. Rev
 - Todo el código debe crearse durante la hackatón. El equipo tiene que poder explicar cada módulo con sus propias palabras.
 - Demo: una URL desplegada o una ejecución en vivo. Basta con una app pequeña o un notebook reproducible, siempre que muestre la evidencia.
 
-## Estado del trabajo (28-nov, noche)
+## Estado del trabajo (29-nov, madrugada)
 **Lee `docs/hallazgos.md` antes de seguir.** En resumen:
-- **El mejor método hasta ahora es try-9** (bloques paralelos y unidad del 1 %):
-  - es el único que recupera solo la contabilidad publicada de Puruchuco (p_hit = 0,005, con las mismas discrepancias que el artículo);
-  - usa nulos que conservan el redondeo de cada cuerda;
-  - tiene verificación independiente;
-  - mide la "composición" que pide la charla.
-- **try-9 no mide el formato de 6 categorías.** Eso lo hacen try-5 y try-6, que no tienen una validación fuerte. El siguiente paso es un **try-10** que una formato y composición (`docs/hallazgos.md` §8).
-- **Consenso** (`scripts/consenso.py`): QU0136, QU0118, QU0269, QU0434 y QU0492 (Incahuasi) tienen 3 apoyos, cuando por azar se esperarían 0,42. Otro candidato es QU0131 (reparto proporcional).
-- **Pregunta recomendada:** principal 3 (evidencia) y secundaria 1. Está por confirmar en el `README.md`.
+- **Pregunta declarada en el `README.md`:** principal 3 (evidencia) y secundaria 1 (patrones).
+- **Mejor método entre fichas: try-9** (bloques paralelos y unidad del 1 %): es el único que recupera la contabilidad publicada de Puruchuco (p_hit = 0,005), usa nulos que conservan el redondeo y tiene verificación independiente.
+- **Mejor método dentro de la ficha: try-10** (formato + composición, `try-10/README.md`):
+  - recupera sin codificarlos QU0131 (suma interna publicada en Urton 2025; p = 0,0001), QU0287 (6 columnas de UR063), QU0067 (1:2 de Urton; q = 0,003) y el bloque local de QU1001;
+  - mide la potencia con un Huánuco sintético (87 % de detección);
+  - resultado negativo con potencia: los bloques de 6 unidades no tienen más composición «tipo Huánuco» que la del redondeo (N3c: 9/131, p = 0,21);
+  - resultado positivo: regla de Locke (14 frente a 1,6) y sumas internas (6 frente a 0,02; nueva: QU0373);
+  - N1v infla los pares por la autocorrelación local de magnitudes; usa N1g (barajar dentro del grupo) como control. **Ningún candidato fuerte es robusto a N1g y de tamaño Huánuco (≤ 40 cuerdas).**
+- **QU0131 es control positivo publicado intra-ficha** (decisión del equipo, `docs/lecturas.md` §6): lo encontró el equipo en Urton (2025), una fuente que el reto no menciona.
+- **Consenso** (`scripts/consenso.py`, 10 intentos): QU0118, QU0136, QU0269, QU0413, QU0434, QU0492 y QU0506 tienen 3 apoyos (0,66 por azar); 6 contando una vez el par QU0269↔QU0434.
 - **try-3 (el oficial) ya está corregido (28-nov):**
   - El cierre ya no puntúa, ni como regla (R4) ni a través de la referencia, que ahora es QU1001 depurado (G1–G4).
   - El control de Puruchuco usa la jerarquía publicada. Su R5 no discrimina (2/6 frente al 18 %, P = 0,28), porque las relaciones publicadas son entre quipus.
@@ -189,9 +198,10 @@ Estos errores aparecieron en intentos anteriores y se corrigieron el 28-nov. Rev
   - Resultado: 8 candidatos con q ≤ 0,10 y test global p = 0,005.
 - **try-7 y try-9 también se corrigieron:** try-7 usa el control de Puruchuco publicado, y try-9 lee el top 5 de try-3 desde su ranking. Las reglas que salen de estos errores están en «Errores ya corregidos».
 
-Hay nueve intentos, y la tabla con el resultado de cada uno está en el `README.md` raíz («Uso del corpus»):
+Hay diez intentos (más try-1-m y try-2-m del compañero), y la tabla con el resultado de cada uno está en el `README.md` raíz («Uso del corpus»):
 - try-3 es el oficial (árbol de sumas).
 - try-4, try-5 y try-6 se hicieron en este repo: TDA, grupos y color, y la firma 2 + 4.
+- try-10 se hizo en este repo el 29-nov (SPEC propia, implementación de codex y agy, verificación independiente).
 - try-7, try-8 y try-9 vienen del repo anterior del equipo, donde se llamaban try-4, try-5 y try-6: contabilidad, QuipuBLAST, y bloques paralelos con asignación (con el control positivo de Puruchuco verificado). En esas carpetas, `SPEC*.md`, `VERIFICACION*.md` y `logs/` conservan las rutas antiguas, y los títulos de las figuras de try-7 dicen «try-4» hasta que se vuelva a correr el script.
 
 La tabla de abajo compara los dos primeros enfoques. Los dos leen `data/medium` y `data/huanuco`, usan como unidad la ficha (`quipu_id` + `record_index`, solo cuerdas de nivel 1) y dejan fuera a QU1001.

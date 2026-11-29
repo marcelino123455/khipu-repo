@@ -1,0 +1,11 @@
+Ronda 2 de correcciones del Módulo B (try-10/posicion.py, try-10/out/posicion/, try-10/POSICION.md). Un supervisor reprodujo con código propio S_12 (318 evaluables, total 196, QU0067 = 42), las 14 igualdades de Locke en 8 fichas y la suma de QU0131: el núcleo está bien. Corrige solo esto, en los mismos archivos (no toques formato.py, out/formato/, FORMATO.md ni nada fuera de try-10; no hagas commits):
+
+1. Regla 4 de «Errores ya corregidos» de AGENTS.md: QU0067 tiene p = 0,001 = 1/(B+1) y BH no lo deja pasar (q = 0,318). Sube B para TODAS las fichas (no solo el top) en B1, y también en B2 y B3, al mayor valor que mantenga la corrida completa ≤ 15 min (por ejemplo B = 99.999 en B1 y B = 9.999 o más en B2 y B3; mismo B para todas las fichas dentro de cada análisis). Mantén --quick ≤ 2 min. Recalcula p, q, tests globales y tablas.
+2. Afirmación falsa en QU0001: las subsidiarias de las cuerdas 8–13 suman 41 (26 + 5 + 7 + 3), no 10. Quita la explicación «la diferencia de 10 corresponde a las subsidiarias»: reporta T #14 = 93 frente a 83 como no coincidente, sin explicarlo.
+3. Alias erróneo: en controles.md y POSICION.md QU0048 figura como «AS049»; su alias es AS038;PE036 (okr_id KH0049). Corrígelo en todos los textos; usa siempre el alias de la tabla quipu.
+4. QU0235: no afirmes que las 276 cuerdas de nivel 2 «corresponden a la parte 9». Mide y reporta cuántas subsidiarias de nivel 2 cuelgan de cada grupo de nivel 1 (distribución: mínimo, mediana, máximo, cuántos grupos tienen 9) y di «compatible con el 9 + 21 de Urton, no comprobado».
+5. Hits débiles de B3: marca en sumas_internas.csv una columna `debil` (True si iguales < 3, o si todas las coincidencias repiten el mismo par de valores) y dilo en el texto: QU0120 (5 cercanas que repiten 100 + 100 ≈ 202, 15 NULL; su CV = 0 es trivial) y QU0078 (1 exacta) son débiles. QU0048, QU0131 y QU0373 no.
+6. QU0067 no tiene procedencia en Medium (ni en okr_khipu_main de Large); Urton (2025) lo da como Ica. Mantén region = desconocido (regla de mapeo), pero dilo en el texto junto al test de la región desconocido (su p = 0,022 lo arrastra QU0067).
+7. POSICION.md: quita el LaTeX ($...$) y usa texto plano, sigue en ≤ 200 líneas.
+
+Corre --quick y la completa, revisa las cifras y termina con un resumen corto: tiempos, B usados, p y q de QU0067, QU0131 y QU0048, tests globales, y qué cambió.

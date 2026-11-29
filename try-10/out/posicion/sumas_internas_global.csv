@@ -1,0 +1,8 @@
+region,n_fichas,n_evaluables_estructura,n_no_evaluables,n_pares_candidatos,hits_real,fichas_con_hit_real,media_nulo,de_nulo,ic95_bajo,ic95_alto,p_global
+total,587,292,295,906542,6,6,0.0197,0.152,0.0,0.0,0.0001
+costa_central,174,86,88,132003,0,0,0.0001,0.01,0.0,0.0,1.0
+costa_sur,154,81,73,117868,6,6,0.0081,0.0961,0.0,0.0,0.0001
+costa_norte,6,2,4,3861,0,0,0.0001,0.01,0.0,0.0,1.0
+extremo_sur,10,5,5,595814,0,0,0.0,0.0,0.0,0.0,1.0
+sierra,23,13,10,5358,0,0,0.0,0.0,0.0,0.0,1.0
+desconocido,220,105,115,51638,0,0,0.0114,0.1126,0.0,0.0,1.0

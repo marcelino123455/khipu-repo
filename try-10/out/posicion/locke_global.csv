@@ -1,0 +1,8 @@
+region,n_fichas,n_fichas_con_T_valor,n_T_nivel1_con_valor,n_T_evaluables,n_bloques_ant_eval,n_bloques_post_eval,exactas_ant,cercanas_ant,exactas_post,cercanas_post,exactas_total_real,media_nulo,de_nulo,ic95_bajo,ic95_alto,p_global
+total,587,15,85,58,44,39,10,3,4,0,14,1.6356,0.8231,1.0,4.0,0.0001
+costa_central,174,5,28,13,8,8,1,0,0,0,1,0.021,0.1455,0.0,0.0,0.0208
+costa_sur,154,2,23,15,12,11,0,2,4,0,4,0.0463,0.2158,0.0,1.0,0.0001
+costa_norte,6,1,9,9,7,6,1,0,0,0,1,0.3851,0.6685,0.0,2.0,0.3005
+extremo_sur,10,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,1.0
+sierra,23,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,1.0
+desconocido,220,7,25,21,17,14,8,1,0,0,8,1.1831,0.4197,1.0,2.0,0.0001

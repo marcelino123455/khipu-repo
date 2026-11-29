@@ -153,13 +153,19 @@ Del mismo año (1549) y la misma visita general de La Gasca que la de los Chupac
 
 Esto se implementa en `try-6/` (ver `try-6/SPEC.md`).
 
-## 6. Preguntas para los mentores
+## 6. Preguntas para los mentores (cerradas el 29-nov sin respuesta: decisiones del equipo)
 
-- ¿Qué relaciones de Puruchuco espera Alejo que recuperemos? ¿Las de Urton y Brezine u otras?
-- ¿El redondeo a 10 o 40 cuenta como evidencia del género o hay que controlarlo?
-- ¿Por qué QU1001 pone 40 cargadores si la visita dice 80? ¿Y por qué la sal es 40?
-- ~~¿Cómo se delimitan las "6 categorías locales" en la ficha, que tiene 7 grupos?~~ Resuelta con la diapositiva 5 (§1b): son seis series de color alternas AB/W dentro de G3–G4, no grupos OKR.
-- ¿El 700 del bloque local (categorías 3–6) es un total esperado y no una suma? Los valores suman 580.
+Ya no hubo tiempo de preguntar. Cada pregunta queda cerrada con la decisión que mejor se apoya en las fuentes, y así hay que presentarla: como **decisión del equipo**, no como respuesta de Alejo.
+
+| Pregunta | Decisión | Apoyo |
+| --- | --- | --- |
+| ¿Qué relaciones de Puruchuco hay que recuperar? | Las publicadas por Urton y Brezine (2005, 2007): sumas UR068 → UR067/UR066 y duplicados | §3; es lo único publicado y verificable |
+| ¿El redondeo a 10 o 40 cuenta como evidencia? | Solo el redondeo **relativo a una unidad** (40 = 1 %); el genérico se controla con N3c | §7 (charla); try-9 |
+| ¿Por qué 40 cargadores y sal 40? | Son decisiones de la reconstrucción; G5 queda fuera del modelo básico y la sal (40) se compara como está en la ficha | §1, §7 |
+| ~~¿Cómo se delimitan las 6 categorías?~~ | Seis series de color alternas AB/W dentro de G3–G4, no grupos OKR | Diapositiva 5 (§1b) |
+| ¿El 700 del bloque local es un total esperado? | Sí: es el total **esperado** por simetría, no una suma (580). No se fuerza | §1b; `AGENTS.md` («no hay que forzar coincidencias») |
+| ¿Los grupos 7 + 14 de Urton cuentan como «posición»? | Sí, como **otra lectura** de la variable posición (número de cuerdas), separada de la razón 2:1 en valores | §8.2, punto 2 |
+| ¿Podemos usar QU0131 como relación publicada? | **Sí.** La suma interna está publicada (Urton 2025, fig. 32 y 34; Ascher AS120) y la encontró el equipo en una fuente que el reto no menciona. Es el control positivo **intra-ficha** que faltaba (Puruchuco solo controla relaciones entre fichas) | §8.2, punto 1 |
 
 ## 7. Lo que respondió la charla de etnohistoria (`fuentes/yt-vid/README.md`)
 
@@ -260,6 +266,5 @@ La síntesis de todo esto frente a nuestros intentos está en `docs/hallazgos.md
 4. **Declarar en el README** el décimo no cuantitativo, el sesgo costero y la datación incierta como límites.
 5. **Pitch (preguntas 1 y 3):** citar a Urton (2025) para sostener que buscamos estructura compatible y no traducción (§8.2, 10), y la regla de Locke y la suma de QU0131 como ejemplos de relaciones publicadas que recuperamos.
 6. **Verificar antes de afirmar:** los UR del conjunto de Santa en Medrano y Urton (2018), y convertir en script los dos barridos de §8.3.
-7. **Preguntas nuevas para los mentores:**
-   - ¿Rojas ve los grupos de tamaño proporcional (7 + 14) de Urton como parte de la variable «posición»?
-   - ¿Cuenta el QU0131 como una relación publicada que podamos usar de control?
+7. ~~Preguntas nuevas para los mentores~~ (no hubo tiempo; quedan como decisiones del equipo en §6): los grupos 7 + 14 se tratan como una lectura de la **posición**, y **QU0131 se usa como control positivo publicado intra-ficha**.
+8. **Todo esto se implementa en `try-10/`** (`try-10/SPEC.md`): formato de 6 unidades + composición con nulos N1v y N3c, Huánuco sintético para medir la potencia, 1:2 en número de cuerdas (QU0067), regla de Locke (QU0001), sumas internas (QU0131), razón 5:1 como sensibilidad y tests por región.

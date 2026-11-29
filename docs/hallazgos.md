@@ -6,6 +6,7 @@
 > - la charla de etnohistoria de Alejo Rojas: `docs/fuentes/yt-vid/README.md`.
 >
 > - **Añadido el 29-nov:** los tres libros de Urton (2025 y dos artículos). Lo útil está en `docs/lecturas.md` §8: QU0131 como suma interna publicada, el formato proporcional de los quipus «reales», la razón 5:1, los duplicados como diseño y la procedencia como factor de confusión.
+> - **Añadido el 29-nov (madrugada): try-10** (formato de 6 unidades + composición, con todo lo de Urton). Resultados en §1, §3, §5.10–§5.13 y §6; detalle en `try-10/README.md`.
 >
 > La tabla de consenso se regenera con `python scripts/consenso.py`, que escribe `docs/consenso_metodos.csv`.
 
@@ -16,13 +17,18 @@
   - usa nulos que conservan el redondeo de cada cuerda;
   - tiene una verificación independiente;
   - mide lo que la charla define como el núcleo del quipu: "totales que se dividen en partes iguales o proporcionales".
-- **No mide el formato de las 6 categorías locales.** Ese formato lo miden try-5 y try-6, que son los intentos más alineados con la charla en ese punto, pero no tienen una validación fuerte. El siguiente paso es unir las dos cosas (§8).
-- **Pregunta recomendada:** la principal sería la **3** (evidencia) y la secundaria la **1** (patrones). Nuestros resultados más sólidos son de validación: un control positivo recuperado, nulos calibrados y resultados negativos honestos. La pregunta 1 tiene una respuesta parcial: el formato completo de Huánuco no aparece, y hay pocos candidatos con apoyo de varios métodos. El equipo debe confirmarlo en el `README.md`.
+- **No mide el formato de las 6 categorías locales.** Lo hace **try-10** (29-nov), que une formato y composición con nulos calibrados:
+  - recupera sin codificarlos los controles publicados QU0131 (suma interna, Urton 2025), QU0287 (6 columnas de UR063) y QU0067 (1:2 de Urton), además del bloque local de QU1001;
+  - mide la potencia con un Huánuco sintético (87 % de detección del formato);
+  - **resultado:** los bloques de 6 unidades del corpus no tienen más composición «tipo Huánuco» que la que da el redondeo (N3c: 9/131, p = 0,21). Es un negativo con potencia medida, coherente con la charla.
+- **Pregunta declarada en el `README.md` (29-nov):** principal **3** (evidencia) y secundaria **1** (patrones). Nuestros resultados más sólidos son de validación: controles positivos recuperados (Puruchuco entre fichas, QU0131 dentro de la ficha), nulos calibrados, potencia medida y resultados negativos honestos.
 - **Candidatos con más apoyo entre métodos:**
   - **QU0136** (Márquez): TDA, firma 2 + 4 y unidad del 1 %.
   - **QU0269↔QU0434**: un par de quipus con los mismos números en dos museos.
   - **QU0131** (Ica): un reparto proporcional exacto.
   - **QU0492** (Incahuasi): árbol de sumas (try-3), QuipuBLAST y unidad del 1 %.
+  - **QU0506** (Armatambo) y **QU0413** (Huaca Pérez): entran con try-10 (formato + composición robusta a N1g) y suman 3 apoyos.
+  - **QU0373** (Ica, Ullujalla y Callengo): suma interna nueva de try-10 (7 de 8 posiciones), que no encontramos descrita.
 
 ## 2. Qué piden las fuentes (los criterios con los que juzgamos)
 
@@ -50,7 +56,9 @@
 | try-6 | Firma 2 + 4 | ✓ El espaciado manda sobre el color y los colores son intercambiables. ✗ Exige 2 + 4, y la charla acepta 6 tramos en un grupo o 6 grupos | Ninguna (filtro determinista) | Filtro de formato que hay que generalizar |
 | try-7 | Contabilidad D1–D7 con N1, N2 y N3 | ✓ Unidad base, pares y 6 series | B = 999, BH, controles | Mostró que el redondeo explica los subtotales |
 | try-8 | QuipuBLAST: alinear QU1001 | ✗ Compara la silueta y los valores con escala | 200 corpus nulos, consultas invertida y señuelo | El orden importa, pero no es específico de Huánuco (invertida 84 frente a 93). No sirve como método principal |
-| **try-9** | Bloques paralelos (suma, duplicado, reparto) y unidad del 1 % | ✓✓ Composición sin escala ni cierre, Puruchuco, Julien. ✗ No mide las 6 categorías | Control positivo recuperado, N1v con 200 réplicas, N3c y N2 con 999, calibración, verificación independiente | **El mejor hasta ahora** |
+| **try-9** | Bloques paralelos (suma, duplicado, reparto) y unidad del 1 % | ✓✓ Composición sin escala ni cierre, Puruchuco, Julien. ✗ No mide las 6 categorías | Control positivo recuperado, N1v con 200 réplicas, N3c y N2 con 999, calibración, verificación independiente | **El mejor entre fichas** |
+| try-1-m, try-2-m (compañero) | Filtro de 6 unidades (4 variantes) + composición sin barajado | ✓✓ Formato y composición de la charla, con fuente por criterio. ✗ Sin nulo | Controles positivos (QU1001, QU0287) | Top: QU0552 y QU0506; ninguna zona cumple los 4 criterios |
+| **try-10** | Formato de 6 unidades (F-COL, F-ESP) + composición dentro (S_ADJ, S_UNI); 1:2 en cuerdas, Locke, sumas internas | ✓✓ Formato + composición + Urton 2025, sin cierre. ✗ El nulo del formato no es neutro; S_ADJ premia las series constantes | Perfil preregistrado con QU1001; N1v, N3c y N1g con B = 9.999; potencia con Huánuco sintético; controles QU0131, QU0287, QU0067; tests por región; verificación independiente | **El mejor dentro de la ficha.** Negativo con potencia para la composición; positivo para Locke y sumas internas |
 
 ## 4. Por qué try-9 es el mejor método (frente a la rúbrica)
 
@@ -91,13 +99,22 @@
    - try-5: N4 = 0, y en todos los niveles los reales quedan por debajo de los barajados.
    - try-7 (análisis C): que haya 6 series alternas no supera al barajado de cuerdas (96 frente a 139,7), y solo supera al barajado de tramos (96 frente a 58,3).
    - try-6: 27 fichas tienen 2 + 4 exactamente una vez, y 11 sin valores ausentes.
-7. **Consenso entre métodos** (`scripts/consenso.py`):
-   - 19 quipus tienen apoyo en 2 o más métodos; por azar se esperarían 8,6 (P ≈ 0,0001).
-   - **5 tienen 3 apoyos** (QU0136, QU0118, QU0269, QU0434 y QU0492); por azar se esperarían 0,42 (P < 0,0001).
+7. **Consenso entre métodos** (`scripts/consenso.py`, con try-10 desde el 29-nov):
+   - 23 quipus tienen apoyo en 2 o más métodos; por azar se esperarían 11,3 (P < 0,0001).
+   - **7 tienen 3 apoyos** (QU0118, QU0136, QU0269, QU0413, QU0434, QU0492 y QU0506); por azar se esperarían 0,66 (P < 0,0001). Contando una sola vez el par QU0269↔QU0434, quedan 6.
+   - Antes de try-10 eran 19 y 5. Entran QU0413 y QU0506 por try-10 (formato + composición robusta a N1g).
    - Al quitar el cierre de try-3 (de la regla y de la referencia), QU0329, QU0051, QU0007 y QU0114 pierden ese apoyo. Lo ganan QU0076, QU0450, QU0506, QU0308 y QU0492, y QU0150 lo mantiene.
    - Es orientativo: los métodos no son independientes, y el par QU0269↔QU0434 cuenta dos veces.
 8. **Incahuasi se repite** en métodos distintos: QU0492 (try-3, try-8 y try-9), QU0502 (try-3), y QU0501 y QU0485 (try-7). Fue un centro administrativo inca.
-9. **Márquez se repite:** QU0136 y QU0118, ambos en Berlín, están entre los cuatro con 3 apoyos.
+9. **Márquez se repite:** QU0136 y QU0118, ambos en Berlín, están entre los quipus con 3 apoyos.
+10. **El formato de 6 unidades no lleva composición «tipo Huánuco» más allá del redondeo** (try-10).
+    - Con N3c, solo 9 de 131 fichas con bloque de formato dan p ≤ 0,05 en los pares (se esperaban 6,6; p = 0,21), y 9 de 130 en la unidad (p = 0,20).
+    - La prueba tiene potencia: el bloque local de QU1001 insertado en 100 fichas reales se detecta en el 87 % de los casos a escala 1 y 1/10 (N3c).
+    - Con N1v sí hay exceso (38/196), pero sale en parte de la similitud de magnitudes entre grupos vecinos. Con N1g (barajar dentro del grupo) quedan 19/181 (p = 0,002), y QU1001 no lo muestra (p = 0,19).
+    - **Ningún candidato fuerte es a la vez robusto a N1g y de tamaño comparable al bloque de Huánuco (≤ 40 cuerdas).**
+11. **El formato solo no discrimina** (try-10). F-COL (6 tramos de 2 colores) sale en exceso frente al barajado de tramos (32 frente a 13,7), pero ese nulo está sesgado a la baja, como en try-7. F-ESP (6 unidades por espaciado) sale **menos** de lo esperado (346 frente a 411,5).
+12. **QU0131, control positivo intra-ficha publicado, se recupera** (try-10, B3): G2 + G3 + G4 = G1, p = 0,0001, reparto constante 34 / 43 / 23 % (CV ≤ 0,05). Lo encontró el equipo en Urton (2025), una fuente que el reto no menciona. Además salen QU0048 y una suma nueva, **QU0373**. Las 6 sumas internas del corpus son de la costa sur.
+13. **La regla de Locke se cumple más que por azar** (try-10, B2): 14 cuerdas superiores igualan la suma de sus colgantes vecinas, frente a 1,6 esperadas (p = 0,0001), en 8 fichas (la que más, QU0343 con 4). En cambio, el 1:2 en número de cuerdas de Urton solo aparece en QU0067 (q = 0,003) y no es un patrón regional (B1, p = 0,30).
 
 ## 6. Fichas de los candidatos
 
@@ -111,6 +128,9 @@
 | **QU0329** (UR107, Temple Radicati) | try-2 (era el n.º 1 de try-3 cuando puntuaba el cierre) | Cierre 20/21, mitades 133/104, subtotales 39 ≈ 41 | Dependía del cierre (R4), que la charla descarta en la costa. Sin el cierre sigue con score alto (0,98), pero p = 0,083 y q = 0,45 |
 | **QU0552** (Huacho) | try-4, try-6 | Unidad propia de 133; 40 40 40 40; pares 266/266 y 667/667 | Los 40 caen en tramos distintos. Tiene cierre 500/500, raro en la costa |
 | **QU0150** (Ica, Berlín) | try-3 (q 0,010, sin cierre: mitades 2.443 \| 1.911), try-4 | Subtotales alternos 573 · 1.210 · 660 · 1.215 · 696; cierre 183/183 | Es un registro tipo tabla (5 × 6), no 6 categorías |
+| **QU0506** (UR283, Armatambo) | try-3 (q 0,084), try-6 (2 + 4), try-10 (fuerte y robusto a N1g); también try-1-m y try-2-m (n.º 2) | Bloque F-ESP con pares, 2:1 y 10:1 por encima de N1v y N1g | Su mejor bloque F-ESP tiene 183 cuerdas, lejos de las 15 del bloque local de Huánuco |
+| **QU0413** (UR190, Huaca Pérez) | try-1, try-7 (G_N3), try-10 (fuerte y robusto a N1g, p 0,0001) | Composición del bloque F-ESP (76 cuerdas) por encima de N1v y N1g | Solo una combinación del perfil evaluable (N3c poco informativo) |
+| **QU0373** (UR149, Ica, Ullujalla y Callengo) | try-10 (B3, p 0,0001) | Las cuerdas 120–128 + 129–137 dan las 111–119 en 7 de 8 posiciones (601 = 324 + 277) | Un solo método. No la encontramos descrita, pero no revisamos todas las fuentes |
 
 ## 7. Qué no se sostiene (no lo afirmamos)
 
@@ -122,7 +142,7 @@
 
 ## 8. Próximos pasos, por prioridad
 
-1. **try-10: formato + composición**, el criterio de la charla (§5 de `yt-vid/README.md`). Se puede reutilizar `try-6/dos_cuatro.py` para grupos y tramos, y `try-9/bloques.py` para las relaciones y los nulos.
+1. ~~**try-10: formato + composición**~~ (hecho el 29-nov; `try-10/README.md`, `try-10/VERIFICACION.md`). Lo que quedó fuera: unidades > 100 en S_UNI (QU0552 tiene 133), R-PROP entre fichas y las T de nivel −1. El plan original era:
    - **Unidades:** 6 grupos seguidos separados por espacio, **o** 6 tramos que alternan 2 colores cualesquiera dentro de 1 o 2 grupos, que no se repitan como tabla. Se admiten 6 tramos en un grupo, no solo 2 + 4.
    - **Composición dentro de las unidades**, en cualquier escala: pares iguales, razón 2:1 repetida, razón 10:1, una cuerda grande sola, series del mismo valor, múltiplos de una unidad propia, y R-SUMA o R-PROP entre tramos.
    - **Opcional:** una parte estatal separada por un espacio mayor. **Sin exigir** el cierre 500/500.
