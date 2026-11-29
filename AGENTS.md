@@ -30,7 +30,7 @@ docs/                      ← documentación de consulta (léela antes de traba
   marca.md                 ← colores, tipografías y logos para slides y UI
   hallazgos.md             ← EMPIEZA AQUÍ para continuar: mejor método, hallazgos frente a las fuentes, candidatos y próximos pasos
   consenso_metodos.csv     ← qué quipus apoya cada intento (lo genera scripts/consenso.py)
-  lecturas.md              ← fuentes etnohistóricas (visita de 1549, Julien, Urton y Brezine, Textos andinos) y control Puruchuco
+  lecturas.md              ← fuentes etnohistóricas (visita de 1549, Julien, Urton y Brezine, Textos andinos, Urton 2025) y control Puruchuco; §8 = Urton 2025 (QU0131 como control intra-ficha, formato proporcional, duplicados, procedencia)
   img/                     ← huanuco-arbol-sumas.png (figura de docs/README.md)
   books/                   ← NO versionado: PDF de los artículos que resume lecturas.md (derechos de autor)
   fuentes/                 ← originales

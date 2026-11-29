@@ -5,6 +5,8 @@
 > - la inauguración: `docs/fuentes/facebook-vid/README.md`;
 > - la charla de etnohistoria de Alejo Rojas: `docs/fuentes/yt-vid/README.md`.
 >
+> - **Añadido el 29-nov:** los tres libros de Urton (2025 y dos artículos). Lo útil está en `docs/lecturas.md` §8: QU0131 como suma interna publicada, el formato proporcional de los quipus «reales», la razón 5:1, los duplicados como diseño y la procedencia como factor de confusión.
+>
 > La tabla de consenso se regenera con `python scripts/consenso.py`, que escribe `docs/consenso_metodos.csv`.
 
 ## 1. En una página
@@ -81,7 +83,8 @@
 3. **QU0131 (Ica, Berlín) es un reparto.**
    - Las cuerdas 1–8 son la suma de 9–16, 17–24 y 25–32.
    - Cada parte se lleva la misma fracción en las 8 posiciones: 33,9 %, 42,6 % y 23,5 %.
-   - Es el mecanismo de Lupaca que describe Julien. La suma ya figuraba entre las sumas de Ascher (AS120); la proporcionalidad constante no la encontramos descrita.
+   - Es el mecanismo de Lupaca que describe Julien. La suma ya figuraba entre las sumas de Ascher (AS120) y la publica Urton (2025, fig. 34, p. 70, con análisis de Kononenko); la proporcionalidad constante no la encontramos descrita en ninguno de los dos.
+   - Por eso la suma sirve de **control positivo intra-ficha** (reproducida el 29-nov: 7 de 8 posiciones exactas y una por 1). El hallazgo propio es la proporción constante (`lecturas.md` §8).
 4. **QU0048 (Costa Sur) tiene un bloque resumen al principio.** Las cuerdas 1–18 son la suma de 19–36 y 37–54, como los totales al inicio que describe *Textos andinos*. Además, otro tramo suyo reaparece en QU0346 (Nazca).
 5. **El redondeo explica los subtotales. La firma de Huánuco es la unidad, y es rara** (try-7 y try-9). Con un nulo que conserva el redondeo, no hay exceso de totales de grupo redondos (371 frente a 358,8; p = 0,21). Contra N2 sí lo hay (p = 0,001).
 6. **El formato de las 6 categorías locales es raro.**
@@ -103,7 +106,7 @@
 | **QU0136** (UR1124DETAIL1 / AS124DETAIL1, Márquez, Berlín; 23 cuerdas, sin NULL) | try-4 (q 0,036), try-6 (el más cercano), try-9 unidad (p_U 0,016) | Total 19.585 ≈ 20.000, con u₁ = 200. Cadena 2:1: **300 · 600 · 1.200**. Una cuerda grande sola: 2.800. Grupos 4.390 · 1.818 · 6.577 · 6.800. **G1 (blanco) es interdecimal**, como un conteo: 120, 106, 50, 73, 189, 320, 379, 972, 471, 1.610, 100. **G3–G4 son múltiplos de 400**: 400, 1.200, 2.800, 4.800, 2.000. Encaja con la distinción de Urton entre conteo e instrucción, y quizá con "lo programado frente a lo ejecutado" de Alejo. | Es un registro "DETAIL1" (una parte de AS124). p_U no sobrevive a BH. La lectura programado/ejecutado es una **hipótesis**. |
 | **QU0269** (UR047, Museo Larco, Pueblo Libre) **↔ QU0434** (UR211, Berlín, Ica/Pisco) | QU0269: try-1, try-8, try-9 · QU0434: try-1, try-6, try-9 | Las 43 cuerdas de QU0269 reaparecen en QU0434 (cuerdas 48–90): 32 iguales, 5 distintas y 6 NULL (try-9, p 0,005). | Los **colores no coinciden** (35 % con la mejor correspondencia). Más que el mismo objeto catalogado dos veces, parecen quipus gemelos (Urton 2005, *duplicate accounts*). Hay que verificarlo en el Khipu Field Guide. |
 | **QU0118** (UR1107 / AS107, Márquez, Berlín) | try-4, try-5 (N3), try-6 | Tiene el formato 2 + 4 y la alternancia LB/YB | Muchos NULL: la composición no se puede evaluar |
-| **QU0131** (UR1120 / AS120, Ica, Berlín) | try-9 (suma y reparto, p 0,005) | Un total con tres partes proporcionales constantes (§5.3) | Solo un método. La suma ya estaba en Ascher |
+| **QU0131** (UR1120 / AS120, Ica, Berlín) | try-9 (suma y reparto, p 0,005) | Un total con tres partes proporcionales constantes (§5.3) | Solo un método. La suma ya estaba en Ascher y en Urton (2025): es control positivo, no hallazgo. Lo nuevo es la proporción constante |
 | **QU0492** (UR270, Incahuasi) | try-3 (q 0,017), try-8, try-9 unidad (p_U 0,071) | Un tramo de 4.034 ≈ 4.000 con u₁ = 40 (8 múltiplos), pares 240/240 y 200/200, un grupo de 1.300 exacto | No es significativo con N3c |
 | **QU0329** (UR107, Temple Radicati) | try-2 (era el n.º 1 de try-3 cuando puntuaba el cierre) | Cierre 20/21, mitades 133/104, subtotales 39 ≈ 41 | Dependía del cierre (R4), que la charla descarta en la costa. Sin el cierre sigue con score alto (0,98), pero p = 0,083 y q = 0,45 |
 | **QU0552** (Huacho) | try-4, try-6 | Unidad propia de 133; 40 40 40 40; pares 266/266 y 667/667 | Los 40 caen en tramos distintos. Tiene cierre 500/500, raro en la costa |
@@ -125,6 +128,11 @@
    - **Opcional:** una parte estatal separada por un espacio mayor. **Sin exigir** el cierre 500/500.
    - **Referencia:** QU1001 depurado (sin G5 ni subsidiarias).
    - **Validación:** N3c (conserva el redondeo), barajado de tramos (conserva los tramos de color), controles positivos sintéticos (QU1001 insertado con ruido, como en try-8) y Puruchuco para las relaciones.
+   - **Añadidos por Urton (2025), detalle en `lecturas.md` §8.4:**
+     - QU0131 como segundo control positivo, dentro de la ficha.
+     - Formato proporcional por conteo de cuerdas (grupos consecutivos 1:2) como rasgo de posición, con barajado de grupos como nulo.
+     - La razón 5:1 como detector de sensibilidad.
+     - Nulos y rankings **estratificados por procedencia**, y los pares duplicados contados una sola vez.
 2. ~~**Corregir try-3 y los controles**~~ (hecho el 28-nov). Las reglas que salen de estos errores están en «Errores ya corregidos» de `AGENTS.md`.
    - **try-3, sin cierre en la regla:**
      - R4 ya no puntúa y queda como columna informativa.

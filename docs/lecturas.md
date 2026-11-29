@@ -10,6 +10,9 @@
 | `Information_Control_in_the_Palace_of_Pur.pdf` | Urton, G. y Brezine, C. J. (2007). "Information Control in the Palace of Puruchuco". En Burger, Morris y Matos (eds.), *Variations in the Expression of Inka Power*, Dumbarton Oaks: 357–384 | Versión extendida, con más relaciones y su interpretación |
 | `pdf-textos-andinos-…-pp-29-56_compress.pdf` | Pärssinen, M. y Kiviharju, J. (2004). *Textos andinos*, t. I, pp. 29–56. Escaneado | Cómo se organizaban color, orden y número. Pärssinen es jurado |
 | `docs/img/libro-extra/` → transcrito en [`fuentes/visita-canta-1549.md`](fuentes/visita-canta-1549.md) | Pärssinen, M. y Kiviharju, J. (2010). *Textos andinos*, t. II, doc. 36: "Visitación del repartimiento de Nicolás de Ribera en Canta (1549)", pp. 293–315 | Contraste costa (Maranga/Guaura) vs. sierra (Canta) en 1549: prueba primaria de que los *yungas* no daban indios de guerra, 6 oficios locales en Canta, censo con subtotal 450 + 50 = 500 y tributo al Inca en bloques 100/50/10 |
+| `Khipus_English_edition.pdf` (235 pp.) | Urton, G. (2025). *Khipus: A Historical Guide to Making, Encoding, and Reading the Inka Knotted-String Records*. Arequipa: Ediciones El Lector | Código, color, formato de los quipus "reales", archivos, duplicados y desciframiento (§8) |
+| `Royal_Inka_Khipus.pdf` (26 pp.) | Urton, G. (s. f.). "Royal Inka Khipus: Structure, Color and Format in the Yale/Bingham and Ica Khipus". Sin fecha ni editorial en el PDF | Es el cap. IV del libro, casi palabra por palabra (§8) |
+| `Khipu_Decipherment.pdf` (18 pp.) | Urton, G. (s. f.). "Khipu Decipherment". Sin fecha ni editorial en el PDF | Versión previa del cap. VIII del libro (§8) |
 | `7_historia_10_julien_h.pdf` | Julien, C. (2011). "Las huacas pacariscas de Arequipa y el volcán Misti" | **No aplica** al reto |
 
 ## 1. La fuente del modelo: la visita de 1549 (Helmer)
@@ -168,3 +171,95 @@ Esto se implementa en `try-6/` (ver `try-6/SPEC.md`).
 - Siguen abiertas dos preguntas: qué relaciones exactas de Puruchuco espera Alejo (nosotros usamos las de Urton y Brezine), y si el 700 del bloque local es un total esperado.
 
 La síntesis de todo esto frente a nuestros intentos está en `docs/hallazgos.md`.
+
+## 8. Urton (2025) y sus dos artículos: qué aportan al reto (29-nov)
+
+> Revisión del 29-nov de los tres PDF nuevos de `docs/books/`. La paginación es la del libro, que coincide con la del PDF.
+> **Las comprobaciones de §8.3 son exploratorias:** salen de consultas sueltas a `data/medium` y `data/large`, no de un script del repo. Antes de citarlas en el pitch o en el `README.md` hay que convertirlas en script (regla 4 de «Errores ya corregidos» de `AGENTS.md`).
+
+### 8.1 Qué sirve de cada archivo
+
+- **Libro:** son útiles el cap. II (el «código»: cuerdas, grupos por espaciado, cuerdas superiores, subsidiarias), el III (color), el IV (quipus «reales»), el V (archivos), el VII (veracidad y controles) y el VIII (desciframiento).
+  - El IV es `Royal_Inka_Khipus.pdf` con pocos añadidos: hay más de 90 quipus de Ica, y se compara con UR6 de Leymebamba.
+  - El VIII es una versión revisada de `Khipu_Decipherment.pdf`, con la misma tesis.
+  - Los caps. V, VI, VII y IX son artículos ya publicados (2011, 2010, 2009 y 2017; notas 9, 10, 14 y 17).
+- **No aportan a los detectores:** el cap. I (por qué no hubo escritura), el VI (Guaman Poma y los números españoles), el IX (epistemología) y los detalles de hilado y de nudos S/Z del cap. II. Medium no trae esos campos.
+
+### 8.2 Hallazgos, de más a menos útiles para el reto
+
+1. **QU0131 aparece publicado como suma interna (fig. 32 y 34, pp. 68–70).** Urton muestra la ficha de Berlín AS120/UR1120 (VA 47083) como ejemplo de *internal summing*:
+   - 32 cuerdas en 4 grupos de 8; los grupos 2–4 suman, posición por posición, el grupo 1; el total es 43.372. El análisis es de P. Kononenko.
+   - Es un control positivo **dentro de una ficha** y publicado. Complementa a Puruchuco, cuyas relaciones son entre fichas (`AGENTS.md`, error 3).
+   - Urton **no** describe la proporción constante de cada parte (33,9 / 42,6 / 23,5 %) que midió try-9. Eso sigue siendo nuestro.
+2. **«Formato proporcional» (cap. IV, pp. 113–126): el 1:2 está en el número de cuerdas, no en los valores.**
+   - Los dos quipus «reales» son el Yale/Bingham (709 cuerdas) y el de Ica AS 57 (508). Se organizan en conjuntos de 20–22 cuerdas separados por varios cm, y una borla parte cada conjunto en **7 + 13–15**.
+   - Urton lo lee como un estándar de identidad o relevancia del dato, por ejemplo cuánto trabajo va a lo local y cuánto al Estado (el doble). **Aclara que los valores de los dos lados no guardan esa razón** (p. 123).
+   - El único otro caso que conoce es UR6 (Leymebamba): 24 grupos de 9 + 21 (43 %), que él lee como un estándar provincial (pp. 124–125).
+   - Las cinco marcas «reales» (p. 117): aguja (*needlework bundle*), tamaño grande, borlas, formato proporcional y «bandas + seriación» a la vez.
+   - **Para nosotros** es otra lectura de la variable **posición** (grupos y distancia entre grupos), la más importante según Rojas. No es la razón 2:1 *en valores* de Julien y Rojas: no hay que mezclarlas. Tampoco hay que forzarla con QU1001, cuyo bloque estatal (2.000) y local (1.880) están casi 1:1. En QU1001, G1:G2 = 2:4 cuerdas, pero G3:G4 = 6:9: no es un patrón sostenido.
+3. **Color: bandas frente a seriación (Clindaniel 2018, en el cap. III, pp. 108–112).**
+   - Las **bandas** (6 blancas, 6 marrones…) registran magnitudes bajas (hogares, grupos pequeños). La **seriación** (blanco/marrón/verde/azul, repetido) registra magnitudes grandes (censos de *ayllu* o de provincia, envíos militares). Algunos patrones de color marcarían «crédito», «débito» y «resultado» (p. 112).
+   - La alternancia AB/W de las 6 categorías de QU1001 es una seriación de dos colores con tramos de longitud variable. En el vocabulario de Urton sería «bandas + seriación» a la vez, la combinación que él ve en los quipus reales. **Es una analogía, no una evidencia.**
+   - Urton **duda de que los colores tuvieran significados fijos** (nota 6, p. 223: rechaza el amarillo = oro de Garcilaso y el verde = muertos de Calancha). Coincide con tratar el color como código estructural.
+   - La mayoría de los quipus son blanco, marrón claro o marrón medio, los colores naturales del algodón (p. 101). En nuestro corpus, W y AB son los colores más comunes (12.150 y 6.708 cuerdas), y eso explica por qué la alternancia AB/W sale tan fácil por azar (try-5 y try-7).
+4. **Regla de Locke (p. 80):** la cuerda superior (*top cord*) guarda la suma de las colgantes que ata. El cero es un lugar decimal sin nudo, **no** una cuerda ausente: NULL ≠ 0 sigue en pie. En el OKR, `okr_classification` = `T` es la cuerda superior y `M` es el marcador (borla). Hay una comprobación en §8.3.
+5. **Escalera decimal ×5, ×2 (p. 138):** 10 × 5 = 50 × 2 = 100 × 5 = 500 × 2 = 1.000, hasta el *hunu* (10.000). Respalda los pares y las razones 2:1 y 10:1 de la charla, y añade **5:1** (en Canta 1549, 50 indios de guerra frente a 10 yanaconas). Ninguno de nuestros detectores busca 5:1.
+6. **Los duplicados son parte del diseño (pp. 139, 176, 184–185).**
+   - Cada pueblo tenía al menos 4 *khipukamayuq* (hasta 20 o 30) con los mismos registros; el gobernador guardaba una copia. En comunidades de mitades (*hanan* y *hurin*), cada mitad guardaba su quipu, con información idéntica.
+   - También había control dentro de un quipu: en 1533, los contadores desataron nudos de la sección de depósitos y los ataron en otra (H. Pizarro).
+   - Esto respalda el detector de duplicados de try-9 y a QU0269 ↔ QU0434 como quipus gemelos. También avisa de que **un par duplicado cuenta una sola vez** en el consenso.
+7. **La agrupación depende de la región (pp. 84, 141).** Urton dice que cada región prefiere grupos de otro tamaño (2, 3, 4… cuerdas), y la fig. 107 muestra los 13 archivos de la KDB con el patrón de cada uno: Pachacamac (68), Inkawasi (57), Ica (37), Puruchuco (23), Leymebamba (22), Ocucaje (18), Nazca (13), Arica (11), Paracas (10), Santa (6), Atarco (6), Chancay (4) y Tambo Colorado (4). Son 279 quipus con procedencia de unos 1.045 existentes.
+   - **Para nosotros:** las firmas basadas en el tamaño de los grupos (2 + 4, 6 grupos, 1:2) están confundidas con la procedencia. Un nulo que baraja entre procedencias distintas es optimista.
+   - Eso explica en parte que Márquez e Incahuasi se repitan (`hallazgos.md` §5.8 y §5.9). Hay que estratificar o reportar por procedencia. `okr_archive_dc` (Large) define 6 archivos.
+8. **Un décimo del corpus no sería cuantitativo (p. 215).** Urton calcula que en cerca de 1/10 de los quipus los números parecen identificadores, no cantidades (Urton 2024). No lo podemos detectar. Es una amenaza para la variable «valor», y va en «qué no se pudo evaluar».
+9. **Subsidiarias (p. 82):** «no sabemos con precisión su función». Normalmente se suman a la colgante, pero podrían restarse, y son algo como «cláusulas subordinadas». Refuerza dejarlas fuera del modelo básico, como dijo Rojas, y no sumarlas a ciegas.
+10. **Marco del «desciframiento» (cap. VIII, pp. 197–206; `Khipu_Decipherment.pdf`).**
+    - Urton **duda de que los quipus se puedan descifrar**, entendido como traducirlos a una lengua, y ya no defiende su hipótesis narrativa de 1998.
+    - Sostiene que registraban **identidades, cantidades y estructuras** (dualismo *hanan*/*hurin*, jerarquías triádicas *collana-payan-cayao*, cuatripartición, organización decimal y de *ayllus*). El trabajo útil es trazar, comparar y analizar esas clases (pp. 205–206).
+    - Propone como guía las primeras crónicas y visitas (p. 205). Coincide con lo que hace Rojas con la visita de 1549.
+    - Esto respalda «estructura compatible, nunca traducción» y la pregunta 3. Convive con la cautela de Urton y Brezine (2007, nota 4) contra reconstruir quipus desde textos: la salida es usar la visita para saber **qué lógica aritmética buscar**, no para copiar la silueta (§3 y §5.4).
+11. **El «quipu Rosetta» de Santa (p. 217).** Urton cuenta un conjunto de 6 quipus de la época colonial media cuyas lecturas casan con un documento de censo y tributo del siglo XVII (Medrano y Urton 2018, *Ethnohistory* 65(1): 1–24).
+    - En nuestro corpus hay exactamente 6 fichas con procedencia «Santa» (QU0310–QU0315, UR087–UR092, Museo Temple Radicati), y la fig. 107 cuenta un archivo «Santa (6)».
+    - **Es una coincidencia probable, no comprobada:** hay que verificar los UR en el artículo de 2018. Si se confirma, sería un segundo control con texto asociado, aunque costero y tardío.
+12. **Hipótesis que Urton deja abiertas para un análisis por computadora:**
+    - La cuerda principal podría indicar la categoría del registro (censo, reclutamiento, *mit'a*…). Nunca se ha puesto a prueba, y él dice que es «un trabajo para un análisis exhaustivo por computadora» (p. 62).
+    - La relación entre color y valores (p. 111) y la estandarización entre archivos (p. 217).
+    - Las agujas de inicio podrían identificar un *ayllu* o a quien hizo el quipu; en Tupicocha se llaman *pachaka* (p. 66).
+    - Large trae `okr_primary_cord` y `okr_beginning_dc` (NB = aguja, TL = borla). Medium no. Es una extensión posible, no urgente.
+13. **Contexto del corpus (pp. 43, 48, 113).**
+    - Urton cuenta unos 1.050 quipus existentes, de los cuales 631 se estudiaron al detalle (56.871 cuerdas y 120.331 nudos). El promedio es de unas 75 cuerdas.
+    - Nuestro Medium (600 fichas, 52.706 cuerdas) cubre casi todo lo estudiado al detalle. No hay un sesgo de muestreo dentro del corpus, pero sí un **sesgo hacia la costa**, porque en la sierra casi no se conservó nada. Coincide con el 90–98 % de la charla.
+    - El C14 es incierto en torno a 1532: muchos «quipus incas» pueden ser coloniales tempranos (p. 43).
+
+### 8.3 Comprobaciones en nuestros datos (29-nov, exploratorias)
+
+| Ficha | Alias | Lo que dice Urton | Lo que vemos en el corpus |
+| --- | --- | --- | --- |
+| **QU0131** | UR1120 / AS120 | 4 grupos de 8; los grupos 2–4 suman el 1 (pp. 68–70) | **Se reproduce.** G2 + G3 + G4 = G1 exacto en 7 de las 8 posiciones, y la cuarta cae por 1 (1.897 frente a 1.896). En la posición 8, 14.701 + 18.475 + 10.196 = 43.372. Espaciados de 4,5, 3,5, 4,0 y 75,0 cm |
+| **QU0067** | UR1057 / AS057 | Ica «real»: 508 colgantes, 40 borlas, 9 banderas, 2 cuerdas superiores; grupos 7 + 14 con borla (pp. 118–121) | **Se reproduce el inventario.** 557 cuerdas de nivel 1 = 508 + 40 (`M`) + 9 (`F`), más 2 `T` a nivel −1. Hay 92 grupos con la secuencia (14, 1, 7) repetida. 398 de las 557 cuerdas (71 %) no tienen valor |
+| **QU0235** | UR006 | UR6: 874 colgantes, 24 grupos de 9 + 21 (pp. 123–125) | La suma de todos los niveles da 874, igual que Urton. Los grupos de nivel 1 miden 20–22 (la parte «21»), y hay 276 cuerdas de nivel 2, que probablemente son la parte de los lazos (por verificar) |
+| QU0310–QU0315 | UR087–UR092 | «Santa (6)» y el quipu Rosetta (pp. 141, 217) | Hay 6 fichas «Santa». **Por confirmar** con Medrano y Urton (2018) |
+| *Yale/Bingham* | ANT.019236 y ANT.029912 | 709 cuerdas (p. 114) | **No está en el corpus** (el «Peabody» del corpus es el de Harvard) |
+
+**Un barrido del 1:2 en los tamaños de grupo** (exploratorio):
+- *Criterio:* en las fichas con 6 grupos o más (322), cuento los pares de grupos consecutivos de nivel 1 (en el orden de `recorded_order`) con tamaños (a, b), a ≥ 4 y |b − 2a| ≤ 1.
+- *Resultado:* **QU0067 tiene 10 pares**, y los siguientes son QU0484 y QU0421 con 4, y QU0325 con 3. Solo QU0067 llega a 5.
+- *Cautela:* el criterio se fijó mirando QU0067, así que para esa ficha es circular. Lo informativo es que en las otras 321 es raro. Falta un nulo.
+
+**Regla de Locke en el corpus** (exploratorio):
+- *Criterio:* para cada cuerda `T` con valor, comparo su valor con la suma del bloque de colgantes anterior (desde la `T` previa) y del posterior, con todas las cuerdas con valor y al menos 2.
+- *Resultado:* con el bloque **anterior**, 10 de 44 son exactas (y 3 más a ≤ 1 %). Con el **posterior**, 4 de 39 (y 3 más a ≤ 1 %). En total hay 14 igualdades exactas en 8 fichas: QU0001, QU0003, QU0004, QU0006, QU0007, QU0310, QU0343 y QU0389.
+- *Ejemplo:* en QU0001, el ejemplo de la guía oficial, la `T` n.º 7 vale 101 y es la suma de las cuerdas 1–6.
+- *Cautela:* el OKR no dice qué colgantes ata cada `T`: lo inferí por la posición. Por eso la mayoría no cuadra. No hay nulo. Una igualdad exacta con sumas de 6 cuerdas es improbable por azar, pero habría que calcularlo.
+
+### 8.4 Qué cambia para nuestros intentos
+
+1. **Un segundo control positivo, intra-ficha:** QU0131 (suma 4 × 8, publicada). try-9 ya la recupera. Se puede exigir lo mismo a cualquier detector nuevo que mire dentro de la ficha, y comprobar que try-3 y try-7 la ven (hoy solo se les exige Puruchuco, que no pueden recuperar).
+2. **try-10 (`hallazgos.md` §8):** añadir como rasgos de **posición** el formato proporcional por conteo de cuerdas (grupos consecutivos 1:2) y la razón **5:1** como detector de sensibilidad. Con barajado de grupos dentro de la ficha como nulo.
+3. **Estratificar por procedencia** los nulos y los rankings, porque el tamaño de grupo es una convención regional (§8.2, 7). Y contar una sola vez los pares duplicados.
+4. **Declarar en el README** el décimo no cuantitativo, el sesgo costero y la datación incierta como límites.
+5. **Pitch (preguntas 1 y 3):** citar a Urton (2025) para sostener que buscamos estructura compatible y no traducción (§8.2, 10), y la regla de Locke y la suma de QU0131 como ejemplos de relaciones publicadas que recuperamos.
+6. **Verificar antes de afirmar:** los UR del conjunto de Santa en Medrano y Urton (2018), y convertir en script los dos barridos de §8.3.
+7. **Preguntas nuevas para los mentores:**
+   - ¿Rojas ve los grupos de tamaño proporcional (7 + 14) de Urton como parte de la variable «posición»?
+   - ¿Cuenta el QU0131 como una relación publicada que podamos usar de control?

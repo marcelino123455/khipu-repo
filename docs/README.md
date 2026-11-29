@@ -12,7 +12,7 @@ Información extraída de https://hackatonquipu.com y de sus recursos oficiales 
 | [bases-resumen.md](bases-resumen.md) | Reglas: datos y licencias, IA, entregables, rúbrica, desempates, descalificación | Se prepare la entrega o haya dudas de cumplimiento |
 | [marca.md](marca.md) | Colores, tipografías y logos oficiales | Se hagan las slides o la UI de la demo |
 | [hallazgos.md](hallazgos.md) | **Estado de la investigación:** mejor método (try-9), hallazgos frente a las fuentes y la charla, consenso entre los 9 intentos, fichas de candidatos y próximos pasos | Se continúe la investigación o se prepare el pitch |
-| [lecturas.md](lecturas.md) | Visita de 1549, Julien (1988), Urton y Brezine (2005, 2007), *Textos andinos*: el género de la asignación, la jerarquía de Puruchuco verificada en nuestros datos y el NULL de `no_knots` | Se argumente la coherencia etnohistórica o se use Puruchuco como control positivo |
+| [lecturas.md](lecturas.md) | Visita de 1549, Julien (1988), Urton y Brezine (2005, 2007), *Textos andinos* y Urton (2025): el género de la asignación, la jerarquía de Puruchuco verificada en nuestros datos, el NULL de `no_knots`, QU0131 como suma interna publicada y el formato proporcional de los quipus «reales» | Se argumente la coherencia etnohistórica o se use Puruchuco como control positivo |
 
 ## `fuentes/` (originales)
 
