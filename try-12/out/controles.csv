@@ -1,0 +1,11 @@
+quipu_id,record_index,alias,kfg_id,region,n_cuerdas,n_grupos,kfg_pp,kfg_indexed,kfg_colored,kfg_top_cords,kfg_group_group,n_sumas_R0,n_sumas_R2,n_sumas_R3,p_N_orden_mayor_R2,p_N1g_R2,p_N1v_R2,nota
+QU0001,1,AS001,KH0002,desconocida,14,4,0,0,1,2,0,1,1,1,1.0,1.0,0.815,Ejemplo guía oficial (regla de Locke T #7 = 101 = suma cuerdas 1-6; KFG registra 1 top cord y 1 colored)
+QU0048,1,AS038;PE036,KH0049,costa,108,7,5,15,1,0,0,5,5,5,0.805,0.15,0.02,Suma interna por grupos detectada en try-9 y try-10
+QU0067,1,UR1057;AS057,KH0068,desconocida,557,92,28,7,12,2,0,19,23,23,0.28,0.745,0.345,"Ica real (AS057, formato proporcional 1:2 de Urton 2025)"
+QU0131,1,UR1120;AS120,KH0134,costa,32,4,0,7,5,0,0,0,0,0,1.0,1.0,1.0,Control intra-ficha Urton 2025 (G1=G2+G3+G4; KFG registra 7 sumas indexed y 5 colored)
+QU0287,1,UR063,KH0300,costa,111,8,7,0,5,0,0,10,11,11,0.205,0.145,0.07,"Puruchuco Nivel I (UR063, 6 columnas; KFG registra 7 sumas PP y 5 colored)"
+QU0288,1,UR064,KH0301,costa,71,7,9,0,1,0,0,5,8,4,0.235,0.44,0.41,Puruchuco Nivel II (UR064)
+QU0290,1,UR066,KH0303,costa,32,6,1,1,0,0,0,1,1,1,0.92,0.995,0.91,"Puruchuco Nivel III (UR066, par de UR067; KFG registra 1 suma PP)"
+QU0291,1,UR067,KH0304,costa,32,4,0,0,0,0,0,1,1,1,1.0,0.8,0.865,"Puruchuco Nivel III (UR067, par de UR066; KFG registra 0 sumas PP)"
+QU0292,1,UR068,KH0305,costa,73,17,11,0,1,0,0,3,3,3,1.0,0.995,1.0,"Puruchuco Nivel II (UR068, 3 secciones A+B+C suman UR067/UR066)"
+QU0297,1,UR073,KH0310,costa,74,16,7,0,1,0,0,4,5,5,0.3,0.32,0.28,"Puruchuco Nivel I (UR073, par roto de UR063)"

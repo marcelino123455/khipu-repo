@@ -1,0 +1,34 @@
+quipu_id,record_index,alias,museum,provenance,region,control,regla,nivel,posiciones,igual,cercana,distinta,no_evaluable,n_fichas,n_cuerdas,n_cuerdas_nuevos_ceros,n_fichas_ganan_grupo,n_grupos_ganados,n_grupos_perdidos
+,,,,,todas,,R0,Puruchuco,40,24,3,0,13,,,,,,
+QU0291,1,UR067,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,costa,True,R0,Puruchuco,20,11,2,0,7,,,,,,
+QU0290,1,UR066,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,costa,True,R0,Puruchuco,20,13,1,0,6,,,,,,
+,,,,,todas,,R1,Puruchuco,40,34,3,2,1,,,,,,
+QU0291,1,UR067,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,costa,True,R1,Puruchuco,20,16,2,1,1,,,,,,
+QU0290,1,UR066,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,costa,True,R1,Puruchuco,20,18,1,1,0,,,,,,
+,,,,,todas,,R2,Puruchuco,40,28,3,0,9,,,,,,
+QU0291,1,UR067,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,costa,True,R2,Puruchuco,20,13,2,0,5,,,,,,
+QU0290,1,UR066,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,costa,True,R2,Puruchuco,20,15,1,0,4,,,,,,
+,,,,,todas,,R0,corpus,,,,,,587,37526,0,0,0,0
+,,,,,costa,,R0,corpus,,,,,,314,20012,0,0,0,0
+,,,,,desconocida,,R0,corpus,,,,,,218,10987,0,0,0,0
+,,,,,otra,,R0,corpus,,,,,,3,159,0,0,0,0
+,,,,,sierra,,R0,corpus,,,,,,23,3356,0,0,0,0
+,,,,,valle medio (Cañete),,R0,corpus,,,,,,29,3012,0,0,0,0
+,,,,,todas,,R1,corpus,,,,,,587,37526,12628,466,3903,0
+,,,,,costa,,R1,corpus,,,,,,314,20012,6852,248,2098,0
+,,,,,desconocida,,R1,corpus,,,,,,218,10987,3684,170,1017,0
+,,,,,otra,,R1,corpus,,,,,,3,159,87,3,52,0
+,,,,,sierra,,R1,corpus,,,,,,23,3356,1178,22,325,0
+,,,,,valle medio (Cañete),,R1,corpus,,,,,,29,3012,827,23,411,0
+,,,,,todas,,R2,corpus,,,,,,587,37526,7962,309,1898,0
+,,,,,costa,,R2,corpus,,,,,,314,20012,4974,165,1206,0
+,,,,,desconocida,,R2,corpus,,,,,,218,10987,1798,105,367,0
+,,,,,otra,,R2,corpus,,,,,,3,159,54,2,34,0
+,,,,,sierra,,R2,corpus,,,,,,23,3356,861,18,164,0
+,,,,,valle medio (Cañete),,R2,corpus,,,,,,29,3012,275,19,127,0
+,,,,,todas,,R3,corpus,,,,,,587,37526,7962,283,1752,776
+,,,,,costa,,R3,corpus,,,,,,314,20012,4974,153,1122,334
+,,,,,desconocida,,R3,corpus,,,,,,218,10987,1798,93,330,236
+,,,,,otra,,R3,corpus,,,,,,3,159,54,2,34,8
+,,,,,sierra,,R3,corpus,,,,,,23,3356,861,18,162,7
+,,,,,valle medio (Cañete),,R3,corpus,,,,,,29,3012,275,17,104,191

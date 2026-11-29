@@ -1,6 +1,6 @@
 """Consenso entre los diez intentos: qué quipus salen como candidatos fuertes en varios métodos.
 
-Lee las salidas ya generadas de try-1 … try-10 (no recalcula nada) y escribe
+Lee las salidas ya generadas de try-1 … try-12 (y la forma D de try-5-m) (no recalcula nada) y escribe
 docs/consenso_metodos.csv. Cada intento aporta un "apoyo" según su propio corte:
 
   t1  try-1 reglas del motivo      q_bh ≤ 0,10, los 10 de mayor score
@@ -16,6 +16,9 @@ docs/consenso_metodos.csv. Cada intento aporta un "apoyo" según su propio corte
   t10f try-10 formato + composición candidato fuerte (preregistrado) y robusto a N1g
   t10p try-10 posición y sumas      B1 q ≤ 0,10, B2 (Locke) igualdad con p_ficha ≤ 0,05
                                     o B3 (suma interna) no débil con p_ficha ≤ 0,05
+  t5mD try-5-m forma D              q_D ≤ 0,10 (evidencia contra el azar, línea -m)
+  t11  try-11 orden como evidencia  q ≤ 0,10 con R2 (cero verificado) y hueco medido
+  t12  try-12 sumas de Ascher (KFG) p ≤ 0,05 frente al nulo de orden mayor con R2 y con R3
 
 Línea base: si cada método eligiera al azar el mismo número de fichas (587), ¿cuántos
 quipus tendrían 2 o 3 apoyos? Es solo orientativa: los métodos no son independientes
@@ -36,6 +39,31 @@ N_FICHAS, R_AZAR, SEMILLA = 587, 20000, 2026
 
 def leer(ruta):
     return pd.read_csv(ROOT / ruta)
+
+
+# Familias de duplicados físicos (AGENTS.md, error 12): en los recuentos cuentan una vez.
+FAMILIAS = [("QU0118", "QU0458"), ("QU0269", "QU0434")]
+
+
+def agregar_finales(S, add):
+    """try-11 (orden como evidencia) y try-12 (sumas de Ascher con el KFG), si ya existen."""
+    f11 = ROOT / "try-11/out/ranking.csv"
+    if f11.exists():
+        r = pd.read_csv(f11, encoding="utf-8-sig")
+        x = r[(r.regla == "R2") & (r.analisis_hueco == "principal") & (r.q <= 0.10) & (r.quipu_id != "QU1001")]
+        add("t11", x.quipu_id, [f"q {q:.3f}" for q in x.q])
+    f12 = ROOT / "try-12/out/fichas.csv"
+    if f12.exists():
+        add12(pd.read_csv(f12, encoding="utf-8-sig"), add)
+
+
+def add12(r, add):
+    """try-12: sumas por encima del nulo de orden mayor (p ≤ 0,05) con R2 y también con R3
+    (robusto a cuerdas rotas). Ninguna ficha pasa BH (try-12/README.md §4): es una cota nominal."""
+    r2 = r[(r.regla == "R2") & (r.p_N_orden_mayor <= 0.05)].set_index("quipu_id")
+    r3 = set(r[(r.regla == "R3") & (r.p_N_orden_mayor <= 0.05)].quipu_id)
+    x = r2[r2.index.isin(r3)]
+    add("t12", x.index, [f"pOM {p:.3f}" for p in x.p_N_orden_mayor])
 
 
 def main():
@@ -92,8 +120,15 @@ def main():
     for q in set(b3[(b3.debil == False) & (b3.p_ficha <= 0.05)].quipu_id):  # noqa: E712
         S[q]["t10p"] = (S[q].get("t10p", "") + " suma").strip()
 
+    # --- añadidos del 29-nov: forma D de la línea -m y los dos enfoques finales
+    rd = leer("try-5-m/out/ranking_D.csv")
+    x = rd[(rd.q_D <= 0.10) & (rd.quipu_id != "QU1001")]
+    add("t5mD", x.quipu_id, [f"qD {q:.3f}" for q in x.q_D])
+    agregar_finales(S, add)
+
     meta = r.set_index("quipu_id")[["provenance", "museum"]]
-    metodos = ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9b", "t9u", "t10f", "t10p"]
+    metodos = ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9b", "t9u", "t10f", "t10p",
+               "t5mD", "t11", "t12"]
     filas = []
     for q, d in S.items():
         fila = {"quipu_id": q, "apoyos": len(d),
@@ -124,6 +159,8 @@ def main():
         ids = set(ap[ap >= k].index)
         rep = sum(1 for a, b in zip(dup.quipu_id, dup.quipu_id_objetivo) if a in ids and b in ids)
         print(f"Con ≥ {k} apoyos, contando una vez cada par duplicado: {len(ids) - rep}")
+        fam = sum(1 for a, b in FAMILIAS if a in ids and b in ids)
+        print(f"Con ≥ {k} apoyos, contando una vez cada familia física (FAMILIAS): {len(ids) - fam}")
     print(f"{R_AZAR} sorteos, semilla {SEMILLA}. Escrito: {out.relative_to(ROOT)}")
 
 

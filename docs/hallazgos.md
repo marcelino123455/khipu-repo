@@ -10,6 +10,14 @@
 >
 > La tabla de consenso se regenera con `python scripts/consenso.py`, que escribe `docs/consenso_metodos.csv`.
 
+## 0. Estado final (29-nov, madrugada): lo que se presenta
+
+- **Respuesta a la pregunta 3** (`README.md`, «Respuesta en una página»): una correspondencia es regularidad si sobrevive a cuatro pruebas: controles publicados recuperados sin codificarlos (Puruchuco, QU0131, QU0287, QU0067, QU1001) más un **control externo** (el detector reproduce las 6.956 sumas del Khipu Field Guide: Spearman 0,89, 90,5 % de recall; try-12); nulos que conservan lo que no se prueba (redondeo, orden menor, **orden mayor**); potencia medida (Huánuco sintético); y reglas de datos validadas (**cero verificado**, hueco medido, cuerdas rotas).
+- **Resultado:** el formato completo de Huánuco no supera al azar (try-10, try-11, try-4-m); la **contabilidad ordenada por grupos** sí (grupos vecinos del mismo tamaño z = 14,3; dirección de las sumas 54,8 % frente a 50,2 % al permutar grupos; Locke y sumas internas). Coincide con las respuestas del mentor M5, M6 y M8 (`fuentes/mentoria.md`).
+- **Top 5** (regla preregistrada de §9, `docs/top5_final.csv`): QU0343, QU0080, QU0094, QU0269 (+QU0434) y QU0006. QU0191 es el más cercano al formato. QU0136 sale por roturas (19/23).
+- **Mejores métodos:** entre fichas, try-9; dentro de la ficha, try-10; **orden y datos, try-11; validación externa, try-12**; en la línea -m, la forma D de try-5-m.
+- **Correcciones del 29-nov:** la proporción constante de QU0131 ya la anotó Ascher (no es nuestra); `group_spacing_cm` es el ancho del grupo en 150 quipus (error 10 de `AGENTS.md`); QU0458 es QU0118 leído al revés (error 12).
+
 ## 1. En una página
 
 - **Mejor método hasta ahora: try-9** (bloques paralelos y firma de la asignación). Es el único que:

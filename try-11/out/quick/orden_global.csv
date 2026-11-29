@@ -1,0 +1,1921 @@
+quipu_id,record_index,alias,museum,provenance,region,control,regla,analisis_hueco,variante,estadistico,sentido,alfa,n_zonas,n_evaluables,observados,esperados,p
+,,,,,todas,,R0,principal,todas,S_tam,canonico,0.05,120,120,2,2.0444444444444456,0.6118544255320993
+,,,,,todas,,R0,principal,todas,S_tam,canonico,0.01,120,120,0,0.03888888888888889,1.0
+,,,,,todas,,R0,principal,todas,S_tam,invertido,0.05,120,120,3,2.0444444444444456,0.33556564024744995
+,,,,,todas,,R0,principal,todas,S_tam,invertido,0.01,120,120,0,0.03888888888888889,1.0
+,,,,,todas,,R0,principal,todas,S_sum,canonico,0.05,120,28,4,1.1861111111111118,0.02892768661592695
+,,,,,todas,,R0,principal,todas,S_sum,canonico,0.01,120,28,1,0.14027777777777772,0.13137958716444115
+,,,,,todas,,R0,principal,todas,S_sum,invertido,0.05,120,28,1,1.1861111111111118,0.7031659196908369
+,,,,,todas,,R0,principal,todas,S_sum,invertido,0.01,120,28,0,0.14027777777777772,1.0
+,,,,,todas,,R0,principal,V1_2+4,S_tam,canonico,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R0,principal,V1_2+4,S_tam,canonico,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R0,principal,V1_2+4,S_tam,invertido,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R0,principal,V1_2+4,S_tam,invertido,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R0,principal,V1_2+4,S_sum,canonico,0.05,35,13,1,0.5458333333333334,0.42814087688976715
+,,,,,todas,,R0,principal,V1_2+4,S_sum,canonico,0.01,35,13,0,0.07083333333333333,1.0
+,,,,,todas,,R0,principal,V1_2+4,S_sum,invertido,0.05,35,13,0,0.5458333333333334,1.0
+,,,,,todas,,R0,principal,V1_2+4,S_sum,invertido,0.01,35,13,0,0.07083333333333333,1.0
+,,,,,todas,,R0,principal,V2_espacio,S_tam,canonico,0.05,63,63,1,1.2111111111111115,0.7099978077890207
+,,,,,todas,,R0,principal,V2_espacio,S_tam,canonico,0.01,63,63,0,0.03333333333333333,1.0
+,,,,,todas,,R0,principal,V2_espacio,S_tam,invertido,0.05,63,63,2,1.2111111111111115,0.3430145426437318
+,,,,,todas,,R0,principal,V2_espacio,S_tam,invertido,0.01,63,63,0,0.03333333333333333,1.0
+,,,,,todas,,R0,principal,V2_espacio,S_sum,canonico,0.05,63,11,3,0.4902777777777777,0.011092987599684757
+,,,,,todas,,R0,principal,V2_espacio,S_sum,canonico,0.01,63,11,1,0.044444444444444446,0.04363634915992125
+,,,,,todas,,R0,principal,V2_espacio,S_sum,invertido,0.05,63,11,1,0.4902777777777777,0.39458400311019864
+,,,,,todas,,R0,principal,V2_espacio,S_sum,invertido,0.01,63,11,0,0.044444444444444446,1.0
+,,,,,todas,,R0,principal,V3_alterna,S_tam,canonico,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R0,principal,V3_alterna,S_tam,canonico,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R0,principal,V3_alterna,S_tam,invertido,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R0,principal,V3_alterna,S_tam,invertido,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R0,principal,V3_alterna,S_sum,canonico,0.05,26,5,0,0.2,1.0
+,,,,,todas,,R0,principal,V3_alterna,S_sum,canonico,0.01,26,5,0,0.030555555555555558,1.0
+,,,,,todas,,R0,principal,V3_alterna,S_sum,invertido,0.05,26,5,0,0.2,1.0
+,,,,,todas,,R0,principal,V3_alterna,S_sum,invertido,0.01,26,5,0,0.030555555555555558,1.0
+,,,,,todas,,R0,principal,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R0,principal,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R0,principal,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R0,principal,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R0,principal,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,todas,,R0,principal,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,todas,,R0,principal,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,todas,,R0,principal,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,costa,,R0,principal,todas,S_tam,canonico,0.05,51,51,1,0.7499999999999999,0.5351784797894269
+,,,,,costa,,R0,principal,todas,S_tam,canonico,0.01,51,51,0,0.011111111111111112,1.0
+,,,,,costa,,R0,principal,todas,S_tam,invertido,0.05,51,51,1,0.7499999999999999,0.5351784797894269
+,,,,,costa,,R0,principal,todas,S_tam,invertido,0.01,51,51,0,0.011111111111111112,1.0
+,,,,,costa,,R0,principal,todas,S_sum,canonico,0.05,51,14,2,0.5847222222222223,0.11356483567535611
+,,,,,costa,,R0,principal,todas,S_sum,canonico,0.01,51,14,1,0.06111111111111111,0.05950932919816978
+,,,,,costa,,R0,principal,todas,S_sum,invertido,0.05,51,14,0,0.5847222222222223,1.0
+,,,,,costa,,R0,principal,todas,S_sum,invertido,0.01,51,14,0,0.06111111111111111,1.0
+,,,,,costa,,R0,principal,V1_2+4,S_tam,canonico,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R0,principal,V1_2+4,S_tam,canonico,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R0,principal,V1_2+4,S_tam,invertido,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R0,principal,V1_2+4,S_tam,invertido,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R0,principal,V1_2+4,S_sum,canonico,0.05,14,5,0,0.2222222222222222,1.0
+,,,,,costa,,R0,principal,V1_2+4,S_sum,canonico,0.01,14,5,0,0.022222222222222223,1.0
+,,,,,costa,,R0,principal,V1_2+4,S_sum,invertido,0.05,14,5,0,0.2222222222222222,1.0
+,,,,,costa,,R0,principal,V1_2+4,S_sum,invertido,0.01,14,5,0,0.022222222222222223,1.0
+,,,,,costa,,R0,principal,V2_espacio,S_tam,canonico,0.05,26,26,0,0.4333333333333333,1.0
+,,,,,costa,,R0,principal,V2_espacio,S_tam,canonico,0.01,26,26,0,0.011111111111111112,1.0
+,,,,,costa,,R0,principal,V2_espacio,S_tam,invertido,0.05,26,26,0,0.4333333333333333,1.0
+,,,,,costa,,R0,principal,V2_espacio,S_tam,invertido,0.01,26,26,0,0.011111111111111112,1.0
+,,,,,costa,,R0,principal,V2_espacio,S_sum,canonico,0.05,26,7,2,0.3125,0.03591714764981996
+,,,,,costa,,R0,principal,V2_espacio,S_sum,canonico,0.01,26,7,1,0.030555555555555558,0.030211968539237546
+,,,,,costa,,R0,principal,V2_espacio,S_sum,invertido,0.05,26,7,0,0.3125,1.0
+,,,,,costa,,R0,principal,V2_espacio,S_sum,invertido,0.01,26,7,0,0.030555555555555558,1.0
+,,,,,costa,,R0,principal,V3_alterna,S_tam,canonico,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R0,principal,V3_alterna,S_tam,canonico,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R0,principal,V3_alterna,S_tam,invertido,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R0,principal,V3_alterna,S_tam,invertido,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R0,principal,V3_alterna,S_sum,canonico,0.05,11,3,0,0.1,1.0
+,,,,,costa,,R0,principal,V3_alterna,S_sum,canonico,0.01,11,3,0,0.013888888888888888,1.0
+,,,,,costa,,R0,principal,V3_alterna,S_sum,invertido,0.05,11,3,0,0.1,1.0
+,,,,,costa,,R0,principal,V3_alterna,S_sum,invertido,0.01,11,3,0,0.013888888888888888,1.0
+,,,,,costa,,R0,principal,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R0,principal,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R0,principal,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R0,principal,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R0,principal,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,costa,,R0,principal,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,costa,,R0,principal,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,costa,,R0,principal,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,desconocida,,R0,principal,todas,S_tam,canonico,0.05,46,46,1,0.8444444444444442,0.5779613821508967
+,,,,,desconocida,,R0,principal,todas,S_tam,canonico,0.01,46,46,0,0.022222222222222223,1.0
+,,,,,desconocida,,R0,principal,todas,S_tam,invertido,0.05,46,46,1,0.8444444444444442,0.5779613821508967
+,,,,,desconocida,,R0,principal,todas,S_tam,invertido,0.01,46,46,0,0.022222222222222223,1.0
+,,,,,desconocida,,R0,principal,todas,S_sum,canonico,0.05,46,11,1,0.4527777777777777,0.37095935619741816
+,,,,,desconocida,,R0,principal,todas,S_sum,canonico,0.01,46,11,0,0.05555555555555555,1.0
+,,,,,desconocida,,R0,principal,todas,S_sum,invertido,0.05,46,11,0,0.4527777777777777,1.0
+,,,,,desconocida,,R0,principal,todas,S_sum,invertido,0.01,46,11,0,0.05555555555555555,1.0
+,,,,,desconocida,,R0,principal,V1_2+4,S_tam,canonico,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R0,principal,V1_2+4,S_tam,canonico,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R0,principal,V1_2+4,S_tam,invertido,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R0,principal,V1_2+4,S_tam,invertido,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R0,principal,V1_2+4,S_sum,canonico,0.05,15,7,1,0.27499999999999997,0.24543125628179294
+,,,,,desconocida,,R0,principal,V1_2+4,S_sum,canonico,0.01,15,7,0,0.03888888888888889,1.0
+,,,,,desconocida,,R0,principal,V1_2+4,S_sum,invertido,0.05,15,7,0,0.27499999999999997,1.0
+,,,,,desconocida,,R0,principal,V1_2+4,S_sum,invertido,0.01,15,7,0,0.03888888888888889,1.0
+,,,,,desconocida,,R0,principal,V2_espacio,S_tam,canonico,0.05,25,25,1,0.561111111111111,0.4367627303510634
+,,,,,desconocida,,R0,principal,V2_espacio,S_tam,canonico,0.01,25,25,0,0.022222222222222223,1.0
+,,,,,desconocida,,R0,principal,V2_espacio,S_tam,invertido,0.05,25,25,1,0.561111111111111,0.4367627303510634
+,,,,,desconocida,,R0,principal,V2_espacio,S_tam,invertido,0.01,25,25,0,0.022222222222222223,1.0
+,,,,,desconocida,,R0,principal,V2_espacio,S_sum,canonico,0.05,25,2,0,0.07777777777777778,1.0
+,,,,,desconocida,,R0,principal,V2_espacio,S_sum,canonico,0.01,25,2,0,0.0,1.0
+,,,,,desconocida,,R0,principal,V2_espacio,S_sum,invertido,0.05,25,2,0,0.07777777777777778,1.0
+,,,,,desconocida,,R0,principal,V2_espacio,S_sum,invertido,0.01,25,2,0,0.0,1.0
+,,,,,desconocida,,R0,principal,V3_alterna,S_tam,canonico,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R0,principal,V3_alterna,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R0,principal,V3_alterna,S_tam,invertido,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R0,principal,V3_alterna,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R0,principal,V3_alterna,S_sum,canonico,0.05,9,2,0,0.1,1.0
+,,,,,desconocida,,R0,principal,V3_alterna,S_sum,canonico,0.01,9,2,0,0.016666666666666666,1.0
+,,,,,desconocida,,R0,principal,V3_alterna,S_sum,invertido,0.05,9,2,0,0.1,1.0
+,,,,,desconocida,,R0,principal,V3_alterna,S_sum,invertido,0.01,9,2,0,0.016666666666666666,1.0
+,,,,,desconocida,,R0,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R0,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R0,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R0,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,desconocida,,R0,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R0,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R0,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R0,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,todas,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,todas,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,todas,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,todas,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,todas,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,todas,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,todas,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,todas,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V1_2+4,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V1_2+4,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V1_2+4,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V1_2+4,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V1_2+4,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V1_2+4,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V1_2+4,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V1_2+4,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V2_espacio,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V2_espacio,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V2_espacio,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V2_espacio,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V2_espacio,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V2_espacio,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V2_espacio,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V2_espacio,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V3_alterna,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V3_alterna,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V3_alterna,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V3_alterna,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V3_alterna,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V3_alterna,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V3_alterna,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V3_alterna,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R0,principal,todas,S_tam,canonico,0.05,9,9,0,0.2,1.0
+,,,,,sierra,,R0,principal,todas,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,sierra,,R0,principal,todas,S_tam,invertido,0.05,9,9,0,0.2,1.0
+,,,,,sierra,,R0,principal,todas,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,sierra,,R0,principal,todas,S_sum,canonico,0.05,9,3,1,0.14861111111111114,0.14137152777777778
+,,,,,sierra,,R0,principal,todas,S_sum,canonico,0.01,9,3,0,0.02361111111111111,1.0
+,,,,,sierra,,R0,principal,todas,S_sum,invertido,0.05,9,3,1,0.14861111111111114,0.14137152777777778
+,,,,,sierra,,R0,principal,todas,S_sum,invertido,0.01,9,3,0,0.02361111111111111,1.0
+,,,,,sierra,,R0,principal,V1_2+4,S_tam,canonico,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R0,principal,V1_2+4,S_tam,canonico,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R0,principal,V1_2+4,S_tam,invertido,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R0,principal,V1_2+4,S_tam,invertido,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R0,principal,V1_2+4,S_sum,canonico,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R0,principal,V1_2+4,S_sum,canonico,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R0,principal,V1_2+4,S_sum,invertido,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R0,principal,V1_2+4,S_sum,invertido,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R0,principal,V2_espacio,S_tam,canonico,0.05,6,6,0,0.11666666666666667,1.0
+,,,,,sierra,,R0,principal,V2_espacio,S_tam,canonico,0.01,6,6,0,0.0,1.0
+,,,,,sierra,,R0,principal,V2_espacio,S_tam,invertido,0.05,6,6,0,0.11666666666666667,1.0
+,,,,,sierra,,R0,principal,V2_espacio,S_tam,invertido,0.01,6,6,0,0.0,1.0
+,,,,,sierra,,R0,principal,V2_espacio,S_sum,canonico,0.05,6,2,1,0.1,0.0975
+,,,,,sierra,,R0,principal,V2_espacio,S_sum,canonico,0.01,6,2,0,0.013888888888888888,1.0
+,,,,,sierra,,R0,principal,V2_espacio,S_sum,invertido,0.05,6,2,1,0.1,0.0975
+,,,,,sierra,,R0,principal,V2_espacio,S_sum,invertido,0.01,6,2,0,0.013888888888888888,1.0
+,,,,,sierra,,R0,principal,V3_alterna,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R0,principal,V3_alterna,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R0,principal,V3_alterna,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R0,principal,V3_alterna,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R0,principal,V3_alterna,S_sum,canonico,0.05,2,0,0,0,
+,,,,,sierra,,R0,principal,V3_alterna,S_sum,canonico,0.01,2,0,0,0,
+,,,,,sierra,,R0,principal,V3_alterna,S_sum,invertido,0.05,2,0,0,0,
+,,,,,sierra,,R0,principal,V3_alterna,S_sum,invertido,0.01,2,0,0,0,
+,,,,,sierra,,R0,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R0,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R0,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R0,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R0,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R0,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R0,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R0,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,todas,S_tam,canonico,0.05,14,14,0,0.25,1.0
+,,,,,valle medio (Cañete),,R0,principal,todas,S_tam,canonico,0.01,14,14,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R0,principal,todas,S_tam,invertido,0.05,14,14,1,0.25,0.22576655902777776
+,,,,,valle medio (Cañete),,R0,principal,todas,S_tam,invertido,0.01,14,14,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R0,principal,todas,S_sum,canonico,0.05,14,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,todas,S_sum,canonico,0.01,14,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,todas,S_sum,invertido,0.05,14,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,todas,S_sum,invertido,0.01,14,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V1_2+4,S_tam,canonico,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R0,principal,V1_2+4,S_tam,canonico,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R0,principal,V1_2+4,S_tam,invertido,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R0,principal,V1_2+4,S_tam,invertido,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R0,principal,V1_2+4,S_sum,canonico,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V1_2+4,S_sum,canonico,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V1_2+4,S_sum,invertido,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V1_2+4,S_sum,invertido,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V2_espacio,S_tam,canonico,0.05,6,6,0,0.1,1.0
+,,,,,valle medio (Cañete),,R0,principal,V2_espacio,S_tam,canonico,0.01,6,6,0,0.0,1.0
+,,,,,valle medio (Cañete),,R0,principal,V2_espacio,S_tam,invertido,0.05,6,6,1,0.1,0.09697222222222222
+,,,,,valle medio (Cañete),,R0,principal,V2_espacio,S_tam,invertido,0.01,6,6,0,0.0,1.0
+,,,,,valle medio (Cañete),,R0,principal,V2_espacio,S_sum,canonico,0.05,6,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V2_espacio,S_sum,canonico,0.01,6,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V2_espacio,S_sum,invertido,0.05,6,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V2_espacio,S_sum,invertido,0.01,6,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V3_alterna,S_tam,canonico,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R0,principal,V3_alterna,S_tam,canonico,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R0,principal,V3_alterna,S_tam,invertido,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R0,principal,V3_alterna,S_tam,invertido,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R0,principal,V3_alterna,S_sum,canonico,0.05,4,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V3_alterna,S_sum,canonico,0.01,4,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V3_alterna,S_sum,invertido,0.05,4,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V3_alterna,S_sum,invertido,0.01,4,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,todas,,R1,principal,todas,S_tam,canonico,0.05,120,120,2,2.0444444444444456,0.6118544255320993
+,,,,,todas,,R1,principal,todas,S_tam,canonico,0.01,120,120,0,0.03888888888888889,1.0
+,,,,,todas,,R1,principal,todas,S_tam,invertido,0.05,120,120,3,2.0444444444444456,0.33556564024744995
+,,,,,todas,,R1,principal,todas,S_tam,invertido,0.01,120,120,0,0.03888888888888889,1.0
+,,,,,todas,,R1,principal,todas,S_sum,canonico,0.05,120,106,7,4.313888888888883,0.14090206193150254
+,,,,,todas,,R1,principal,todas,S_sum,canonico,0.01,120,106,2,0.4833333333333336,0.0845681418326222
+,,,,,todas,,R1,principal,todas,S_sum,invertido,0.05,120,106,3,4.313888888888883,0.8113327682341946
+,,,,,todas,,R1,principal,todas,S_sum,invertido,0.01,120,106,1,0.4833333333333336,0.3844756791577863
+,,,,,todas,,R1,principal,V1_2+4,S_tam,canonico,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R1,principal,V1_2+4,S_tam,canonico,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R1,principal,V1_2+4,S_tam,invertido,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R1,principal,V1_2+4,S_tam,invertido,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R1,principal,V1_2+4,S_sum,canonico,0.05,35,31,1,1.156944444444445,0.6941820267137397
+,,,,,todas,,R1,principal,V1_2+4,S_sum,canonico,0.01,35,31,0,0.1347222222222222,1.0
+,,,,,todas,,R1,principal,V1_2+4,S_sum,invertido,0.05,35,31,0,1.156944444444445,1.0
+,,,,,todas,,R1,principal,V1_2+4,S_sum,invertido,0.01,35,31,0,0.1347222222222222,1.0
+,,,,,todas,,R1,principal,V2_espacio,S_tam,canonico,0.05,63,63,1,1.2111111111111115,0.7099978077890207
+,,,,,todas,,R1,principal,V2_espacio,S_tam,canonico,0.01,63,63,0,0.03333333333333333,1.0
+,,,,,todas,,R1,principal,V2_espacio,S_tam,invertido,0.05,63,63,2,1.2111111111111115,0.3430145426437318
+,,,,,todas,,R1,principal,V2_espacio,S_tam,invertido,0.01,63,63,0,0.03333333333333333,1.0
+,,,,,todas,,R1,principal,V2_espacio,S_sum,canonico,0.05,63,54,5,2.2930555555555556,0.07807225027499277
+,,,,,todas,,R1,principal,V2_espacio,S_sum,canonico,0.01,63,54,2,0.28472222222222215,0.032967629895466366
+,,,,,todas,,R1,principal,V2_espacio,S_sum,invertido,0.05,63,54,2,2.2930555555555556,0.6748139308348501
+,,,,,todas,,R1,principal,V2_espacio,S_sum,invertido,0.01,63,54,0,0.28472222222222215,1.0
+,,,,,todas,,R1,principal,V3_alterna,S_tam,canonico,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R1,principal,V3_alterna,S_tam,canonico,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R1,principal,V3_alterna,S_tam,invertido,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R1,principal,V3_alterna,S_tam,invertido,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R1,principal,V3_alterna,S_sum,canonico,0.05,26,23,0,0.8833333333333333,1.0
+,,,,,todas,,R1,principal,V3_alterna,S_sum,canonico,0.01,26,23,0,0.06111111111111111,1.0
+,,,,,todas,,R1,principal,V3_alterna,S_sum,invertido,0.05,26,23,1,0.8833333333333333,0.5955397891789344
+,,,,,todas,,R1,principal,V3_alterna,S_sum,invertido,0.01,26,23,1,0.06111111111111111,0.059492848619389756
+,,,,,todas,,R1,principal,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R1,principal,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R1,principal,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R1,principal,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R1,principal,V4_serie,S_sum,canonico,0.05,2,2,1,0.09722222222222222,0.0948611111111111
+,,,,,todas,,R1,principal,V4_serie,S_sum,canonico,0.01,2,2,0,0.013888888888888888,1.0
+,,,,,todas,,R1,principal,V4_serie,S_sum,invertido,0.05,2,2,0,0.09722222222222222,1.0
+,,,,,todas,,R1,principal,V4_serie,S_sum,invertido,0.01,2,2,0,0.013888888888888888,1.0
+,,,,,costa,,R1,principal,todas,S_tam,canonico,0.05,51,51,1,0.7499999999999999,0.5351784797894269
+,,,,,costa,,R1,principal,todas,S_tam,canonico,0.01,51,51,0,0.011111111111111112,1.0
+,,,,,costa,,R1,principal,todas,S_tam,invertido,0.05,51,51,1,0.7499999999999999,0.5351784797894269
+,,,,,costa,,R1,principal,todas,S_tam,invertido,0.01,51,51,0,0.011111111111111112,1.0
+,,,,,costa,,R1,principal,todas,S_sum,canonico,0.05,51,44,4,1.8791666666666682,0.11714639869260816
+,,,,,costa,,R1,principal,todas,S_sum,canonico,0.01,51,44,2,0.19999999999999998,0.016996844550265153
+,,,,,costa,,R1,principal,todas,S_sum,invertido,0.05,51,44,0,1.8791666666666682,1.0
+,,,,,costa,,R1,principal,todas,S_sum,invertido,0.01,51,44,0,0.19999999999999998,1.0
+,,,,,costa,,R1,principal,V1_2+4,S_tam,canonico,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R1,principal,V1_2+4,S_tam,canonico,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R1,principal,V1_2+4,S_tam,invertido,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R1,principal,V1_2+4,S_tam,invertido,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R1,principal,V1_2+4,S_sum,canonico,0.05,14,11,0,0.5166666666666666,1.0
+,,,,,costa,,R1,principal,V1_2+4,S_sum,canonico,0.01,14,11,0,0.05,1.0
+,,,,,costa,,R1,principal,V1_2+4,S_sum,invertido,0.05,14,11,0,0.5166666666666666,1.0
+,,,,,costa,,R1,principal,V1_2+4,S_sum,invertido,0.01,14,11,0,0.05,1.0
+,,,,,costa,,R1,principal,V2_espacio,S_tam,canonico,0.05,26,26,0,0.4333333333333333,1.0
+,,,,,costa,,R1,principal,V2_espacio,S_tam,canonico,0.01,26,26,0,0.011111111111111112,1.0
+,,,,,costa,,R1,principal,V2_espacio,S_tam,invertido,0.05,26,26,0,0.4333333333333333,1.0
+,,,,,costa,,R1,principal,V2_espacio,S_tam,invertido,0.01,26,26,0,0.011111111111111112,1.0
+,,,,,costa,,R1,principal,V2_espacio,S_sum,canonico,0.05,26,23,3,0.9930555555555558,0.07458211612516284
+,,,,,costa,,R1,principal,V2_espacio,S_sum,canonico,0.01,26,23,2,0.1222222222222222,0.006487458994660797
+,,,,,costa,,R1,principal,V2_espacio,S_sum,invertido,0.05,26,23,0,0.9930555555555558,1.0
+,,,,,costa,,R1,principal,V2_espacio,S_sum,invertido,0.01,26,23,0,0.1222222222222222,1.0
+,,,,,costa,,R1,principal,V3_alterna,S_tam,canonico,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R1,principal,V3_alterna,S_tam,canonico,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R1,principal,V3_alterna,S_tam,invertido,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R1,principal,V3_alterna,S_tam,invertido,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R1,principal,V3_alterna,S_sum,canonico,0.05,11,9,0,0.32222222222222224,1.0
+,,,,,costa,,R1,principal,V3_alterna,S_sum,canonico,0.01,11,9,0,0.019444444444444445,1.0
+,,,,,costa,,R1,principal,V3_alterna,S_sum,invertido,0.05,11,9,0,0.32222222222222224,1.0
+,,,,,costa,,R1,principal,V3_alterna,S_sum,invertido,0.01,11,9,0,0.019444444444444445,1.0
+,,,,,costa,,R1,principal,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R1,principal,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R1,principal,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R1,principal,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R1,principal,V4_serie,S_sum,canonico,0.05,2,2,1,0.09722222222222222,0.0948611111111111
+,,,,,costa,,R1,principal,V4_serie,S_sum,canonico,0.01,2,2,0,0.013888888888888888,1.0
+,,,,,costa,,R1,principal,V4_serie,S_sum,invertido,0.05,2,2,0,0.09722222222222222,1.0
+,,,,,costa,,R1,principal,V4_serie,S_sum,invertido,0.01,2,2,0,0.013888888888888888,1.0
+,,,,,desconocida,,R1,principal,todas,S_tam,canonico,0.05,46,46,1,0.8444444444444442,0.5779613821508967
+,,,,,desconocida,,R1,principal,todas,S_tam,canonico,0.01,46,46,0,0.022222222222222223,1.0
+,,,,,desconocida,,R1,principal,todas,S_tam,invertido,0.05,46,46,1,0.8444444444444442,0.5779613821508967
+,,,,,desconocida,,R1,principal,todas,S_tam,invertido,0.01,46,46,0,0.022222222222222223,1.0
+,,,,,desconocida,,R1,principal,todas,S_sum,canonico,0.05,46,40,1,1.6333333333333342,0.8124280694999704
+,,,,,desconocida,,R1,principal,todas,S_sum,canonico,0.01,46,40,0,0.19305555555555556,1.0
+,,,,,desconocida,,R1,principal,todas,S_sum,invertido,0.05,46,40,1,1.6333333333333342,0.8124280694999704
+,,,,,desconocida,,R1,principal,todas,S_sum,invertido,0.01,46,40,1,0.19305555555555556,0.17619444409408652
+,,,,,desconocida,,R1,principal,V1_2+4,S_tam,canonico,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R1,principal,V1_2+4,S_tam,canonico,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R1,principal,V1_2+4,S_tam,invertido,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R1,principal,V1_2+4,S_tam,invertido,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R1,principal,V1_2+4,S_sum,canonico,0.05,15,14,1,0.525,0.4157876451009656
+,,,,,desconocida,,R1,principal,V1_2+4,S_sum,canonico,0.01,15,14,0,0.06666666666666667,1.0
+,,,,,desconocida,,R1,principal,V1_2+4,S_sum,invertido,0.05,15,14,0,0.525,1.0
+,,,,,desconocida,,R1,principal,V1_2+4,S_sum,invertido,0.01,15,14,0,0.06666666666666667,1.0
+,,,,,desconocida,,R1,principal,V2_espacio,S_tam,canonico,0.05,25,25,1,0.561111111111111,0.4367627303510634
+,,,,,desconocida,,R1,principal,V2_espacio,S_tam,canonico,0.01,25,25,0,0.022222222222222223,1.0
+,,,,,desconocida,,R1,principal,V2_espacio,S_tam,invertido,0.05,25,25,1,0.561111111111111,0.4367627303510634
+,,,,,desconocida,,R1,principal,V2_espacio,S_tam,invertido,0.01,25,25,0,0.022222222222222223,1.0
+,,,,,desconocida,,R1,principal,V2_espacio,S_sum,canonico,0.05,25,20,0,0.813888888888889,1.0
+,,,,,desconocida,,R1,principal,V2_espacio,S_sum,canonico,0.01,25,20,0,0.09861111111111108,1.0
+,,,,,desconocida,,R1,principal,V2_espacio,S_sum,invertido,0.05,25,20,0,0.813888888888889,1.0
+,,,,,desconocida,,R1,principal,V2_espacio,S_sum,invertido,0.01,25,20,0,0.09861111111111108,1.0
+,,,,,desconocida,,R1,principal,V3_alterna,S_tam,canonico,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R1,principal,V3_alterna,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R1,principal,V3_alterna,S_tam,invertido,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R1,principal,V3_alterna,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R1,principal,V3_alterna,S_sum,canonico,0.05,9,8,0,0.3611111111111111,1.0
+,,,,,desconocida,,R1,principal,V3_alterna,S_sum,canonico,0.01,9,8,0,0.03333333333333333,1.0
+,,,,,desconocida,,R1,principal,V3_alterna,S_sum,invertido,0.05,9,8,1,0.3611111111111111,0.30928587906828703
+,,,,,desconocida,,R1,principal,V3_alterna,S_sum,invertido,0.01,9,8,1,0.03333333333333333,0.03290392715656436
+,,,,,desconocida,,R1,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R1,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R1,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R1,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,desconocida,,R1,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R1,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R1,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R1,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,todas,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,todas,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,todas,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,todas,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,todas,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,todas,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,todas,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,todas,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V1_2+4,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V1_2+4,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V1_2+4,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V1_2+4,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V1_2+4,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V1_2+4,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V1_2+4,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V1_2+4,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V2_espacio,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V2_espacio,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V2_espacio,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V2_espacio,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V2_espacio,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V2_espacio,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V2_espacio,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V2_espacio,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V3_alterna,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V3_alterna,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V3_alterna,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V3_alterna,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V3_alterna,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V3_alterna,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V3_alterna,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V3_alterna,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R1,principal,todas,S_tam,canonico,0.05,9,9,0,0.2,1.0
+,,,,,sierra,,R1,principal,todas,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,sierra,,R1,principal,todas,S_tam,invertido,0.05,9,9,0,0.2,1.0
+,,,,,sierra,,R1,principal,todas,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,sierra,,R1,principal,todas,S_sum,canonico,0.05,9,9,2,0.39305555555555555,0.055461849440586415
+,,,,,sierra,,R1,principal,todas,S_sum,canonico,0.01,9,9,0,0.0375,1.0
+,,,,,sierra,,R1,principal,todas,S_sum,invertido,0.05,9,9,1,0.39305555555555555,0.331724332149402
+,,,,,sierra,,R1,principal,todas,S_sum,invertido,0.01,9,9,0,0.0375,1.0
+,,,,,sierra,,R1,principal,V1_2+4,S_tam,canonico,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R1,principal,V1_2+4,S_tam,canonico,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R1,principal,V1_2+4,S_tam,invertido,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R1,principal,V1_2+4,S_tam,invertido,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R1,principal,V1_2+4,S_sum,canonico,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R1,principal,V1_2+4,S_sum,canonico,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R1,principal,V1_2+4,S_sum,invertido,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R1,principal,V1_2+4,S_sum,invertido,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R1,principal,V2_espacio,S_tam,canonico,0.05,6,6,0,0.11666666666666667,1.0
+,,,,,sierra,,R1,principal,V2_espacio,S_tam,canonico,0.01,6,6,0,0.0,1.0
+,,,,,sierra,,R1,principal,V2_espacio,S_tam,invertido,0.05,6,6,0,0.11666666666666667,1.0
+,,,,,sierra,,R1,principal,V2_espacio,S_tam,invertido,0.01,6,6,0,0.0,1.0
+,,,,,sierra,,R1,principal,V2_espacio,S_sum,canonico,0.05,6,6,2,0.24444444444444446,0.021639861111111113
+,,,,,sierra,,R1,principal,V2_espacio,S_sum,canonico,0.01,6,6,0,0.027777777777777776,1.0
+,,,,,sierra,,R1,principal,V2_espacio,S_sum,invertido,0.05,6,6,1,0.24444444444444446,0.22169402777777777
+,,,,,sierra,,R1,principal,V2_espacio,S_sum,invertido,0.01,6,6,0,0.027777777777777776,1.0
+,,,,,sierra,,R1,principal,V3_alterna,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R1,principal,V3_alterna,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R1,principal,V3_alterna,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R1,principal,V3_alterna,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R1,principal,V3_alterna,S_sum,canonico,0.05,2,2,0,0.1,1.0
+,,,,,sierra,,R1,principal,V3_alterna,S_sum,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R1,principal,V3_alterna,S_sum,invertido,0.05,2,2,0,0.1,1.0
+,,,,,sierra,,R1,principal,V3_alterna,S_sum,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R1,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R1,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R1,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R1,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R1,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R1,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R1,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R1,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,principal,todas,S_tam,canonico,0.05,14,14,0,0.25,1.0
+,,,,,valle medio (Cañete),,R1,principal,todas,S_tam,canonico,0.01,14,14,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R1,principal,todas,S_tam,invertido,0.05,14,14,1,0.25,0.22576655902777776
+,,,,,valle medio (Cañete),,R1,principal,todas,S_tam,invertido,0.01,14,14,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R1,principal,todas,S_sum,canonico,0.05,14,13,0,0.4083333333333333,1.0
+,,,,,valle medio (Cañete),,R1,principal,todas,S_sum,canonico,0.01,14,13,0,0.05277777777777777,1.0
+,,,,,valle medio (Cañete),,R1,principal,todas,S_sum,invertido,0.05,14,13,1,0.4083333333333333,0.34191408972276466
+,,,,,valle medio (Cañete),,R1,principal,todas,S_sum,invertido,0.01,14,13,0,0.05277777777777777,1.0
+,,,,,valle medio (Cañete),,R1,principal,V1_2+4,S_tam,canonico,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R1,principal,V1_2+4,S_tam,canonico,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R1,principal,V1_2+4,S_tam,invertido,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R1,principal,V1_2+4,S_tam,invertido,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R1,principal,V1_2+4,S_sum,canonico,0.05,5,5,0,0.06666666666666667,1.0
+,,,,,valle medio (Cañete),,R1,principal,V1_2+4,S_sum,canonico,0.01,5,5,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R1,principal,V1_2+4,S_sum,invertido,0.05,5,5,0,0.06666666666666667,1.0
+,,,,,valle medio (Cañete),,R1,principal,V1_2+4,S_sum,invertido,0.01,5,5,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R1,principal,V2_espacio,S_tam,canonico,0.05,6,6,0,0.1,1.0
+,,,,,valle medio (Cañete),,R1,principal,V2_espacio,S_tam,canonico,0.01,6,6,0,0.0,1.0
+,,,,,valle medio (Cañete),,R1,principal,V2_espacio,S_tam,invertido,0.05,6,6,1,0.1,0.09697222222222222
+,,,,,valle medio (Cañete),,R1,principal,V2_espacio,S_tam,invertido,0.01,6,6,0,0.0,1.0
+,,,,,valle medio (Cañete),,R1,principal,V2_espacio,S_sum,canonico,0.05,6,5,0,0.2416666666666667,1.0
+,,,,,valle medio (Cañete),,R1,principal,V2_espacio,S_sum,canonico,0.01,6,5,0,0.03611111111111111,1.0
+,,,,,valle medio (Cañete),,R1,principal,V2_espacio,S_sum,invertido,0.05,6,5,1,0.2416666666666667,0.21943151041666667
+,,,,,valle medio (Cañete),,R1,principal,V2_espacio,S_sum,invertido,0.01,6,5,0,0.03611111111111111,1.0
+,,,,,valle medio (Cañete),,R1,principal,V3_alterna,S_tam,canonico,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R1,principal,V3_alterna,S_tam,canonico,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R1,principal,V3_alterna,S_tam,invertido,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R1,principal,V3_alterna,S_tam,invertido,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R1,principal,V3_alterna,S_sum,canonico,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R1,principal,V3_alterna,S_sum,canonico,0.01,4,4,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R1,principal,V3_alterna,S_sum,invertido,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R1,principal,V3_alterna,S_sum,invertido,0.01,4,4,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R1,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,todas,,R2,principal,todas,S_tam,canonico,0.05,120,120,2,2.0444444444444456,0.6118544255320993
+,,,,,todas,,R2,principal,todas,S_tam,canonico,0.01,120,120,0,0.03888888888888889,1.0
+,,,,,todas,,R2,principal,todas,S_tam,invertido,0.05,120,120,3,2.0444444444444456,0.33556564024744995
+,,,,,todas,,R2,principal,todas,S_tam,invertido,0.01,120,120,0,0.03888888888888889,1.0
+,,,,,todas,,R2,principal,todas,S_sum,canonico,0.05,120,50,5,2.0444444444444456,0.052369656913723306
+,,,,,todas,,R2,principal,todas,S_sum,canonico,0.01,120,50,2,0.2069444444444444,0.01812054587873632
+,,,,,todas,,R2,principal,todas,S_sum,invertido,0.05,120,50,1,2.0444444444444456,0.876737043868739
+,,,,,todas,,R2,principal,todas,S_sum,invertido,0.01,120,50,0,0.2069444444444444,1.0
+,,,,,todas,,R2,principal,V1_2+4,S_tam,canonico,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R2,principal,V1_2+4,S_tam,canonico,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R2,principal,V1_2+4,S_tam,invertido,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R2,principal,V1_2+4,S_tam,invertido,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R2,principal,V1_2+4,S_sum,canonico,0.05,35,16,1,0.6763888888888889,0.49964179975012835
+,,,,,todas,,R2,principal,V1_2+4,S_sum,canonico,0.01,35,16,0,0.07916666666666666,1.0
+,,,,,todas,,R2,principal,V1_2+4,S_sum,invertido,0.05,35,16,0,0.6763888888888889,1.0
+,,,,,todas,,R2,principal,V1_2+4,S_sum,invertido,0.01,35,16,0,0.07916666666666666,1.0
+,,,,,todas,,R2,principal,V2_espacio,S_tam,canonico,0.05,63,63,1,1.2111111111111115,0.7099978077890207
+,,,,,todas,,R2,principal,V2_espacio,S_tam,canonico,0.01,63,63,0,0.03333333333333333,1.0
+,,,,,todas,,R2,principal,V2_espacio,S_tam,invertido,0.05,63,63,2,1.2111111111111115,0.3430145426437318
+,,,,,todas,,R2,principal,V2_espacio,S_tam,invertido,0.01,63,63,0,0.03333333333333333,1.0
+,,,,,todas,,R2,principal,V2_espacio,S_sum,canonico,0.05,63,22,4,0.8958333333333336,0.010893040165224337
+,,,,,todas,,R2,principal,V2_espacio,S_sum,canonico,0.01,63,22,2,0.10277777777777777,0.004589022919723285
+,,,,,todas,,R2,principal,V2_espacio,S_sum,invertido,0.05,63,22,1,0.8958333333333336,0.6003335496034431
+,,,,,todas,,R2,principal,V2_espacio,S_sum,invertido,0.01,63,22,0,0.10277777777777777,1.0
+,,,,,todas,,R2,principal,V3_alterna,S_tam,canonico,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R2,principal,V3_alterna,S_tam,canonico,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R2,principal,V3_alterna,S_tam,invertido,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R2,principal,V3_alterna,S_tam,invertido,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R2,principal,V3_alterna,S_sum,canonico,0.05,26,13,0,0.5222222222222223,1.0
+,,,,,todas,,R2,principal,V3_alterna,S_sum,canonico,0.01,26,13,0,0.030555555555555558,1.0
+,,,,,todas,,R2,principal,V3_alterna,S_sum,invertido,0.05,26,13,0,0.5222222222222223,1.0
+,,,,,todas,,R2,principal,V3_alterna,S_sum,invertido,0.01,26,13,0,0.030555555555555558,1.0
+,,,,,todas,,R2,principal,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R2,principal,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R2,principal,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R2,principal,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R2,principal,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,todas,,R2,principal,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,todas,,R2,principal,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,todas,,R2,principal,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,costa,,R2,principal,todas,S_tam,canonico,0.05,51,51,1,0.7499999999999999,0.5351784797894269
+,,,,,costa,,R2,principal,todas,S_tam,canonico,0.01,51,51,0,0.011111111111111112,1.0
+,,,,,costa,,R2,principal,todas,S_tam,invertido,0.05,51,51,1,0.7499999999999999,0.5351784797894269
+,,,,,costa,,R2,principal,todas,S_tam,invertido,0.01,51,51,0,0.011111111111111112,1.0
+,,,,,costa,,R2,principal,todas,S_sum,canonico,0.05,51,27,3,1.0625000000000002,0.08780333268844359
+,,,,,costa,,R2,principal,todas,S_sum,canonico,0.01,51,27,2,0.09166666666666665,0.0036510582242199503
+,,,,,costa,,R2,principal,todas,S_sum,invertido,0.05,51,27,0,1.0625000000000002,1.0
+,,,,,costa,,R2,principal,todas,S_sum,invertido,0.01,51,27,0,0.09166666666666665,1.0
+,,,,,costa,,R2,principal,V1_2+4,S_tam,canonico,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R2,principal,V1_2+4,S_tam,canonico,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R2,principal,V1_2+4,S_tam,invertido,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R2,principal,V1_2+4,S_tam,invertido,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R2,principal,V1_2+4,S_sum,canonico,0.05,14,7,0,0.3194444444444444,1.0
+,,,,,costa,,R2,principal,V1_2+4,S_sum,canonico,0.01,14,7,0,0.030555555555555558,1.0
+,,,,,costa,,R2,principal,V1_2+4,S_sum,invertido,0.05,14,7,0,0.3194444444444444,1.0
+,,,,,costa,,R2,principal,V1_2+4,S_sum,invertido,0.01,14,7,0,0.030555555555555558,1.0
+,,,,,costa,,R2,principal,V2_espacio,S_tam,canonico,0.05,26,26,0,0.4333333333333333,1.0
+,,,,,costa,,R2,principal,V2_espacio,S_tam,canonico,0.01,26,26,0,0.011111111111111112,1.0
+,,,,,costa,,R2,principal,V2_espacio,S_tam,invertido,0.05,26,26,0,0.4333333333333333,1.0
+,,,,,costa,,R2,principal,V2_espacio,S_tam,invertido,0.01,26,26,0,0.011111111111111112,1.0
+,,,,,costa,,R2,principal,V2_espacio,S_sum,canonico,0.05,26,13,3,0.5208333333333334,0.013295622615998875
+,,,,,costa,,R2,principal,V2_espacio,S_sum,canonico,0.01,26,13,2,0.05277777777777777,0.0011572283559334482
+,,,,,costa,,R2,principal,V2_espacio,S_sum,invertido,0.05,26,13,0,0.5208333333333334,1.0
+,,,,,costa,,R2,principal,V2_espacio,S_sum,invertido,0.01,26,13,0,0.05277777777777777,1.0
+,,,,,costa,,R2,principal,V3_alterna,S_tam,canonico,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R2,principal,V3_alterna,S_tam,canonico,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R2,principal,V3_alterna,S_tam,invertido,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R2,principal,V3_alterna,S_tam,invertido,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R2,principal,V3_alterna,S_sum,canonico,0.05,11,8,0,0.27222222222222225,1.0
+,,,,,costa,,R2,principal,V3_alterna,S_sum,canonico,0.01,11,8,0,0.013888888888888888,1.0
+,,,,,costa,,R2,principal,V3_alterna,S_sum,invertido,0.05,11,8,0,0.27222222222222225,1.0
+,,,,,costa,,R2,principal,V3_alterna,S_sum,invertido,0.01,11,8,0,0.013888888888888888,1.0
+,,,,,costa,,R2,principal,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R2,principal,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R2,principal,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R2,principal,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R2,principal,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,costa,,R2,principal,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,costa,,R2,principal,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,costa,,R2,principal,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,desconocida,,R2,principal,todas,S_tam,canonico,0.05,46,46,1,0.8444444444444442,0.5779613821508967
+,,,,,desconocida,,R2,principal,todas,S_tam,canonico,0.01,46,46,0,0.022222222222222223,1.0
+,,,,,desconocida,,R2,principal,todas,S_tam,invertido,0.05,46,46,1,0.8444444444444442,0.5779613821508967
+,,,,,desconocida,,R2,principal,todas,S_tam,invertido,0.01,46,46,0,0.022222222222222223,1.0
+,,,,,desconocida,,R2,principal,todas,S_sum,canonico,0.05,46,16,1,0.6833333333333335,0.5032728645798673
+,,,,,desconocida,,R2,principal,todas,S_sum,canonico,0.01,46,16,0,0.09166666666666666,1.0
+,,,,,desconocida,,R2,principal,todas,S_sum,invertido,0.05,46,16,0,0.6833333333333335,1.0
+,,,,,desconocida,,R2,principal,todas,S_sum,invertido,0.01,46,16,0,0.09166666666666666,1.0
+,,,,,desconocida,,R2,principal,V1_2+4,S_tam,canonico,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R2,principal,V1_2+4,S_tam,canonico,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R2,principal,V1_2+4,S_tam,invertido,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R2,principal,V1_2+4,S_tam,invertido,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R2,principal,V1_2+4,S_sum,canonico,0.05,15,8,1,0.3083333333333333,0.2705835477390665
+,,,,,desconocida,,R2,principal,V1_2+4,S_sum,canonico,0.01,15,8,0,0.03888888888888889,1.0
+,,,,,desconocida,,R2,principal,V1_2+4,S_sum,invertido,0.05,15,8,0,0.3083333333333333,1.0
+,,,,,desconocida,,R2,principal,V1_2+4,S_sum,invertido,0.01,15,8,0,0.03888888888888889,1.0
+,,,,,desconocida,,R2,principal,V2_espacio,S_tam,canonico,0.05,25,25,1,0.561111111111111,0.4367627303510634
+,,,,,desconocida,,R2,principal,V2_espacio,S_tam,canonico,0.01,25,25,0,0.022222222222222223,1.0
+,,,,,desconocida,,R2,principal,V2_espacio,S_tam,invertido,0.05,25,25,1,0.561111111111111,0.4367627303510634
+,,,,,desconocida,,R2,principal,V2_espacio,S_tam,invertido,0.01,25,25,0,0.022222222222222223,1.0
+,,,,,desconocida,,R2,principal,V2_espacio,S_sum,canonico,0.05,25,6,0,0.27499999999999997,1.0
+,,,,,desconocida,,R2,principal,V2_espacio,S_sum,canonico,0.01,25,6,0,0.03611111111111111,1.0
+,,,,,desconocida,,R2,principal,V2_espacio,S_sum,invertido,0.05,25,6,0,0.27499999999999997,1.0
+,,,,,desconocida,,R2,principal,V2_espacio,S_sum,invertido,0.01,25,6,0,0.03611111111111111,1.0
+,,,,,desconocida,,R2,principal,V3_alterna,S_tam,canonico,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R2,principal,V3_alterna,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R2,principal,V3_alterna,S_tam,invertido,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R2,principal,V3_alterna,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R2,principal,V3_alterna,S_sum,canonico,0.05,9,2,0,0.1,1.0
+,,,,,desconocida,,R2,principal,V3_alterna,S_sum,canonico,0.01,9,2,0,0.016666666666666666,1.0
+,,,,,desconocida,,R2,principal,V3_alterna,S_sum,invertido,0.05,9,2,0,0.1,1.0
+,,,,,desconocida,,R2,principal,V3_alterna,S_sum,invertido,0.01,9,2,0,0.016666666666666666,1.0
+,,,,,desconocida,,R2,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R2,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R2,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R2,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,desconocida,,R2,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R2,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R2,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R2,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,todas,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,todas,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,todas,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,todas,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,todas,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,todas,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,todas,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,todas,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V1_2+4,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V1_2+4,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V1_2+4,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V1_2+4,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V1_2+4,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V1_2+4,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V1_2+4,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V1_2+4,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V2_espacio,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V2_espacio,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V2_espacio,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V2_espacio,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V2_espacio,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V2_espacio,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V2_espacio,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V2_espacio,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V3_alterna,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V3_alterna,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V3_alterna,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V3_alterna,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V3_alterna,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V3_alterna,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V3_alterna,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V3_alterna,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R2,principal,todas,S_tam,canonico,0.05,9,9,0,0.2,1.0
+,,,,,sierra,,R2,principal,todas,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,sierra,,R2,principal,todas,S_tam,invertido,0.05,9,9,0,0.2,1.0
+,,,,,sierra,,R2,principal,todas,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,sierra,,R2,principal,todas,S_sum,canonico,0.05,9,6,1,0.24861111111111112,0.22508780381944443
+,,,,,sierra,,R2,principal,todas,S_sum,canonico,0.01,9,6,0,0.02361111111111111,1.0
+,,,,,sierra,,R2,principal,todas,S_sum,invertido,0.05,9,6,1,0.24861111111111112,0.22508780381944443
+,,,,,sierra,,R2,principal,todas,S_sum,invertido,0.01,9,6,0,0.02361111111111111,1.0
+,,,,,sierra,,R2,principal,V1_2+4,S_tam,canonico,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R2,principal,V1_2+4,S_tam,canonico,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R2,principal,V1_2+4,S_tam,invertido,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R2,principal,V1_2+4,S_tam,invertido,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R2,principal,V1_2+4,S_sum,canonico,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R2,principal,V1_2+4,S_sum,canonico,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R2,principal,V1_2+4,S_sum,invertido,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R2,principal,V1_2+4,S_sum,invertido,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R2,principal,V2_espacio,S_tam,canonico,0.05,6,6,0,0.11666666666666667,1.0
+,,,,,sierra,,R2,principal,V2_espacio,S_tam,canonico,0.01,6,6,0,0.0,1.0
+,,,,,sierra,,R2,principal,V2_espacio,S_tam,invertido,0.05,6,6,0,0.11666666666666667,1.0
+,,,,,sierra,,R2,principal,V2_espacio,S_tam,invertido,0.01,6,6,0,0.0,1.0
+,,,,,sierra,,R2,principal,V2_espacio,S_sum,canonico,0.05,6,3,1,0.1,0.0975
+,,,,,sierra,,R2,principal,V2_espacio,S_sum,canonico,0.01,6,3,0,0.013888888888888888,1.0
+,,,,,sierra,,R2,principal,V2_espacio,S_sum,invertido,0.05,6,3,1,0.1,0.0975
+,,,,,sierra,,R2,principal,V2_espacio,S_sum,invertido,0.01,6,3,0,0.013888888888888888,1.0
+,,,,,sierra,,R2,principal,V3_alterna,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R2,principal,V3_alterna,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R2,principal,V3_alterna,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R2,principal,V3_alterna,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R2,principal,V3_alterna,S_sum,canonico,0.05,2,2,0,0.1,1.0
+,,,,,sierra,,R2,principal,V3_alterna,S_sum,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R2,principal,V3_alterna,S_sum,invertido,0.05,2,2,0,0.1,1.0
+,,,,,sierra,,R2,principal,V3_alterna,S_sum,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R2,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R2,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R2,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R2,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R2,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R2,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R2,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R2,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,todas,S_tam,canonico,0.05,14,14,0,0.25,1.0
+,,,,,valle medio (Cañete),,R2,principal,todas,S_tam,canonico,0.01,14,14,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R2,principal,todas,S_tam,invertido,0.05,14,14,1,0.25,0.22576655902777776
+,,,,,valle medio (Cañete),,R2,principal,todas,S_tam,invertido,0.01,14,14,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R2,principal,todas,S_sum,canonico,0.05,14,1,0,0.05,1.0
+,,,,,valle medio (Cañete),,R2,principal,todas,S_sum,canonico,0.01,14,1,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,principal,todas,S_sum,invertido,0.05,14,1,0,0.05,1.0
+,,,,,valle medio (Cañete),,R2,principal,todas,S_sum,invertido,0.01,14,1,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,principal,V1_2+4,S_tam,canonico,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R2,principal,V1_2+4,S_tam,canonico,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R2,principal,V1_2+4,S_tam,invertido,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R2,principal,V1_2+4,S_tam,invertido,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R2,principal,V1_2+4,S_sum,canonico,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V1_2+4,S_sum,canonico,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V1_2+4,S_sum,invertido,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V1_2+4,S_sum,invertido,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V2_espacio,S_tam,canonico,0.05,6,6,0,0.1,1.0
+,,,,,valle medio (Cañete),,R2,principal,V2_espacio,S_tam,canonico,0.01,6,6,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,principal,V2_espacio,S_tam,invertido,0.05,6,6,1,0.1,0.09697222222222222
+,,,,,valle medio (Cañete),,R2,principal,V2_espacio,S_tam,invertido,0.01,6,6,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,principal,V2_espacio,S_sum,canonico,0.05,6,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V2_espacio,S_sum,canonico,0.01,6,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V2_espacio,S_sum,invertido,0.05,6,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V2_espacio,S_sum,invertido,0.01,6,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V3_alterna,S_tam,canonico,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R2,principal,V3_alterna,S_tam,canonico,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,principal,V3_alterna,S_tam,invertido,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R2,principal,V3_alterna,S_tam,invertido,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,principal,V3_alterna,S_sum,canonico,0.05,4,1,0,0.05,1.0
+,,,,,valle medio (Cañete),,R2,principal,V3_alterna,S_sum,canonico,0.01,4,1,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,principal,V3_alterna,S_sum,invertido,0.05,4,1,0,0.05,1.0
+,,,,,valle medio (Cañete),,R2,principal,V3_alterna,S_sum,invertido,0.01,4,1,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,todas,,R3,principal,todas,S_tam,canonico,0.05,120,120,2,2.0444444444444456,0.6118544255320993
+,,,,,todas,,R3,principal,todas,S_tam,canonico,0.01,120,120,0,0.03888888888888889,1.0
+,,,,,todas,,R3,principal,todas,S_tam,invertido,0.05,120,120,3,2.0444444444444456,0.33556564024744995
+,,,,,todas,,R3,principal,todas,S_tam,invertido,0.01,120,120,0,0.03888888888888889,1.0
+,,,,,todas,,R3,principal,todas,S_sum,canonico,0.05,120,27,3,1.1125000000000003,0.09778932207424751
+,,,,,todas,,R3,principal,todas,S_sum,canonico,0.01,120,27,1,0.09722222222222221,0.09301524051813001
+,,,,,todas,,R3,principal,todas,S_sum,invertido,0.05,120,27,0,1.1125000000000003,1.0
+,,,,,todas,,R3,principal,todas,S_sum,invertido,0.01,120,27,0,0.09722222222222221,1.0
+,,,,,todas,,R3,principal,V1_2+4,S_tam,canonico,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R3,principal,V1_2+4,S_tam,canonico,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R3,principal,V1_2+4,S_tam,invertido,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R3,principal,V1_2+4,S_tam,invertido,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R3,principal,V1_2+4,S_sum,canonico,0.05,35,8,1,0.35694444444444445,0.30604129194619517
+,,,,,todas,,R3,principal,V1_2+4,S_sum,canonico,0.01,35,8,0,0.049999999999999996,1.0
+,,,,,todas,,R3,principal,V1_2+4,S_sum,invertido,0.05,35,8,0,0.35694444444444445,1.0
+,,,,,todas,,R3,principal,V1_2+4,S_sum,invertido,0.01,35,8,0,0.049999999999999996,1.0
+,,,,,todas,,R3,principal,V2_espacio,S_tam,canonico,0.05,63,63,1,1.2111111111111115,0.7099978077890207
+,,,,,todas,,R3,principal,V2_espacio,S_tam,canonico,0.01,63,63,0,0.03333333333333333,1.0
+,,,,,todas,,R3,principal,V2_espacio,S_tam,invertido,0.05,63,63,2,1.2111111111111115,0.3430145426437318
+,,,,,todas,,R3,principal,V2_espacio,S_tam,invertido,0.01,63,63,0,0.03333333333333333,1.0
+,,,,,todas,,R3,principal,V2_espacio,S_sum,canonico,0.05,63,11,2,0.4333333333333333,0.06687477651686065
+,,,,,todas,,R3,principal,V2_espacio,S_sum,canonico,0.01,63,11,1,0.030555555555555558,0.03021196853923754
+,,,,,todas,,R3,principal,V2_espacio,S_sum,invertido,0.05,63,11,0,0.4333333333333333,1.0
+,,,,,todas,,R3,principal,V2_espacio,S_sum,invertido,0.01,63,11,0,0.030555555555555558,1.0
+,,,,,todas,,R3,principal,V3_alterna,S_tam,canonico,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R3,principal,V3_alterna,S_tam,canonico,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R3,principal,V3_alterna,S_tam,invertido,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R3,principal,V3_alterna,S_tam,invertido,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R3,principal,V3_alterna,S_sum,canonico,0.05,26,9,0,0.37222222222222223,1.0
+,,,,,todas,,R3,principal,V3_alterna,S_sum,canonico,0.01,26,9,0,0.02222222222222222,1.0
+,,,,,todas,,R3,principal,V3_alterna,S_sum,invertido,0.05,26,9,0,0.37222222222222223,1.0
+,,,,,todas,,R3,principal,V3_alterna,S_sum,invertido,0.01,26,9,0,0.02222222222222222,1.0
+,,,,,todas,,R3,principal,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R3,principal,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R3,principal,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R3,principal,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R3,principal,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,todas,,R3,principal,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,todas,,R3,principal,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,todas,,R3,principal,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,costa,,R3,principal,todas,S_tam,canonico,0.05,51,51,1,0.7499999999999999,0.5351784797894269
+,,,,,costa,,R3,principal,todas,S_tam,canonico,0.01,51,51,0,0.011111111111111112,1.0
+,,,,,costa,,R3,principal,todas,S_tam,invertido,0.05,51,51,1,0.7499999999999999,0.5351784797894269
+,,,,,costa,,R3,principal,todas,S_tam,invertido,0.01,51,51,0,0.011111111111111112,1.0
+,,,,,costa,,R3,principal,todas,S_sum,canonico,0.05,51,16,1,0.6583333333333332,0.49020543107745496
+,,,,,costa,,R3,principal,todas,S_sum,canonico,0.01,51,16,1,0.04583333333333333,0.0449701792260478
+,,,,,costa,,R3,principal,todas,S_sum,invertido,0.05,51,16,0,0.6583333333333332,1.0
+,,,,,costa,,R3,principal,todas,S_sum,invertido,0.01,51,16,0,0.04583333333333333,1.0
+,,,,,costa,,R3,principal,V1_2+4,S_tam,canonico,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R3,principal,V1_2+4,S_tam,canonico,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R3,principal,V1_2+4,S_tam,invertido,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R3,principal,V1_2+4,S_tam,invertido,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R3,principal,V1_2+4,S_sum,canonico,0.05,14,4,0,0.18055555555555555,1.0
+,,,,,costa,,R3,principal,V1_2+4,S_sum,canonico,0.01,14,4,0,0.022222222222222223,1.0
+,,,,,costa,,R3,principal,V1_2+4,S_sum,invertido,0.05,14,4,0,0.18055555555555555,1.0
+,,,,,costa,,R3,principal,V1_2+4,S_sum,invertido,0.01,14,4,0,0.022222222222222223,1.0
+,,,,,costa,,R3,principal,V2_espacio,S_tam,canonico,0.05,26,26,0,0.4333333333333333,1.0
+,,,,,costa,,R3,principal,V2_espacio,S_tam,canonico,0.01,26,26,0,0.011111111111111112,1.0
+,,,,,costa,,R3,principal,V2_espacio,S_tam,invertido,0.05,26,26,0,0.4333333333333333,1.0
+,,,,,costa,,R3,principal,V2_espacio,S_tam,invertido,0.01,26,26,0,0.011111111111111112,1.0
+,,,,,costa,,R3,principal,V2_espacio,S_sum,canonico,0.05,26,6,1,0.2555555555555556,0.23008320399305554
+,,,,,costa,,R3,principal,V2_espacio,S_sum,canonico,0.01,26,6,1,0.015277777777777777,0.015219907407407406
+,,,,,costa,,R3,principal,V2_espacio,S_sum,invertido,0.05,26,6,0,0.2555555555555556,1.0
+,,,,,costa,,R3,principal,V2_espacio,S_sum,invertido,0.01,26,6,0,0.015277777777777777,1.0
+,,,,,costa,,R3,principal,V3_alterna,S_tam,canonico,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R3,principal,V3_alterna,S_tam,canonico,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R3,principal,V3_alterna,S_tam,invertido,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R3,principal,V3_alterna,S_tam,invertido,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R3,principal,V3_alterna,S_sum,canonico,0.05,11,7,0,0.27222222222222225,1.0
+,,,,,costa,,R3,principal,V3_alterna,S_sum,canonico,0.01,11,7,0,0.013888888888888888,1.0
+,,,,,costa,,R3,principal,V3_alterna,S_sum,invertido,0.05,11,7,0,0.27222222222222225,1.0
+,,,,,costa,,R3,principal,V3_alterna,S_sum,invertido,0.01,11,7,0,0.013888888888888888,1.0
+,,,,,costa,,R3,principal,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R3,principal,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R3,principal,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R3,principal,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R3,principal,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,costa,,R3,principal,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,costa,,R3,principal,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,costa,,R3,principal,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,desconocida,,R3,principal,todas,S_tam,canonico,0.05,46,46,1,0.8444444444444442,0.5779613821508967
+,,,,,desconocida,,R3,principal,todas,S_tam,canonico,0.01,46,46,0,0.022222222222222223,1.0
+,,,,,desconocida,,R3,principal,todas,S_tam,invertido,0.05,46,46,1,0.8444444444444442,0.5779613821508967
+,,,,,desconocida,,R3,principal,todas,S_tam,invertido,0.01,46,46,0,0.022222222222222223,1.0
+,,,,,desconocida,,R3,principal,todas,S_sum,canonico,0.05,46,7,1,0.3055555555555555,0.2684569691610463
+,,,,,desconocida,,R3,principal,todas,S_sum,canonico,0.01,46,7,0,0.03611111111111111,1.0
+,,,,,desconocida,,R3,principal,todas,S_sum,invertido,0.05,46,7,0,0.3055555555555555,1.0
+,,,,,desconocida,,R3,principal,todas,S_sum,invertido,0.01,46,7,0,0.03611111111111111,1.0
+,,,,,desconocida,,R3,principal,V1_2+4,S_tam,canonico,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R3,principal,V1_2+4,S_tam,canonico,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R3,principal,V1_2+4,S_tam,invertido,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R3,principal,V1_2+4,S_tam,invertido,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R3,principal,V1_2+4,S_sum,canonico,0.05,15,3,1,0.12777777777777777,0.12247402263374484
+,,,,,desconocida,,R3,principal,V1_2+4,S_sum,canonico,0.01,15,3,0,0.018055555555555554,1.0
+,,,,,desconocida,,R3,principal,V1_2+4,S_sum,invertido,0.05,15,3,0,0.12777777777777777,1.0
+,,,,,desconocida,,R3,principal,V1_2+4,S_sum,invertido,0.01,15,3,0,0.018055555555555554,1.0
+,,,,,desconocida,,R3,principal,V2_espacio,S_tam,canonico,0.05,25,25,1,0.561111111111111,0.4367627303510634
+,,,,,desconocida,,R3,principal,V2_espacio,S_tam,canonico,0.01,25,25,0,0.022222222222222223,1.0
+,,,,,desconocida,,R3,principal,V2_espacio,S_tam,invertido,0.05,25,25,1,0.561111111111111,0.4367627303510634
+,,,,,desconocida,,R3,principal,V2_espacio,S_tam,invertido,0.01,25,25,0,0.022222222222222223,1.0
+,,,,,desconocida,,R3,principal,V2_espacio,S_sum,canonico,0.05,25,3,0,0.12777777777777777,1.0
+,,,,,desconocida,,R3,principal,V2_espacio,S_sum,canonico,0.01,25,3,0,0.009722222222222222,1.0
+,,,,,desconocida,,R3,principal,V2_espacio,S_sum,invertido,0.05,25,3,0,0.12777777777777777,1.0
+,,,,,desconocida,,R3,principal,V2_espacio,S_sum,invertido,0.01,25,3,0,0.009722222222222222,1.0
+,,,,,desconocida,,R3,principal,V3_alterna,S_tam,canonico,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R3,principal,V3_alterna,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R3,principal,V3_alterna,S_tam,invertido,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R3,principal,V3_alterna,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R3,principal,V3_alterna,S_sum,canonico,0.05,9,1,0,0.05,1.0
+,,,,,desconocida,,R3,principal,V3_alterna,S_sum,canonico,0.01,9,1,0,0.008333333333333333,1.0
+,,,,,desconocida,,R3,principal,V3_alterna,S_sum,invertido,0.05,9,1,0,0.05,1.0
+,,,,,desconocida,,R3,principal,V3_alterna,S_sum,invertido,0.01,9,1,0,0.008333333333333333,1.0
+,,,,,desconocida,,R3,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R3,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R3,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R3,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,desconocida,,R3,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R3,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R3,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R3,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,todas,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,todas,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,todas,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,todas,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,todas,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,todas,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,todas,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,todas,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V1_2+4,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V1_2+4,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V1_2+4,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V1_2+4,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V1_2+4,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V1_2+4,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V1_2+4,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V1_2+4,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V2_espacio,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V2_espacio,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V2_espacio,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V2_espacio,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V2_espacio,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V2_espacio,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V2_espacio,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V2_espacio,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V3_alterna,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V3_alterna,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V3_alterna,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V3_alterna,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V3_alterna,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V3_alterna,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V3_alterna,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V3_alterna,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R3,principal,todas,S_tam,canonico,0.05,9,9,0,0.2,1.0
+,,,,,sierra,,R3,principal,todas,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,sierra,,R3,principal,todas,S_tam,invertido,0.05,9,9,0,0.2,1.0
+,,,,,sierra,,R3,principal,todas,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,sierra,,R3,principal,todas,S_sum,canonico,0.05,9,4,1,0.14861111111111114,0.14137152777777778
+,,,,,sierra,,R3,principal,todas,S_sum,canonico,0.01,9,4,0,0.015277777777777779,1.0
+,,,,,sierra,,R3,principal,todas,S_sum,invertido,0.05,9,4,0,0.14861111111111114,1.0
+,,,,,sierra,,R3,principal,todas,S_sum,invertido,0.01,9,4,0,0.015277777777777779,1.0
+,,,,,sierra,,R3,principal,V1_2+4,S_tam,canonico,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R3,principal,V1_2+4,S_tam,canonico,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R3,principal,V1_2+4,S_tam,invertido,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R3,principal,V1_2+4,S_tam,invertido,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R3,principal,V1_2+4,S_sum,canonico,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R3,principal,V1_2+4,S_sum,canonico,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R3,principal,V1_2+4,S_sum,invertido,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R3,principal,V1_2+4,S_sum,invertido,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R3,principal,V2_espacio,S_tam,canonico,0.05,6,6,0,0.11666666666666667,1.0
+,,,,,sierra,,R3,principal,V2_espacio,S_tam,canonico,0.01,6,6,0,0.0,1.0
+,,,,,sierra,,R3,principal,V2_espacio,S_tam,invertido,0.05,6,6,0,0.11666666666666667,1.0
+,,,,,sierra,,R3,principal,V2_espacio,S_tam,invertido,0.01,6,6,0,0.0,1.0
+,,,,,sierra,,R3,principal,V2_espacio,S_sum,canonico,0.05,6,2,1,0.05,0.05
+,,,,,sierra,,R3,principal,V2_espacio,S_sum,canonico,0.01,6,2,0,0.005555555555555556,1.0
+,,,,,sierra,,R3,principal,V2_espacio,S_sum,invertido,0.05,6,2,0,0.05,1.0
+,,,,,sierra,,R3,principal,V2_espacio,S_sum,invertido,0.01,6,2,0,0.005555555555555556,1.0
+,,,,,sierra,,R3,principal,V3_alterna,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R3,principal,V3_alterna,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R3,principal,V3_alterna,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R3,principal,V3_alterna,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R3,principal,V3_alterna,S_sum,canonico,0.05,2,1,0,0.05,1.0
+,,,,,sierra,,R3,principal,V3_alterna,S_sum,canonico,0.01,2,1,0,0.0,1.0
+,,,,,sierra,,R3,principal,V3_alterna,S_sum,invertido,0.05,2,1,0,0.05,1.0
+,,,,,sierra,,R3,principal,V3_alterna,S_sum,invertido,0.01,2,1,0,0.0,1.0
+,,,,,sierra,,R3,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R3,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R3,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R3,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R3,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R3,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R3,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R3,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,todas,S_tam,canonico,0.05,14,14,0,0.25,1.0
+,,,,,valle medio (Cañete),,R3,principal,todas,S_tam,canonico,0.01,14,14,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R3,principal,todas,S_tam,invertido,0.05,14,14,1,0.25,0.22576655902777776
+,,,,,valle medio (Cañete),,R3,principal,todas,S_tam,invertido,0.01,14,14,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R3,principal,todas,S_sum,canonico,0.05,14,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,todas,S_sum,canonico,0.01,14,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,todas,S_sum,invertido,0.05,14,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,todas,S_sum,invertido,0.01,14,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V1_2+4,S_tam,canonico,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R3,principal,V1_2+4,S_tam,canonico,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R3,principal,V1_2+4,S_tam,invertido,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R3,principal,V1_2+4,S_tam,invertido,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R3,principal,V1_2+4,S_sum,canonico,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V1_2+4,S_sum,canonico,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V1_2+4,S_sum,invertido,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V1_2+4,S_sum,invertido,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V2_espacio,S_tam,canonico,0.05,6,6,0,0.1,1.0
+,,,,,valle medio (Cañete),,R3,principal,V2_espacio,S_tam,canonico,0.01,6,6,0,0.0,1.0
+,,,,,valle medio (Cañete),,R3,principal,V2_espacio,S_tam,invertido,0.05,6,6,1,0.1,0.09697222222222222
+,,,,,valle medio (Cañete),,R3,principal,V2_espacio,S_tam,invertido,0.01,6,6,0,0.0,1.0
+,,,,,valle medio (Cañete),,R3,principal,V2_espacio,S_sum,canonico,0.05,6,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V2_espacio,S_sum,canonico,0.01,6,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V2_espacio,S_sum,invertido,0.05,6,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V2_espacio,S_sum,invertido,0.01,6,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V3_alterna,S_tam,canonico,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R3,principal,V3_alterna,S_tam,canonico,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R3,principal,V3_alterna,S_tam,invertido,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R3,principal,V3_alterna,S_tam,invertido,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R3,principal,V3_alterna,S_sum,canonico,0.05,4,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V3_alterna,S_sum,canonico,0.01,4,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V3_alterna,S_sum,invertido,0.05,4,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V3_alterna,S_sum,invertido,0.01,4,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,principal,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,todas,,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.05,126,126,2,2.211111111111112,0.654431177468783
+,,,,,todas,,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.01,126,126,0,0.044444444444444446,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.05,126,126,3,2.211111111111112,0.38144873964296505
+,,,,,todas,,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.01,126,126,0,0.044444444444444446,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.05,126,30,4,1.2861111111111119,0.037700611279060055
+,,,,,todas,,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.01,126,30,1,0.14999999999999997,0.13979935300191346
+,,,,,todas,,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.05,126,30,1,1.2861111111111119,0.7321072425209801
+,,,,,todas,,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.01,126,30,0,0.14999999999999997,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,35,13,1,0.5458333333333334,0.42814087688976715
+,,,,,todas,,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,35,13,0,0.07083333333333333,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,35,13,0,0.5458333333333334,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,35,13,0,0.07083333333333333,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,69,69,1,1.3777777777777784,0.7553579554504521
+,,,,,todas,,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,69,69,0,0.03888888888888889,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,69,69,2,1.3777777777777784,0.4033025357245625
+,,,,,todas,,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,69,69,0,0.03888888888888889,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,69,13,3,0.5902777777777778,0.018933817899500858
+,,,,,todas,,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,69,13,1,0.05416666666666667,0.052906633252436594
+,,,,,todas,,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,69,13,1,0.5902777777777778,0.45361206280695426
+,,,,,todas,,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,69,13,0,0.05416666666666667,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,26,5,0,0.2,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,26,5,0,0.030555555555555558,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,26,5,0,0.2,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,26,5,0,0.030555555555555558,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,todas,,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,todas,,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,todas,,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,costa,,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.05,55,55,1,0.7666666666666666,0.5427895924010622
+,,,,,costa,,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.01,55,55,0,0.011111111111111112,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.05,55,55,1,0.7666666666666666,0.5427895924010622
+,,,,,costa,,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.01,55,55,0,0.011111111111111112,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.05,55,14,2,0.6027777777777777,0.11950327313303981
+,,,,,costa,,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.01,55,14,1,0.0625,0.060799077975332946
+,,,,,costa,,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.05,55,14,0,0.6027777777777777,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.01,55,14,0,0.0625,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,14,5,0,0.2222222222222222,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,14,5,0,0.022222222222222223,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,14,5,0,0.2222222222222222,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,14,5,0,0.022222222222222223,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,30,30,0,0.44999999999999996,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,30,30,0,0.011111111111111112,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,30,30,0,0.44999999999999996,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,30,30,0,0.011111111111111112,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,30,7,2,0.33055555555555555,0.03989321608796296
+,,,,,costa,,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,30,7,1,0.03194444444444445,0.03154189446675113
+,,,,,costa,,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,30,7,0,0.33055555555555555,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,30,7,0,0.03194444444444445,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,11,3,0,0.1,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,11,3,0,0.013888888888888888,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,11,3,0,0.1,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,11,3,0,0.013888888888888888,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,costa,,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,costa,,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,costa,,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,desconocida,,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.05,45,45,1,0.8333333333333331,0.573053956361954
+,,,,,desconocida,,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.01,45,45,0,0.022222222222222223,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.05,45,45,1,0.8333333333333331,0.573053956361954
+,,,,,desconocida,,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.01,45,45,0,0.022222222222222223,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.05,45,12,1,0.48611111111111105,0.39192737765750435
+,,,,,desconocida,,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.01,45,12,0,0.05555555555555555,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.05,45,12,0,0.48611111111111105,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.01,45,12,0,0.05555555555555555,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,15,7,1,0.27499999999999997,0.24543125628179294
+,,,,,desconocida,,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,15,7,0,0.03888888888888889,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,15,7,0,0.27499999999999997,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,15,7,0,0.03888888888888889,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,24,24,1,0.5499999999999999,0.4302134597737502
+,,,,,desconocida,,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,24,24,0,0.022222222222222223,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,24,24,1,0.5499999999999999,0.4302134597737502
+,,,,,desconocida,,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,24,24,0,0.022222222222222223,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,24,3,0,0.1111111111111111,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,24,3,0,0.0,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,24,3,0,0.1111111111111111,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,24,3,0,0.0,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,9,2,0,0.1,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,9,2,0,0.016666666666666666,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,9,2,0,0.1,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,9,2,0,0.016666666666666666,1.0
+,,,,,desconocida,,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,desconocida,,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.05,10,10,0,0.24444444444444446,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.01,10,10,0,0.0,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.05,10,10,0,0.24444444444444446,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.01,10,10,0,0.0,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.05,10,3,1,0.14861111111111114,0.14137152777777778
+,,,,,sierra,,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.01,10,3,0,0.02361111111111111,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.05,10,3,1,0.14861111111111114,0.14137152777777778
+,,,,,sierra,,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.01,10,3,0,0.02361111111111111,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,7,7,0,0.16111111111111112,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,7,7,0,0.0,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,7,7,0,0.16111111111111112,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,7,7,0,0.0,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,7,2,1,0.1,0.0975
+,,,,,sierra,,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,7,2,0,0.013888888888888888,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,7,2,1,0.1,0.0975
+,,,,,sierra,,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,7,2,0,0.013888888888888888,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,2,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,2,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,2,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,2,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.05,16,16,0,0.36666666666666664,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,todas,S_tam,canonico,0.01,16,16,0,0.011111111111111112,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.05,16,16,1,0.36666666666666664,0.3130974666493055
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,todas,S_tam,invertido,0.01,16,16,0,0.011111111111111112,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.05,16,1,0,0.04861111111111111,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,todas,S_sum,canonico,0.01,16,1,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.05,16,1,0,0.04861111111111111,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,todas,S_sum,invertido,0.01,16,1,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,8,8,0,0.21666666666666667,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,8,8,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,8,8,1,0.21666666666666667,0.19883069444444443
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,8,8,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,8,1,0,0.04861111111111111,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,8,1,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,8,1,0,0.04861111111111111,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,8,1,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,4,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,4,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,4,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,4,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R0,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,todas,,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.05,126,126,2,2.211111111111112,0.654431177468783
+,,,,,todas,,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.01,126,126,0,0.044444444444444446,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.05,126,126,3,2.211111111111112,0.38144873964296505
+,,,,,todas,,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.01,126,126,0,0.044444444444444446,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.05,126,116,11,4.874999999999992,0.009661464373453683
+,,,,,todas,,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.01,126,116,2,0.5555555555555555,0.10693078892845756
+,,,,,todas,,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.05,126,116,3,4.874999999999992,0.8707170299968325
+,,,,,todas,,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.01,126,116,1,0.5555555555555555,0.42750604111632795
+,,,,,todas,,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,35,31,1,1.156944444444445,0.6941820267137397
+,,,,,todas,,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,35,31,0,0.1347222222222222,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,35,31,0,1.156944444444445,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,35,31,0,0.1347222222222222,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,69,69,1,1.3777777777777784,0.7553579554504521
+,,,,,todas,,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,69,69,0,0.03888888888888889,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,69,69,2,1.3777777777777784,0.4033025357245625
+,,,,,todas,,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,69,69,0,0.03888888888888889,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,69,64,9,2.8541666666666656,0.0020316742841108406
+,,,,,todas,,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,69,64,2,0.3569444444444446,0.04975097095512773
+,,,,,todas,,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,69,64,2,2.8541666666666656,0.7854311797653688
+,,,,,todas,,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,69,64,0,0.3569444444444446,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,26,23,0,0.8833333333333333,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,26,23,0,0.06111111111111111,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,26,23,1,0.8833333333333333,0.5955397891789344
+,,,,,todas,,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,26,23,1,0.06111111111111111,0.059492848619389756
+,,,,,todas,,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,2,2,1,0.09722222222222222,0.0948611111111111
+,,,,,todas,,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,2,2,0,0.013888888888888888,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,2,2,0,0.09722222222222222,1.0
+,,,,,todas,,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,2,2,0,0.013888888888888888,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.05,55,55,1,0.7666666666666666,0.5427895924010622
+,,,,,costa,,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.01,55,55,0,0.011111111111111112,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.05,55,55,1,0.7666666666666666,0.5427895924010622
+,,,,,costa,,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.01,55,55,0,0.011111111111111112,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.05,55,50,5,2.2583333333333337,0.07411671327244239
+,,,,,costa,,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.01,55,50,2,0.24861111111111117,0.025666493550323348
+,,,,,costa,,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.05,55,50,1,2.2583333333333337,0.9011150018783798
+,,,,,costa,,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.01,55,50,0,0.24861111111111117,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,14,11,0,0.5166666666666666,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,14,11,0,0.05,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,14,11,0,0.5166666666666666,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,14,11,0,0.05,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,30,30,0,0.44999999999999996,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,30,30,0,0.011111111111111112,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,30,30,0,0.44999999999999996,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,30,30,0,0.011111111111111112,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,30,29,4,1.372222222222223,0.04627657372602
+,,,,,costa,,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,30,29,2,0.1708333333333333,0.012562387667464736
+,,,,,costa,,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,30,29,1,1.372222222222223,0.7548985303317897
+,,,,,costa,,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,30,29,0,0.1708333333333333,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,11,9,0,0.32222222222222224,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,11,9,0,0.019444444444444445,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,11,9,0,0.32222222222222224,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,11,9,0,0.019444444444444445,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,2,2,1,0.09722222222222222,0.0948611111111111
+,,,,,costa,,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,2,2,0,0.013888888888888888,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,2,2,0,0.09722222222222222,1.0
+,,,,,costa,,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,2,2,0,0.013888888888888888,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.05,45,45,1,0.8333333333333331,0.573053956361954
+,,,,,desconocida,,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.01,45,45,0,0.022222222222222223,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.05,45,45,1,0.8333333333333331,0.573053956361954
+,,,,,desconocida,,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.01,45,45,0,0.022222222222222223,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.05,45,40,2,1.6250000000000007,0.4879793776045096
+,,,,,desconocida,,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.01,45,40,0,0.1958333333333333,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.05,45,40,1,1.6250000000000007,0.8108002162825318
+,,,,,desconocida,,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.01,45,40,1,0.1958333333333333,0.1784971883693741
+,,,,,desconocida,,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,15,14,1,0.525,0.4157876451009656
+,,,,,desconocida,,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,15,14,0,0.06666666666666667,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,15,14,0,0.525,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,15,14,0,0.06666666666666667,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,24,24,1,0.5499999999999999,0.4302134597737502
+,,,,,desconocida,,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,24,24,0,0.022222222222222223,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,24,24,1,0.5499999999999999,0.4302134597737502
+,,,,,desconocida,,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,24,24,0,0.022222222222222223,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,24,20,1,0.8055555555555557,0.5619981647943175
+,,,,,desconocida,,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,24,20,0,0.10138888888888886,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,24,20,0,0.8055555555555557,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,24,20,0,0.10138888888888886,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,9,8,0,0.3611111111111111,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,9,8,0,0.03333333333333333,1.0
+,,,,,desconocida,,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,9,8,1,0.3611111111111111,0.30928587906828703
+,,,,,desconocida,,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,9,8,1,0.03333333333333333,0.03290392715656436
+,,,,,desconocida,,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,desconocida,,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.05,10,10,0,0.24444444444444446,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.01,10,10,0,0.0,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.05,10,10,0,0.24444444444444446,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.01,10,10,0,0.0,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.05,10,10,2,0.4375,0.06774018200542267
+,,,,,sierra,,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.01,10,10,0,0.0375,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.05,10,10,1,0.4375,0.3614254729427619
+,,,,,sierra,,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.01,10,10,0,0.0375,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,7,7,0,0.16111111111111112,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,7,7,0,0.0,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,7,7,0,0.16111111111111112,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,7,7,0,0.0,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,7,7,2,0.2888888888888889,0.030531157407407413
+,,,,,sierra,,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,7,7,0,0.027777777777777776,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,7,7,1,0.2888888888888889,0.2562854043209876
+,,,,,sierra,,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,7,7,0,0.027777777777777776,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,2,2,0,0.1,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,2,2,0,0.1,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.05,16,16,0,0.36666666666666664,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,todas,S_tam,canonico,0.01,16,16,0,0.011111111111111112,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.05,16,16,1,0.36666666666666664,0.3130974666493055
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,todas,S_tam,invertido,0.01,16,16,0,0.011111111111111112,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.05,16,16,2,0.5541666666666667,0.10339770816771726
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,todas,S_sum,canonico,0.01,16,16,0,0.0736111111111111,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.05,16,16,0,0.5541666666666667,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,todas,S_sum,invertido,0.01,16,16,0,0.0736111111111111,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,5,5,0,0.06666666666666667,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,5,5,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,5,5,0,0.06666666666666667,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,5,5,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,8,8,0,0.21666666666666667,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,8,8,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,8,8,1,0.21666666666666667,0.19883069444444443
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,8,8,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,8,8,2,0.3875,0.05404906615521953
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,8,8,0,0.056944444444444436,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,8,8,0,0.3875,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,8,8,0,0.056944444444444436,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,4,4,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,4,4,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R1,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,todas,,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.05,126,126,2,2.211111111111112,0.654431177468783
+,,,,,todas,,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.01,126,126,0,0.044444444444444446,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.05,126,126,3,2.211111111111112,0.38144873964296505
+,,,,,todas,,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.01,126,126,0,0.044444444444444446,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.05,126,51,6,2.172222222222223,0.020555439136561847
+,,,,,todas,,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.01,126,51,2,0.22222222222222218,0.020762173711982676
+,,,,,todas,,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.05,126,51,1,2.172222222222223,0.8919236261091132
+,,,,,todas,,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.01,126,51,0,0.22222222222222218,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,35,16,1,0.6763888888888889,0.49964179975012835
+,,,,,todas,,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,35,16,0,0.07916666666666666,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,35,16,0,0.6763888888888889,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,35,16,0,0.07916666666666666,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,69,69,1,1.3777777777777784,0.7553579554504521
+,,,,,todas,,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,69,69,0,0.03888888888888889,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,69,69,2,1.3777777777777784,0.4033025357245625
+,,,,,todas,,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,69,69,0,0.03888888888888889,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,69,23,5,1.0236111111111115,0.002935413120535493
+,,,,,todas,,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,69,23,2,0.11805555555555551,0.006082224466678406
+,,,,,todas,,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,69,23,1,1.0236111111111115,0.6495743564781586
+,,,,,todas,,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,69,23,0,0.11805555555555551,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,26,13,0,0.5222222222222223,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,26,13,0,0.030555555555555558,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,26,13,0,0.5222222222222223,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,26,13,0,0.030555555555555558,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,todas,,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,todas,,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,todas,,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,costa,,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.05,55,55,1,0.7666666666666666,0.5427895924010622
+,,,,,costa,,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.01,55,55,0,0.011111111111111112,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.05,55,55,1,0.7666666666666666,0.5427895924010622
+,,,,,costa,,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.01,55,55,0,0.011111111111111112,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.05,55,25,3,1.0555555555555558,0.08633411577481345
+,,,,,costa,,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.01,55,25,2,0.09444444444444443,0.0038916438217737746
+,,,,,costa,,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.05,55,25,0,1.0555555555555558,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.01,55,25,0,0.09444444444444443,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,14,7,0,0.3194444444444444,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,14,7,0,0.030555555555555558,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,14,7,0,0.3194444444444444,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,14,7,0,0.030555555555555558,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,30,30,0,0.44999999999999996,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,30,30,0,0.011111111111111112,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,30,30,0,0.44999999999999996,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,30,30,0,0.011111111111111112,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,30,11,3,0.5138888888888888,0.01264168074003531
+,,,,,costa,,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,30,11,2,0.05555555555555555,0.001304412784981212
+,,,,,costa,,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,30,11,0,0.5138888888888888,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,30,11,0,0.05555555555555555,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,11,8,0,0.27222222222222225,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,11,8,0,0.013888888888888888,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,11,8,0,0.27222222222222225,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,11,8,0,0.013888888888888888,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,costa,,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,costa,,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,costa,,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,desconocida,,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.05,45,45,1,0.8333333333333331,0.573053956361954
+,,,,,desconocida,,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.01,45,45,0,0.022222222222222223,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.05,45,45,1,0.8333333333333331,0.573053956361954
+,,,,,desconocida,,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.01,45,45,0,0.022222222222222223,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.05,45,18,2,0.7694444444444446,0.17820425557475147
+,,,,,desconocida,,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.01,45,18,0,0.09583333333333331,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.05,45,18,0,0.7694444444444446,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.01,45,18,0,0.09583333333333331,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,15,8,1,0.3083333333333333,0.2705835477390665
+,,,,,desconocida,,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,15,8,0,0.03888888888888889,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,15,8,0,0.3083333333333333,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,15,8,0,0.03888888888888889,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,24,24,1,0.5499999999999999,0.4302134597737502
+,,,,,desconocida,,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,24,24,0,0.022222222222222223,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,24,24,1,0.5499999999999999,0.4302134597737502
+,,,,,desconocida,,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,24,24,0,0.022222222222222223,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,24,8,1,0.3611111111111111,0.30908049277006167
+,,,,,desconocida,,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,24,8,0,0.04027777777777777,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,24,8,0,0.3611111111111111,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,24,8,0,0.04027777777777777,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,9,2,0,0.1,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,9,2,0,0.016666666666666666,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,9,2,0,0.1,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,9,2,0,0.016666666666666666,1.0
+,,,,,desconocida,,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,desconocida,,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.05,10,10,0,0.24444444444444446,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.01,10,10,0,0.0,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.05,10,10,0,0.24444444444444446,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.01,10,10,0,0.0,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.05,10,6,1,0.24861111111111112,0.22508780381944443
+,,,,,sierra,,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.01,10,6,0,0.02361111111111111,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.05,10,6,1,0.24861111111111112,0.22508780381944443
+,,,,,sierra,,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.01,10,6,0,0.02361111111111111,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,7,7,0,0.16111111111111112,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,7,7,0,0.0,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,7,7,0,0.16111111111111112,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,7,7,0,0.0,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,7,3,1,0.1,0.0975
+,,,,,sierra,,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,7,3,0,0.013888888888888888,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,7,3,1,0.1,0.0975
+,,,,,sierra,,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,7,3,0,0.013888888888888888,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,2,2,0,0.1,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,2,2,0,0.1,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.05,16,16,0,0.36666666666666664,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,todas,S_tam,canonico,0.01,16,16,0,0.011111111111111112,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.05,16,16,1,0.36666666666666664,0.3130974666493055
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,todas,S_tam,invertido,0.01,16,16,0,0.011111111111111112,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.05,16,2,0,0.09861111111111112,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,todas,S_sum,canonico,0.01,16,2,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.05,16,2,0,0.09861111111111112,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,todas,S_sum,invertido,0.01,16,2,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,8,8,0,0.21666666666666667,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,8,8,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,8,8,1,0.21666666666666667,0.19883069444444443
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,8,8,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,8,1,0,0.04861111111111111,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,8,1,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,8,1,0,0.04861111111111111,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,8,1,0,0.008333333333333333,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,4,1,0,0.05,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,4,1,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,4,1,0,0.05,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,4,1,0,0.0,1.0
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R2,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,todas,,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.05,126,126,2,2.211111111111112,0.654431177468783
+,,,,,todas,,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.01,126,126,0,0.044444444444444446,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.05,126,126,3,2.211111111111112,0.38144873964296505
+,,,,,todas,,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.01,126,126,0,0.044444444444444446,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.05,126,29,4,1.2375000000000007,0.03326214362319998
+,,,,,todas,,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.01,126,29,1,0.11527777777777774,0.1092935718805986
+,,,,,todas,,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.05,126,29,0,1.2375000000000007,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.01,126,29,0,0.11527777777777774,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,35,35,0,0.44999999999999996,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,35,35,0,0.005555555555555556,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,35,8,1,0.35694444444444445,0.30604129194619517
+,,,,,todas,,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,35,8,0,0.049999999999999996,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,35,8,0,0.35694444444444445,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,35,8,0,0.049999999999999996,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,69,69,1,1.3777777777777784,0.7553579554504521
+,,,,,todas,,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,69,69,0,0.03888888888888889,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,69,69,2,1.3777777777777784,0.4033025357245625
+,,,,,todas,,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,69,69,0,0.03888888888888889,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,69,13,3,0.5583333333333333,0.016094498029413026
+,,,,,todas,,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,69,13,1,0.04861111111111111,0.04761747702484066
+,,,,,todas,,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,69,13,0,0.5583333333333333,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,69,13,0,0.04861111111111111,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,26,26,1,0.3833333333333333,0.32374884771701523
+,,,,,todas,,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,26,26,0,0.0,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,26,9,0,0.37222222222222223,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,26,9,0,0.02222222222222222,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,26,9,0,0.37222222222222223,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,26,9,0,0.02222222222222222,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,todas,,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,todas,,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,todas,,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,todas,,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,costa,,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.05,55,55,1,0.7666666666666666,0.5427895924010622
+,,,,,costa,,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.01,55,55,0,0.011111111111111112,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.05,55,55,1,0.7666666666666666,0.5427895924010622
+,,,,,costa,,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.01,55,55,0,0.011111111111111112,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.05,55,16,1,0.6833333333333332,0.5032770866908536
+,,,,,costa,,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.01,55,16,1,0.05138888888888889,0.05027590045256976
+,,,,,costa,,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.05,55,16,0,0.6833333333333332,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.01,55,16,0,0.05138888888888889,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,14,14,0,0.16666666666666669,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,14,14,0,0.0,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,14,4,0,0.18055555555555555,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,14,4,0,0.022222222222222223,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,14,4,0,0.18055555555555555,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,14,4,0,0.022222222222222223,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,30,30,0,0.44999999999999996,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,30,30,0,0.011111111111111112,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,30,30,0,0.44999999999999996,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,30,30,0,0.011111111111111112,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,30,6,1,0.28055555555555556,0.24982466030092593
+,,,,,costa,,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,30,6,1,0.020833333333333332,0.020690907921810695
+,,,,,costa,,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,30,6,0,0.28055555555555556,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,30,6,0,0.020833333333333332,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,11,11,1,0.11666666666666667,0.1122777777777778
+,,,,,costa,,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,11,11,0,0.0,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,11,7,0,0.27222222222222225,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,11,7,0,0.013888888888888888,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,11,7,0,0.27222222222222225,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,11,7,0,0.013888888888888888,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,costa,,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,2,0,0,0,
+,,,,,costa,,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,2,0,0,0,
+,,,,,costa,,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,2,0,0,0,
+,,,,,costa,,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,2,0,0,0,
+,,,,,desconocida,,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.05,45,45,1,0.8333333333333331,0.573053956361954
+,,,,,desconocida,,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.01,45,45,0,0.022222222222222223,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.05,45,45,1,0.8333333333333331,0.573053956361954
+,,,,,desconocida,,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.01,45,45,0,0.022222222222222223,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.05,45,9,2,0.40555555555555556,0.0591048881274184
+,,,,,desconocida,,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.01,45,9,0,0.048611111111111105,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.05,45,9,0,0.40555555555555556,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.01,45,9,0,0.048611111111111105,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,15,15,0,0.18333333333333332,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,15,15,0,0.0,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,15,3,1,0.12777777777777777,0.12247402263374484
+,,,,,desconocida,,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,15,3,0,0.018055555555555554,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,15,3,0,0.12777777777777777,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,15,3,0,0.018055555555555554,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,24,24,1,0.5499999999999999,0.4302134597737502
+,,,,,desconocida,,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,24,24,0,0.022222222222222223,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,24,24,1,0.5499999999999999,0.4302134597737502
+,,,,,desconocida,,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,24,24,0,0.022222222222222223,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,24,5,1,0.2277777777777778,0.20803953703703704
+,,,,,desconocida,,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,24,5,0,0.022222222222222223,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,24,5,0,0.2277777777777778,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,24,5,0,0.022222222222222223,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,9,9,0,0.13333333333333333,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,9,9,0,0.0,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,9,1,0,0.05,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,9,1,0,0.008333333333333333,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,9,1,0,0.05,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,9,1,0,0.008333333333333333,1.0
+,,,,,desconocida,,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,desconocida,,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,desconocida,,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,desconocida,,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,desconocida,,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,otra,,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.05,10,10,0,0.24444444444444446,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.01,10,10,0,0.0,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.05,10,10,0,0.24444444444444446,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.01,10,10,0,0.0,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.05,10,4,1,0.14861111111111114,0.14137152777777778
+,,,,,sierra,,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.01,10,4,0,0.015277777777777779,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.05,10,4,0,0.14861111111111114,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.01,10,4,0,0.015277777777777779,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,1,1,0,0.05,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,1,1,0,0.0,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,1,1,0,0.04861111111111111,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,1,1,0,0.009722222222222222,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,7,7,0,0.16111111111111112,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,7,7,0,0.0,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,7,7,0,0.16111111111111112,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,7,7,0,0.0,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,7,2,1,0.05,0.05
+,,,,,sierra,,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,7,2,0,0.005555555555555556,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,7,2,0,0.05,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,7,2,0,0.005555555555555556,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,2,2,0,0.03333333333333333,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,2,2,0,0.0,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,2,1,0,0.05,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,2,1,0,0.0,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,2,1,0,0.05,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,2,1,0,0.0,1.0
+,,,,,sierra,,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,sierra,,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,sierra,,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,sierra,,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,sierra,,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.05,16,16,0,0.36666666666666664,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,todas,S_tam,canonico,0.01,16,16,0,0.011111111111111112,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.05,16,16,1,0.36666666666666664,0.3130974666493055
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,todas,S_tam,invertido,0.01,16,16,0,0.011111111111111112,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.05,16,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,todas,S_sum,canonico,0.01,16,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.05,16,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,todas,S_sum,invertido,0.01,16,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V1_2+4,S_tam,canonico,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.05,5,5,0,0.05,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V1_2+4,S_tam,invertido,0.01,5,5,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V1_2+4,S_sum,canonico,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.05,5,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V1_2+4,S_sum,invertido,0.01,5,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.05,8,8,0,0.21666666666666667,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V2_espacio,S_tam,canonico,0.01,8,8,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.05,8,8,1,0.21666666666666667,0.19883069444444443
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V2_espacio,S_tam,invertido,0.01,8,8,0,0.005555555555555556,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.05,8,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V2_espacio,S_sum,canonico,0.01,8,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.05,8,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V2_espacio,S_sum,invertido,0.01,8,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V3_alterna,S_tam,canonico,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.05,4,4,0,0.1,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V3_alterna,S_tam,invertido,0.01,4,4,0,0.0,1.0
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.05,4,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V3_alterna,S_sum,canonico,0.01,4,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.05,4,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V3_alterna,S_sum,invertido,0.01,4,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V4_serie,S_tam,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V4_serie,S_tam,invertido,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V4_serie,S_sum,canonico,0.01,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.05,0,0,0,0,
+,,,,,valle medio (Cañete),,R3,sensibilidad_SPACING,V4_serie,S_sum,invertido,0.01,0,0,0,0,

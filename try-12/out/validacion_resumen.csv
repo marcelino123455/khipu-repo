@@ -1,0 +1,4 @@
+regla,n_fichas_cruzadas_browser,spearman_r,spearman_p,spearman_pos_r,spearman_pos_p,fichas_conteo_exacto,kfg_sumas_en_corpus,nuestras_sumas_min2,nuestras_sumas_min3,recuperadas_mapeo_gp,recuperadas_fallback_valores,recuperadas_total,fallos_mapeo_gp,recall_global,recall_sobre_mapeadas,precision_global
+R0,585,0.8787,2.3732638928212866e-189,0.8199,9.126483587116002e-96,260,5583,7632,4730,3561,454,4015,1339,0.7191,0.8391,0.5261
+R2,585,0.8909,5.360821727573293e-202,0.836,2.0137458366878567e-103,262,5583,8358,5487,3840,547,4387,1339,0.7858,0.9048,0.5249
+R3,585,0.8195,4.2252909663519e-143,0.7193,1.3047052435596589e-61,261,5583,6498,4283,2992,449,3441,1339,0.6163,0.705,0.5295

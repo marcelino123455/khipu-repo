@@ -89,7 +89,17 @@ try-10/                    ← intento 10 (29-nov): formato de 6 unidades + comp
   posicion.py, POSICION.md ← Módulo B (agy): 1:2 en cuerdas (QU0067), regla de Locke, sumas internas (QU0131)
   out/formato/, out/posicion/
   logs/
-try-1-m/, try-2-m/         ← compañero: filtro de 6 unidades (4 variantes) y composición sin barajado
+try-1-m/, try-2-m/, try-3-m/  ← compañero: filtro de 6 unidades (4 variantes), composición sin barajado, filtrado final y tipo de cuenta
+try-4-m/                   ← línea -m: embudos A (posición > valor > color) y B (tipo primero), validación de cada paso con fuente
+try-5-m/                   ← línea -m: formas C (Pareto) y D (evidencia contra el azar); comun.py, formas.py, SPEC.md
+try-11/                    ← enfoque final 1: el orden como evidencia (mentor M1–M13, cero verificado, hueco medido); orden.py, SPEC.md
+try-12/                    ← enfoque final 2: sumas de Ascher con el Khipu Field Guide como control externo; kfg.py, sumas.py, SPEC.md
+                             (kfg_cache/ no se versiona: tablas públicas del KFG)
+entrega/                   ← slides (beamer) e informe (LaTeX), figuras.py → figuras/; `make -C entrega todo`
+web/                       ← demo estática (lee el corpus en vivo de open-quipu/quipus@00f56d7); desplegada en diegorandolp.github.io/hack-quipu-demo
+scripts/top5.py            ← top 5 con la regla preregistrada de docs/hallazgos.md §9 → docs/top5_final.csv
+scripts/exportar_web.py    ← resultados derivados para la demo → web/data/resultados.json
+docs/fuentes/mentoria.md   ← respuestas del mentor (M1–M13) y la regla del cero verificado
 data/                      ← NO versionado (ver §8 de las bases)
   small/  quipus.sqlite, cords.csv, quipus.csv   (37.526 cuerdas de nivel 1)
   medium/ quipus.sqlite, cords.csv, quipus.csv   (600 quipus, 52.706 cuerdas, con subsidiarias)
@@ -185,7 +195,12 @@ Estos errores aparecieron en intentos anteriores y se corrigieron el 28-nov. Rev
 - Todo el código debe crearse durante la hackatón. El equipo tiene que poder explicar cada módulo con sus propias palabras.
 - Demo: una URL desplegada o una ejecución en vivo. Basta con una app pequeña o un notebook reproducible, siempre que muestre la evidencia.
 
-## Estado del trabajo (29-nov, madrugada)
+## Estado del trabajo (29-nov, 04:30) — lo que se entrega
+- **Respuesta final, top 5 y entregables:** `README.md` («Respuesta en una página»), `docs/hallazgos.md` §0, `entrega/slides/slides.pdf`, `entrega/informe/informe.pdf` y la demo.
+- **Enfoques finales:** try-11 (orden mayor y cero verificado) y try-12 (sumas de Ascher validadas contra el Khipu Field Guide). Línea -m cerrada: la forma D de try-5-m es la recomendada (`try-4-m/README.md`).
+- **Reglas nuevas** (arriba): cero verificado (regla 1), hueco medido (regla 3 y error 10), cuerdas rotas (error 11), duplicados (error 12).
+
+## Estado del trabajo (29-nov, madrugada, antes de los enfoques finales)
 **Lee `docs/hallazgos.md` antes de seguir.** En resumen:
 - **Pregunta declarada en el `README.md`:** principal 3 (evidencia) y secundaria 1 (patrones).
 - **Mejor método entre fichas: try-9** (bloques paralelos y unidad del 1 %): es el único que recupera la contabilidad publicada de Puruchuco (p_hit = 0,005), usa nulos que conservan el redondeo y tiene verificación independiente.

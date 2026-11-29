@@ -1,0 +1,145 @@
+% Pitch de hack-quipu (5 min + 3 de preguntas). Compilar:  make -C entrega slides
+% Todas las cifras salen de las salidas versionadas (ver el \fuente de cada slide).
+\documentclass[aspectratio=169]{beamer}
+\usetheme{hackquipu}
+
+\title{¿Regularidad o coincidencia? Qué sobrevive del modelo de Huánuco en \lin{587} quipus}
+\subtitle{Pregunta principal 3 (evidencia) · secundaria 1 (patrones) · corpus Open Quipu}
+\author{hack-quipu}
+\institute{Hackatón Global del Quipu 2026 · Cusco}
+\date{29 de noviembre de 2026}
+\urldemo{diegorandolp.github.io/hack-quipu-demo}
+\urlrepo{github.com/marcelino123455/khipu-repo}
+
+\begin{document}
+
+% ------------------------------------------------------------------ 1. Portada
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+% ------------------------------------------------------------------ 2. Qué comparamos
+\begin{frame}
+  \accion{Comparamos lo que un quipu de ejecución puede tener: grupos, orden y composición}{Modelo · 1/5}
+  \fuente{QU1001 (\texttt{data/huanuco}); mentor M3, M5, M6 y M13 (\texttt{docs/fuentes/mentoria.md}).}
+  \figura[height=0.40\textheight]{../figuras/modelo_qu1001.pdf}
+  \begin{significa}[Reglas que nos dio el mentor]
+    «Lo que determina la función es \destacar{el orden}» (M5) · «el \destacar{orden mayor} es más determinante» (M6) ·
+    color local (M13) · 500 = 500 no se exige (M3).
+  \end{significa}
+\end{frame}
+
+% ------------------------------------------------------------------ 3. Controles
+\begin{frame}
+  \accion{Antes de mirar el corpus, el método recupera lo publicado y lo que escondemos}{Validación · 2/5}
+  \fuente{Urton y Brezine 2007; Urton 2025; Ascher (AS120); try-9, try-10, try-11.}
+  \begin{figpuntos}[0.62]{../figuras/controles.pdf}
+    \item \destacar{Puruchuco}: UR068 A+B+C = UR067 (p = 0,005).
+    \item \destacar{QU0131}: G1 = G2+G3+G4 (p = 0,0001).
+    \item \destacar{Huánuco sintético}: 200/200; señuelo barajado, 9/200.
+  \end{figpuntos}
+\end{frame}
+
+% ------------------------------------------------------------------ 4. Control externo KFG
+\begin{frame}
+  \accion{Control externo: reproducimos las sumas que publica el Khipu Field Guide}{Validación · 2/5}
+  \fuente{khipufieldguide.com (Ascher Sums Overview; Pendant-Pendant Sum Relation); try-12.}
+  \begin{figpuntos}[0.66]{../figuras/validacion_kfg.pdf}
+    \item \destacar{Spearman 0,89} en 585 khipus.
+    \item \destacar{90,5\,\%} de sus sumas recuperadas.
+    \item El azar también da sumas: por eso medimos contra un nulo.
+  \end{figpuntos}
+\end{frame}
+
+% ------------------------------------------------------------------ 5. Cero verificado
+\begin{frame}
+  \accion{«Sin nudos = \lin{0}», la respuesta del mentor, se cumple en cuerdas enteras, no en las rotas}{Datos · 3/5}
+  \fuente{Mentor M10; \texttt{okr\_cord.TERMINATION}; Urton y Brezine 2007; try-11, try-12.}
+  \begin{figpuntos}[0.56]{../figuras/cero_puruchuco.pdf}
+    \item Los 2 fallos de «todo = 0» en Puruchuco son \destacar{cuerdas rotas}.
+    \item Entera $\Rightarrow$ \destacar{0}; rota $\Rightarrow$ desconocida: \destacar{0 errores}, 7.962 ceros nuevos, +6,6 puntos frente al KFG.
+    \item Y hueco medido: en 150 quipus el dato era el ancho del grupo.
+  \end{figpuntos}
+\end{frame}
+
+% ------------------------------------------------------------------ 6. Formato no, contabilidad sí
+\begin{frame}
+  \accion{El formato completo de Huánuco no supera al azar; la contabilidad, sí}{Resultados · 4/5}
+  \fuente{try-9, try-10 (nulo que conserva el redondeo), \texttt{scripts/consenso.py}.}
+  \begin{figpuntos}[0.68]{../figuras/real_vs_azar.pdf}
+    \item \destacar{Contabilidad}: Locke 14 frente a 1,6; sumas internas 6 frente a 0,02.
+    \item \destacar{Formato}: 9 frente a 6,6 (p = 0,21).
+    \item Esperable en quipus de \destacar{ejecución} (M5, M8).
+  \end{figpuntos}
+\end{frame}
+
+% ------------------------------------------------------------------ 7. Orden mayor
+\begin{frame}
+  \accion{Lo que no es azar vive en el orden mayor de los grupos}{Resultados · 4/5}
+  \fuente{try-12 (199 réplicas por ficha, cero verificado); try-11 (9.999).}
+  \begin{figpuntos}[0.62]{../figuras/handedness.pdf}
+    \item 54,8\,\% de las sumas tiene el total a la izquierda; al \destacar{permutar grupos}, 50,2\,\% (p = 0,005).
+    \item Dentro del grupo casi no cambia (53,6\,\%).
+    \item Grupos vecinos del mismo tamaño: \destacar{z = 14,3}. Confirma al mentor (M6).
+  \end{figpuntos}
+\end{frame}
+
+% ------------------------------------------------------------------ 8. Top 5
+\begin{frame}
+  \accion{Cinco quipus reúnen tres familias de evidencia, con una regla escrita antes}{Candidatos · 5/5}
+  \fuente{Regla preregistrada: \texttt{docs/hallazgos.md} §9.}
+  \figura[height=0.52\textheight]{../figuras/top5.pdf}
+  \nota{Contabilidad, no copias de Huánuco · \destacar{QU0080}: Arica, la excepción del mentor (M8) · más cercano al formato: \destacar{QU0191}.}
+\end{frame}
+
+% ------------------------------------------------------------------ 9. Respuesta
+\begin{frame}
+  \accion{Respuesta: una correspondencia es regularidad si sobrevive a cuatro pruebas}{Respuesta}
+  \fuente{Demo: el navegador lee el corpus de la fuente oficial (open-quipu/quipus @00f56d7), sin copiarlo.}
+  \begin{cifras}[4]
+    \cifra{5}{controles publicados recuperados}
+    \cifra{3}{nulos que conservan lo que no se prueba}
+    \cifra{100\,\%}{Huánuco sintético detectado (señuelo: 4,5\,\%)}
+    \cifra{0,89}{acuerdo con el Khipu Field Guide}
+  \end{cifras}
+  \begin{significa}[Qué significa]
+    Huánuco completo no está en el corpus; lo regular es la \destacar{contabilidad ordenada por grupos}.
+  \end{significa}
+\end{frame}
+
+% ================================================================== Respaldo
+\begin{frame}
+  \accion{Respaldo · Los embudos duros dejan \lin{0} fichas; la forma D cuantifica el azar}{Respaldo}
+  \fuente{\texttt{try-4-m/out/embudo.csv}; \texttt{try-5-m/out/comparacion\_formas.csv}.}
+  \begin{figpuntos}[0.60]{../figuras/embudo.pdf}
+    \item Cada paso con su fuente; lo que no la tiene se barre en sensibilidad.
+    \item A y B: 0 fichas; QU1001 pasa todos los pasos.
+    \item Forma D: esperados exactos por zona; 4 fichas con q $\le$ 0,10; QU1001 tendría q = 0,012.
+  \end{figpuntos}
+\end{frame}
+
+\begin{frame}
+  \accion{Respaldo · Orden de las \lin{6} categorías: tamaños como el azar, sumas con señal débil}{Respaldo}
+  \fuente{\texttt{try-11/out/orden\_global.csv}: 720 permutaciones exactas por zona.}
+  \figura[height=0.60\textheight]{../figuras/orden_canonico_invertido.pdf}
+\end{frame}
+
+\begin{frame}
+  \accion{Respaldo · Un bloque como el de Huánuco se detecta en sus escalas}{Respaldo}
+  \fuente{\texttt{try-10/out/formato/potencia.csv}.}
+  \figura[height=0.60\textheight]{../figuras/potencia.pdf}
+\end{frame}
+
+\begin{frame}
+  \accion{Respaldo · Reproducibilidad, uso del corpus y uso de IA}{Respaldo}
+  \fuente{README del repositorio: «Cómo reproducir», «Uso del corpus», «Declaración de uso de IA».}
+  \small
+  \begin{itemize}
+    \item \destacar{Corpus}: Open Quipu Medium, 587 fichas (37.526 cuerdas de nivel 1); Large solo para terminaciones y posiciones. QU1001 es referencia, nunca candidato.
+    \item \destacar{Reproducción}: un comando por intento, semilla 2026; las cifras salen de CSV versionados.
+    \item \destacar{IA}: Claude Code (especificaciones, supervisión, verificación, documentación, figuras, informe, slides); OpenAI Codex (try-5-m, try-8, try-9a, try-10a, try-11); Antigravity/Gemini (try-7, try-9b, try-10b, try-12).
+    \item \destacar{Límites}: estructura compatible, nunca traducción; ~10\,\% del corpus quizá no es cuantitativo (Urton 2025).
+  \end{itemize}
+\end{frame}
+
+\end{document}

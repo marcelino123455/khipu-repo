@@ -11,8 +11,9 @@ Información extraída de https://hackatonquipu.com y de sus recursos oficiales 
 | [datos.md](datos.md) | Corpus Open Quipu: ediciones, esquema, campos, códigos de color, estadísticas y consultas SQL verificadas | Se escriba código o SQL contra el corpus |
 | [bases-resumen.md](bases-resumen.md) | Reglas: datos y licencias, IA, entregables, rúbrica, desempates, descalificación | Se prepare la entrega o haya dudas de cumplimiento |
 | [marca.md](marca.md) | Colores, tipografías y logos oficiales | Se hagan las slides o la UI de la demo |
-| [hallazgos.md](hallazgos.md) | **Estado de la investigación:** mejores métodos (try-9 entre fichas, try-10 dentro de la ficha), hallazgos frente a las fuentes y la charla, consenso entre los 10 intentos, fichas de candidatos y próximos pasos | Se continúe la investigación o se prepare el pitch |
-| [lecturas.md](lecturas.md) | Visita de 1549, Julien (1988), Urton y Brezine (2005, 2007), *Textos andinos* y Urton (2025): el género de la asignación, la jerarquía de Puruchuco verificada en nuestros datos, el NULL de `no_knots`, QU0131 como suma interna publicada y el formato proporcional de los quipus «reales» | Se argumente la coherencia etnohistórica o se use Puruchuco como control positivo |
+| [hallazgos.md](hallazgos.md) | **Estado de la investigación:** §0 lo que se presenta (respuesta, top 5, correcciones del 29-nov), mejores métodos, hallazgos frente a las fuentes, consenso, fichas de candidatos y la regla preregistrada del top 5 (§9) | Se continúe la investigación o se prepare el pitch |
+| [top5_final.csv](top5_final.csv) | Top 5 con la regla preregistrada (lo genera `scripts/top5.py`) | Se presenten los candidatos |
+| [lecturas.md](lecturas.md) | Visita de 1549, Julien (1988), Urton y Brezine (2005, 2007), *Textos andinos* y Urton (2025): el género de la asignación, la jerarquía de Puruchuco verificada en nuestros datos, el NULL de `no_knots`, QU0131 como suma interna publicada el formato proporcional de los quipus «reales» y (§9) el **Khipu Field Guide**: sumas de Ascher, control externo y correcciones | Se argumente la coherencia etnohistórica o se use Puruchuco como control positivo |
 
 ## `fuentes/` (originales)
 
@@ -26,6 +27,7 @@ Información extraída de https://hackatonquipu.com y de sus recursos oficiales 
 | `facebook-vid/` | Inauguración: guía (`README.md`) y transcripción limpia |
 | `yt-vid/` | Charla "Etnohistoria del quipu de Huánuco" de Alejo Rojas: guía con lo relevante para el reto (`README.md`), transcripción limpia y transcripción en bruto. Responde si importa el orden de las 6 categorías, qué pesa más entre espaciado y sumas, y si hay que buscar las mismas cifras |
 | `visita-canta-1549.md` | Transcripción ordenada y análisis de *Textos Andinos*, Tomo II (Pärssinen y Kiviharju 2010), doc. 36: "Visitación del repartimiento de Nicolás de Ribera en Canta (1549)", pp. 293–315 (extraído de `docs/img/libro-extra/`) |
+| `mentoria.md` | **Respuestas del mentor (M1–M13)** del 28–29-nov y la regla del **cero verificado**, con lo que cambia cada una |
 | `sitio-*.txt` | Texto plano de la portada, las bases y la página de marca, tal como estaban al extraerlos |
 
 Los PDF, PNG y `data/` no se versionan (ver `.gitignore`). Para recuperarlos: `bash scripts/descargar_recursos.sh`.

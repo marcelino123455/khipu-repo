@@ -1,0 +1,103 @@
+quipu_id,record_index,n_zonas_6u,n_sumas_R2,zonas_con_suma_acoplada,acoples_reales,acoples_nulo_media,p_N_orden_mayor,nota
+QU1001,1,1,7,0,0,0.0,1.0,"Referencia QU1001 depurado (G1-G4): totales implícitos, 0 cuerdas-suma explícitas"
+TOTAL_CORPUS,0,126,2994,42,102,106.36,0.67,100 fichas con zonas de 6 unidades
+QU0005,1,1,4,0,0,0.241,1.0,desconocida
+QU0007,1,1,90,1,4,1.593,0.08,desconocida
+QU0009,1,3,0,0,0,0.065,1.0,desconocida
+QU0010,1,1,5,1,3,1.764,0.21,desconocida
+QU0013,1,1,4,0,0,0.633,1.0,desconocida
+QU0030,1,2,20,0,0,1.859,1.0,desconocida
+QU0032,1,1,13,1,1,1.799,0.835,desconocida
+QU0051,1,1,3,0,0,0.226,1.0,desconocida
+QU0054,1,1,35,1,5,3.809,0.36,desconocida
+QU0055,1,1,17,0,0,0.0,1.0,desconocida
+QU0056,1,1,21,1,1,0.95,0.595,desconocida
+QU0067,1,1,23,0,0,0.07,1.0,desconocida
+QU0076,1,1,132,0,0,1.91,1.0,desconocida
+QU0078,1,1,127,0,0,1.095,1.0,costa
+QU0087,1,1,2,1,1,0.322,0.32,desconocida
+QU0101,1,2,17,1,1,1.0,0.6,desconocida
+QU0105,1,1,117,1,5,5.854,0.625,costa
+QU0110,1,1,11,1,3,4.935,0.825,costa
+QU0118,1,1,7,0,0,0.09,1.0,costa
+QU0120,1,1,126,1,2,0.171,0.045,costa
+QU0126,1,1,0,0,0,0.106,1.0,costa
+QU0136,1,1,0,0,0,0.156,1.0,costa
+QU0140,1,1,43,1,3,1.482,0.245,costa
+QU0160,1,1,0,0,0,0.005,1.0,costa
+QU0162,1,1,5,1,1,0.548,0.55,costa
+QU0171,1,1,27,1,5,3.915,0.365,costa
+QU0184,1,1,12,0,0,1.101,1.0,costa
+QU0186,1,1,2,1,1,1.03,0.74,costa
+QU0191,1,1,1,0,0,0.191,1.0,costa
+QU0193,1,2,13,1,2,1.131,0.325,desconocida
+QU0226,1,2,30,2,11,4.849,0.01,desconocida
+QU0228,1,1,4,1,1,0.693,0.57,desconocida
+QU0230,1,1,30,0,0,0.05,1.0,sierra
+QU0233,1,1,229,0,0,1.678,1.0,sierra
+QU0236,1,1,0,0,0,0.0,1.0,sierra
+QU0239,1,1,150,0,0,0.889,1.0,sierra
+QU0240,1,2,37,0,0,0.824,1.0,sierra
+QU0241,1,1,18,1,5,3.241,0.235,sierra
+QU0244,1,1,7,0,0,0.683,1.0,sierra
+QU0251,1,2,131,1,3,2.462,0.415,sierra
+QU0256,1,1,3,0,0,0.533,1.0,costa
+QU0258,1,1,1,0,0,0.181,1.0,desconocida
+QU0260,1,1,39,1,2,0.518,0.105,desconocida
+QU0265,1,1,10,0,0,0.246,1.0,desconocida
+QU0278,1,1,12,1,4,3.638,0.475,desconocida
+QU0287,1,2,11,0,0,1.94,1.0,costa
+QU0294,1,1,0,0,0,0.0,1.0,costa
+QU0296,1,1,16,0,0,0.226,1.0,costa
+QU0298,1,1,0,0,0,0.02,1.0,costa
+QU0316,1,2,14,1,4,2.482,0.195,desconocida
+QU0317,1,1,1,0,0,0.126,1.0,desconocida
+QU0320,1,1,9,0,0,0.0,1.0,desconocida
+QU0335,1,1,3,0,0,0.0,1.0,costa
+QU0342,1,1,87,1,4,1.899,0.16,costa
+QU0344,1,1,16,0,0,0.789,1.0,costa
+QU0354,1,1,4,1,2,0.573,0.125,costa
+QU0370,1,1,7,1,2,0.281,0.02,desconocida
+QU0376,1,1,0,0,0,0.261,1.0,costa
+QU0392,1,1,8,0,0,4.513,1.0,costa
+QU0398,1,1,0,0,0,0.0,1.0,desconocida
+QU0405,1,1,3,0,0,0.05,1.0,costa
+QU0411,1,1,1,0,0,0.03,1.0,desconocida
+QU0418,1,4,35,1,1,0.648,0.4,costa
+QU0419,1,1,9,0,0,1.136,1.0,costa
+QU0421,1,3,65,1,1,1.286,0.735,costa
+QU0422,1,2,48,0,0,1.427,1.0,costa
+QU0425,1,1,39,1,2,2.779,0.625,costa
+QU0428,1,1,3,0,0,0.528,1.0,desconocida
+QU0430,1,1,39,0,0,0.553,1.0,desconocida
+QU0431,1,1,77,0,0,0.598,1.0,costa
+QU0432,1,1,7,1,1,1.422,0.67,costa
+QU0433,1,1,2,0,0,0.452,1.0,costa
+QU0434,1,1,32,1,1,0.643,0.335,costa
+QU0435,1,1,129,1,1,2.839,0.93,costa
+QU0445,1,1,9,1,1,1.392,0.785,costa
+QU0452,1,1,17,1,1,0.633,0.405,costa
+QU0454,1,1,35,0,0,0.975,1.0,costa
+QU0463,1,3,76,0,0,4.332,1.0,costa
+QU0473,1,1,7,0,0,0.327,1.0,desconocida
+QU0483,1,1,25,1,2,0.889,0.195,valle medio (Cañete)
+QU0484,1,1,17,0,0,0.065,1.0,valle medio (Cañete)
+QU0485,1,2,111,0,0,0.005,1.0,valle medio (Cañete)
+QU0491,1,2,37,0,0,0.412,1.0,valle medio (Cañete)
+QU0492,1,1,46,0,0,0.477,1.0,valle medio (Cañete)
+QU0494,1,3,23,2,2,1.668,0.51,valle medio (Cañete)
+QU0497,1,1,1,0,0,0.0,1.0,valle medio (Cañete)
+QU0498,1,1,5,0,0,0.07,1.0,valle medio (Cañete)
+QU0499,1,2,16,0,0,1.332,1.0,valle medio (Cañete)
+QU0502,1,1,100,0,0,0.317,1.0,valle medio (Cañete)
+QU0504,1,1,3,0,0,0.126,1.0,valle medio (Cañete)
+QU0506,1,1,89,1,1,0.196,0.155,costa
+QU0520,1,1,9,0,0,0.201,1.0,costa
+QU0542,1,1,0,0,0,0.0,1.0,costa
+QU0551,1,1,12,1,8,3.291,0.055,costa
+QU0552,1,2,5,1,1,1.055,0.535,costa
+QU0558,1,1,0,0,0,0.955,1.0,desconocida
+QU0560,1,3,2,0,0,0.0,1.0,desconocida
+QU0567,1,1,3,1,1,1.111,0.685,desconocida
+QU0572,1,1,103,1,2,0.492,0.12,desconocida
+QU0582,1,1,0,0,0,0.0,1.0,desconocida

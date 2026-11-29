@@ -1,0 +1,4 @@
+bloques_insertados,n_anfitrionas,tasa_p05_sin_insercion,tasa_p05_con_insercion,delta_sumas_medio
+1,100,0.0,0.09,3.38
+2,100,0.01,0.08,7.41
+3,100,0.0,0.22,11.09

@@ -1,0 +1,11 @@
+# Auxiliares de LaTeX (los PDF sí se versionan)
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.fls
+*.fdb_latexmk
+*.xdv
+*.synctex.gz

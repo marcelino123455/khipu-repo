@@ -1,0 +1,57 @@
+﻿puesto,quipu_id,familias,forma_orden,contabilidad,kfg_sumas,robusto_R3_u_orden_mayor,frac_null_R2,frac_rotas,solo_estructura_por_roturas,apoyos_consenso,duplicado_de,region,provenance,alias,advertencias
+1,QU0343,3,t11,t10p,69.0,True,0.052,0.03488372093023256,False,2,,costa,Paracas,UR119,
+2,QU0080,3,t11,t9u,18.0,True,0.091,0.0,False,2,,otra,Mollepampa,AS070;UR035,
+3,QU0094,3,t10f t11,t9b,84.0,True,0.163,0.1750841750841751,False,3,,desconocida,,UR1084;AS084,
+4,QU0269,3,t6,t9b,7.0,False,0.0,0.023255813953488372,False,3,QU0434,costa,"Pueblo Libre, Lima, Peru",UR047,duplicado físico de QU0434
+5,QU0006,3,t11,t10p,14.0,False,0.0,,False,2,,desconocida,,AS006,sin datos de terminación en okr_cord (as1_as9); sin hueco medido en okr_cord_cluster
+6,QU0389,3,t11,t10p,8.0,False,0.033,0.034482758620689655,False,2,,costa,"Huando, Chancay, Peru (Gaffron Collection)",UR166,
+7,QU0076,3,t11 t5mD,t3 t9b,181.0,False,0.034,0.0684931506849315,False,4,,desconocida,,AS066,
+8,QU0506,3,t10f t6,t3,66.0,False,0.049,0.12568306010928962,False,3,,costa,"Huaca San Pedro, Armatambo",UR283,
+9,QU0413,3,t10f,t7,218.0,False,0.078,0.17857142857142858,False,3,,costa,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",UR190,
+10,QU0191,3,t11,t7,1.0,False,0.111,0.14814814814814814,False,3,,costa,Ica,UR1179;AS179,
+11,QU0184,2,t1m,,14.0,True,0.0,0.03125,False,2,,costa,Pachacamac,AS172,
+12,QU0098,2,t11,,25.0,True,0.0,0.0,False,1,,costa,Huacho,UR1088;AS088;N006,
+13,QU0132,2,t11,,4.0,True,0.0,0.0035714285714285713,False,1,,costa,Pachacamac,UR1121;AS121,
+14,QU0223,2,,t12,3.0,True,0.0,0.0,False,1,,desconocida,,AS209,
+15,QU0079,2,,t12,677.0,True,0.001,0.0012121212121212121,False,1,,costa,Lluta Valley,AS069,
+16,QU0222,2,t11,,95.0,True,0.036,0.03048780487804878,False,1,,costa,"Huaura Valley, near Lima, on Santa Rosalia Hacienda",AS208;UR083,
+17,QU0551,2,,t12,9.0,True,0.037,0.036585365853658534,False,2,,costa,"Ullujaya, Ocucaje, Ica",PE034,
+18,QU0085,2,t11,,28.0,True,0.124,0.1016949152542373,False,1,,costa,Pachacamac,AS075,
+19,QU0267,2,t11,,38.0,True,0.171,0.38333333333333336,False,1,,desconocida,,UR045,
+20,QU0008,2,t11,,105.0,True,0.213,,False,1,,desconocida,,AS008,
+21,QU0451,2,t11,,74.0,True,0.323,0.41798941798941797,False,1,,costa,Ica,UR229,79/189 cuerdas rotas (42%): valores posiblemente truncados; pierde 73/84 sumas al excluir cuerdas rotas (R3)
+22,QU0496,2,t11,,1.0,True,0.325,0.2719298245614035,False,1,,valle medio (Cañete),Incahuasi,UR273B,
+23,QU0150,2,,t3,6.0,False,0.0,0.0,False,2,,costa,Ica,UR1138;AS138,
+24,QU0193,2,t6,,25.0,False,0.0,0.024390243902439025,False,2,,desconocida,,AS181;UR236,pierde 8/13 sumas al excluir cuerdas rotas (R3)
+25,QU0552,2,t1m t6,,4.0,False,0.0,0.038461538461538464,False,2,,costa,"Costa Central, Huacho",PE037,
+26,QU0226,2,t1m t6,,43.0,False,0.015,0.015384615384615385,False,2,,desconocida,,AS212,
+27,QU0120,2,t11 t6,,74.0,False,0.017,0.024390243902439025,False,2,,costa,Ica,UR1109;AS109,
+28,QU0240,2,t11 t1m,,47.0,False,0.023,0.028409090909090908,False,1,,sierra,Leymebamba,UR011,
+29,QU0118,2,t5 t6,,4.0,False,0.034,0.034482758620689655,False,3,QU0458,costa,Marquez,UR1107;AS107,duplicado de QU0458 (mismo quipu en Berlín leído al revés; KFG: KH0473 duplicate of KH0121)
+30,QU0333,2,,t9u,303.0,False,0.039,0.054380664652567974,False,2,,costa,Nazca,UR113,
+31,QU0421,2,t11 t1m,,111.0,False,0.051,0.0859375,False,1,,costa,"Santa Clara, Nazca",UR198,
+32,QU0078,2,t11,,224.0,False,0.056,0.18604651162790697,False,1,,costa,"Monte de Cacatilla, Valle de Nazca",AS068;UR281,
+33,QU0492,2,,t3 t9u,34.0,False,0.062,0.13580246913580246,False,3,,valle medio (Cañete),Incahuasi,UR270,
+34,QU0007,2,,t10p t9u,124.0,False,0.068,,False,2,,desconocida,,AS007,sin datos de terminación en okr_cord (as1_as9); sin hueco medido en okr_cord_cluster
+35,QU0418,2,t11,,57.0,False,0.075,0.06766917293233082,False,1,,costa,Huacho,UR195,
+36,QU0298,2,t5,,8.0,False,0.091,0.10606060606060606,False,2,,costa,Huaquerones,UR074,
+37,QU0055,2,t5,,19.0,False,0.1,0.15,False,2,,desconocida,,AS045,
+38,QU0140,2,t5mD,,51.0,False,0.104,0.20446096654275092,False,1,,costa,Nazca,AS128,
+39,QU0101,2,t11 t1m t5mD t6,,35.0,False,0.135,0.2727272727272727,False,3,,desconocida,,UR1091;AS091,
+40,QU0316,2,t10f t5mD,,22.0,False,0.152,0.17937219730941703,False,2,,desconocida,,UR093,
+41,QU0450,2,,t3,27.0,False,0.16,0.2328767123287671,False,2,,costa,Pisco,UR228,
+42,QU0501,2,,t7,78.0,False,0.173,0.4066666666666667,False,1,,valle medio (Cañete),Incahuasi,UR277,61/150 cuerdas rotas (41%): valores posiblemente truncados; pierde 68/105 sumas al excluir cuerdas rotas (R3)
+43,QU0334,2,t11,,13.0,False,0.187,0.3105022831050228,False,1,,costa,Nazca,UR114,
+44,QU0487,2,t11,,5.0,False,0.212,0.29545454545454547,False,1,,valle medio (Cañete),Incahuasi,UR266,
+45,QU0422,2,t11,,48.0,False,0.214,0.4126984126984127,False,1,,costa,Pachacamac,UR199,
+46,QU0495,2,t11,,1.0,False,0.253,0.24096385542168675,False,1,,valle medio (Cañete),Incahuasi,UR273A,
+47,QU0456,2,t11,,3.0,False,0.265,0.35714285714285715,False,1,,desconocida,,UR234,
+48,QU0490,1,t11,,0.0,True,0.115,0.25190839694656486,False,1,,valle medio (Cañete),Incahuasi,UR268,
+49,QU0491,1,t11,,42.0,True,0.287,0.5640138408304498,True,2,,valle medio (Cañete),Incahuasi,UR269,163/289 cuerdas rotas (56%): valores posiblemente truncados; pierde 33/37 sumas al excluir cuerdas rotas (R3)
+50,QU0136,1,t1m t6,,0.0,False,0.0,0.8260869565217391,True,3,,costa,Marquez,UR1124DETAIL1;AS124DETAIL1,19/23 cuerdas rotas (83%): valores posiblemente truncados
+51,QU0276,1,,,37.0,False,0.0,0.0,False,0,,desconocida,,UR053E,
+52,QU0161,1,,,31.0,False,0.009,0.0625,False,0,,costa,Ocucaje,UR1149;AS149,pierde 12/20 sumas al excluir cuerdas rotas (R3)
+53,QU0089,1,t11,,0.0,False,0.176,0.01639344262295082,False,1,,desconocida,,AS079,
+54,QU0498,1,t11,,7.0,False,0.287,0.7722772277227723,True,1,,valle medio (Cañete),Incahuasi,UR274B,
+55,QU0560,1,t6,,5.0,False,0.352,0.7407407407407407,True,2,,desconocida,,PE046A,40/54 cuerdas rotas (74%): valores posiblemente truncados; pierde 2/2 sumas al excluir cuerdas rotas (R3)
+56,QU0190,0,,,9.0,False,0.069,0.6551724137931034,True,0,,costa,near Lima,AS178,19/29 cuerdas rotas (66%): valores posiblemente truncados; pierde 11/11 sumas al excluir cuerdas rotas (R3)

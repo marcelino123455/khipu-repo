@@ -1,0 +1,247 @@
+% =============================================================================
+% beamerthemehackquipu.sty
+% Tema beamer de hack-quipu, estilo consultora (sobrio, mucho blanco).
+%
+% Compilar con XeLaTeX:  latexmk -xelatex slides.tex   (o  make -C entrega slides)
+%
+% Paleta de la marca del evento (docs/marca.md): papel, tinta y terracota.
+%   - Terracota (#AA4935) solo como acento: la línea bajo el título, el marcador
+%     del «tracker», las cifras clave y el borde de la caja «Qué significa».
+%   - Tipografía: IM Fell English (títulos, de la marca) + Fira Sans (cuerpo,
+%     cifras tabulares). IM Fell se carga desde ../fonts/ (ver \hqfontdir).
+%
+% Comandos del tema (todos dentro de un frame):
+%   \accion{Frase con la conclusión}{Tracker · 2/4}   título de acción + tracker
+%   \fuente{texto}                                    pie «Fuente: …» de esa slide
+%   \figura[opciones]{ruta}                           imagen escalada al área de contenido
+%   \begin{figpuntos}[0.56]{ruta} \item … \end{figpuntos}   figura + viñetas (2 columnas)
+%   \begin{cifras}[n] \cifra{87\,\%}{texto} … \end{cifras} n cifras grandes (n = 3 por defecto)
+%   \begin{significa}[Qué significa] … \end{significa}      caja con borde izquierdo terracota
+%   \destacar{texto}   énfasis en terracota (con moderación)
+%   \nota{texto}       nota pequeña en gris;  \encabezado{texto}  cabecera de tabla en gris;  \lin{1001}  cifras alineadas dentro de un título
+%   \hqtabla           ajusta tamaño e interlineado antes de un tabular booktabs
+%   \urldemo{...} \urlrepo{...}                        URL de la demo y del repo (portada)
+% Portada: \begin{frame}[plain]\titlepage\end{frame}  (\title, \subtitle, \author,
+%   \institute y \date de beamer).
+% =============================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthemehackquipu}[2026/11/29 Tema hack-quipu (estilo consultora)]
+
+\RequirePackage{xcolor}
+\RequirePackage{fontspec}
+\RequirePackage{unicode-math}
+\RequirePackage[spanish,es-noshorthands,es-tabla,es-nodecimaldot]{babel}
+\RequirePackage{graphicx}
+\RequirePackage{booktabs}
+\RequirePackage{array}
+\RequirePackage{colortbl}
+\RequirePackage{microtype}
+\RequirePackage[most]{tcolorbox}
+
+% ---------------------------------------------------------------- Paleta
+\definecolor{hqtinta}{HTML}{111111}
+\definecolor{hqgris}{HTML}{6B6B6B}
+\definecolor{hqterracota}{HTML}{AA4935}
+\definecolor{hqlinea}{HTML}{D4D4D4}
+\definecolor{hqfondo}{HTML}{F5F2EE}
+
+% ---------------------------------------------------------------- Medidas (16:9 = 160 x 90 mm)
+\newlength{\hqmargen}        \setlength{\hqmargen}{12mm}
+\newlength{\hqtitleblock}    \setlength{\hqtitleblock}{26.5mm}  % tracker + título (2 líneas) + línea
+\newlength{\hqfootblock}     \setlength{\hqfootblock}{9mm}
+\newlength{\hqgap}           \setlength{\hqgap}{6mm}
+\newlength{\hqcontentheight} \setlength{\hqcontentheight}{40mm}
+\newlength{\hq@cifrawidth}
+
+\setbeamersize{text margin left=\hqmargen, text margin right=\hqmargen}
+
+% ---------------------------------------------------------------- Tipografía
+% Ruta de las fuentes propias (relativa a la carpeta donde se compila).
+\providecommand{\hqfontdir}{../fonts/}
+
+\setmainfont{FiraSans}[Extension=.otf, UprightFont=*-Regular, ItalicFont=*-Italic,
+  BoldFont=*-SemiBold, BoldItalicFont=*-SemiBoldItalic,
+  Numbers={Monospaced,Lining}, Ligatures=TeX]
+\setsansfont{FiraSans}[Extension=.otf, UprightFont=*-Regular, ItalicFont=*-Italic,
+  BoldFont=*-SemiBold, BoldItalicFont=*-SemiBoldItalic,
+  Numbers={Monospaced,Lining}, Ligatures=TeX]
+\setmathfont{FiraMath-Regular.otf}
+\newfontfamily\hqfell[Path=\hqfontdir, ItalicFont=IMFeENit28P.ttf, Ligatures=TeX]{IMFeENrm28P.ttf}
+\newfontfamily\hqcifrafont{FiraSans}[Extension=.otf, UprightFont=*-Light,
+  Numbers={Monospaced,Lining}]
+\newfontfamily\hqtrackerfont{FiraSans}[Extension=.otf, UprightFont=*-Medium,
+  LetterSpace=9, Numbers={Monospaced,Lining}]
+
+\usefonttheme{professionalfonts}
+\setbeamerfont{normal text}{size=\normalsize}
+
+% ---------------------------------------------------------------- Colores de beamer
+\setbeamercolor{normal text}{fg=hqtinta, bg=white}
+\setbeamercolor{structure}{fg=hqterracota}
+\setbeamercolor{itemize item}{fg=hqgris}
+\setbeamercolor{itemize subitem}{fg=hqgris}
+\setbeamercolor{enumerate item}{fg=hqgris}
+\setbeamercolor{caption name}{fg=hqgris}
+\hypersetup{colorlinks=true, linkcolor=hqterracota, urlcolor=hqterracota, citecolor=hqterracota}
+
+% ---------------------------------------------------------------- Estructura: sin barras ni símbolos
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{background canvas}[default]
+\setbeamertemplate{headline}{}
+\beamer@centeredfalse  % contenido pegado arriba, bajo el título, en todas las slides
+
+% Texto de la viñeta: cuadrado pequeño gris
+\setbeamertemplate{itemize item}{\raisebox{.12ex}{\textcolor{hqgris}{\rule{.62ex}{.62ex}}}}
+\setbeamertemplate{itemize subitem}{\textcolor{hqgris}{--}}
+\setbeamertemplate{enumerate item}{\insertenumlabel.}
+\addtobeamertemplate{itemize/enumerate body begin}{%
+  \setlength{\itemsep}{2.4mm}\setlength{\parsep}{0pt}\setlength{\topsep}{0pt}%
+  \setlength{\leftmargini}{4.4mm}}{}
+\addtobeamertemplate{itemize/enumerate body end}{}{\vspace{-1mm}}
+\setbeamerfont{itemize/enumerate subbody}{size=\small}
+
+% ---------------------------------------------------------------- Estado por slide
+\gdef\hq@tracker{}
+\gdef\hq@fuente{}
+\addtobeamertemplate{frame begin}{\gdef\hq@tracker{}\gdef\hq@fuente{}}{}
+
+\newcommand{\fuente}[1]{\gdef\hq@fuente{#1}}
+\newcommand{\accion}[2]{\gdef\hq@tracker{#2}\frametitle{#1}}
+
+% ---------------------------------------------------------------- Título de acción + tracker
+% Mayúsculas seguras: expande primero el argumento (\insertinstitute, tracker con «·»…)
+\newcommand{\hq@up}[1]{\protected@edef\hq@uptmp{#1}\expandafter\MakeUppercase\expandafter{\hq@uptmp}}
+\newcommand{\hq@marker}{\textcolor{hqterracota}{\rule{1.25mm}{1.25mm}}\hspace{1.9mm}}
+\newcommand{\hq@trackerstyle}{\hqtrackerfont\fontsize{6.4}{8}\selectfont\color{hqgris}}
+\newcommand{\hq@titlestyle}{\hqfell\fontsize{19}{22.2}\selectfont\color{hqtinta}\raggedright}
+
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \vbox to \hqtitleblock{%
+    \hsize=\textwidth
+    \vskip 5.8mm
+    \hbox{\hq@trackerstyle\hq@marker\hq@up{\hq@tracker}}%
+    \vskip 2.2mm
+    {\hq@titlestyle\insertframetitle\par}%
+    \vfill
+    \hbox to \hsize{\color{hqterracota}\vrule width \hsize height 0.5pt depth 0pt}%
+  }%
+  \vskip 3.4mm
+}
+
+% ---------------------------------------------------------------- Pie: fuente a la izquierda, n.º a la derecha
+\newcommand{\hq@footstyle}{\fontsize{7}{8.6}\selectfont\color{hqgris}}
+\setbeamertemplate{footline}{%
+  \hspace*{\hqmargen}%
+  \vbox to \hqfootblock{%
+    \vfill
+    \hbox to \dimexpr\paperwidth-2\hqmargen\relax{%
+      \hq@footstyle
+      \parbox[b]{.88\dimexpr\paperwidth-2\hqmargen\relax}{%
+        \ifx\hq@fuente\@empty\else Fuente: \hq@fuente\fi}%
+      \hfill
+      \insertframenumber}%
+    \vskip 4.4mm
+  }%
+}
+
+% ---------------------------------------------------------------- Portada
+% \insertinstitute no se puede expandir (lleva \def\inst…): guardamos el texto aparte.
+\gdef\hq@evento{}
+\let\hq@orig@institute\institute
+\renewcommand{\institute}[2][]{\gdef\hq@evento{#2}\hq@orig@institute[#1]{#2}}
+\newcommand{\hq@urldemo}{[URL de la demo]}
+\newcommand{\hq@urlrepo}{[URL del repo]}
+\newcommand{\urldemo}[1]{\renewcommand{\hq@urldemo}{#1}}
+\newcommand{\urlrepo}[1]{\renewcommand{\hq@urlrepo}{#1}}
+
+\setbeamertemplate{title page}{%
+  \vbox to \dimexpr\paperheight-\hqfootblock-1mm\relax{%
+    \hsize=\textwidth
+    \vskip 6.2mm
+    \hbox{\hq@trackerstyle\hq@marker\hq@up{\hq@evento}}%
+    \vskip 9mm
+    {\hqfell\fontsize{27}{30.5}\selectfont\color{hqtinta}\raggedright\inserttitle\par}%
+    \vskip 4.5mm
+    {\color{hqterracota}\vrule width 18mm height 0.9pt depth 0pt}\par
+    \vskip 4mm
+    {\fontsize{11}{14.5}\selectfont\color{hqgris}\raggedright\insertsubtitle\par}%
+    \vfill
+    \hbox to \hsize{%
+      \vbox{\hbox{\fontsize{11}{13}\selectfont\bfseries\color{hqtinta}\insertauthor}%
+            \vskip 1.2mm
+            \hbox{\fontsize{8}{10}\selectfont\color{hqgris}\insertdate}}%
+      \hfill
+      \vbox{\hbox{\fontsize{7.6}{10}\selectfont\color{hqgris}\hqtrackerfont\MakeUppercase{Demo}\hspace{2.2mm}%
+                  {\normalfont\fontsize{8}{10}\selectfont\color{hqtinta}\hq@urldemo}}%
+            \vskip 1.2mm
+            \hbox{\fontsize{7.6}{10}\selectfont\color{hqgris}\hqtrackerfont\MakeUppercase{Repo}\hspace{2.2mm}%
+                  {\normalfont\fontsize{8}{10}\selectfont\color{hqtinta}\hq@urlrepo}}}%
+    }%
+    \vskip 3mm
+  }%
+}
+
+% ---------------------------------------------------------------- Utilidades de contenido
+% \lin{1001}: cifras alineadas (Fira Sans) dentro de un título; IM Fell usa cifras de estilo antiguo.
+\newfontfamily\hqlinfont{FiraSans}[Extension=.otf, UprightFont=*-Regular, Numbers={Monospaced,Lining}]
+\newcommand{\lin}[1]{{\hqlinfont #1}}
+\newcommand{\destacar}[1]{\textcolor{hqterracota}{\bfseries #1}}
+\newcommand{\encabezado}[1]{\textcolor{hqgris}{#1}}  % cabecera de columna en gris
+\newcommand{\nota}[1]{{\fontsize{8}{10}\selectfont\color{hqgris}#1}}
+
+% \figura[opciones]{ruta}: la imagen se escala al ancho disponible y al alto del área de contenido.
+\newcommand{\figura}[2][]{%
+  \begingroup\centering
+  \includegraphics[width=\linewidth, height=\hqcontentheight, keepaspectratio, #1]{#2}\par
+  \endgroup}
+
+% figpuntos: figura a la izquierda y viñetas a la derecha (fracción de ancho de la figura opcional)
+\newlength{\hq@wfig}\newlength{\hq@wtxt}
+\newenvironment{figpuntos}[2][0.56]{%
+  \setlength{\hq@wfig}{#1\linewidth}%
+  \setlength{\hq@wtxt}{\dimexpr\linewidth-\hq@wfig-\hqgap\relax}%
+  \noindent
+  \begin{minipage}[c][\hqcontentheight][c]{\hq@wfig}%
+    \figura{#2}%
+  \end{minipage}\hfill
+  \begin{minipage}[c][\hqcontentheight][c]{\hq@wtxt}%
+    \small
+    \begin{itemize}%
+}{%
+    \end{itemize}%
+  \end{minipage}\par}
+
+% cifras / \cifra: números grandes en terracota con su etiqueta
+\newif\ifhq@first
+\newenvironment{cifras}[1][3]{%
+  \setlength{\hq@cifrawidth}{\dimexpr(\linewidth-\hqgap*(#1-1))/#1\relax}%
+  \hq@firsttrue\noindent}{\par}
+\newcommand{\cifra}[2]{%
+  \ifhq@first\hq@firstfalse\else\hfill\fi
+  \begin{minipage}[t]{\hq@cifrawidth}%
+    {\hqcifrafont\fontsize{26}{28}\selectfont\color{hqterracota}#1\par}%
+    \vskip 1.2mm
+    {\color{hqlinea}\rule{\linewidth}{0.5pt}\par}%
+    \vskip 1.8mm
+    {\fontsize{9.5}{12.4}\selectfont\color{hqtinta}\raggedright #2\par}%
+  \end{minipage}}
+
+% significa: caja con borde izquierdo terracota y rótulo en versalitas
+\newtcolorbox{significa}[1][Qué significa]{%
+  enhanced, frame hidden, boxrule=0pt, arc=0pt, outer arc=0pt,
+  before skip=1.6mm, after skip=0pt,
+  colback=hqfondo, borderline west={1.8pt}{0pt}{hqterracota},
+  left=3.8mm, right=3.2mm, top=1.8mm, bottom=1.9mm,
+  before upper={{\hq@trackerstyle\color{hqterracota}\MakeUppercase{#1}}\par\vskip 1.4mm},
+  fontupper=\fontsize{9.5}{12.6}\selectfont}
+
+% Tablas booktabs: tamaño, interlineado y filetes del tema
+\newcommand{\hqtabla}{%
+  \fontsize{9.5}{12}\selectfont
+  \renewcommand{\arraystretch}{1.28}%
+  \setlength{\heavyrulewidth}{0.8pt}\setlength{\lightrulewidth}{0.4pt}%
+  \setlength{\aboverulesep}{0.6ex}\setlength{\belowrulesep}{0.8ex}%
+  \arrayrulecolor{hqtinta}}
+
+\endinput
