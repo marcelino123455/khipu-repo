@@ -1,7 +1,7 @@
-"""Lámina didáctica: las 3 reglas de try-3, una por fila, Huánuco vs QU0006.
-En cada fila solo se pinta lo que mira esa regla; el resto queda en gris.
-QU0006 es el único candidato (q_bh <= 0,10) en el que se pueden evaluar las 3 reglas.
-El cierre (R4) ya no puntúa: en la costa no se espera (charla de etnohistoria).
+"""Lámina didáctica: las 3 reglas de try-3, una por fila, Huánuco (referencia depurada,
+G1-G4) frente a un candidato. En cada fila solo se pinta lo que mira esa regla; el resto, en gris.
+El candidato es el de mayor score entre los que tienen q_bh <= 0,10 y las 3 reglas evaluables
+(out/ranking.csv; corre antes arbol.py). El cierre (R4) ya no puntúa: en la costa no se espera.
 
 Uso (desde la raíz del repo):  python try-3/explicar.py
 """
@@ -9,6 +9,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import pandas as pd
 
 from arbol import DATA, OUT, MIN_VAL, eq, group_bounds, huanuco, load, rules
 
@@ -78,13 +79,13 @@ def r3(ax, v, b):
     r = rules(v, b)
     g = r["_corte_tras_grupo"]
     col = [GRIS] * len(v)
-    for gi, (a, e) in enumerate(b[:-2]):
+    for gi, (a, e) in enumerate(b):
         for i in range(a, e):
             col[i] = AZUL if gi < g else NARANJA
     xs, S = base(ax, v, b, col)
-    izq, der = sum(S[:g]), sum(S[g:-2])
+    izq, der = sum(S[:g]), sum(S[g:])
     xi = [xs[i] for i in range(b[0][0], b[g - 1][1])]
-    xd = [xs[i] for i in range(b[g][0], b[-3][1])]
+    xd = [xs[i] for i in range(b[g][0], b[-1][1])]
     ax.text(np.mean(xi), -7.4, f"{izq}", ha="center", fontsize=15, fontweight="bold", color=AZUL)
     ax.text(np.mean(xd), -7.4, f"{der}", ha="center", fontsize=15, fontweight="bold", color=NARANJA)
     xc = (xi[-1] + xd[0]) / 2
@@ -98,18 +99,20 @@ FILAS = [
     (r2, "2. SUBTOTALES", "¿Hay grupos que\nSUMAN LO MISMO?"),
     (r3, "3. MITADES", "¿El quipu se parte en\nDOS MITADES iguales?"),
 ]
-EJEMPLO = "QU0006"
 
 
 def main():
     hv, hb = huanuco()
     c = load(DATA / "medium/quipus.sqlite")
-    g = c[(c.quipu_id == EJEMPLO) & (c.record_index == 1)]
+    rk = pd.read_csv(OUT / "ranking.csv")
+    x = rk[(rk.q_bh <= 0.10) & (rk.n_reglas == 3)].sort_values("score", ascending=False).iloc[0]
+    EJEMPLO = x.quipu_id
+    g = c[(c.quipu_id == EJEMPLO) & (c.record_index == x.record_index)]
     qv, qb = g.total_value.to_numpy(float), group_bounds(g.okr_group_id.to_numpy())
 
     fig = plt.figure(figsize=(20, 13))
     gs = fig.add_gridspec(len(FILAS), 3, width_ratios=[1.1, 3, 3.6], hspace=.25, wspace=.04)
-    fig.text(.39, .955, "HUÁNUCO (el modelo)", ha="center", fontsize=18, fontweight="bold")
+    fig.text(.39, .955, "HUÁNUCO (modelo depurado, G1-G4)", ha="center", fontsize=18, fontweight="bold")
     fig.text(.75, .955, f"{EJEMPLO} (candidato)", ha="center", fontsize=18, fontweight="bold")
     for row, (fn, nombre, preg) in enumerate(FILAS):
         t = fig.add_subplot(gs[row, 0]); t.axis("off")

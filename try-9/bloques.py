@@ -51,8 +51,7 @@ CONFIG = {
     "intervalo_nulo": (0.025, 0.975),
     "top_informe": 15,
     "puruchuco_publicado": ("QU0287", "QU0288", "QU0290", "QU0291", "QU0292", "QU0297"),
-    "otros_top": {
-        "try-3 oficial": ("QU0329", "QU0051", "QU0502", "QU0150", "QU0420"),
+    "otros_top": {  # el de try-3 se lee de try-3/out/ranking.csv (top_try3)
         "try-7": ("QU0413", "QU0163", "QU0125", "QU0501", "QU0485"),
         "try-8": ("QU0333", "QU0110", "QU0193", "QU0492", "QU0191"),
     },
@@ -826,6 +825,14 @@ def corpus_statistics(hits, null_counts, null_maxima):
     return records
 
 
+def top_try3(n=5):
+    """Top vigente de try-3: mayor score entre las fichas con q_bh <= 0,10 (try-3/out/ranking.csv)."""
+    with (ROOT / "try-3" / "out" / "ranking.csv").open(encoding="utf-8", newline="") as stream:
+        rows = [r for r in csv.DictReader(stream) if r.get("q_bh") and float(r["q_bh"]) <= 0.10]
+    rows.sort(key=lambda r: -float(r["score"]))
+    return tuple(dict.fromkeys(r["quipu_id"] for r in rows))[:n]
+
+
 def is_puruchuco(ficha):
     return (ficha.quipu_id in CONFIG["puruchuco_publicado"] or
             ficha.provenance.strip().casefold() == "puruchuco")
@@ -1006,7 +1013,7 @@ def write_report(path, *, meta, controls, diagnostics, statistics, coverage, mod
     top_ids = {kind: {fichas[i].quipu_id for h in group for i in (h.x, h.y)}
                for kind, group in top.items()}
     overlap_rows = []
-    for experiment, ids in CONFIG["otros_top"].items():
+    for experiment, ids in {"try-3 oficial": top_try3(), **CONFIG["otros_top"]}.items():
         overlap_rows.append((experiment, *(", ".join(q for q in ids if q in top_ids[kind]) or "—"
                                             for kind in TYPES),
                              ", ".join(q for q in ids if any(q in ids_ for ids_ in outer.values())) or "—"))

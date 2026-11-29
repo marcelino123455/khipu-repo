@@ -98,6 +98,7 @@ En el `README.md` raíz todavía faltan dos cosas antes del cierre: confirmar la
 ### Qué leer según la tarea
 | Tarea | Lee |
 | --- | --- |
+| **Empezar un intento o método nuevo** | **«Errores ya corregidos» (más abajo en este archivo)**, que es obligatorio, y luego `docs/hallazgos.md` §8 |
 | **Continuar la investigación o saber el estado actual** | **`docs/hallazgos.md`** (mejor método, hallazgos, candidatos, próximos pasos) y luego `docs/fuentes/yt-vid/README.md` |
 | Escribir SQL o código sobre el corpus | `docs/datos.md` y luego `docs/huanuco.md` |
 | Definir reglas de "compatibilidad con el modelo" | `docs/huanuco.md`, `docs/reto.md` y `docs/fuentes/facebook-vid/README.md` (§3–§4) |
@@ -119,7 +120,7 @@ En el `README.md` raíz todavía faltan dos cosas antes del cierre: confirmar la
 - QU1001, una reconstrucción moderna con 26 cuerdas de nivel 1 y 2 subsidiarias, en 7 grupos: G1 = 1–2, G2 = 3–6, G3 = 7–12, G4 = 13–21, G5 = 22–24, G6 = 25, G7 = 26.
 - **Estatal** = (G1 800 + G2 700) + G6 500 = **2.000**. **Local** = (G3 800 + G4 580) + G7 500 = **1.880**. G5 y las subsidiarias no suman.
 - La hipótesis espera 2 × 2.000 (= 4 *waranqas*), pero la ficha es asimétrica (580 ≠ 700). **No hay que forzar coincidencias.**
-- Pistas: bloques contiguos de tamaño parecido, una cuerda final grande que se repite (500/500), pares repetidos (400/400, 150/150, 200/200), series de tres en el color y el jaspeado `W:KB`.
+- Pistas: bloques contiguos de tamaño parecido, pares repetidos (400/400, 150/150, 200/200), series de tres en el color y el jaspeado `W:KB`. La cuerda final grande que se repite (500/500) es propia de la sierra: **en la costa no se espera y no es un criterio** (ver «Errores ya corregidos»).
 
 ### Lo que dijo Alejo Rojas en la inauguración (ver `docs/fuentes/facebook-vid/README.md`)
 - Las variables van en este orden de importancia: **posición** (grupos y distancia entre grupos) > **valor** (el número ya calculado, no el tipo de nudo) > **color** (tratado como código estructural, nunca como significado). El anclaje es opcional, y si se usa hay que discutir si es constructivo o informativo.
@@ -145,6 +146,22 @@ En el `README.md` raíz todavía faltan dos cosas antes del cierre: confirmar la
 7. Las coincidencias son "estructura compatible", nunca "traducción". Reporta siempre qué se evaluó, qué coincidió y **qué no se pudo evaluar**.
 8. Fija las semillas aleatorias en las permutaciones y documenta cuántas iteraciones se hicieron.
 
+## Errores ya corregidos: no los repitas en intentos nuevos (obligatorio)
+Estos errores aparecieron en intentos anteriores y se corrigieron el 28-nov. Revisa cada punto antes de dar por bueno un método nuevo.
+
+1. **El cierre 500/500 no es un criterio.** No lo uses como regla, rasgo ni peso: en la costa (el 90–98 % del corpus) no se espera. try-1, try-2 y try-3 dependían de él, y QU0329, el n.º 1 de try-3, desapareció al quitarlo. Si lo calculas, que sea una columna informativa que no puntúe.
+2. **La referencia es QU1001 depurado: G1–G4** (800, 700, 800, 580). Quedan fuera G5 (68 40 40: el 68 y las cuerdas azules y verdes, fuera del modelo básico), G6–G7 (el cierre) y las subsidiarias. Vigila que el cierre no vuelva por otro lado. En try-3, R2 contaba G6 = G7 = 500 como subtotal, y R3 apartaba «los 2 últimos grupos» de cada ficha: las dos cosas seguían suponiendo el cierre.
+3. **El control positivo de Puruchuco es la jerarquía publicada:** QU0287 (UR063), QU0297 (UR073), QU0288 (UR064), QU0292 (UR068), QU0290 (UR066) y QU0291 (UR067) (`docs/lecturas.md` §3).
+   - No filtres por `provenance = "Puruchuco"`: ese filtro mete a QU0301 (UR077) y deja fuera a tres quipus que figuran como "Huaquerones". El filtro equivocado venía de `docs/README.md` y lo heredaron try-3 y try-7.
+   - Las relaciones publicadas son **entre quipus**: sumas posición por posición (UR068 A + B + C = UR067 = UR066; UR063 ≈ UR068-B) y duplicados (UR066 ↔ UR067, UR063 ↔ UR073).
+   - Un detector que solo mira dentro de cada ficha no puede recuperarlas. En ese caso, dilo y no lo presentes como control. Hoy solo try-9 las recupera.
+4. **Todo lo que se reporta sale del script, con un solo comando.** try-3 tenía un paso de 4999 permutaciones en el top 20 hecho aparte, que no se podía reproducir, y del que dependía `scripts/consenso.py`. Si con N permutaciones p no baja de 1/(N+1) y BH no deja pasar a nadie, sube N para **todas** las fichas. No hagas un paso fino solo en el top por score: las fichas que quedan fuera del top no se comparan en igualdad.
+5. **No copies a mano los resultados de otros intentos** (un top 5, una lista de candidatos). Léelos de sus salidas: try-9 tenía fijado en el código el top 5 antiguo de try-3. Cuando cambie un intento, vuelve a correr los que lo leen y `scripts/consenso.py`, y actualiza las cifras en `README.md`, `docs/hallazgos.md` y este archivo.
+6. **Un control compara cosas comparables:** el mismo denominador en los dos lados y una cifra de azar (p binomial o permutación). try-3 calculaba la tasa de Puruchuco sobre todas sus fichas y la del resto solo sobre las evaluables.
+7. **Reporta cuántas reglas o detectores se evaluaron en cada ficha** (por ejemplo, la columna `n_reglas`). Un score con 2 de 3 reglas no vale lo mismo que uno con 3, y NULL ≠ 0 impide completarlo.
+8. **Antes de cambiar un método, comprueba que tu entorno reproduce sus salidas versionadas:** corre la versión sin cambios y compárala byte a byte. Así separas el efecto del cambio del efecto del entorno. Instala `requirements.txt` completo, porque try-7 y try-9 usan numba y scipy.
+9. **Numeración antigua:** `lecturas.md` y los `SPEC*.md`, `VERIFICACION*.md` y `logs/` de try-7, try-8 y try-9 usan los nombres del repo anterior (su try-4 es nuestro try-7, su try-5 es try-8 y su try-6 es try-9). Confírmalo en el código antes de corregir nada.
+
 ## Reglas del repo y la entrega (de las bases)
 - **No subas `data/` ni redistribuyas el corpus** (§8). El repo final debe ser **público** y tener **licencia abierta** (MIT o Apache-2.0).
 - El README final debe incluir:
@@ -163,13 +180,14 @@ En el `README.md` raíz todavía faltan dos cosas antes del cierre: confirmar la
   - tiene verificación independiente;
   - mide la "composición" que pide la charla.
 - **try-9 no mide el formato de 6 categorías.** Eso lo hacen try-5 y try-6, que no tienen una validación fuerte. El siguiente paso es un **try-10** que una formato y composición (`docs/hallazgos.md` §8).
-- **Consenso** (`scripts/consenso.py`): QU0136, QU0118, QU0269, QU0434 y QU0492 (Incahuasi) tienen 3 apoyos, cuando por azar se esperarían 0,43. Otro candidato es QU0131 (reparto proporcional).
+- **Consenso** (`scripts/consenso.py`): QU0136, QU0118, QU0269, QU0434 y QU0492 (Incahuasi) tienen 3 apoyos, cuando por azar se esperarían 0,42. Otro candidato es QU0131 (reparto proporcional).
 - **Pregunta recomendada:** principal 3 (evidencia) y secundaria 1. Está por confirmar en el `README.md`.
 - **try-3 (el oficial) ya está corregido (28-nov):**
-  - R4 (el cierre 500/500) ya no puntúa, porque en la costa no se espera.
-  - El control usa la jerarquía publicada de Puruchuco, en la que R5 no discrimina (2/6 frente al 18 %, P = 0,28).
-  - Pasa a 4999 permutaciones por ficha.
-  - Queda un resto del cierre en la referencia (R2 cuenta G6 = G7 = 500, y R3 deja fuera los 2 últimos grupos). Ver `docs/hallazgos.md` §8.
+  - El cierre ya no puntúa, ni como regla (R4) ni a través de la referencia, que ahora es QU1001 depurado (G1–G4).
+  - El control de Puruchuco usa la jerarquía publicada. Su R5 no discrimina (2/6 frente al 18 %, P = 0,28), porque las relaciones publicadas son entre quipus.
+  - Hace 4999 permutaciones por ficha, todo dentro del script.
+  - Resultado: 8 candidatos con q ≤ 0,10 y test global p = 0,005.
+- **try-7 y try-9 también se corrigieron:** try-7 usa el control de Puruchuco publicado, y try-9 lee el top 5 de try-3 desde su ranking. Las reglas que salen de estos errores están en «Errores ya corregidos».
 
 Hay nueve intentos, y la tabla con el resultado de cada uno está en el `README.md` raíz («Uso del corpus»):
 - try-3 es el oficial (árbol de sumas).

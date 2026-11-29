@@ -173,6 +173,7 @@
     \item En el corpus, los grupos vienen de \texttt{okr\_group\_id}: tramos seguidos de cuerdas del mismo grupo.
     \item En QU1001 vienen de \texttt{model\_group\_spacing.csv}.
     \item \textbf{Suma de grupo} = suma de sus cuerdas. Si falta \emph{un} valor, el grupo \textbf{no tiene suma} (NULL $\neq$ 0).
+    \item \textbf{Referencia = QU1001 depurado, G1--G4.} Fuera: G5 (el 68 y las cuerdas azules y verdes, fuera del modelo básico) y G6--G7 (el cierre, que en la costa no se espera).
   \end{itemize}
 \end{frame}
 
@@ -185,14 +186,14 @@
       \footnotesize
       De las parejas de cuerdas vecinas \emph{del mismo grupo}, ¿qué fracción tiene el mismo valor?
       \[ R1=\frac{\#\text{ pares iguales}}{\#\text{ pares evaluables}} \]
-      Huánuco: 400/400, 150/150, 200/200, 40/40\ldots\ $\Rightarrow$ $9/19=\mathbf{0{,}47}$
+      Huánuco (G1--G4): 400/400, 150/150, 200/200, 40/40\ldots\ $\Rightarrow$ $8/17=\mathbf{0{,}47}$
     \end{block}
     \column{0.48\textwidth}
     \begin{block}{R2 subtotales: grupos con la misma suma}
       \footnotesize
       ¿Qué fracción de los grupos tiene \emph{otro} grupo con la misma suma (tolerancia del 5\,\%)?
       \[ R2=\frac{\#\text{ grupos con ``gemelo''}}{\#\text{ grupos con suma}} \]
-      Huánuco: G1 = G3 = 800 y G6 = G7 = 500 $\Rightarrow$ $4/7=\mathbf{0{,}57}$
+      Huánuco (G1--G4): G1 = G3 = 800 $\Rightarrow$ $2/4=\mathbf{0{,}50}$. G6 = G7 = 500 ya no cuenta: es el cierre.
     \end{block}
   \end{columns}
 \end{frame}
@@ -202,9 +203,9 @@
     \column{0.48\textwidth}
     \begin{block}{R3 mitades: dos bloques equilibrados}
       \small
-      Cuerpo = todos los grupos \textbf{menos los 2 últimos}. Se corta \textbf{solo en un límite de grupo} y se busca el mejor corte:
+      Se toma \textbf{toda la ficha} (ya no se apartan 2 grupos finales de cierre). Se corta \textbf{solo en un límite de grupo} y se busca el mejor corte:
       \[ R3=\max_k\Big(1-\tfrac{|\text{izq}-\text{der}|}{\text{total}}\Big) \]
-      Huánuco: corte tras G2 $\Rightarrow$ $1500$ frente a $1528$ $\Rightarrow$ \textbf{0{,}99}
+      Huánuco (G1--G4): corte tras G2 $\Rightarrow$ $1500$ frente a $1380$ $\Rightarrow$ \textbf{0{,}96}
     \end{block}
     \column{0.48\textwidth}
     \begin{alertblock}{R4 cierre (500/500): ya no puntúa}
@@ -214,7 +215,7 @@
       \vspace{0.15cm}
 
       El 90--98\,\% del corpus es de Lima e Ica. Exigir el cierre premiaba un rasgo que \textbf{no se espera}.
-      R4 se sigue calculando y aparece en el CSV, pero \textbf{no entra en el score}.
+      R4 se sigue calculando y aparece en el CSV, pero \textbf{no entra en el score}. Tampoco entra en la referencia (G1--G4).
     \end{alertblock}
   \end{columns}
 \end{frame}
@@ -222,7 +223,7 @@
 \begin{frame}{Del puntaje de cada regla al score final}
   \small
   \begin{block}{Normalizar contra Huánuco}
-    Cada regla se divide por el valor que da QU1001 con el mismo código, con un tope de 1:
+    Cada regla se divide por el valor que da QU1001 depurado (G1--G4) con el mismo código, con un tope de 1:
     \[ \text{score}=\text{media}\Big(\min\big(\tfrac{R_i}{R_i^{\,\text{QU1001}}},1\big)\Big)\qquad\text{(se necesitan al menos 2 de las 3 reglas)} \]
     \textbf{Control:} QU1001 contra sí mismo da $\text{score}=\mathbf{1{,}0}$.
   \end{block}
@@ -248,15 +249,15 @@
       \item Los \textbf{tamaños de los grupos} quedan fijos.
       \item Se recalcula el score. Se repite \textbf{4.999 veces por ficha}, con semilla fija (2026).
       \item $p=\dfrac{1+\#\{\text{barajados}\geq\text{real}\}}{1+N}$
-      \item Corrección de \textbf{Benjamini--Hochberg} sobre las 201 fichas evaluables.
+      \item Corrección de \textbf{Benjamini--Hochberg} sobre las 210 fichas evaluables.
     \end{enumerate}
     \column{0.42\textwidth}
     \begin{block}{Test global}
       Fichas sobre el percentil 90:
       \begin{itemize}
-        \item orden \textbf{real}: \textbf{21}
-        \item barajado: $12{,}9\pm2{,}4$
-        \item $\mathbf{p=0{,}002}$
+        \item orden \textbf{real}: \textbf{22}
+        \item barajado: $14{,}4\pm2{,}6$
+        \item $\mathbf{p=0{,}005}$
       \end{itemize}
       La estructura de árbol de sumas aparece en el corpus \textbf{más que por azar}.
     \end{block}
@@ -271,18 +272,19 @@
     \toprule
     \textbf{Quipu} & \textbf{Procedencia} & \textbf{Cuerdas} & \textbf{Score} & \textbf{q} & \textbf{Evidencia} \\
     \midrule
-    \textbf{QU0076} & desconocida & 147 & \textbf{1,00} & 0,013 & subtotales 25$\cdot$25$\cdot$25, 51$\cdot$51, 50$\cdot$50, 52$\cdot$52, 100$\cdot$100 \\
-    QU0450 & Pisco & 75 & 0,97 & 0,067 & subtotales de 70 repetidos y pares; 41\,\% sin valor \\
-    QU0006 & desconocida & 42 & 0,74 & 0,080 & 105$\cdot$105, 120$\cdot$120, 138$\cdot$138; mitades 568 $|$ 557 \\
-    QU0506 & Armatambo & 183 & 0,72 & 0,067 & pares (0,56); subtotales 128$\cdot$128 \\
-    QU0420 & Pachacamac & 216 & 0,68 & 0,067 & subtotales 4657 $\approx$ 4647 \\
-    \textbf{QU0492} & \textbf{Incahuasi} & 162 & 0,59 & 0,013 & subtotales $\approx$1300 (1300, 1332, 1365, 1402) \\
-    QU0502 & Incahuasi & 298 & 0,57 & 0,013 & subtotales repetidos (R2 = 0,79) \\
+    \textbf{QU0076} & desconocida & 147 & \textbf{1,00} & 0,010 & subtotales 25$\cdot$25$\cdot$25, 51$\cdot$51, 50$\cdot$50, 52$\cdot$52, 100$\cdot$100 \\
+    QU0450 & Pisco & 75 & 0,97 & 0,084 & subtotales de 70 repetidos y pares; 41\,\% sin valor \\
+    \textbf{QU0150} & Ica & 35 & 0,81 & 0,010 & 1210 $\approx$ 1215; mitades 2443 $|$ 1911 (las 3 reglas) \\
+    QU0506 & Armatambo & 183 & 0,75 & 0,084 & pares (0,56); subtotales 128$\cdot$128 \\
+    QU0420 & Pachacamac & 216 & 0,68 & 0,086 & subtotales 4657 $\approx$ 4647 \\
+    \textbf{QU0492} & \textbf{Incahuasi} & 162 & 0,59 & 0,017 & subtotales $\approx$1300 (1300, 1332, 1365, 1402) \\
+    QU0502 & Incahuasi & 298 & 0,57 & 0,010 & subtotales repetidos (R2 = 0,79) \\
+    QU0308 & desconocida & 152 & 0,52 & 0,010 & subtotales 2119 $\approx$ 2099, 5500 $\approx$ 5338 \\
     \bottomrule
   \end{tabular}
 
   \vspace{0.1cm}
-  También pasan QU0164 (Ica) y QU0547 (Pachacamac), con score 0,54 y 0,53. Solo QU0006 se puntúa con las 3 reglas; los demás, con R1 y R2.
+  Solo QU0150 se puntúa con las 3 reglas; los demás, con R1 y R2. Con G5 en la referencia salen los mismos 8, más QU0552.
   \vspace{0.2cm}
   \begin{block}{Lectura}
     Aparecen \textbf{Incahuasi} y \textbf{Pachacamac}, centros administrativos incas: es donde se esperan quipus contables del mismo género que Huánuco.
@@ -295,25 +297,25 @@
     \toprule
     \textbf{Quipu} & \textbf{try-1} & \textbf{try-2} & \textbf{try-3 sin cierre} & \textbf{Comentario} \\
     \midrule
-    QU0329 & 63.º & \si & \no{} (q = 0,26) & era el n.º 1; dependía del cierre 20/21 \\
-    QU0150 & casi (p = 0,07) & casi / \si & \no{} (q = 0,25) & dependía del cierre 183/183 \\
-    QU0300 & \si & \si & \no{} (p = 0,41) & valores de 1--9 (filtro $\geq 10$) \\
-    QU0175 & \si & \si & \no{} (p = 0,98) & cuerda-suma $105=\Sigma$ grupo \\
+    QU0329 & 63.º & \si & \no{} (q = 0,45) & era el n.º 1; dependía del cierre 20/21 \\
+    QU0150 & casi (p = 0,07) & casi / \si & \si{} (q = 0,010) & ya sin cierre; es una tabla 5 $\times$ 6 \\
+    QU0300 & \si & \si & \no{} (p = 0,32) & valores de 1--9 (filtro $\geq 10$) \\
+    QU0175 & \si & \si & no evaluable & cuerda-suma $105=\Sigma$ grupo \\
     \bottomrule
   \end{tabular}
   \vspace{0.4cm}
   \begin{block}{Consenso entre los 9 intentos (\texttt{scripts/consenso.py})}
     \textbf{QU0492 (Incahuasi)} pasa a tener 3 apoyos: try-3, QuipuBLAST (try-8) y la unidad del 1\,\% (try-9).
-    5 quipus tienen 3 apoyos, cuando por azar se esperarían 0,43.
+    5 quipus tienen 3 apoyos, cuando por azar se esperarían 0,42.
   \end{block}
 \end{frame}
 
 \section{Límites}
 \begin{frame}{Límites (dichos con honestidad)}
   \begin{itemize}
-    \item \textbf{Solo 201 de 587 fichas son evaluables}, y solo 41 con las 3 reglas: R3 necesita las sumas completas de todos los grupos.
+    \item \textbf{Solo 210 de 587 fichas son evaluables}, y solo 35 con las 3 reglas: R3 necesita las sumas completas de todos los grupos (NULL $\neq$ 0).
     \item \textbf{Puruchuco no sirve de control para try-3.} Usamos la jerarquía publicada (UR063/UR073 $\to$ UR064/UR068 $\to$ UR066/UR067). La regla ``cuerda = suma de un grupo'' sale en 2 de 6 frente al 18\,\% del resto ($P=0{,}28$). Las relaciones publicadas son \emph{entre} quipus: las recupera try-9, no try-3.
-    \item El cierre aún pesa en la referencia: R2 de QU1001 cuenta G6 = G7 = 500, y R3 deja fuera los 2 últimos grupos. Si se quitan, se mantienen 5 de 7 candidatos.
+    \item Quitar G5 (el 68) de la referencia es una decisión del equipo, basada en la charla. Con G5 dentro salen los mismos 8 candidatos, más QU0552.
     \item El \textbf{espaciado} de QU1001 es \emph{ilustrativo}: se usa la estructura de grupos, no los centímetros.
     \item La tolerancia (5\,\%), el mínimo (10) y el tope de normalización son \textbf{decisiones del equipo}, fijadas a partir del modelo.
     \item Compatible $\neq$ traducción.

@@ -72,7 +72,7 @@ Cada carpeta `try-*` deja sus resultados en `results/` o `out/`. try-7, try-8 y 
 | --- | --- | --- | --- | --- |
 | `try-1` | Reglas del motivo `[A][B](relleno)[c1][c2]` | 233 | 199 permutaciones por ficha, BH, test global | Top 5: QU0055, QU0226, QU0298, QU0458, QU0219 |
 | `try-2` | 9 rasgos → KMeans → árbol de decisión → distancia a QU1001 | 498 | 1000 permutaciones en el top, BH | QU0329, QU0300, QU0375, QU0175 |
-| `try-3` | Árbol de sumas por grupos: pares, subtotales y mitades. El cierre 500/500 ya no puntúa, porque en la costa no se espera | 201 | 4999 permutaciones por ficha, BH, test global (p = 0,002) | 9 con q ≤ 0,10. Los de mayor score son QU0076, QU0450 y QU0006; también salen QU0492 y QU0502 (Incahuasi) y QU0420 (Pachacamac) |
+| `try-3` | Árbol de sumas por grupos: pares, subtotales y mitades, comparados con QU1001 depurado (G1–G4). El cierre 500/500 no puntúa, porque en la costa no se espera | 210 | 4999 permutaciones por ficha, BH, test global (p = 0,005) | 8 con q ≤ 0,10: QU0076, QU0450, QU0150, QU0506, QU0420 (Pachacamac), QU0492 y QU0502 (Incahuasi) y QU0308 |
 | `try-4` | TDA: picos (H0), periodicidad (H1, ventanas deslizantes) y bloques (H0 Rips); distancia de Wasserstein; KMeans | 251 | 199 permutaciones en el top 25, BH | QU0136, QU0552, QU0150 (q ≤ 0,05) |
 | `try-5` | Grupos → tramos de color → patrón de valores: firma de las 6 categorías locales en 4 niveles | No se reporta | 200 barajados por ficha, semilla 2026 | Ningún quipu llega al nivel 4 (Huánuco sí); en todos los niveles los reales quedan por debajo de los barajados |
 | `try-6` | Firma «2 + 4»: un grupo con 2 tramos de color seguido de otro con 4, una sola vez | 587 | Filtro determinista, sin barajado | 27 seleccionados (11 sin faltantes); los más cercanos son QU0136, QU0101, QU0226 y QU0239 |
@@ -87,13 +87,13 @@ Cada carpeta `try-*` deja sus resultados en `results/` o `out/`. try-7, try-8 y 
   - Mide la composición que pide la charla: totales que se dividen en partes iguales o proporcionales.
   - No mide el formato de 6 categorías. El análisis completo y los próximos pasos están en [docs/hallazgos.md](docs/hallazgos.md).
 - **Ningún quipu del corpus reproduce Huánuco completo, pero hay consenso parcial** (`scripts/consenso.py`):
-  - QU0136, QU0118, QU0269, QU0434 y QU0492 tienen apoyo en 3 métodos, cuando por azar se esperarían 0,43 (P ≈ 0,0001);
-  - 18 quipus tienen 2 o más apoyos, frente a 8,8 esperados.
+  - QU0136, QU0118, QU0269, QU0434 y QU0492 tienen apoyo en 3 métodos, cuando por azar se esperarían 0,42 (P < 0,0001);
+  - 19 quipus tienen 2 o más apoyos, frente a 8,6 esperados.
   - Es orientativo: los métodos no son independientes.
 - **QU0269↔QU0434 tienen los mismos números en dos museos** (try-9: 32 valores iguales). Sus colores no coinciden, así que más que un duplicado de catálogo parecen quipus gemelos (*duplicate accounts*, Urton 2005).
 - **QU0131 es un reparto exacto** (try-9). Un bloque total se divide en tres partes con la misma proporción en las 8 posiciones (33,9 %, 42,6 % y 23,5 %), como el reparto de Lupaca que describe Julien (1988).
 - **La charla de etnohistoria cambia el criterio** ([docs/fuentes/yt-vid/README.md](docs/fuentes/yt-vid/README.md)). Hay que buscar el formato, no los valores, y en los quipus de la costa no se espera el cierre 500/500. Por eso try-3 ya no puntúa el cierre (R4), y try-1 y try-2, que dependen de él, quedan superados.
-- **QU0150 aparecía en 3 de los 4 primeros intentos.** Sin la regla del cierre, try-3 ya no lo apoya (q = 0,25). Además es un registro tipo **tabla** (5 grupos × 6 columnas de color fijas), no las 6 categorías locales de Huánuco.
+- **QU0150 aparece en 3 de los 4 primeros intentos.** En try-3 tiene q = 0,010 sin depender del cierre, gracias a sus mitades (2.443 | 1.911) y a la pareja 1.210 ≈ 1.215. Pero es un registro tipo **tabla** (5 grupos × 6 columnas de color fijas), no las 6 categorías locales de Huánuco.
 - **QU0136 aparece en 3 intentos con métodos distintos:** try-4 (TDA), try-6 (firma 2 + 4) y try-9 (un total de 19.585 ≈ 20.000 con unidad 200, p_U = 0,016, que no sobrevive a BH).
 - **El control positivo de Puruchuco funciona** (try-9). La búsqueda genérica, sin fichas codificadas a mano, recupera que A + B + C de UR068 (QU0292) es igual a UR067 (QU0291) y a UR066 (QU0290), con p_hit = 0,005.
 - **En el corpus hay más aritmética entre bloques paralelos que por azar** (try-9): sumas, duplicados y repartos superan a un nulo que conserva todo menos la aritmética (p entre 0,005 y 0,015).

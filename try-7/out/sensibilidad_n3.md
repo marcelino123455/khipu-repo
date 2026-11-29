@@ -13,7 +13,7 @@
 | **5** | **Red D7 de enlaces entre fichas (q <= 0,05)** | N2 (R=20): 149 pares (65 con λ_N2=0) · N2 suavizado (R=100): 66 pares | N3: 28 pares (32 nodos; 14 con B=QU0168) · N2∩N3: 27 · N3 val. distintos: 13 (11 trigramas, 2 sumas) | **DEBILITADA** |
 | **6** | **Enriquecimiento por procedencia en D7** | N2: 17/74 (fold=2.54×, p=0.0121) · N2 suav.: 11/38 (fold=3.21×, p=0.0080) | N3: 7/14 (fold=5.54×, p=0.0011) · Val. distintos: 5/7 (fold=7.90×, p=0.0003) | **SOBREVIVE** |
 | **7** | **Enriquecimiento por museo en D7 (total y sin Berlín)** | Total: 41/136 (fold=3.14×, p=0.0003) · Sin Berlín: 3/27 (fold=2.21×, p=0.1570) | Total N3: 11/23 (fold=4.97×, p=0.0002) · Sin Berlín N3: 3/5 (fold=12.59×, p=0.0011) | **SOBREVIVE (con y sin Berlín)** |
-| **8** | **Control positivo Puruchuco/Huaquerones (23 quipus QU0284..QU0306)** | 4 controles: 0 enlaces · Complejo (23 quipus): 20 pares ordenados (19 no ord.), 3/20 con p_N2≤0.05 (0 con q_BH≤0.05) | 4 controles: 0 enlaces · Complejo (23 quipus): 2/20 mantienen p_N3≤0.05 nominal (0/20 con q_BH_N3≤0.05) | **NO SOBREVIVE (a nivel global FDR; vínculos locales débiles)** |
+| **8** | **Control positivo Puruchuco/Huaquerones (23 quipus QU0284..QU0306)** | 6 controles publicados: 2 pares con enlace, 1/5 relaciones publicadas · Complejo (23 quipus): 20 pares ordenados (19 no ord.), 3/20 con p_N2≤0.05 | Complejo (23 quipus): 2/20 mantienen p_N3≤0.05 nominal (0/20 con q_BH_N3≤0.05) | **NO SOBREVIVE (a nivel global FDR; vínculos locales débiles)** |
 
 ## 2. Perfil de la Referencia `QU1001` (Huánuco) bajo N3
 

@@ -86,7 +86,18 @@ CONFIG: Dict[str, Any] = {
     # Referencias externas para comparación (§0 y §4)
     "TRY1_TOP5": ["QU0055", "QU0226", "QU0298", "QU0458", "QU0219"],
     "TRY2_TOP5": ["QU0300", "QU0263", "QU0175", "QU0329", "QU0375"],
-    "PURUCHUCO_CONTROL": ["QU0287", "QU0292", "QU0297", "QU0301"],
+    # Jerarquía publicada de Puruchuco (Urton y Brezine 2005, 2007; docs/lecturas.md §3):
+    # nivel I UR063/UR073, nivel II UR064/UR068, nivel III UR066/UR067. Hasta el 28-nov se usaban
+    # los 4 quipus con provenance = "Puruchuco" (UR063, UR068, UR073 y UR077), que no son ese conjunto.
+    "PURUCHUCO_CONTROL": ["QU0287", "QU0297", "QU0288", "QU0292", "QU0290", "QU0291"],
+    # Relaciones publicadas entre esos quipus (pares no ordenados)
+    "PURUCHUCO_RELACIONES": [
+        ("QU0291", "QU0292"),  # UR068 A+B+C = UR067 (suma por posiciones)
+        ("QU0290", "QU0292"),  # UR068 A+B+C = UR066 (UR066 duplica a UR067)
+        ("QU0287", "QU0292"),  # UR063 (6 columnas) ≈ UR068-B (suma aproximada)
+        ("QU0290", "QU0291"),  # UR066 ↔ UR067: duplicados
+        ("QU0287", "QU0297"),  # UR063 ↔ UR073: par
+    ],
 }
 
 
@@ -2699,7 +2710,7 @@ def ejecutar_d7(
     info_red_inter = analizar_grafo_y_enriquecimiento_d7(pares_sig_inter, fichas, n_perm_procedencia, seed)
     info_red_n3_dist = analizar_grafo_y_enriquecimiento_d7(pares_sig_n3_dist, fichas, n_perm_procedencia, seed)
 
-    # 8. Control positivo Puruchuco (§4): QU0287 (UR063), QU0292 (UR068), QU0297 (UR073) y QU0301 (UR077)
+    # 8. Control positivo Puruchuco (§4): la jerarquía publicada (CONFIG["PURUCHUCO_CONTROL"])
     # Complejo Puruchuco/Huaquerones: exactamente los 23 quipus QU0284..QU0306 (4 'Puruchuco' + 19 'Huaquerones')
     puruchuco_ctrl_set = set(CONFIG["PURUCHUCO_CONTROL"])
     quipus_puruchuco_all = {
@@ -2715,6 +2726,12 @@ def ejecutar_d7(
     pares_puruchuco_all = [
         p for p in pares_lista
         if p["quipu_id_A"] in quipus_puruchuco_all and p["quipu_id_B"] in quipus_puruchuco_all
+    ]
+    # ¿Qué relaciones publicadas tienen algún enlace D7 (en cualquier sentido)?
+    pares_con_enlace = {tuple(sorted((p["quipu_id_A"], p["quipu_id_B"]))) for p in pares_puruchuco_ctrl}
+    relaciones_puruchuco = [
+        {"par": f"{a}-{b}", "con_enlace": tuple(sorted((a, b))) in pares_con_enlace}
+        for a, b in CONFIG["PURUCHUCO_RELACIONES"]
     ]
     pares_puruchuco_ext = [
         p for p in pares_lista
@@ -2786,6 +2803,7 @@ def ejecutar_d7(
         ],
         "quipus_puruchuco_all": sorted(quipus_puruchuco_all),
         "pares_puruchuco_ctrl": pares_puruchuco_ctrl,
+        "relaciones_puruchuco": relaciones_puruchuco,
         "pares_puruchuco_all": pares_puruchuco_all,
         "n_pares_puruchuco_ordenados": len(pares_puruchuco_all),
         "n_pares_puruchuco_no_ordenados": len(pares_puru_no_ord),
@@ -3788,7 +3806,8 @@ def generar_figura_grafo_enlaces(
         f"  • Obs: {enr_m.get('obs_misma', 0)}/{enr_m.get('n_aristas_con_etiqueta', 0)} "
         f"({enr_m.get('frac_obs', 0.0)*100:.1f}%), fold = {enr_m.get('fold_enrichment', 1.0):.2f}× (p = {enr_m.get('p_perm', 1.0):.4f})\n\n"
         f"Control positivo Puruchuco:\n"
-        f"  • Entre los 4 controles (QU0287/0292/0297/0301): {len(res_d7['pares_puruchuco_ctrl'])} pares con enlace\n"
+        f"  • Entre los {len(CONFIG['PURUCHUCO_CONTROL'])} controles publicados: {len(res_d7['pares_puruchuco_ctrl'])} pares con enlace; "
+        f"{sum(r['con_enlace'] for r in res_d7['relaciones_puruchuco'])}/{len(res_d7['relaciones_puruchuco'])} relaciones publicadas\n"
         f"  • Complejo Puruchuco/Huaquerones ({len(res_d7['quipus_puruchuco_all'])} quipus): "
         f"{len(res_d7['pares_puruchuco_all'])} pares con enlace"
     )
@@ -5115,8 +5134,8 @@ def ejecutar_pipeline(quick: bool = False, explorar: bool = False) -> Dict[str, 
         {
             "id": 8,
             "conclusion": "Control positivo Puruchuco/Huaquerones (23 quipus QU0284..QU0306)",
-            "bajo_n2": f"4 controles: 0 enlaces · Complejo (23 quipus): {res_d7['n_pares_puruchuco_ordenados']} pares ordenados ({res_d7['n_pares_puruchuco_no_ordenados']} no ord.), {res_d7['n_puru_p_n2_le_005']}/20 con p_N2≤0.05 (0 con q_BH≤0.05)",
-            "bajo_n3": f"4 controles: 0 enlaces · Complejo (23 quipus): {res_d7['n_puru_p_n3_le_005']}/20 mantienen p_N3≤0.05 nominal ({res_d7['n_puru_q_n3_le_005']}/20 con q_BH_N3≤0.05)",
+            "bajo_n2": f"{len(CONFIG['PURUCHUCO_CONTROL'])} controles publicados: {len(res_d7['pares_puruchuco_ctrl'])} pares con enlace, {sum(r['con_enlace'] for r in res_d7['relaciones_puruchuco'])}/{len(res_d7['relaciones_puruchuco'])} relaciones publicadas · Complejo ({len(res_d7['quipus_puruchuco_all'])} quipus): {res_d7['n_pares_puruchuco_ordenados']} pares ordenados ({res_d7['n_pares_puruchuco_no_ordenados']} no ord.), {res_d7['n_puru_p_n2_le_005']}/{res_d7['n_pares_puruchuco_ordenados']} con p_N2≤0.05",
+            "bajo_n3": f"Complejo ({len(res_d7['quipus_puruchuco_all'])} quipus): {res_d7['n_puru_p_n3_le_005']}/{res_d7['n_pares_puruchuco_ordenados']} mantienen p_N3≤0.05 nominal ({res_d7['n_puru_q_n3_le_005']}/{res_d7['n_pares_puruchuco_ordenados']} con q_BH_N3≤0.05)",
             "veredicto": ver_puru,
         },
     ]
@@ -5218,7 +5237,8 @@ def ejecutar_pipeline(quick: bool = False, explorar: bool = False) -> Dict[str, 
             "redes": res_d7["redes_comparadas"],
             "puruchuco_n3": {
                 "n_quipus_complejo": len(res_d7["quipus_puruchuco_all"]),
-                "n_pares_entre_4_controles": len(res_d7["pares_puruchuco_ctrl"]),
+                "n_pares_entre_controles": len(res_d7["pares_puruchuco_ctrl"]),
+                "relaciones_publicadas": res_d7["relaciones_puruchuco"],
                 "n_pares_complejo_total": len(res_d7["pares_puruchuco_all"]),
                 "n_pares_no_ordenados": res_d7["n_pares_puruchuco_no_ordenados"],
                 "n_pares_p_n2_le_005": res_d7["n_puru_p_n2_le_005"],
@@ -5359,15 +5379,17 @@ def ejecutar_pipeline(quick: bool = False, explorar: bool = False) -> Dict[str, 
             "enriquecimiento_museo_sin_berlin": res_d7["enriquecimiento_museo_sin_berlin"],
             "puruchuco": {
                 "quipus_en_corpus": res_d7["quipus_puruchuco_all"],
-                "n_pares_entre_4_controles": len(res_d7["pares_puruchuco_ctrl"]),
-                "pares_entre_4_controles": res_d7["pares_puruchuco_ctrl"],
+                "controles": CONFIG["PURUCHUCO_CONTROL"],
+                "n_pares_entre_controles": len(res_d7["pares_puruchuco_ctrl"]),
+                "pares_entre_controles": res_d7["pares_puruchuco_ctrl"],
+                "relaciones_publicadas": res_d7["relaciones_puruchuco"],
                 "n_pares_entre_complejo_puruchuco": len(res_d7["pares_puruchuco_all"]),
                 "n_pares_no_ordenados": res_d7["n_pares_puruchuco_no_ordenados"],
                 "n_pares_p_n2_le_005": res_d7["n_puru_p_n2_le_005"],
                 "n_pares_p_n3_le_005": res_d7["n_puru_p_n3_le_005"],
                 "n_pares_q_n3_le_005": res_d7["n_puru_q_n3_le_005"],
                 "pares_entre_complejo_puruchuco": res_d7["pares_puruchuco_all"][:15],
-                "pares_4_controles_con_otros": res_d7["pares_puruchuco_ext"][:15],
+                "pares_controles_con_otros": res_d7["pares_puruchuco_ext"][:15],
             },
         },
         "control_negativo": {

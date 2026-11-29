@@ -3,7 +3,7 @@
   "B": 999,
   "n_calibracion": 200,
   "seed": 2026,
-  "elapsed_seconds": 14.093,
+  "elapsed_seconds": 8.218,
   "n_fichas_corpus": 587,
   "n_evaluables": 214,
   "n_poco_informativas": 282,
@@ -314,10 +314,10 @@
   ],
   "comparacion_otros_intentos": {
     "try3_top5": [
-      "QU0329",
-      "QU0051",
-      "QU0502",
+      "QU0076",
+      "QU0450",
       "QU0150",
+      "QU0506",
       "QU0420"
     ],
     "overlap_try3_en_top10": [

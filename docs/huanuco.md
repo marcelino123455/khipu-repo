@@ -79,7 +79,7 @@ Comprobado con SQLite sobre `data/huanuco/quipus.sqlite`: estatal = 2000, local 
 
 - La hipótesis espera **dos bloques de 2.000** (total 4.000). La ficha **no es simétrica**: G4 suma 580 donde se esperaría 700.
 - Las diapositivas 5 y 7 presentan los subtotales 1.500 + 500 por lado. La web aclara que los valores reales de la ficha dan 2.000 y 1.880.
-- **Firma estructural** que se puede buscar en el corpus:
+- **Firma estructural** de la ficha. **Ojo:** tras la charla de etnohistoria quedan **fuera** de lo que se busca en el corpus la cuerda grande final y el 500/500, que no se esperan en la costa, G5 (el 68 y las cuerdas azules y verdes) y las subsidiarias. La referencia para comparar es QU1001 depurado (G1–G4). Ver «Errores ya corregidos» en `AGENTS.md`.
   - dos bloques contiguos de tamaño parecido, cada uno de la forma *(subbloque A + subbloque B) + cuerda grande final*;
   - las cuerdas finales (25 y 26) tienen el mismo valor (500) y separan los tramos;
   - pares y series repetidas: 400/400, 150/150, 200/200; en el tramo local, 120/60/120/60 y una serie de 40;

@@ -74,7 +74,7 @@ Agricult. Yanaconas Mitmas
 | 26 | 500 | W:KB | **Agricultores** y otros servicios "sin salir de sus tierras" | **Local** |
 
 - Las dos cuerdas van **juntas al final del quipu**, pero cada una cierra un bloque distinto: 1500 + 500 = 2000 (estatal) y 1380 + 500 = 1880 (local).
-- En el corpus se buscan como "cierre": **las dos últimas cuerdas son iguales y mucho más grandes que la mediana** del resto.
+- **No busques este cierre en el corpus.** En la charla de etnohistoria, Alejo Rojas aclaró que en la costa (el 90–98 % del corpus) no se espera, porque la población costera no iba a la guerra. try-1, try-2 y la primera versión de try-3 lo usaron como criterio y hubo que corregirlos (ver «Errores ya corregidos» en `AGENTS.md`).
 
 ### 3. Las 6 categorías locales
 
@@ -105,7 +105,7 @@ Cada quipu es el registro de **un lugar, un momento y un propósito** (Huánuco:
 | Valores exactos ("tiene un 120") | Proporciones (bloque = 26 % del tramo) |
 | Totales absolutos (4000, 2000) | Partes que suman un todo (jerarquía) |
 | Colores concretos ("AB = extractor") | Cambios y alternancias de color (estructura) |
-| El cierre "vale 500" | Las dos cuerdas finales son iguales y grandes |
+| El cierre "vale 500" | — (en la costa no se espera cierre: no lo uses como criterio) |
 | — | Pares repetidos (400/400) y razones repetidas (120:60 dos veces) |
 
 ### 5. Otras pistas de la charla
@@ -115,4 +115,4 @@ Cada quipu es el registro de **un lugar, un momento y un propósito** (Huánuco:
 - **Usar el valor ya calculado**, no el tipo de nudo.
 - **Unidad base 40** (1 % de 4000): 120 = 3 × 40, 240 = 6 × 40, 60 = 120 / 2.
 - **El espaciado de QU1001 es `illustrative`** (`model_group_spacing.csv`): lo inventaron para el dibujo, porque el documento de 1549 no trae centímetros. Se puede comparar el *patrón* de grupos, no los centímetros.
-- **Control positivo:** los quipus de Puruchuco (información correlacionada, ya publicada) están en el corpus: QU0287, QU0292, QU0297 y QU0301.
+- **Control positivo:** la jerarquía publicada de Puruchuco (Urton y Brezine 2005, 2007), que en el corpus son QU0287 (UR063), QU0297 (UR073), QU0288 (UR064), QU0292 (UR068), QU0290 (UR066) y QU0291 (UR067). **No filtres por `provenance = "Puruchuco"`:** ese filtro incluye a QU0301 (UR077), que no forma parte de la jerarquía, y deja fuera a UR064, UR066 y UR067, que figuran como "Huaquerones". Ver `lecturas.md` §3.

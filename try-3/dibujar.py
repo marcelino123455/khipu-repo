@@ -16,7 +16,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-from arbol import DATA, OUT, MIN_VAL, RULES, eq, group_bounds, huanuco, load, rules, score
+from arbol import DATA, OUT, MIN_VAL, REF_GRUPOS, RULES, eq, group_bounds, huanuco, load, rules, score
 
 CUANTOS = 4
 COL = {"W": "#efe6cf", "AB": "#c99a5b", "MB": "#8a5a2c", "KB": "#3d2616", "LB": "#d9b98a",
@@ -91,7 +91,7 @@ def dibujar(ax, titulo, v, colores, bounds):
         g = r["_corte_tras_grupo"]
         xc = (xs[bounds[g - 1][1] - 1] + xs[bounds[g][0]]) / 2
         ax.plot([xc, xc], [.6, ymin - 1.0], color="#d62728", ls="--", lw=1.5)
-        body = [s for s in S[:-2]]
+        body = S
         ax.text(xc, .75, f"{sum(body[:g])} | {sum(body[g:])}", ha="center", color="#d62728", fontsize=8)
 
     ref = rules(*huanuco())
@@ -107,7 +107,8 @@ def dibujar(ax, titulo, v, colores, bounds):
 def main():
     hv, hb = huanuco()
     h = load(DATA / "huanuco/quipus.sqlite")
-    fichas = [("QU1001 Huánuco (referencia)", hv, h.color_pattern.fillna("").tolist(), hb)]
+    fichas = [(f"QU1001 Huánuco (referencia depurada, G1-G{REF_GRUPOS})", hv,
+               h.color_pattern.fillna("").tolist()[:len(hv)], hb)]
     corpus = load(DATA / "medium/quipus.sqlite")
     rk = pd.read_csv(OUT / "ranking.csv")
     cand = rk[rk.q_bh <= 0.10].sort_values("score", ascending=False).head(CUANTOS)

@@ -77,6 +77,7 @@ La organización compartirá la **imagen o tabla del khipu modelo** con el forma
   - **Open Khipu Repository (OKR)**.
   - **Khipu Field Guide**, de Ashok Khosla (con el trabajo de datos de Kylie Quave y otros).
 - Los khipus de **Puruchuco** son un caso emblemático de khipus cuya información está correlacionada (ya publicado). Úsalos como **control positivo**.
+  - *Nota del equipo:* el conjunto correcto es la jerarquía publicada, QU0287 (UR063), QU0297 (UR073), QU0288 (UR064), QU0292 (UR068), QU0290 (UR066) y QU0291 (UR067), y no el filtro `provenance = "Puruchuco"`. Ver `docs/lecturas.md` §3.
 - El **segundo día** habrá una charla sobre **fuentes etnohistóricas** (khipus que solo se conservan en papel). No te la pierdas.
 
 ## 7. Reglas y logística

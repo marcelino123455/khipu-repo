@@ -59,7 +59,6 @@ CONFIG: dict[str, Any] = {
     "ALPHA": 0.05,
     "TOP_K": 10,
     "SANTA_IDS": ["QU0310", "QU0311", "QU0312", "QU0313", "QU0314", "QU0315"],
-    "TRY3_TOP5": ["QU0329", "QU0051", "QU0502", "QU0150", "QU0420"],
     "TRY4_TOP5": ["QU0413", "QU0163", "QU0125", "QU0501", "QU0485"],
     "TRY5_TOP5": ["QU0333", "QU0110", "QU0193", "QU0492", "QU0191"],
 }
@@ -68,6 +67,13 @@ BASE_DIR = Path(__file__).resolve().parent
 REPO_DIR = BASE_DIR.parent
 DATA_MEDIUM_DB = REPO_DIR / "data" / "medium" / "quipus.sqlite"
 DATA_HUANUCO_DB = REPO_DIR / "data" / "huanuco" / "quipus.sqlite"
+
+
+def top_try3(n: int = 5) -> tuple[str, ...]:
+    """Top vigente de try-3: mayor score entre las fichas con q_bh <= 0,10 (try-3/out/ranking.csv)."""
+    r = pd.read_csv(REPO_DIR / "try-3" / "out" / "ranking.csv")
+    r = r[r.q_bh <= 0.10].sort_values("score", ascending=False)
+    return tuple(dict.fromkeys(r.quipu_id))[:n]
 OUT_DIR = BASE_DIR / "out" / "totales"
 
 D_ARR = np.array(CONFIG["UNIDADES_DECIMALES"], dtype=np.int64)
@@ -1360,13 +1366,13 @@ def describe_motivo_no_elegible(r: dict[str, Any]) -> str:
 def save_comparacion_otros_intentos_csv(
     results: list[dict[str, Any]], out_path: Path
 ) -> pd.DataFrame:
-    """Escribe comparacion_otros_intentos.csv con los top 5 de try-3, try-7 y try-8 desde memoria."""
+    """Escribe comparacion_otros_intentos.csv con los top 5 de try-3 (leído de su ranking), try-7 y try-8."""
     by_qid: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for r in results:
         by_qid[r["quipu_id"]].append(r)
 
     intentos = [
-        ("try-3", CONFIG["TRY3_TOP5"]),
+        ("try-3", top_try3()),
         ("try-7", CONFIG["TRY4_TOP5"]),
         ("try-8", CONFIG["TRY5_TOP5"]),
     ]
@@ -2286,8 +2292,8 @@ def main() -> None:
         "ur068_control": ur068_ctrl,
         "top10_principal": base_top10_ids,
         "comparacion_otros_intentos": {
-            "try3_top5": CONFIG["TRY3_TOP5"],
-            "overlap_try3_en_top10": sorted(set(base_top10_ids) & set(CONFIG["TRY3_TOP5"])),
+            "try3_top5": list(top_try3()),
+            "overlap_try3_en_top10": sorted(set(base_top10_ids) & set(top_try3())),
             "try4_top5": CONFIG["TRY4_TOP5"],
             "overlap_try4_en_top10": sorted(set(base_top10_ids) & set(CONFIG["TRY4_TOP5"])),
             "try5_top5": CONFIG["TRY5_TOP5"],

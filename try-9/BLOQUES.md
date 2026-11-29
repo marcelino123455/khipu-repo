@@ -1,6 +1,6 @@
 # Bloques paralelos en Open Quipu
 
-Corrida completa con 200 réplicas N1v, semilla 2026. Tiempo medido por el script: **765.68 s**. Comando `.venv/bin/python try-9/bloques.py --no-knots-cero`. La bandera solo añade los diagnósticos de sensibilidad de P5–P7. Los CSV de hits son idénticos sin ella: el supervisor lo comprobó por hash con R = 20, y otra vez se comprobó con R = 200. [CSV y figuras](out/bloques/) · [Controles detallados](out/bloques/controles.md)
+Corrida completa con 200 réplicas N1v, semilla 2026. Tiempo medido por el script: **469.22 s**. Comando `.venv/bin/python try-9/bloques.py --no-knots-cero`. La bandera solo añade los diagnósticos de sensibilidad de P5–P7. Los CSV de hits son idénticos sin ella: el supervisor lo comprobó por hash con R = 20, y otra vez se comprobó con R = 200 (también el 28-nov, al regenerar este informe). [CSV y figuras](out/bloques/) · [Controles detallados](out/bloques/controles.md)
 Prueba previa con `.venv/bin/python try-9/bloques.py --quick`: 14.33 s, 3 réplicas.
 
 ## Qué se evaluó
@@ -175,11 +175,11 @@ Los recuentos comparan etiquetas de procedencia y museo conocidas. R-PROP se mid
 
 | Top 5 previo | Top 15 R-SUMA | Top 15 R-DUP | Top 15 R-PROP | Cualquier hit de bloques |
 | --- | --- | --- | --- | --- |
-| try-3 oficial | — | QU0420 | — | QU0420 |
+| try-3 oficial | QU0076 | QU0420 | QU0076 | QU0076, QU0450, QU0420 |
 | try-7 | QU0413 | QU0125 | — | QU0413, QU0125, QU0485 |
 | try-8 | — | — | — | QU0333 |
 
-Coincidencias con el ranking puntuado completo de try-3, contando QU únicos: 6 R-SUMA, 28 R-DUP y 5 R-PROP. Fuera de Puruchuco, 0 R-DUP cumplen la marca de posible duplicado de catálogo.
+Coincidencias con el ranking puntuado completo de try-3, contando QU únicos: 7 R-SUMA, 42 R-DUP y 6 R-PROP. Fuera de Puruchuco, 0 R-DUP cumplen la marca de posible duplicado de catálogo.
 
 ## Límites
 

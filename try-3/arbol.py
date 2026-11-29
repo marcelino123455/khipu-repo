@@ -7,12 +7,19 @@ Idea (simple): Huánuco es "partes que suman un todo", organizado en grupos de c
     Estatal = G1+G2 (+G6) = 1500 (+500)    Local = G3+G4 (+G7) = 1380 (+500)
 
 Unidad = el GRUPO (posición > valor > color, como pidió el jurado). Tres reglas que
-puntúan, cada una de 0 a 1, todas comparadas contra lo que da QU1001 con el mismo código:
+puntúan, cada una de 0 a 1, todas comparadas contra lo que da la referencia con el mismo código.
+
+Referencia = QU1001 depurado, G1-G4 (estatal 800 + 700, local 800 + 580). Se quitan:
+  - G6-G7, el cierre 500/500: en la costa (el 90-98 % del corpus) no se espera;
+  - G5 (68 40 40): el 68 y las cuerdas azules y verdes quedan fuera del modelo básico (charla de
+    etnohistoria; docs/hallazgos.md §2).
+Hasta el 28-nov la referencia era QU1001 completo: R2 contaba G6 = G7 = 500 como subtotal y R3
+dejaba fuera los 2 últimos grupos de cada ficha, es decir, seguía suponiendo el cierre.
 
   R1 pares        cuerdas vecinas del mismo grupo con igual valor   (400/400, 150/150, 200/200)
-  R2 subtotales   grupos que tienen otro grupo con igual suma         (G1 = G3 = 800, G6 = G7 = 500)
-  R3 mitades      el cuerpo (sin los 2 grupos finales) se parte EN UN LÍMITE DE GRUPO
-                  en dos mitades de suma parecida                     (1500 vs 1528)
+  R2 subtotales   grupos que tienen otro grupo con igual suma         (G1 = G3 = 800)
+  R3 mitades      la ficha entera se parte EN UN LÍMITE DE GRUPO
+                  en dos mitades de suma parecida                     (1500 | 1380)
 
 Score = media de las reglas evaluables (mín. 2 de 3). Además se reportan, SIN puntuar:
   R4 cierre       las 2 últimas cuerdas son iguales y dominan al cuerpo (500/500 > todo).
@@ -53,6 +60,7 @@ MIN_CORDS = 8
 MIN_VAL = 10      # una relación (par, subtotal, cierre, suma) solo cuenta si los valores son >= 10
 TOL = 0.05        # "igual" = diferencia <= 5 % (y al menos 1 unidad)
 TOP = 20
+REF_GRUPOS = 4                                        # QU1001 depurado: G1-G4 (ver docstring)
 RULES = ["R1_pares", "R2_subtotales", "R3_mitades"]   # las que puntúan
 INFO = ["R4_cierre"]                                    # se calcula y se reporta, no puntúa
 MIN_RULES = 2
@@ -107,8 +115,9 @@ def rules(v, bounds, info=True):
     else:
         r["R2_subtotales"] = np.nan
 
-    # R3 mitades: cuerpo = todos los grupos menos los 2 últimos; corte solo en límites de grupo
-    body = S[:-2]
+    # R3 mitades: todos los grupos de la ficha (ya no se apartan 2 grupos finales de cierre);
+    # corte solo en límites de grupo
+    body = S
     if len(body) >= 2 and not np.isnan(body).any() and sum(body) > 0:
         c = np.cumsum(body)[:-1]
         r["R3_mitades"] = float((1 - np.abs(2 * c - sum(body)) / sum(body)).max())
@@ -161,12 +170,13 @@ def load(db):
     return pd.read_sql(SQL, sqlite3.connect(db))
 
 
-def huanuco():
+def huanuco(n_grupos=REF_GRUPOS):
+    """QU1001 recortado a sus n_grupos primeros grupos (por defecto, G1-G4: el modelo depurado)."""
     h = load(DATA / "huanuco/quipus.sqlite")
     sp = pd.read_csv(DATA / "huanuco/model_group_spacing.csv", encoding="utf-8-sig")
     v = h.total_value.to_numpy(float)
-    bounds = [(int(a) - 1, int(b)) for a, b in zip(sp.first_order, sp.last_order)]
-    return v, bounds
+    bounds = [(int(a) - 1, int(b)) for a, b in zip(sp.first_order, sp.last_order)][:n_grupos]
+    return v[:bounds[-1][1]], bounds
 
 
 def bh(p):
@@ -182,7 +192,7 @@ def bh(p):
 def main():
     hv, hb = huanuco()
     ref = rules(hv, hb)
-    print("QU1001 (referencia):", {k: round(float(ref[k]), 3) for k in RULES + INFO},
+    print(f"QU1001 depurado, G1-G{REF_GRUPOS} (referencia):", {k: round(float(ref[k]), 3) for k in RULES},
           "| sumas por grupo:", ref["_sumas_grupo"], "| corte tras G", ref["_corte_tras_grupo"])
     print("Control: score de QU1001 contra sí mismo =", round(score(ref, ref), 3))
 
@@ -205,6 +215,7 @@ def main():
         row = {"quipu_id": q, "record_index": ri, "n_cuerdas": len(v), "n_grupos": len(bounds),
                "cobertura_valor": round(float((~np.isnan(v)).mean()), 3),
                **{k: r[k] for k in RULES + INFO}, "score": s,
+               "n_reglas": int(sum(not np.isnan(r[k]) for k in RULES)),
                "R5_cuerda_suma": r["R5_cuerda_suma"], "sumas_grupo": r["_sumas_grupo"],
                "corte_tras_grupo": r.get("_corte_tras_grupo")}
         if np.isnan(s):
@@ -232,7 +243,7 @@ def main():
 
     E = E.sort_values(["score", "p"], ascending=[False, True])
     cols = ["quipu_id", "alias", "provenance", "n_cuerdas", "n_grupos", "cobertura_valor",
-            *RULES, "score", "perm_media", "p", "q_bh", *INFO, "R5_cuerda_suma"]
+            *RULES, "n_reglas", "score", "perm_media", "p", "q_bh", *INFO, "R5_cuerda_suma"]
     E.drop(columns="_null").to_csv(OUT / "ranking.csv", index=False)
     D[D.no_evaluable.notna()].drop(columns="_null", errors="ignore").to_csv(OUT / "no_evaluables.csv", index=False)
 
@@ -243,6 +254,8 @@ def main():
     print(E[cols].head(TOP).round(3).to_string(index=False))
     print(f"\nCandidatos con q <= 0.10 ({len(best)}; {N_PERM} permutaciones por ficha, semilla {SEED}):")
     print(best[cols].head(TOP).round(3).to_string(index=False))
+    print(f"Con las {len(RULES)} reglas evaluables: {int((E.n_reglas == len(RULES)).sum())} de {len(E)} fichas; "
+          f"{int((best.n_reglas == len(RULES)).sum())} de {len(best)} candidatos.")
 
     # control positivo: la jerarquía publicada de Puruchuco debería mostrar contabilidad (R5).
     # Mismo denominador en los dos lados: fichas con >= MIN_CORDS cuerdas, donde R5 se calcula.

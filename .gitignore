@@ -8,7 +8,7 @@ data/
 # Materiales oficiales descargados (PDF, imágenes y copias del sitio). El resumen está en docs/*.md
 docs/fuentes/*.pdf
 docs/fuentes/*.png
-
+docs/img/libro-extra/
 # Artículos con derechos de autor (JSTOR, Science): solo para lectura local, no se redistribuyen.
 # El resumen está en docs/lecturas.md
 docs/books/
