@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descifrando el Quipu · hack-quipu</title>
+<meta name="description" content="Demo del equipo hack-quipu para la Hackatón Global del Quipu 2026: validación del modelo de Huánuco con controles publicados, potencia medida y nulos que conservan el redondeo. Los datos del corpus se leen en vivo de Open Quipu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M4 8h24' stroke='%23111' stroke-width='2'/%3E%3Cpath d='M9 8v18M16 8v14M23 8v20' stroke='%23AA4935' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera" id="inicio">
+  <p class="kicker">Hackatón Global del Quipu 2026 · Cusco y en línea</p>
+  <h1>Descifrando el Quipu <span class="sep">·</span> <span class="equipo">hack-quipu</span></h1>
+  <div class="pr">
+    <p class="pregunta"><strong>Pregunta 3.</strong> ¿Cómo demostrar que las correspondencias con el modelo de Huánuco son una regularidad verificable y no una coincidencia?</p>
+    <p class="respuesta"><strong>Respuesta.</strong> Con controles publicados que el método recupera sin codificarlos, con la potencia medida en un Huánuco sintético y con nulos que conservan el redondeo: el formato completo de Huánuco <em>no</em> aparece más allá del azar, pero sí aparece contabilidad (sumas, duplicados y repartos proporcionales), con una dirección de las sumas que vive en el orden mayor.</p>
+  </div>
+  <ul class="cifras" id="cifras" aria-label="Cifras clave"></ul>
+  <nav class="menu" aria-label="Secciones">
+    <a href="#modelo">El modelo</a>
+    <a href="#validacion">Validación</a>
+    <a href="#candidatos">Candidatos</a>
+    <a href="#mentor">Mentor</a>
+    <a href="#explorador">Explorador</a>
+    <a href="#prueba">Prueba en vivo</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section id="modelo" aria-labelledby="t-modelo">
+  <h2 id="t-modelo">El modelo: el quipu de Huánuco (QU1001)</h2>
+  <p class="lead">Una reconstrucción moderna con 26 cuerdas en 7 grupos. Pasa el cursor (o toca) sobre una cuerda. La distancia entre grupos sigue el espaciado de la ficha; los centímetros son ilustrativos.</p>
+  <div class="barra">
+    <label class="interruptor"><input type="checkbox" id="depurado" checked> <span>Vista depurada: G1–G4</span></label>
+    <span class="aviso-chico">G5 (el 68 y las cuerdas azules y verdes), G6–G7 (el cierre 500/500) y las subsidiarias quedan atenuados: no son el modelo básico ni un criterio.</span>
+  </div>
+  <div class="lienzo" id="lienzo-modelo" tabindex="0" role="region" aria-label="Dibujo del quipu de Huánuco, se desplaza horizontalmente"></div>
+  <ul class="leyenda" id="leyenda-modelo" aria-label="Colores"></ul>
+  <p class="estado" id="estado-modelo" role="status">Cargando la ficha de Huánuco desde hackatonquipu.com…</p>
+  <p class="nota">Estatal = (G1 + G2) = 1.500 y local = (G3 + G4) = 1.380 en la vista depurada. La ficha es asimétrica (580 ≠ 700): no forzamos coincidencias.</p>
+</section>
+
+<section id="validacion" aria-labelledby="t-val">
+  <h2 id="t-val">Cómo sabemos que no es coincidencia</h2>
+  <p class="lead">Una escalera de validación: cada peldaño responde a una objeción. Los números salen de las salidas versionadas de nuestros intentos (<code>web/data/resultados.json</code>).</p>
+
+  <h3>1 · Controles publicados que el método recupera sin codificarlos</h3>
+  <div class="tarjetas" id="controles"></div>
+
+  <h3>2 · Potencia: si Huánuco estuviera ahí, ¿lo veríamos?</h3>
+  <div class="panel" id="potencia"></div>
+
+  <h3>3 · Real frente a azar</h3>
+  <div id="escalera"></div>
+
+  <h3>4 · Control externo: el Khipu Field Guide</h3>
+  <div id="kfg"></div>
+
+  <h3>5 · Regla validada: sin nudos = 0 solo en cuerdas enteras</h3>
+  <div id="cero"></div>
+
+  <h3>6 · Orden mayor frente a orden menor</h3>
+  <div id="ordenmm"></div>
+
+  <h3>7 · Orden de las 6 categorías: canónico frente a invertido</h3>
+  <div id="ordencat"></div>
+
+  <h3>8 · Lo que no se sostiene</h3>
+  <ul class="negativos">
+    <li>Que algún quipu reproduzca Huánuco completo o tenga sus valores.</li>
+    <li>Que el exceso de subtotales redondos sea evidencia del género: lo explica el redondeo.</li>
+    <li>El cierre 500/500 como criterio en la costa, donde no se espera.</li>
+    <li>«Traducción» o «contabilidad demostrada»: solo hablamos de <strong>estructura compatible</strong>.</li>
+  </ul>
+</section>
+
+<section id="candidatos" aria-labelledby="t-cand">
+  <h2 id="t-cand">Candidatos: top 5 final y qué quipus apoya cada método</h2>
+  <div id="top5"></div>
+  <h3>Matriz de evidencia por método</h3>
+  <p class="lead" id="lead-cand">Cada punto es un método que respalda al quipu. Haz clic en una fila para abrirla en el explorador.</p>
+  <div class="matriz-caja" id="matriz" role="region" aria-label="Matriz de evidencia, se desplaza horizontalmente" tabindex="0"></div>
+  <p><button type="button" class="btn" id="mas-filas">Mostrar todos</button></p>
+  <p class="nota" id="nota-consenso"></p>
+</section>
+
+<section id="mentor" aria-labelledby="t-mentor">
+  <h2 id="t-mentor">Lo que nos dijo el mentor y cómo lo usamos</h2>
+  <p class="lead">Respuestas del canal oficial del evento (Alejo Rojas y mentores), el cambio que provocaron en el método y el resultado que dio. Textos de <code>docs/fuentes/mentoria.md</code>; cifras de las salidas de los intentos.</p>
+  <div id="mentor-tabla"></div>
+  <h3>La línea -m: cuatro formas de decidir, una elegida</h3>
+  <div id="linea-m"></div>
+</section>
+
+<section id="explorador" aria-labelledby="t-exp">
+  <h2 id="t-exp">Explorador en vivo</h2>
+  <p class="lead">Cualquier quipu del corpus, dibujado desde la fuente oficial. <strong>Datos leídos en vivo de open-quipu/quipus @00f56d7</strong>: este sitio no guarda ni redistribuye el corpus.</p>
+  <div class="controles">
+    <div class="campo">
+      <label for="buscar">Quipu (por ejemplo QU0136)</label>
+      <input id="buscar" list="lista-quipus" autocomplete="off" inputmode="text" placeholder="QU0001 … QU0600" disabled>
+      <datalist id="lista-quipus"></datalist>
+    </div>
+    <div class="campo corto" id="campo-ficha" hidden>
+      <label for="ficha">Ficha</label>
+      <select id="ficha"></select>
+    </div>
+    <div class="campo corto">
+      <button type="button" class="btn" id="cargar" disabled>Abrir</button>
+    </div>
+  </div>
+  <div class="carga" id="carga">
+    <progress id="progreso" max="100" value="0" aria-label="Progreso de la descarga del corpus"></progress>
+    <span id="estado-carga" role="status">El corpus (3,9 MB) se descarga al llegar a esta sección.</span>
+    <button type="button" class="btn sec" id="reintentar" hidden>Reintentar</button>
+  </div>
+  <div id="meta" class="meta" hidden></div>
+  <div class="lienzo" id="lienzo-expl" tabindex="0" role="region" aria-label="Dibujo de la ficha seleccionada, se desplaza horizontalmente"></div>
+  <ul class="leyenda" id="leyenda-expl" aria-label="Colores"></ul>
+  <div id="evidencia" class="evidencia"></div>
+</section>
+
+<section id="prueba" aria-labelledby="t-prueba">
+  <h2 id="t-prueba">Prueba en vivo: ¿importa el orden de las 6 unidades?</h2>
+  <p class="lead">Elige 6 unidades consecutivas de la ficha abierta. La app calcula <em>en tu navegador</em> qué tan parecidos son sus tamaños (cuerdas por unidad) a la referencia de Huánuco <strong>4-2-1-4-1-3</strong> (y 2-2-1-4-1-3), y compara con las 720 maneras de ordenar esas mismas unidades.</p>
+  <div class="formula" aria-label="Fórmula">S = 1 − ½ · Σ | t<sub>i</sub>/Σt − r<sub>i</sub>/Σr |  ·  p = (n.º de las 720 permutaciones con S ≥ S real) / 720</div>
+  <div class="controles">
+    <fieldset class="campo">
+      <legend>Unidad</legend>
+      <label class="radio"><input type="radio" name="modo" value="grupos" checked> Grupos (espaciado)</label>
+      <label class="radio"><input type="radio" name="modo" value="color"> Tramos de color</label>
+    </fieldset>
+    <div class="campo">
+      <label for="inicio-u">Empezar en</label>
+      <select id="inicio-u" disabled><option>Abre una ficha primero</option></select>
+    </div>
+  </div>
+  <p class="botones">
+    <button type="button" class="btn" id="probar" disabled>Probar el orden mayor</button>
+    <button type="button" class="btn sec" id="mejor" disabled>Probar todas las ventanas</button>
+    <button type="button" class="btn sec" id="ejemplo-hnc" disabled>Ejemplo: Huánuco 7–21</button>
+  </p>
+  <div id="zona-try11" class="aviso-zona" hidden></div>
+  <div id="resultado" class="resultado" aria-live="polite"></div>
+  <p class="nota">Si pruebas varias ventanas, el p mínimo se parece a un hallazgo por azar: con W ventanas se esperan ≈ 0,05·W con p ≤ 0,05. Esta prueba es descriptiva; las pruebas con corrección están en try-10 y try-11.</p>
+</section>
+
+</main>
+
+<footer class="pie">
+  <p><strong>Estructura compatible, nunca traducción.</strong> Reportamos qué se evaluó, qué coincidió y qué no se pudo evaluar. Un valor vacío no es 0: se dibuja como «?».</p>
+  <ul class="enlaces">
+    <li><a href="https://github.com/marcelino123455/khipu-repo">Repositorio (GitHub)</a></li>
+    <li><a href="slides.pdf">Slides (PDF)</a></li>
+    <li><a href="informe.pdf">Informe (PDF)</a></li>
+  </ul>
+  <p class="chico">Código con licencia MIT. Corpus: <a href="https://github.com/open-quipu/quipus">Open Quipu</a> (licencia MIT, basado en el Open Khipu Repository 2.1.0), leído en vivo desde la fuente oficial con commit fijado; no se redistribuye. Modelo de Huánuco: material oficial del reto (hackatonquipu.com). Tipografías: IM Fell English y Source Sans 3 (Google Fonts).</p>
+  <p class="chico" id="pie-generado"></p>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="app.js" defer></script>
+</body>
+</html>

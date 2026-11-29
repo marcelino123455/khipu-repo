@@ -1,0 +1,510 @@
+% =============================================================================
+% Informe técnico de hack-quipu (plantilla de artículo académico)
+% Compilar con XeLaTeX:  latexmk -xelatex informe.tex   (o  make -C entrega informe)
+%
+% Tipografía: IM Fell English (títulos, de la marca del evento; fuentes en ../fonts/),
+% Libertinus Serif (cuerpo) y Fira Sans (cabeceras, pie y rótulos).
+% Terracota (#AA4935) solo en enlaces y en los números de sección.
+% Las cifras con coma decimal y punto de millares salen de \num{...} (siunitx).
+% =============================================================================
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------- Idioma y página
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\usepackage[spanish,es-noshorthands,es-tabla,es-nodecimaldot]{babel}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{tinta}{HTML}{111111}
+\definecolor{gris}{HTML}{6B6B6B}
+\definecolor{terracota}{HTML}{AA4935}
+
+% ---------------------------------------------------------------- Tipografía
+\providecommand{\fontdir}{../fonts/}   % IM Fell English (OFL), ver entrega/fonts/
+\setmainfont{LibertinusSerif}[Extension=.otf, UprightFont=*-Regular, BoldFont=*-Bold,
+  ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic, Ligatures=TeX]
+\setsansfont{FiraSans}[Extension=.otf, UprightFont=*-Regular, ItalicFont=*-Italic,
+  BoldFont=*-SemiBold, BoldItalicFont=*-SemiBoldItalic,
+  Numbers={Monospaced,Lining}, Scale=MatchLowercase, Ligatures=TeX]
+\setmathfont{LibertinusMath-Regular.otf}
+\newfontfamily\fell[Path=\fontdir, ItalicFont=IMFeENit28P.ttf, Ligatures=TeX]{IMFeENrm28P.ttf}
+\linespread{1.07}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+\sloppy\emergencystretch=1.5em
+
+% ---------------------------------------------------------------- Paquetes de contenido
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\setlist{itemsep=0.15em, topsep=0.45em, parsep=0pt, leftmargin=1.5em}
+\usepackage[locale=DE, group-separator={.}, group-minimum-digits=4,
+  output-decimal-marker={,}]{siunitx}
+\usepackage[labelfont={bf,sf}, labelsep=period, font={small}, justification=raggedright,
+  singlelinecheck=false, skip=6pt]{caption}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[colorlinks=true, linkcolor=terracota, citecolor=terracota, urlcolor=terracota,
+  pdftitle={Informe técnico de hack-quipu}, pdfauthor={hack-quipu}]{hyperref}
+
+% ---------------------------------------------------------------- Títulos de sección
+\titleformat{\section}{\fell\fontsize{17}{20}\selectfont}
+  {\sffamily\footnotesize\color{terracota}\thesection}{0.8em}{}
+\titleformat{\subsection}{\fell\itshape\fontsize{13}{16}\selectfont}
+  {\sffamily\upshape\scriptsize\color{terracota}\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\small}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{2.6ex plus .4ex minus .2ex}{1.1ex plus .1ex}
+\titlespacing*{\subsection}{0pt}{2.0ex plus .3ex minus .2ex}{0.7ex plus .1ex}
+\titlespacing*{\subsubsection}{0pt}{1.4ex plus .2ex}{0.4ex}
+
+% ---------------------------------------------------------------- Cabecera y pie
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\sffamily\scriptsize\color{gris}hack-quipu · Descifrando el Quipu}
+\fancyfoot[C]{\sffamily\scriptsize\color{gris}\thepage}
+\fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[C]{\sffamily\scriptsize\color{gris}\thepage}}
+
+% ---------------------------------------------------------------- Portada del artículo
+\makeatletter
+\renewcommand{\maketitle}{%
+  \begingroup
+  \thispagestyle{plain}
+  \noindent{\sffamily\scriptsize\color{terracota}\rule{1.1mm}{1.1mm}\hspace{1.8mm}%
+    \color{gris}\textls[120]{\MakeUppercase{Hackatón Global del Quipu 2026 · Cusco}}}\par
+  \vskip 5mm
+  \noindent{\fell\fontsize{25}{29}\selectfont\color{tinta}\@title\par}
+  \vskip 3.5mm
+  {\color{terracota}\rule{22mm}{0.9pt}}\par
+  \vskip 3.5mm
+  \noindent{\sffamily\small\bfseries\@author}\par
+  \noindent{\sffamily\footnotesize\color{gris}\@date}\par
+  \vskip 6mm
+  \endgroup}
+\makeatother
+
+% Resumen: bloque más estrecho, con rótulo en IM Fell
+\renewenvironment{abstract}{%
+  \begin{list}{}{\setlength{\leftmargin}{0.9cm}\setlength{\rightmargin}{0.9cm}%
+    \setlength{\topsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}\item\relax
+  \small{\fell\large Resumen}\par\vskip 0.5ex\noindent\ignorespaces}%
+  {\end{list}\vskip 2ex}
+
+% Texto pendiente (así los títulos vacíos no se encadenan en el salto de página)
+\newcommand{\porescribir}{{\color{gris}\emph{[Por escribir.]}}}
+
+
+% ---------------------------------------------------------------- Macros del informe
+% Parámetros de flotantes: menos páginas casi vacías
+\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.1}\renewcommand{\floatpagefraction}{0.75}
+\newcommand{\pv}[1]{\textit{p}\,=\,\num{#1}}          % p = 0,005
+\newcommand{\qv}[1]{\textit{q}\,=\,\num{#1}}          % q = 0,027
+\newcommand{\zv}[1]{\textit{z}\,=\,\num{#1}}          % z = 14,3
+\newcommand{\pct}[1]{\num{#1}\,\%}                    % 90,5 %
+\newcommand{\mentor}[1]{comunicación del mentor, 28--29-nov, #1}
+\newcommand{\fig}[3]{\begin{figure}[htbp]\centering
+  \includegraphics[width=#2\linewidth]{../figuras/#1.pdf}
+  \caption{#3}\label{fig:#1}\end{figure}}
+
+% ---------------------------------------------------------------- Datos del artículo
+\title{Descifrando el Quipu: ¿una regularidad o una coincidencia?}
+\author{hack-quipu\\ \normalfont\footnotesize Equipo participante de la Hackatón Global del Quipu 2026}
+\date{29 de noviembre de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+El reto pide hallar, en el corpus Open Quipu, quipus compatibles con el modelo etnohistórico del quipu de Huánuco (QU1001). Declaramos como pregunta principal la 3 (¿cómo demostrar que una correspondencia es una regularidad y no una coincidencia?) y como secundaria la 1 (patrones). Proponemos un protocolo de cuatro piezas: controles positivos publicados que el método recupera sin codificarlos (Puruchuco, QU0131, QU0287, QU0067) y un control externo, el Khipu Field Guide (Spearman \num{0.89} con \num{6956} sumas publicadas); nulos que conservan lo que no se prueba (redondeo, orden menor y orden mayor); potencia medida con un Huánuco sintético (\pct{87}); y reglas de datos validadas, entre ellas el cero verificado. Aplicado a \num{587} fichas, el formato completo de Huánuco no supera al azar (composición frente al redondeo: 9 de 131 fichas, \pv{0.21}). Sí lo supera la contabilidad ligada al orden mayor: grupos vecinos del mismo tamaño (\zv{14.3}), regla de Locke (14 frente a \num{1.6} esperadas) y sumas internas (6 frente a \num{0.02}). Los cinco candidatos finales (QU0343, QU0080, QU0094, QU0269 y QU0006) son quipus de contabilidad con estructura compatible en algún rasgo, no copias del formato de Huánuco. Ninguna correspondencia es una traducción.
+\par\vskip 0.8ex\noindent
+{\sffamily\scriptsize\color{gris}\textbf{Palabras clave:} quipu, Huánuco, Open Quipu, permutaciones, nulos, reproducibilidad.}
+\end{abstract}
+
+% ----------------------------------------------------------------------------
+\section{Introducción}
+La Hackatón Global del Quipu 2026 (Cusco y en línea, 27 a 29 de noviembre) propone usar el modelo etnohistórico del quipu de Huánuco, formulado por Alejo Rojas a partir de la visita de 1549 a los chupachos~\cite{helmer1955,julien1988}, para encontrar, ordenar o validar quipus arqueológicos del corpus Open Quipu~\cite{openquipu}. El modelo se concreta en una ficha de referencia, QU1001: una reconstrucción moderna de 26 cuerdas de nivel 1 en siete grupos que reparte un total ideal de \num{4000} unidades domésticas entre servicios estatales y locales.
+
+El reto plantea tres preguntas: qué quipus tienen patrones compatibles con el modelo (1), cuáles son los cinco que mejor lo representan (2) y cómo demostrar que las correspondencias son una regularidad verificable y no una coincidencia (3). Declaramos la pregunta 3 como principal y la 1 como secundaria; la 2 la tratamos como consecuencia (sección~\ref{sec:cand}). La razón es práctica. Con \num{587} fichas y miles de sumas, pares y proporciones posibles, casi cualquier ficha se parece a Huánuco en algo, y el propio Khipu Field Guide lo cuantifica: un khipu aleatorio contiene en promedio \num{1.8} sumas por cuerda colgante~\cite{kfgsums}. Contar coincidencias no demuestra nada sin un modelo nulo.
+
+Una advertencia de método acompaña todo el trabajo. QU1001 es una reconstrucción hecha a partir de un texto, y Urton y Brezine desconfían de construir quipus hipotéticos desde textos (\emph{encipherment}) y compararlos con los reales~\cite{urton2007}; Urton duda incluso de que los quipus puedan «descifrarse» en el sentido de traducirse~\cite{urton2025}. Por eso todo resultado se lee como \emph{estructura compatible}, nunca como traducción, y comparamos la lógica aritmética y el formato, no la silueta ni los valores.
+
+\paragraph{Contribución.} Demostramos que una correspondencia es regularidad y no coincidencia con un protocolo de cuatro piezas, y lo aplicamos al corpus:
+\begin{enumerate}[label=(\arabic*)]
+  \item \textbf{Controles positivos publicados que el método recupera sin codificarlos}: la suma UR068 A + B + C = UR067 de Puruchuco, la suma interna y el reparto constante de QU0131, las seis columnas de QU0287, el formato 1:2 de QU0067 y el bloque local de QU1001; y un \textbf{control externo}, el detector de sumas frente a las \num{6956} sumas del Khipu Field Guide.
+  \item \textbf{Nulos que conservan lo que no se prueba}: el redondeo de cada cuerda (N3c), el orden menor (N1g) y el orden mayor (permutación de grupos completos, con prueba exacta de 720 órdenes para las seis categorías).
+  \item \textbf{Potencia medida} con un Huánuco sintético insertado en fichas reales, con señuelo barajado.
+  \item \textbf{Reglas de datos validadas}: el cero verificado, el hueco medido entre grupos y el tratamiento de las cuerdas rotas.
+\end{enumerate}
+El resultado es doble. El formato completo de Huánuco no aparece más allá del azar. En cambio, la contabilidad ligada al orden mayor sí lo supera, y de ella salen los cinco candidatos. La sección~\ref{sec:modelo} resume el modelo y lo que el corpus puede contener; la~\ref{sec:datos}, los datos y sus reglas; la~\ref{sec:metodos}, los métodos; la~\ref{sec:res}, los resultados; la~\ref{sec:disc}, los límites; y las dos últimas, la reproducción y el uso de IA.
+
+% ----------------------------------------------------------------------------
+\section{El modelo de Huánuco y lo que el corpus puede contener}\label{sec:modelo}
+\subsection{La referencia depurada}
+QU1001 tiene 28 cuerdas: 26 de nivel 1 y 2 subsidiarias, en siete grupos (G1 = cuerdas 1--2, G2 = 3--6, G3 = 7--12, G4 = 13--21, G5 = 22--24, G6 = 25 y G7 = 26). Los valores vienen de la visita de 1549~\cite{helmer1955}, que Julien lee como una asignación de mano de obra: cada número es un porcentaje de un total ideal decimal de \num{4000} (cuatro \emph{guarangas}), y de ahí la unidad base de 40, el \pct{1} de ese total~\cite{julien1988}. La organización en bloques estatal y local, las seis categorías locales y los colores es una reconstrucción de Rojas que no figura en Helmer ni en Julien: los colores los eligió él~\cite{rojas2026b,rojas2026c}. En la ficha, lo estatal suma $800 + 700 + 500 = \num{2000}$ y lo local $800 + 580 + 500 = \num{1880}$. La hipótesis esperaba $2 \times \num{2000}$, pero la ficha es asimétrica (580 en lugar de 700), y no forzamos coincidencias.
+
+Nuestra referencia es \textbf{QU1001 depurado: G1--G4} (tabla~\ref{tab:qu1001} y figura~\ref{fig:modelo_qu1001}). Quedan fuera G5 (68, 40 y 40: el 68 y las cuerdas azules y verdes, que se añadieron en otro momento y que Julien explica como el sobrante del censo), el cierre de 500/500 (G6 y G7) y las subsidiarias. El bloque local (cuerdas 7--21) se organiza en seis categorías de orden fijo (extractores, tejedores, pastores, productores, cazadores y artesanos), marcadas por la alternancia de dos colores, con tamaños 4-2-1-4-1-3 y sumas 360, 440, 240, 180, 40 y 120~\cite{rojas2026c}. El 700 del bloque local es el total esperado por simetría, no una suma.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Referencia depurada de QU1001 (ficha oficial). G5--G7 y las subsidiarias quedan fuera de todas las comparaciones.}
+  \label{tab:qu1001}
+  \small
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{@{}l l S[table-format=1.0] S[table-format=4.0] l@{}}
+    \toprule
+    {Grupo} & {Cuerdas} & {N.º} & {Valor} & {Bloque} \\
+    \midrule
+    G1 & 1--2   & 2 & 800 & estatal \\
+    G2 & 3--6   & 4 & 700 & estatal \\
+    G3 & 7--12  & 6 & 800 & local   \\
+    G4 & 13--21 & 9 & 580 & local   \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\fig{modelo_qu1001}{0.95}{Referencia depurada de QU1001: las 26 cuerdas de nivel 1 en el orden de la ficha, con su valor. El bloque estatal (G1 y G2, \num{1500}) y el local (G3 y G4, \num{1380}, con las seis categorías) forman el modelo básico. G5, G6, G7 y las subsidiarias (10 y 20) aparecen en gris porque no entran en ninguna comparación.}
+
+\subsection{Qué puede contener el corpus}
+Las pistas de Rojas en la inauguración y en la charla de etnohistoria~\cite{rojas2026a,rojas2026b}, y las respuestas de mentoría, fijan qué buscar. Las respuestas del mentor son orales y breves; si contradicen la ficha, manda la ficha. En adelante, «mentor, M$n$» remite a la comunicación del mentor (28--29-nov) con ese número de respuesta~\cite{mentor}.
+\begin{itemize}
+  \item \textbf{Formato, no valores.} El corpus contiene sobre todo quipus de ejecución y no de planificación: «la gran mayoría de quipus se esperan sean de ejecución», y el conjunto sería de ejecución de la costa, «excepto los de Leymebamba y Arica» (\mentor{M5, M8}). Pero el tipo de cuenta no filtra el género: «lo que determina la función es el orden» (mentor, M5).
+  \item \textbf{El cierre 500/500 no es un criterio.} Es «resultado de una división de un quipu de planificación estatal inca» (mentor, M3), y en la costa no se espera: en Guaura (costa), en 1549, declaran que no daban indios para la guerra «por ser yungas», mientras que Canta, en la sierra, daba cincuenta~\cite{parssinen2010}. Tres de nuestros primeros intentos dependían del cierre, y el primer candidato de uno de ellos (QU0329) desapareció al quitarlo. Desde entonces el cierre es solo una columna informativa.
+  \item \textbf{El orden manda.} Las variables van en este orden de importancia: posición, valor y color~\cite{rojas2026a}. «Lo más importante es el orden de las cuerdas» (mentor, M4), y «el orden mayor es más determinante» (mentor, M6).
+  \item \textbf{El color es una frontera.} «Colores no, es relativo a cada localidad. Orden sí, eso es estándar» (mentor, M13). Qué colores sean da igual; solo importa dónde cambian o alternan.
+  \item \textbf{Composición.} El quipu se arma con totales que se dividen en partes iguales o proporcionales (pares, 2:1, 10:1 y la unidad 40)~\cite{rojas2026b,julien1988}. Los pares iguales son típicos de un plan serrano (mentor, M8), así que en la costa solo informan.
+  \item \textbf{Tamaño y procedencia no filtran} (mentor, M9 y M11). Un nivel administrativo alto tiene menos cuerdas y valores menos detallados.
+\end{itemize}
+
+% ----------------------------------------------------------------------------
+\section{Datos y reglas}\label{sec:datos}
+Usamos la edición Medium del corpus Open Quipu~\cite{openquipu} (commit \texttt{00f56d77}, fijado por la organización), basada en el Open Khipu Repository 2.1.0, y la edición Large para las terminaciones de las cuerdas y las posiciones físicas de los grupos. La unidad de análisis es la \emph{ficha} (\texttt{quipu\_id} más \texttt{record\_index}), con sus cuerdas de nivel 1 en \texttt{recorded\_order}: son \num{587} fichas y \num{37526} cuerdas, y QU1001 queda fuera de todo ranking. El \pct{34} de esas cuerdas (\num{12724}) no tiene valor.
+
+\subsection{Vacío distinto de cero}
+En todo el trabajo, vacío (NULL) no es cero. Un bloque con faltantes se marca como incompleto y se reporta; si una relación no puede evaluarse por un NULL, la ficha queda «no evaluable» y no «falla». La razón es empírica: en Puruchuco, la lectura «todo sin nudos es cero» se equivoca (sección siguiente). Cada tabla de resultados indica cuántas fichas o zonas no pudieron evaluarse.
+
+\subsection{Cero verificado}
+El mentor responde que una colgante sin nudos vale cero (mentor, M10), y el cero es, además, un lugar decimal sin nudo y no una cuerda ausente~\cite{locke1923,parssinen2004}. Pero en los datos, \texttt{no\_knots} mezcla dos cosas: cuerdas enteras sin nudos (un cero real) y cuerdas rotas que perdieron la parte con nudos. La terminación de cada cuerda (\texttt{okr\_cord.TERMINATION} en Large) las distingue. Entre las cuerdas de nivel 1 con \texttt{no\_knots}, \num{7171} terminan en nudo (K), \num{785} sin terminar (U), 6 doblada (D), \num{3268} rotas (B), 296 deshilachadas (R) y \num{1019} no tienen dato. La regla es:
+\begin{itemize}
+  \item \textbf{R2 (principal, cero verificado):} \texttt{no\_knots} con terminación K, U o D vale 0; con B, R, C o sin terminación sigue siendo NULL. Verifica \num{7962} ceros.
+  \item \textbf{R0:} vacío distinto de cero para todo \texttt{no\_knots}. \textbf{R1:} todo \texttt{no\_knots} es 0. \textbf{R3:} R2, y además cualquier cuerda B o R pasa a NULL.
+\end{itemize}
+\texttt{invalid\_contribution} y \texttt{omitted\_knots} son NULL en las cuatro reglas.
+
+La comprobamos con la contabilidad publicada de Puruchuco~\cite{urton2005,urton2007}. Se cotejan las 20 posiciones de UR068 A + B + C con las de UR067 y las de UR066, es decir, 40 comparaciones por regla (tabla~\ref{tab:cero} y figura~\ref{fig:cero_puruchuco}). Las dos cuerdas donde R1 se equivoca son rotas y cortas: QU0291 n.º 28 (B, 6 cm; la suma de origen es 5) y QU0290 n.º 31 (B, 3,5 cm; la suma de origen es 162 y el valor de la ficha paralela, 161). R2 las deja como NULL y no comete ningún error. Con R2, además, \num{309} fichas ganan al menos una suma de grupo nueva (\num{1898} grupos en total), y el recall frente al Khipu Field Guide sube de \pct{83.9} a \pct{90.5} (sección~\ref{sec:kfg}). Las pequeñas discrepancias publicadas (2.904 frente a 2.908 y 161 frente a 162) aparecen en las posiciones cercanas.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Cero verificado frente a la contabilidad publicada de Puruchuco (UR068 A + B + C frente a UR067 y UR066; 40 comparaciones por regla).}
+  \label{tab:cero}
+  \small
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{@{}l S[table-format=2.0] S[table-format=1.0] S[table-format=1.0] S[table-format=2.0]@{}}
+    \toprule
+    {Regla} & {Iguales} & {Cercanas} & {Distintas} & {No evaluables} \\
+    \midrule
+    R0, vacío distinto de cero & 24 & 3 & 0 & 13 \\
+    R1, todo sin nudos es 0    & 34 & 3 & 2 &  1 \\
+    R2, cero verificado        & 28 & 3 & 0 &  9 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\fig{cero_puruchuco}{0.6}{El cero verificado frente a Puruchuco. Barras negras: posiciones que coinciden (iguales más cercanas); gris: no evaluables; rojo: errores. «Todo sin nudos es cero» (R1) gana posiciones pero comete 2 errores; el cero verificado (R2) gana 4 posiciones respecto de R0 y no comete ninguno.}
+
+\subsection{Hueco medido}
+El campo \texttt{group\_spacing\_cm} se creía el hueco entre grupos, pero no lo es siempre. Es el \texttt{SPACING} de \texttt{okr\_cord\_cluster} y, en 150 de 368 quipus con cuatro o más grupos anchos, coincide con el ancho del grupo y no con el hueco hasta el siguiente. Los métodos anteriores por espaciado lo usaron tal cual. Los intentos finales usan el \emph{hueco medido}: la posición inicial del grupo siguiente menos la posición final del grupo, en el orden físico de Large, con la distancia vacía si es negativa, mayor que 100~cm o sin sus posiciones. Resulta disponible en \num{5929} de \num{5973} fronteras. Las nueve fichas de la fuente AS1--AS9 no tienen posiciones y usan \texttt{SPACING}; \texttt{group\_spacing\_cm} queda como análisis de sensibilidad.
+
+\subsection{Cuerdas rotas}
+Una cuerda rota puede tener el valor truncado, porque la parte baja, donde van las unidades, es la primera que se pierde. Cada candidato reporta la fracción de cuerdas rotas (\texttt{frac\_rotas}). El caso extremo es QU0136, con 19 de 23 cuerdas rotas: sus «múltiplos de 400» podrían ser un efecto de la rotura y no se presentan como evidencia de valor. La regla R3 anula esas cuerdas y sirve de prueba de robustez.
+
+\subsection{Duplicados}
+Los duplicados son parte del diseño de los quipus: cada mitad, \emph{hanan} y \emph{hurin}, guardaba su copia~\cite{julien1988,urton2025}. Por eso cada familia de duplicados cuenta una sola vez en los tests globales y en el consenso. QU0458 (UR237) es QU0118 (AS107) leído al revés: los dos están en Berlín y la secuencia coincide invertida salvo tres cuerdas, lo que además muestra que el sentido de \texttt{recorded\_order} depende del registrador (mentor, M7). El Khipu Field Guide lo confirma (KH0473 fue identificado como duplicado de KH0121)~\cite{kfg}. La otra familia es QU0269 y QU0434: las 43 cuerdas del primero reaparecen en el segundo (cuerdas 48--90), pero con colores distintos.
+
+% ----------------------------------------------------------------------------
+\section{Métodos}\label{sec:metodos}
+Cada intento es un módulo que se corre con un solo comando y escribe sus salidas versionadas; todo lo que se reporta sale de esos scripts (sección~\ref{sec:repro}).
+
+\subsection{Formato: zonas de seis unidades}
+Seis unidades locales pueden delimitarse de varias maneras, y las fuentes admiten fronteras por espacio o por color (mentor, M1 y M2). Usamos cuatro variantes de zona: \textbf{V1}, un grupo de dos tramos de color seguido de uno de cuatro (la firma «2 + 4» de QU1001); \textbf{V2}, seis grupos separados por huecos externos mayores que los internos; \textbf{V3}, seis tramos que alternan dos colores cualesquiera; y \textbf{V4}, una serie seriada de seis. En try-10 las dos lecturas del formato son \textbf{F-COL} (seis tramos de dos colores en uno o dos grupos; en QU1001, cuerdas 7--21, tramos 4-2-1-4-1-3) y \textbf{F-ESP} (seis unidades separadas por un espaciado jerárquico; en QU0287 son las seis columnas publicadas 20-18-18-20-20-15). La detección de QU1001 recupera la zona 7--21 con V1 y V3.
+
+\subsection{Composición}
+Dentro de cada zona medimos si los números se arman como en Huánuco: pares vecinos en razón 1:1, 2:1 o 10:1 (\textbf{S\_ADJ}) y la fracción de múltiplos de la mejor unidad entre 3 y 100, sin 5, 10, 50 ni 100 (\textbf{S\_UNI}; en QU1001, 18 de 26 cuerdas son múltiplos de 40). El redondeo de cada cuerda explica casi todos los subtotales redondos, de modo que la pregunta correcta no es si los totales son redondos, sino si lo son más de lo que permiten sus partes redondas. Para eso sirve el nulo N3c.
+
+\subsection{Orden: prueba exacta y orden mayor}
+Siguiendo a Rojas, el orden de las seis categorías se prueba con una \textbf{prueba exacta}: se permutan las seis unidades enteras (720 órdenes, incluida la identidad) y se calcula la fracción de órdenes cuya similitud con la referencia iguala o supera la del orden observado. Hay dos referencias de tamaños (4-2-1-4-1-3 de la ficha y 2-2-1-4-1-3 de la visita sin oro ni plata) y dos de sumas (360:440:240:180:40:120 y 180:440:240:180:40:120); se toma la mayor similitud y se corrige por Bonferroni ($\times 2$). El valor mínimo posible de $p$ es $1/720$, y los empates de tamaños lo suben (en QU1001, 4/720). El orden invertido es un control negativo (mentor, M7).
+
+Más allá de las categorías, el nulo principal permuta \textbf{grupos completos} (\emph{orden mayor}), conservando su contenido (mentor, M6). Medimos cuatro estadísticos: \texttt{E\_prop} (grupos vecinos con suma $\ge 10$ en razón 1:1, 2:1 o 10:1), \texttt{E\_total} (un grupo iguala la suma de 2 a 6 grupos contiguos, con tolerancia del mayor entre 1 y el \pct{1} del total), \texttt{E\_forma} (pares vecinos del mismo tamaño, con al menos dos cuerdas por grupo) y, como contraste de \emph{orden menor}, \texttt{e\_prop} (las mismas razones entre cuerdas vecinas, barajando las cuerdas dentro de su grupo).
+
+\subsection{Sumas de Ascher y validación contra el Khipu Field Guide}
+Marcia Ascher anotó relaciones de suma en sus cuadernos, y la regla de Locke dice que la cuerda superior guarda la suma de las colgantes que ata~\cite{ascher1981,locke1923}. El Khipu Field Guide (KFG) las generalizó a detectores y publica criterios explícitos~\cite{kfg,kfgsums}. Nuestro detector de sumas colgante-colgante sigue esos criterios: una cuerda de valor mayor o igual que 11 es un \emph{total} si un tramo contiguo a su derecha o a su izquierda, dentro de una ventana de 250 cuerdas, con al menos dos sumandos positivos, suma exactamente su valor; los ceros intermedios no cuentan y, ante varias opciones, se elige la de menos sumandos. Lo validamos contra las \num{6956} sumas de la base publicada~\cite{kfgpp}, por correlación y por recuperación. Además, \textbf{try-9} busca sumas posición por posición entre bloques paralelos de distintas fichas (la contabilidad de Puruchuco) y \textbf{try-10} entre bloques de una misma ficha (sumas internas, como QU0131).
+
+\subsection{Evidencia: nulos, comparaciones múltiples, potencia y controles}
+La tabla~\ref{tab:nulos} resume los nulos. La regla común es que cada nulo conserve lo que \emph{no} se prueba y rompa lo que sí.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Nulos usados. Cada uno responde a una pregunta distinta; ninguno es neutro, y por eso se usan varios.}
+  \label{tab:nulos}
+  \small
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{@{}p{2.2cm} p{6.4cm} p{6.6cm}@{}}
+    \toprule
+    {Nulo} & {Qué permuta y qué conserva} & {Pregunta y sesgo} \\
+    \midrule
+    N1v & Valores conocidos entre todas las posiciones conocidas de la ficha; NULL, colores y grupos fijos & ¿Supera la composición a la distribución de valores de la ficha? Infla los pares por la autocorrelación de magnitudes entre vecinos \\
+    N1g & Valores dentro de cada grupo (orden menor) & ¿Sobrevive la señal si se conserva qué valores hay en cada grupo? \\
+    N3c & Cada valor por otro compatible con su redondeo (múltiplos del mayor de 1000, 500, 100, 50, 10 o 5 que lo divide, dentro de \mbox{$\pm$\,}\pct{25}) & ¿Supera la composición a lo que explica el redondeo? Pierde potencia si los valores caen en pasos gruesos \\
+    Orden mayor & Grupos completos (con sus cuerdas y faltantes); 720 órdenes exactos para las seis categorías, \num{9999} réplicas para los demás estadísticos & ¿Depende la señal del orden de los grupos? Es el nulo que pide el mentor (M6) \\
+    Huecos y tramos & Huecos entre grupos (F-ESP) o tramos dentro del grupo (F-COL) & ¿Forma el espaciado o el color seis unidades más que el azar? El de tramos está sesgado a la baja \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Valores de $p$.} Con $B$ réplicas, $p = (b+1)/(B+1)$ nunca es cero: con \num{9999} réplicas el mínimo es \num{0.0001} y con 199 es \num{0.005}. Las semillas son fijas (2026) y el número de réplicas se documenta en cada intento.
+\paragraph{Comparaciones múltiples.} Se corrige con Benjamini y Hochberg~\cite{bh1995} por regla y estadístico (\textit{q}); con varios bloques por ficha, con el máximo de Westfall y Young~\cite{wy1993}; y con Bonferroni por el número de zonas de la ficha. Las pruebas discretas usan el mid-$p$.
+\paragraph{Esperados exactos.} Para saber cuántas fichas o zonas deberían superar un umbral por azar no usamos $\alpha \times n$: sumamos las probabilidades exactas de cada ficha bajo su propia distribución discreta, y las colas globales salen de una Poisson-binomial. Observados y esperados comparten denominador.
+\paragraph{Potencia.} Insertamos el bloque local de Huánuco en fichas reales, con y sin ruido (\pct{20} de las cuerdas \mbox{$\pm$\,}\pct{10}, \pct{10} de NULL) y a varias escalas, junto con un señuelo con los mismos valores barajados. Si el método no detecta lo que sabemos que está, un resultado negativo no informa.
+\paragraph{Controles.} Un detector debe recuperar relaciones publicadas que no se le codificaron. Un detector que solo mira dentro de cada ficha no puede recuperar las relaciones de Puruchuco, que son entre quipus, y en ese caso lo decimos y no lo presentamos como control.
+
+\subsection{Una línea de filtros con fuente por paso}
+La línea de try-4-m y try-5-m reúne cuatro formas de decidir sobre las mismas zonas, los mismos criterios con fuente y los mismos controles (tabla~\ref{tab:formas}). Cada paso del embudo lleva su fuente (la charla, una respuesta del mentor o un texto etnohistórico), y lo que no la tiene se marca como supuesto del equipo y se barre en un análisis de sensibilidad. La forma \textbf{A} sigue el orden de Rojas (posición, valor, color). La \textbf{B} empieza por el tipo de cuenta de la ficha y la invalida la respuesta M5 («lo que determina la función es el orden»); queda como contraste. La \textbf{C} ordena por frentes de Pareto sin pesos. La \textbf{D} combina por Fisher el mid-$p$ exacto de cada criterio dentro de su propia zona, con Bonferroni por ficha y BH entre fichas, y reporta observados frente a esperados exactos. Elegimos \textbf{D} para medir evidencia porque es la única que responde con números a si es válido incluir porcentajes de azar (sí, si cada esperado sale del nulo exacto de la propia zona) y porque A y B rechazan todo el corpus al multiplicar tasas base pequeñas.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Las cuatro formas de decidir (try-4-m y try-5-m). «Fichas finales» son las que superan todo; \mbox{QU1001} pasa o queda en el frente 1 en las cuatro.}
+  \label{tab:formas}
+  \small
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{@{}l p{4.3cm} p{2.3cm} p{4.7cm}@{}}
+    \toprule
+    {Forma} & {Cómo decide} & {Fichas finales} & {Cifra de azar y coherencia con el mentor} \\
+    \midrule
+    A & Embudo posición, valor, color; filtro duro & 0 de 92 con forma & Tasa base por tramos del mismo largo; exige pares (M8 los da por serranos) \\
+    B & Tipo de cuenta primero; filtro duro & 0 de 38 asignaciones & Binomial de la unidad; invalidada por M5 \\
+    C & Frente de Pareto sin pesos & 34 en el frente 1 & Mid-$p$ por criterio, sin corrección conjunta; orden mayor (M6) y color local (M13) \\
+    D & Fisher de mid-$p$ exactos, Bonferroni por ficha, BH entre fichas & 4 con $q \le \num{0.10}$ & Observados frente a esperados exactos (Poisson-binomial); M2, M5, M6 y M13 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Consenso y regla preregistrada del top 5}
+El script de consenso cruza las salidas de los intentos (15 selecciones, cada una con su criterio propio) y cuenta cuántos apoyos tiene cada quipu; la cifra de azar sale de 20.000 sorteos con semilla 2026 que conservan el tamaño de cada selección. Los métodos no son independientes, así que el consenso es orientativo.
+
+La elección del top 5 se fijó con una regla preregistrada el 29-nov a las 03:55, antes de ver los resultados de try-11 y try-12. (1) El universo son los quipus con al menos dos apoyos en el consenso, las fichas con $q \le \num{0.10}$ en try-11 y las diez primeras de try-12 por $p$ frente al nulo de orden mayor. (2) Quedan fuera los controles positivos publicados y QU1001. (3) Una auditoría descarta o limita: cada familia de duplicados cuenta una vez, y una ficha con más de la mitad de las cuerdas rotas solo cuenta la evidencia estructural. (4) El orden es el número de \emph{familias de evidencia} independientes en las que la ficha tiene señal: forma y orden, contabilidad, y sumas publicadas por el KFG para ese khipu; desempatan la robustez a R3 o al orden mayor, menos NULL y más apoyos.
+
+% ----------------------------------------------------------------------------
+\section{Resultados}\label{sec:res}
+\subsection{Controles positivos y validación externa}\label{sec:kfg}
+La figura~\ref{fig:controles} lista los controles que el método recupera sin habérselos codificado. En Puruchuco, la búsqueda genérica entre fichas encuentra que UR068 A + B + C es igual a UR067 (11 posiciones iguales, 2 cercanas y 7 con NULL) y a UR066 (13, 1 y 6), con $p_{\mathrm{hit}} = \num{0.005}$ en los dos casos y con las mismas discrepancias que el artículo (2.904 frente a 2.908 y 161 frente a 162)~\cite{urton2007}; también encuentra el duplicado UR066 y UR067 (\pv{0.045}). No encuentra UR063 y UR073, porque UR073 está roto y la búsqueda no admite huecos. Dentro de una ficha, QU0131 se recupera como suma interna publicada por Urton (G2 + G3 + G4 = G1, 7 posiciones exactas y una por 1; \pv{0.0001})~\cite{urton2025}, con un reparto constante de 34, 43 y 23\,\% que Ascher ya había anotado (0,342, 0,425 y 0,235; \cite{kfg}). El formato 1:2 en número de cuerdas de QU0067 aparece con 42 pares frente a \num{21.8} esperados (\qv{0.003}), y el bloque local de QU1001 se recupera como bloque de formato (S\_ADJ = 9 de 14 pares; \pv{0.023} con N1v y \pv{0.0006} con N3c). En el orden de las seis categorías, QU1001 da $p = 4/720$ en tamaños y $1/720$ en sumas; con el orden invertido, \num{0.756} y 1. Ninguno de los controles estaba codificado en los detectores.
+
+\fig{controles}{0.68}{Controles positivos recuperados sin codificarlos. Cada fila da la relación publicada, su fuente, el intento que la recupera y la cifra de azar ($p$ o $q$; \num{0.0001} es el mínimo alcanzable con \num{9999} réplicas). La última fila es la potencia del método (véase «Potencia», en esta sección).}
+
+\paragraph{Control externo.} El KFG publica \num{6956} sumas colgante-colgante, de las que \num{5583} caen en 349 de nuestras fichas. Con el cero verificado (R2), nuestro detector reproduce el conteo por khipu con Spearman \num{0.8909} (585 khipus) y recupera \num{4387} de esas sumas, el \pct{78.6} del total y el \pct{90.5} de las que se pueden mapear por grupo y posición (tabla~\ref{tab:kfg} y figura~\ref{fig:validacion_kfg}). El cero verificado mejora la recuperación frente a vacío distinto de cero (de \pct{83.9} a \pct{90.5}) y la anulación de las cuerdas rotas la empeora (\pct{70.5}), porque el KFG trata esas cuerdas como ceros. La precisión es de \pct{52.5}: detectamos más sumas (\num{8358}) que las publicadas (\num{5583}), porque el KFG impone criterios más estrictos. Lo no recuperado se explica por el reindexado de grupos en 1.339 sumas y por tramos donde el KFG trató como cero cuerdas rotas. QU0131 muestra el límite de cada detector: tiene 0 sumas colgante-colgante en el KFG y en el nuestro, porque su relación es matricial (el KFG la clasifica como 7 sumas indexadas) y la recupera el detector de bloques de try-10.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Validación externa del detector de sumas contra el Khipu Field Guide (585 fichas en el Browser del KFG; \num{5583} sumas del KFG en nuestro corpus).}
+  \label{tab:kfg}
+  \small
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{@{}l S[table-format=1.4] S[table-format=3.0] S[table-format=4.0] S[table-format=4.0] S[table-format=2.1] S[table-format=2.1]@{}}
+    \toprule
+    {Regla de valor} & {Spearman} & {Exactos} & {Nuestras (${\ge}2$)} & {Recuperadas} & {Recall (\%)} & {Precisión (\%)} \\
+    \midrule
+    R0, vacío distinto de cero & 0.8787 & 260 & 7632 & 4015 & 83.9 & 52.6 \\
+    R2, cero verificado        & 0.8909 & 262 & 8358 & 4387 & 90.5 & 52.5 \\
+    R3, sin cuerdas rotas      & 0.8195 & 261 & 6498 & 3441 & 70.5 & 53.0 \\
+    \bottomrule
+  \end{tabular}
+  \par\smallskip\footnotesize «Exactos»: khipus (de 585) con el mismo número de sumas que el KFG. El recall es sobre las sumas que se pueden mapear por grupo y posición.
+\end{table}
+
+\fig{validacion_kfg}{0.92}{Validación externa del detector de sumas. Izquierda: sumas por khipu publicadas por el KFG frente a las detectadas con R2 (585 khipus; Spearman \num{0.89}). Derecha: porcentaje de las sumas mapeadas del KFG que recuperamos según la regla de valor; el cero verificado recupera más que vacío distinto de cero y que la regla estricta.}
+
+\paragraph{Potencia.} Si en una ficha hubiera un bloque local como el de Huánuco, lo veríamos. A escala 1, el formato se detecta en 87 de 100 fichas anfitrionas, y la composición da $p \le \num{0.05}$ en el \pct{80} (N1v) y el \pct{87} (N3c) de los casos, frente al \pct{61} y el \pct{55} del señuelo barajado y al \pct{7} y el \pct{1} sin inserción (figura~\ref{fig:potencia}). N3c pierde potencia a escalas 1/20 y $\times 5$, de modo que su resultado negativo es informativo en la escala de Huánuco y no en todas. En try-11, con 200 fichas anfitrionas, la zona se detecta en 200 de 200 y el tamaño de las unidades da $p \le \num{0.05}$ en 200 de 200 en las tres escalas, frente a 9 de 200 del señuelo (esperados \num{8.89}).
+
+\fig{potencia}{0.8}{Potencia del método con un Huánuco sintético (try-10). Se inserta el bloque local de QU1001 en 100 fichas reales a cuatro escalas. Negro: formato detectado; rojo: composición con $p \le \num{0.05}$ frente al redondeo (N3c); gris: señuelo con los mismos valores barajados. Izquierda sin ruido; derecha con ruido. Las líneas punteadas son las tasas sin inserción.}
+
+\subsection{El formato de Huánuco no supera al azar}
+La figura~\ref{fig:real_vs_azar} (parte inferior) resume el resultado negativo.
+\begin{itemize}
+  \item \textbf{Composición frente al redondeo.} En los bloques de formato, solo 9 de 131 fichas tienen $p \le \num{0.05}$ en los pares con N3c (se esperaban \num{6.55}; \pv{0.21}) y 9 de 130 en la unidad (\pv{0.20}). Con N1v hay exceso (38 de 196 frente a \num{9.8}), pero en parte porque las magnitudes de grupos vecinos se parecen; con N1g quedan 19 de 181 frente a \num{9.1} (\pv{0.002}) y QU1001 no lo muestra (\pv{0.19}), de modo que no es propio de Huánuco.
+  \item \textbf{El formato solo no discrimina.} F-COL sale en exceso frente al barajado de tramos (32 frente a \num{13.7}), pero ese nulo está sesgado a la baja, porque al barajar los tramos se fusionan vecinos. F-ESP sale \emph{menos} de lo esperado (346 frente a \num{411.5}), y el 1:2 en número de cuerdas de Urton solo aparece en QU0067 (196 pares frente a \num{190.1}; \pv{0.30}).
+  \item \textbf{Embudos A y B.} De 587 fichas, 92 tienen una zona de seis unidades (una sola vez); ninguna supera la composición tan rara como la de QU1001 (0 de 92, con 70 no evaluables por NULL), y la forma B da 38, 11 y 0 (figura~\ref{fig:embudo}, izquierda). Con los cuatro rasgos independientes se esperarían \num{0.0011} fichas en 441, de modo que el 0 observado se parece al 0 esperado. Las 20 variaciones de los supuestos del equipo dan 0 fichas finales y QU1001 pasa en todas.
+  \item \textbf{Forma D.} Cuatro fichas superan $q \le \num{0.10}$ (QU0101, QU0076, QU0140 y QU0316) y tres con el cero verificado. La composición (12 zonas frente a \num{2.79}; \pv{2.25e-5}) y el color (13 frente a \num{2.11}) superan al azar, pero el color es circular, porque 14 de las 15 zonas con color significativo son V3, que se eligen justo por alternar dos colores; y la composición usa extracciones independientes, de modo que parte del exceso es autocorrelación. La prueba más limpia, el orden exacto de las seis unidades, no da exceso: 4 zonas frente a \num{2.525} esperadas (\pv{0.246}); con el cero verificado, 6 frente a \num{2.526} (\pv{0.04}), un exceso pequeño (figura~\ref{fig:embudo}, derecha).
+  \item \textbf{Orden de las seis categorías.} En 120 zonas, el orden canónico de tamaños da 2 frente a \num{2.04} esperadas (\pv{0.612}) y el invertido, 3 (\pv{0.336}). Con las sumas hay una señal débil en el sentido canónico: 5 frente a \num{2.04} en 50 zonas evaluables (\pv{0.0524}), y 1 con el orden invertido (\pv{0.877}); a $\alpha = \num{0.01}$, 2 frente a \num{0.21} (\pv{0.0181}) y 0 al invertir (figura~\ref{fig:orden_canonico_invertido}). La mejor zona es QU0191, cuerdas 1--15 (V2 por espacio, tamaños 4-3-2-2-2-2, sumas 6.344, 8.360, 4.750, 2.642, 50 y 37; \pv{0.0028}, con \pv{1} al invertir), cuya fracción de cuerdas rotas es del \pct{14.8}. Es un contraste nominal: las zonas de una ficha se solapan, la señal depende del hueco medido y de la regla de valor (\num{0.0289} con R0, \num{0.1409} con R1 y \num{0.0978} con R3), y no sobrevive a una lectura conservadora.
+\end{itemize}
+
+\fig{real_vs_azar}{0.7}{Observado frente a esperado por azar en el corpus (escala logarítmica). Círculo lleno: observado; círculo vacío: esperado bajo el nulo. Rojo: supera al azar; gris: no lo supera; los tonos claros indican que el nulo es débil (N1v, que no conserva el orden menor, o el barajado de tramos). Arriba, la contabilidad; abajo, el formato de Huánuco.}
+
+\fig{orden_canonico_invertido}{0.6}{Orden de las seis categorías (try-11, R2, hueco medido): zonas con $p \le \num{0.05}$ frente a las esperadas por azar (2,04). Los tamaños no se distinguen del azar en ningún sentido. Las sumas dan 5 en el sentido canónico (\pv{0.052}) y 1 en el invertido.}
+
+\begin{figure}[htbp]\centering
+  \includegraphics[width=0.46\linewidth]{../figuras/embudo.pdf}\hfill
+  \includegraphics[width=0.52\linewidth]{../figuras/formas_cd.pdf}
+  \caption{Izquierda: embudos A (formato primero) y B (tipo de cuenta primero) de try-4-m. Barras negras: fichas que superan el paso; en gris, las no evaluables por NULL. Ninguna ficha supera los cuatro pasos, y QU1001 sí. Derecha: formas C y D (try-5-m), observado frente a esperado exacto (Poisson-binomial) en las zonas de seis unidades. Superan al azar la composición, el color, el espacio entre unidades y el criterio combinado de D; el orden mayor de las seis unidades no (4 frente a \num{2.52}).}\label{fig:embudo}
+\end{figure}
+
+\subsection{La contabilidad y el orden mayor}\label{sec:conta}
+La parte superior de la figura~\ref{fig:real_vs_azar} muestra lo que sí supera al azar.
+\begin{itemize}
+  \item \textbf{Bloques paralelos} (try-9, N1v con 200 réplicas): sumas posición por posición entre fichas, 15 frente a \num{1.85} (\pv{0.010}); duplicados, 103 frente a \num{19.2} (\pv{0.005}); repartos proporcionales, 20 frente a \num{1.55} (\pv{0.015}). Fuera de Puruchuco, el mejor hit es QU0131, y QU0048 (Costa Sur) tiene un bloque resumen al principio: las cuerdas 1--18 son la suma de 19--36 y 37--54, como los totales iniciales que describe \emph{Textos andinos}~\cite{parssinen2004}.
+  \item \textbf{Regla de Locke y sumas internas} (try-10): 14 cuerdas superiores igualan la suma de sus colgantes vecinas frente a \num{1.6} esperadas (\pv{0.0001}), en 8 fichas, la que más QU0343 con 4; y 6 sumas internas frente a \num{0.02} (\pv{0.0001}), todas en la costa sur, 3 de ellas sólidas (QU0048, QU0131 y QU0373, esta última nueva: las cuerdas 120--128 más 129--137 dan 111--119 en 7 de 8 posiciones).
+  \item \textbf{Orden mayor} (try-11, tabla~\ref{tab:orden} y figura~\ref{fig:mayor_menor}): los grupos vecinos del mismo tamaño dan el mayor exceso estandarizado del corpus (\zv{14.3}), y las proporciones entre grupos, \zv{8.62}. Que un grupo sea suma de los siguientes casi no supera al azar (\zv{1.60}; \pv{0.0556}). En proporciones, el orden menor tiene un $z$ mayor que el mayor (\num{10.58} frente a \num{8.62}), de modo que parte del exceso es autocorrelación local; el patrón se concentra en la costa y en las fichas sin procedencia, y es casi nulo en la sierra (\zv{0.81} para \texttt{E\_prop}).
+\end{itemize}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Orden mayor y menor (try-11, R2, hueco medido). Los $z$ se estandarizan contra el propio nulo de cada estadístico; los tres primeros permutan grupos completos y el último, cuerdas dentro de su grupo (\num{9999} réplicas, semilla 2026).}
+  \label{tab:orden}
+  \small
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{@{}l S[table-format=3.0] S[table-format=4.0] S[table-format=4.2] S[table-format=2.2] S[table-format=1.4] l@{}}
+    \toprule
+    {Estadístico} & {Fichas} & {Observado} & {Esperado} & {$z$} & {$p$ global} & {Fichas con $p \le \num{0.05}$ (esp.)} \\
+    \midrule
+    \texttt{E\_prop}  & 373 &  120 &   64.56 &  8.62 & 0.0001 & 10 (1,10) \\
+    \texttt{E\_total} & 353 &  557 &  529.53 &  1.60 & 0.0556 & 9 (3,81) \\
+    \texttt{E\_forma} & 478 & 1989 & 1692.45 & 14.30 & 0.0001 & 53 (4,54) \\
+    \texttt{e\_prop}  & 456 &  994 &  806.94 & 10.58 & 0.0001 & 20 (4,38) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\fig{mayor_menor}{0.6}{Exceso frente al nulo, en desviaciones típicas ($z$ global, try-11). Rojo: orden mayor (permutar grupos completos); negro: orden menor (barajar cuerdas dentro de su grupo). La línea punteada marca $p = \num{0.05}$.}
+
+\paragraph{Las sumas y el orden mayor.} El conteo bruto de sumas colgante-colgante no supera al azar, como advierte el KFG. Con R2, ni permutar grupos completos (\zv{-0.99}; \pv{0.840}) ni barajar dentro del grupo (\zv{0.26}; \pv{0.375}) destruyen un exceso global, y ninguna ficha pasa $q \le \num{0.10}$ con ninguno de los tres nulos. Solo barajar toda la ficha destruye el \pct{4.5} de las sumas (\zv{4.17}; \pv{0.005}), sobre todo en el valle medio (Cañete e Incahuasi) y en la sierra. Pero la \emph{dirección} de las sumas sí es una regularidad: el \pct{54.83} de las sumas tiene el total a la izquierda de sus sumandos (el \pct{68.79} en Cañete), como observa el KFG, según el cual las sumas con el total a la izquierda aparecen en el lado izquierdo del khipu~\cite{kfgsums}. Al permutar grupos completos esa fracción colapsa a \num{0.5025} ($\pm \num{0.0061}$; \pv{0.005}); al barajar toda la ficha, a \num{0.4978}; y al barajar solo dentro del grupo se conserva casi entera (\num{0.5356}; figura~\ref{fig:handedness}), frente a \num{0.5483} en el corpus real. La dirección vive, entonces, en el orden mayor, como dijo el mentor (M6): los grupos con valores grandes preceden a los de valores pequeños. La potencia de este detector es limitada: al insertar 1, 2 o 3 bloques sintéticos de suma, la fracción de fichas con $p \le \num{0.05}$ frente al orden mayor pasa del \pct{0.0} al \pct{9.0}, \pct{8.0} y \pct{22.0}, porque el fondo de unas 14 sumas fortuitas por ficha enmascara las sumas aisladas.
+
+\fig{handedness}{0.7}{Dirección de las sumas (try-12, R2). Porcentaje de sumas con el total a la izquierda de sus sumandos en el corpus real y bajo tres nulos (media y desviación típica). Solo permutar los grupos completos o toda la ficha lleva la asimetría al 50/50; barajar dentro del grupo la conserva.}
+
+\subsection{Candidatos}\label{sec:cand}
+Aplicada la regla preregistrada a un universo de 56 quipus, diez tienen señal en las tres familias de evidencia. El desempate preregistrado (robustez a R3 o al orden mayor, luego menos NULL y luego más apoyos) deja como top 5 a QU0343, QU0080, QU0094, QU0269 y QU0006 (figura~\ref{fig:top5} y tabla~\ref{tab:cand}). Los cinco siguientes (QU0389, QU0076, QU0506, QU0413 y QU0191) tienen más NULL (del \pct{3.3} al \pct{11.1}) y ninguno es robusto. El consenso entre métodos apunta en la misma dirección: 32 quipus tienen al menos 2 apoyos (por azar se esperarían \num{18.1}; \pv{0.0001}) y 11 tienen 3 o más (\num{1.39} esperados; $p < \num{0.0001}$); contando una sola vez cada familia de duplicados quedan 31 y 10.
+
+\fig{top5}{0.88}{Los diez primeros quipus de la regla preregistrada. En rojo, el top 5. Columnas: la señal de forma y orden, la de contabilidad con nulos, el número de relaciones de suma que publica el KFG para ese khipu y si la señal es robusta a las cuerdas rotas (R3) o al orden mayor; a la derecha, la región.}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Cinco candidatos: qué coincide con una estructura compatible, y qué no coincide o no se pudo evaluar. Ninguno es una copia del formato de Huánuco ni una traducción.}
+  \label{tab:cand}
+  \footnotesize
+  \renewcommand{\arraystretch}{1.12}
+  \begin{tabular}{@{}p{2.25cm} p{7.0cm} p{6.0cm}@{}}
+    \toprule
+    {Quipu} & {Coincide} & {No coincide o no se pudo evaluar} \\
+    \midrule
+    \textbf{QU0343}\newline UR119, Paracas (Gotemburgo); 173 cuerdas, 49 grupos &
+    Grupos de 1 y 6 cuerdas que alternan (una cuerda superior y seis colgantes) con sumas iguales, como 416/416 y 390/390 (\texttt{E\_prop}: \pv{0.0002}, \qv{0.027}; robusto a R0 y R3). Cuatro cuerdas superiores igualan la suma de sus colgantes, frente a \num{0.03} esperadas (\pv{0.0001}). El KFG publica 69 relaciones de suma para este khipu. &
+    Sin zona de seis unidades. El patrón es el de la regla de Locke y no el reparto en categorías locales. Que un grupo sea suma de los siguientes no aparece (\pv{0.48}). 6 de 172 cuerdas rotas (\pct{3.5}). \\
+    \addlinespace
+    \textbf{QU0080}\newline AS070/UR035, Mollepampa, Arica; 88 cuerdas, 60 grupos &
+    Un grupo iguala la suma de grupos contiguos (\texttt{E\_total}: \pv{0.0002}, \qv{0.027}; robusto a R3). Unidad del \pct{1} marginal (u = 13; $p_U = \num{0.064}$, sin corregir). 18 relaciones de suma en el KFG. Arica es una de las dos excepciones costeras que nombra el mentor (M8). &
+    La señal desaparece con R0 ($q = 1$): depende del cero verificado. La mayoría de sus 60 grupos tiene una sola cuerda, así que no es una estructura de bloques. La unidad (13) no es 40. \\
+    \addlinespace
+    \textbf{QU0094}\newline UR1084/AS084, Quai Branly, sin procedencia; 319 cuerdas, 26 grupos &
+    26 grupos vecinos de casi 11 a 15 cuerdas (\texttt{E\_forma}: \pv{0.0001}, \qv{0.027}; robusto a R0 y R3). Bloque de formato con composición robusta a N1g (try-10). Un bloque duplicado con QU0571 (\textit{p}$_{\mathrm{hit}}$ = \num{0.015}). 84 relaciones de suma en el KFG. &
+    319 cuerdas, lejos del tamaño de Huánuco ($\le 40$). Solo 6 de las 26 sumas de grupo son conocidas. \pct{17.5} de cuerdas rotas. Sin procedencia registrada. \\
+    \addlinespace
+    \textbf{QU0269}\newline UR047, Museo Larco (Lima); 43 cuerdas, 6 grupos; gemelo de QU0434 &
+    Forma «2 + 4» (try-6). Sus 43 cuerdas reaparecen en QU0434 (cuerdas 48--90): 32 iguales, 5 distintas y 6 NULL (\textit{p}$_{\mathrm{hit}}$ = \num{0.005}). 7 relaciones de suma en el KFG. &
+    Los colores coinciden solo en un \pct{35}. Sin señal de orden en try-11 ($q = 1$) ni sumas colgante-colgante en try-12. La señal es la copia y no una composición; el par cuenta una vez. \\
+    \addlinespace
+    \textbf{QU0006}\newline AS006, NMAI, sin procedencia; 42 cuerdas, 12 grupos &
+    Proporciones entre grupos vecinos (\texttt{E\_prop}: \pv{0.0015}, \qv{0.078}). Tres cuerdas superiores igualan la suma de sus colgantes, frente a \num{0.08} esperadas (\pv{0.0001}). 14 relaciones de suma en el KFG. Sin NULL con R2. &
+    No es robusto a R3 ($q = \num{0.083}$). Ficha de la fuente AS1--AS9: no tiene terminaciones ni huecos medidos, así que no se pudo verificar el cero ni medir roturas. Sin zona de seis unidades. \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Los cinco son quipus de contabilidad. Cada uno coincide con Huánuco, o con la contabilidad administrativa que describen las fuentes, en uno o dos rasgos, y ninguno repite sus seis categorías ni sus valores; en QU0269, además, la señal es sobre todo la de una copia. Esto es lo esperable de quipus de ejecución (mentor, M5 y M8) y lo que nuestros controles permiten afirmar: que hay estructura compatible con una contabilidad administrativa, no que sea una asignación como la de Huánuco.
+
+% ----------------------------------------------------------------------------
+\section{Discusión y límites}\label{sec:disc}
+\paragraph{Respuesta a la pregunta 3.} Una correspondencia es una regularidad cuando un método que no la conocía la recupera en un control publicado, cuando supera un nulo que conserva todo menos la aritmética, y cuando se sabe, por la potencia medida, que el método habría visto la relación si estuviera. Con ese criterio, el formato completo de Huánuco no es una regularidad del corpus (resultado negativo con potencia en la escala de Huánuco), y la contabilidad ligada al orden mayor sí lo es.
+
+\paragraph{Qué no se sostiene.} No afirmamos que algún quipu reproduzca Huánuco completo ni que tenga sus valores; que el exceso de subtotales redondos sea evidencia del género (lo explica el redondeo); QU0333 como evidencia fuerte (es un artefacto del borde de escala de QuipuBLAST); el cierre 500/500 en quipus de la costa; ni «traducción», ni que una relación numérica demuestre una contabilidad. Tampoco afirmamos que QU0136 (19 de 23 cuerdas rotas) sea evidencia de valor, y la lectura de «lo programado frente a lo ejecutado» es solo una hipótesis.
+
+\paragraph{Límites de los nulos.} Ningún nulo es neutro (tabla~\ref{tab:nulos}). N1v infla los pares por la similitud de magnitudes vecinas; N1g conserva ese efecto y por eso se usa como control; N3c pierde potencia fuera de la escala de Huánuco, y el 100\,\% de potencia de las sumas es condicional a las 48 zonas completas, el \pct{24} de las inserciones. El nulo de tramos del formato está sesgado a la baja. Los $p$ de unas pocas permutaciones son discretos y su mínimo depende de $B$. El Fisher de la forma D supone independencia entre pruebas.
+
+\paragraph{Circularidad y solapamiento.} El color es circular en V3, que selecciona la alternancia que luego se mide. Las zonas de una misma ficha pueden solaparse, y las cifras conjuntas son condicionales a las zonas detectadas. Los contrastes por estratos y umbrales son nominales y no se corrigen entre sí.
+
+\paragraph{Procedencia, datación y contexto.} El tamaño de los grupos es una convención regional~\cite{urton2025}, y más de 200 fichas no tienen procedencia registrada (218 en try-11, 220 en try-10); un nulo que baraja entre procedencias distintas es optimista. El corpus tiene un sesgo hacia la costa, porque en la sierra casi no se conservó nada, y la datación por radiocarbono es incierta en torno a 1532. Urton calcula que cerca de 1/10 de los quipus no sería cuantitativo (los números serían identificadores), y no lo podemos detectar~\cite{urton2025}.
+
+\paragraph{Qué no se pudo evaluar.} El \pct{34} de las cuerdas sin valor impide evaluar muchas zonas (el 76\,\% de las fichas con forma de seis unidades de try-4-m tiene algún NULL en su mejor zona); las nueve fichas de AS1--AS9 no tienen terminaciones; las 155 cuerdas superiores de nivel $-1$ no tienen posición en la secuencia; no se evaluaron las subsidiarias ni las unidades mayores que 100; el orden de las seis categorías no se puede comprobar sin conocer el contenido; y los controles de Puruchuco entre fichas solo los recupera try-9, porque los detectores que miran dentro de la ficha no pueden hacerlo.
+
+\paragraph{Sobre la hipótesis.} Que el formato de Huánuco no aparezca más allá del azar es coherente con lo que dijo Rojas («no deberíamos esperar que exista un quipu arqueológico con estos valores») y con las respuestas M5 y M8. No prueba que no existan quipus de ese género; prueba que, con esta potencia y estos nulos, el corpus de ejecución de la costa no lo contiene de forma detectable.
+
+% ----------------------------------------------------------------------------
+\section{Reproducibilidad y uso del corpus}\label{sec:repro}
+\paragraph{Uso del corpus.} Usamos las \num{587} fichas de nivel 1 de Open Quipu Medium (582 quipus; cinco de ellos, QU0073, QU0075, QU0174, QU0194 y QU0229, tienen más de una ficha), y Large para las terminaciones y las posiciones. El único filtro es que la ficha tenga cuerdas de nivel 1; QU1001 se evalúa aparte, sin G5, G6, G7 ni subsidiarias. No filtramos por procedencia ni por tamaño (mentor, M9 y M11). Los controles de Puruchuco son la jerarquía publicada (QU0287, QU0297, QU0288, QU0292, QU0290 y QU0291), no un filtro por procedencia. El corpus no se redistribuye (bases, \S8): \texttt{data/} no se versiona y se descarga con \texttt{bash scripts/descargar\_recursos.sh}, que verifica los SHA-256.
+
+\paragraph{Comandos.} Desde la raíz del repositorio, con el entorno de \texttt{requirements.txt} instalado (la tabla~\ref{tab:cmd} da el tiempo y las semillas):
+
+\begin{table}[htbp]
+  \centering
+  \caption{Comandos, tiempo y semillas de los intentos que sostienen este informe. Todos escriben en la carpeta \texttt{out/} del intento.}
+  \label{tab:cmd}
+  \footnotesize
+  \renewcommand{\arraystretch}{1.12}
+  \begin{tabular}{@{}p{5.6cm} p{2.2cm} p{7.2cm}@{}}
+    \toprule
+    {Comando} & {Tiempo} & {Réplicas y semilla} \\
+    \midrule
+    \texttt{python try-9/bloques.py} & unos 13 min & N1v con 200 réplicas, semilla 2026 \\
+    \texttt{python try-9/totales.py} & unos 15 s & N3c y N2 con $B = 999$ \\
+    \texttt{python try-10/formato.py} & unos 70 s & \num{9999} (composición) y 999 (formato) por ficha; semilla 2026 \\
+    \texttt{python try-10/posicion.py} & unos 77 s & \num{99999} en B1 y \num{9999} en B2 y B3 \\
+    \texttt{python try-4-m/embudo.py} & ---  & determinista, sin barajado \\
+    \texttt{python try-5-m/formas.py [--cero-verificado]} & unos 6 s & determinista, 720 permutaciones exactas \\
+    \texttt{python try-11/orden.py} & unos 13 s & 720 exactas y \num{9999} por ficha; semilla 2026 (\texttt{--quick}: 199) \\
+    \texttt{python try-12/sumas.py} & unos 79 s & $B = 199$; semilla 2026; caché local del KFG (\texttt{--quick}: 19) \\
+    \texttt{python scripts/consenso.py} & --- & 20.000 sorteos, semilla 2026 \\
+    \texttt{python scripts/top5.py} & --- & regla preregistrada; lee las salidas versionadas \\
+    \texttt{python entrega/figuras.py} & --- & figuras de este informe a partir de las salidas \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Los intentos anteriores (try-1 a try-8) y la línea try-1-m a try-3-m tienen su comando en el README del repositorio. Si un intento cambia, se vuelve a correr \texttt{scripts/consenso.py} y \texttt{scripts/top5.py}, que leen las salidas de los demás y no tienen cifras copiadas a mano.
+
+\paragraph{Demo.} La demo web (carpeta \texttt{web/}, HTML y JavaScript sin dependencias) lee en vivo los CSV de Medium desde la fuente oficial (\texttt{raw.githubusercontent.com}, en el commit fijado) y la ficha QU1001 desde el sitio del evento. No guarda el corpus en el repositorio: solo trae \texttt{web/data/resultados.json}, con nuestros resultados derivados (identificadores, valores de $p$ y descripciones). El repositorio es público y tiene licencia MIT.
+
+% ----------------------------------------------------------------------------
+\section{Declaración de uso de IA}
+Usamos tres herramientas de IA y cada salida se verificó antes de aceptarla.
+\begin{itemize}
+  \item \textbf{Claude (Anthropic, Claude Code):} escribió las especificaciones (\texttt{SPEC.md}) y las notas de lectura a partir de las fuentes; supervisó cada intento y lo verificó de forma independiente con código propio (\texttt{VERIFICACION*.md}); redactó la documentación de \texttt{docs/}, \texttt{scripts/consenso.py}, las figuras, las slides y este informe.
+  \item \textbf{OpenAI Codex:} implementó try-5-m, try-8, try-9a (\texttt{bloques.py}), try-10a (\texttt{formato.py}) y try-11 (\texttt{orden.py}).
+  \item \textbf{Antigravity (Gemini, \texttt{agy}):} implementó try-7, try-9b (\texttt{totales.py}), try-10b (\texttt{posicion.py}) y try-12 (\texttt{sumas.py}).
+\end{itemize}
+El patrón de trabajo fue una especificación escrita con todo el contexto, una implementación delegada, una verificación independiente con código propio y, como mucho, una ronda de corrección. El equipo revisó los resultados y puede explicar cada módulo con sus propias palabras; el código se creó durante la hackatón. La declaración de cada integrante se completa en el README del repositorio.
+
+% ----------------------------------------------------------------------------
+\begin{thebibliography}{99}\small
+\setlength{\itemsep}{0.25em}
+\bibitem{ascher1981} Ascher, M. y Ascher, R. (1981). \emph{Code of the Quipu: A Study in Media, Mathematics, and Culture}. Ann Arbor: University of Michigan Press.
+\bibitem{bh1995} Benjamini, Y. y Hochberg, Y. (1995). Controlling the false discovery rate: a practical and powerful approach to multiple testing. \emph{Journal of the Royal Statistical Society, Series B}, 57(1), 289--300.
+\bibitem{helmer1955} Helmer, M. (1955--56). La visitación de los yndios chupachos: Inka et encomendero, 1549. \emph{Travaux de l'Institut Français d'Études Andines}, 5 (texto español de la lista, pp.~39--42).
+\bibitem{julien1988} Julien, C. J. (1988). How Inca decimal administration worked. \emph{Ethnohistory}, 35(3), 257--279.
+\bibitem{kfg} Khosla, A. \emph{Khipu Field Guide}. \url{https://www.khipufieldguide.com/} (consultado el 29-nov-2026).
+\bibitem{kfgsums} Khosla, A. \emph{Ascher Sums Overview} (Khipu Field Guide, con el Apéndice 3 sobre sumas al azar). \url{https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html}.
+\bibitem{kfgpp} Khosla, A. \emph{Pendant-Pendant Sum Relation} (base de datos del Khipu Field Guide). \url{https://www.khipufieldguide.com/notebook/fieldmarks/analyses/database/pendant_pendant_sum_relation.html}.
+\bibitem{locke1923} Locke, L. L. (1923). \emph{The Ancient Quipu or Peruvian Knot Record}. Nueva York: American Museum of Natural History.
+\bibitem{mentor} Comunicación del mentor (Alejo Rojas y equipo de mentores), canal oficial de la hackatón, 28--29-nov-2026: respuestas M1 a M13, transcritas en \texttt{docs/fuentes/mentoria.md} del repositorio.
+\bibitem{openquipu} Open Quipu. \emph{open-quipu/quipus}. Corpus de la Hackatón Global del Quipu 2026, commit \texttt{00f56d77fd021ead55177dd046c34340638c2609}. \url{https://github.com/open-quipu/quipus}. Datos de origen: Open Khipu Repository 2.1.0, \url{https://doi.org/10.5281/zenodo.18025748}.
+\bibitem{parssinen2004} Pärssinen, M. y Kiviharju, J. (2004). \emph{Textos andinos}, t.~I (pp.~29--56).
+\bibitem{parssinen2010} Pärssinen, M. y Kiviharju, J. (2010). \emph{Textos andinos}, t.~II, doc.~36: Visitación del repartimiento de Nicolás de Ribera en Canta (1549), pp.~293--315.
+\bibitem{rojas2026a} Rojas, A. (2026). Inauguración de la Hackatón Global del Quipu, 27-nov (video; transcripción en \texttt{docs/fuentes/facebook-vid/}).
+\bibitem{rojas2026b} Rojas, A. (2026). Etnohistoria del quipu de Huánuco (charla), 28-nov (video; transcripción en \texttt{docs/fuentes/yt-vid/}).
+\bibitem{rojas2026c} Rojas, A. (2026). Protocolo del quipu de Huánuco (1549), diapositiva~5, en la presentación del modelo, Hackatón Global del Quipu.
+\bibitem{urton2005} Urton, G. y Brezine, C. J. (2005). Khipu accounting in ancient Peru. \emph{Science}, 309, 1065--1067.
+\bibitem{urton2007} Urton, G. y Brezine, C. J. (2007). Information control in the Palace of Puruchuco. En Burger, Morris y Matos (eds.), \emph{Variations in the Expression of Inka Power} (pp.~357--384). Washington, D. C.: Dumbarton Oaks.
+\bibitem{urton2025} Urton, G. (2025). \emph{Khipus: A Historical Guide to Making, Encoding, and Reading the Inka Knotted-String Records}. Arequipa: Ediciones El Lector.
+\bibitem{wy1993} Westfall, P. H. y Young, S. S. (1993). \emph{Resampling-Based Multiple Testing}. Nueva York: Wiley.
+\end{thebibliography}
+
+\end{document}
