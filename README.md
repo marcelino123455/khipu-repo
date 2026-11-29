@@ -4,7 +4,7 @@ Proyecto del equipo **hack-quipu** para la **Hackatón Global del Quipu 2026**, 
 
 ## Pregunta que respondemos
 
-> **Por confirmar antes del cierre.**
+> **Por confirmar antes del cierre.** Recomendación (ver [docs/hallazgos.md](docs/hallazgos.md)): principal **3** (evidencia) y secundaria **1** (patrones). Nuestros resultados más sólidos son de validación.
 
 - **Principal: 1 (patrones).** ¿Qué quipus del corpus tienen patrones estructurales, numéricos y cromáticos compatibles con el modelo de Huánuco (QU1001)?
 - **Secundaria: 3 (evidencia).** ¿Esas correspondencias son una regularidad o una coincidencia? Lo probamos barajando las cuerdas dentro de cada ficha (permutación), con semilla fija y corrección de Benjamini-Hochberg.
@@ -26,6 +26,7 @@ python try-7/contabilidad.py             # intento 7: contabilidad jerárquica D
 python try-8/quipublast.py               # intento 8: QuipuBLAST (~57 s; --quick para una corrida corta)
 python try-9/bloques.py                  # intento 9a: bloques paralelos (~13 min; --quick ≈ 15 s)
 python try-9/totales.py                  # intento 9b: firma de la asignación (~15 s)
+python scripts/consenso.py               # consenso entre los 9 intentos → docs/consenso_metodos.csv
 ```
 
 Cada carpeta `try-*` deja sus resultados en `results/` o `out/`. try-7, try-8 y try-9 se desarrollaron en el repo anterior del equipo como try-4, try-5 y try-6, y se renombraron porque aquí esos nombres ya estaban ocupados. Cada README explica el cambio.
@@ -80,7 +81,18 @@ Cada carpeta `try-*` deja sus resultados en `results/` o `out/`. try-7, try-8 y 
 | `try-9` | Contabilidad administrativa: bloques paralelos (sumas, duplicados, repartos) y firma de la asignación (unidad del 1 %) | 587 (bloques), 214 (totales) | 200 réplicas N1v (bloques); B = 999 con N3c y N2 (totales); semilla 2026, BH | Recupera la contabilidad publicada de Puruchuco; hits QU0131 y QU0048; asignación: QU0492 y QU0136 (no sobreviven a BH) |
 
 **Qué evidencia obtuvimos:**
-- **No hay consenso entre métodos.** Ningún quipu del corpus reproduce Huánuco completo.
+- **Método con mejor evidencia: try-9.**
+  - Es el único que recupera solo una contabilidad publicada: Puruchuco, con p_hit = 0,005 y las mismas discrepancias que el artículo.
+  - Sus nulos conservan el redondeo de cada cuerda, y tiene verificación independiente.
+  - Mide la composición que pide la charla: totales que se dividen en partes iguales o proporcionales.
+  - No mide el formato de 6 categorías. El análisis completo y los próximos pasos están en [docs/hallazgos.md](docs/hallazgos.md).
+- **Ningún quipu del corpus reproduce Huánuco completo, pero hay consenso parcial** (`scripts/consenso.py`):
+  - QU0136, QU0118, QU0269 y QU0434 tienen apoyo en 3 métodos, cuando por azar se esperarían 0,41 (P ≈ 0,0003);
+  - 19 quipus tienen 2 o más apoyos, frente a 8,4 esperados.
+  - Es orientativo: los métodos no son independientes.
+- **QU0269↔QU0434 tienen los mismos números en dos museos** (try-9: 32 valores iguales). Sus colores no coinciden, así que más que un duplicado de catálogo parecen quipus gemelos (*duplicate accounts*, Urton 2005).
+- **QU0131 es un reparto exacto** (try-9). Un bloque total se divide en tres partes con la misma proporción en las 8 posiciones (33,9 %, 42,6 % y 23,5 %), como el reparto de Lupaca que describe Julien (1988).
+- **La charla de etnohistoria cambia el criterio** ([docs/fuentes/yt-vid/README.md](docs/fuentes/yt-vid/README.md)). Hay que buscar el formato, no los valores, y en los quipus de la costa no se espera el cierre 500/500. Por eso pierden peso las reglas de cierre de try-1, try-2 y try-3.
 - **QU0150 aparece en 3 de los 4 primeros intentos**, pero es un registro tipo **tabla** (5 grupos × 6 columnas de color fijas), no las 6 categorías locales de Huánuco.
 - **QU0136 aparece en 3 intentos con métodos distintos:** try-4 (TDA), try-6 (firma 2 + 4) y try-9 (un total de 19.585 ≈ 20.000 con unidad 200, p_U = 0,016, que no sobrevive a BH).
 - **El control positivo de Puruchuco funciona** (try-9). La búsqueda genérica, sin fichas codificadas a mano, recupera que A + B + C de UR068 (QU0292) es igual a UR067 (QU0291) y a UR066 (QU0290), con p_hit = 0,005.

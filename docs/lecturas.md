@@ -144,3 +144,14 @@ Esto se implementa en `try-6/` (ver `try-6/SPEC.md`).
 - ¿Por qué QU1001 pone 40 cargadores si la visita dice 80? ¿Y por qué la sal es 40?
 - ~~¿Cómo se delimitan las "6 categorías locales" en la ficha, que tiene 7 grupos?~~ Resuelta con la diapositiva 5 (§1b): son seis series de color alternas AB/W dentro de G3–G4, no grupos OKR.
 - ¿El 700 del bloque local (categorías 3–6) es un total esperado y no una suma? Los valores suman 580.
+
+## 7. Lo que respondió la charla de etnohistoria (`fuentes/yt-vid/README.md`)
+
+- **Los colores de QU1001 los eligió Alejo**: el documento de 1549 no los registra. Por eso no hay que exigir AB/W, sino la alternancia de dos colores cualesquiera, o 6 grupos separados por espacio.
+- **El 68 y las cuerdas azules y verdes se añadieron en otro momento** y quedan fuera del modelo básico. Eso incluye los cargadores, 80 en la visita y 40 en la ficha. Coincide con Julien: el 68 es el sobrante del censo.
+- **La unidad 40 y las razones 2:1 y 10:1 forman parte de la composición del modelo.** El redondeo **relativo a una unidad** cuenta como firma del género; el redondeo genérico, no (try-9).
+- **No se esperan las cifras de Huánuco en el corpus.** Huánuco es un quipu de planificación, y el corpus tiene quipus de ejecución o rendimiento. Es coherente con que la firma de la asignación sea rara en el corpus (try-9).
+- **En la costa no se espera el cierre 500/500**, porque la población costera no iba a la guerra.
+- Siguen abiertas dos preguntas: qué relaciones exactas de Puruchuco espera Alejo (nosotros usamos las de Urton y Brezine), y si el 700 del bloque local es un total esperado.
+
+La síntesis de todo esto frente a nuestros intentos está en `docs/hallazgos.md`.

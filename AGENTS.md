@@ -18,6 +18,7 @@ requirements.txt           ← dependencias de Python de todos los intentos
 .gitignore                 ← excluye data/, *.sqlite, los PDF/PNG de docs/fuentes, docs/books/, *.log, .venv/, __pycache__/, .env
 scripts/
   descargar_recursos.sh    ← descarga los datos y materiales oficiales y verifica los SHA-256
+  consenso.py              ← cruza las salidas de try-1 … try-9 y escribe docs/consenso_metodos.csv (con línea base por azar)
 docs/                      ← documentación de consulta (léela antes de trabajar)
   README.md                ← índice: qué hay en cada archivo y cuándo consultarlo
   evento.md                ← logística, equipos, premios, personas, FAQ, enlaces
@@ -27,6 +28,8 @@ docs/                      ← documentación de consulta (léela antes de traba
   datos.md                 ← corpus: ediciones, esquema, campos, colores Ascher, SQL de ejemplo
   bases-resumen.md         ← reglas: datos y licencias, IA, entregables, rúbrica, descalificación
   marca.md                 ← colores, tipografías y logos para slides y UI
+  hallazgos.md             ← EMPIEZA AQUÍ para continuar: mejor método, hallazgos frente a las fuentes, candidatos y próximos pasos
+  consenso_metodos.csv     ← qué quipus apoya cada intento (lo genera scripts/consenso.py)
   lecturas.md              ← fuentes etnohistóricas (visita de 1549, Julien, Urton y Brezine, Textos andinos) y control Puruchuco
   img/                     ← huanuco-arbol-sumas.png (figura de docs/README.md)
   books/                   ← NO versionado: PDF de los artículos que resume lecturas.md (derechos de autor)
@@ -95,6 +98,7 @@ En el `README.md` raíz todavía faltan dos cosas antes del cierre: confirmar la
 ### Qué leer según la tarea
 | Tarea | Lee |
 | --- | --- |
+| **Continuar la investigación o saber el estado actual** | **`docs/hallazgos.md`** (mejor método, hallazgos, candidatos, próximos pasos) y luego `docs/fuentes/yt-vid/README.md` |
 | Escribir SQL o código sobre el corpus | `docs/datos.md` y luego `docs/huanuco.md` |
 | Definir reglas de "compatibilidad con el modelo" | `docs/huanuco.md`, `docs/reto.md` y `docs/fuentes/facebook-vid/README.md` (§3–§4) |
 | Argumentar la coherencia etnohistórica o usar Puruchuco como control positivo | `docs/lecturas.md` (resumen de las fuentes de `docs/books/`, que no se versionan) |
@@ -123,6 +127,14 @@ En el `README.md` raíz todavía faltan dos cosas antes del cierre: confirmar la
 - Propuso usar Puruchuco como **control positivo** y quitar los valores residuales y las cuerdas fuera de lugar antes de comparar.
 - Estas pistas vienen de una charla oral. Si contradicen la ficha QU1001 (que tiene 7 grupos), **manda la ficha**, y la discrepancia se documenta.
 
+### Lo que precisó en la charla de etnohistoria (ver `docs/fuentes/yt-vid/README.md`)
+- **Buscar el formato, no los valores.** El corpus tiene quipus de ejecución o rendimiento, no de planificación: no se esperan las cifras de Huánuco.
+- **Las 6 categorías locales van en orden fijo**: extractores → tejedores → pastores → productores → cazadores → artesanos.
+- **El espaciado manda sobre el color.** Puede haber 6 grupos separados por espacio, o 2 colores alternados. Qué colores sean da igual: los de QU1001 los eligió él.
+- **En la costa** (el 90–98 % del corpus) **no se espera el cierre 500/500.**
+- **El quipu se arma con totales que se dividen en partes iguales o proporcionales**: pares, 2:1, 10:1 y la unidad 40.
+- **Fuera del modelo básico** quedan el 68, las cuerdas azules y verdes y las subsidiarias. El gran aporte es el espacio entre la cuerda 6 y la 7, entre lo estatal y lo local.
+
 ## Reglas para trabajar con los datos (obligatorias)
 1. **Vacío/NULL ≠ 0.** Nunca imputes cero. Marca los bloques con faltantes como incompletos y repórtalos.
 2. **Conserva el orden** (`recorded_order`) dentro de cada ficha. En Small, filtra siempre por `quipu_id` **y** `okr_id`; en Medium, por `quipu_id` + `record_index`, o haz el join con `json_each(okr_ids)`.
@@ -143,7 +155,18 @@ En el `README.md` raíz todavía faltan dos cosas antes del cierre: confirmar la
 - Todo el código debe crearse durante la hackatón. El equipo tiene que poder explicar cada módulo con sus propias palabras.
 - Demo: una URL desplegada o una ejecución en vivo. Basta con una app pequeña o un notebook reproducible, siempre que muestre la evidencia.
 
-## Estado del trabajo (28-nov)
+## Estado del trabajo (28-nov, noche)
+**Lee `docs/hallazgos.md` antes de seguir.** En resumen:
+- **El mejor método hasta ahora es try-9** (bloques paralelos y unidad del 1 %):
+  - es el único que recupera solo la contabilidad publicada de Puruchuco (p_hit = 0,005, con las mismas discrepancias que el artículo);
+  - usa nulos que conservan el redondeo de cada cuerda;
+  - tiene verificación independiente;
+  - mide la "composición" que pide la charla.
+- **try-9 no mide el formato de 6 categorías.** Eso lo hacen try-5 y try-6, que no tienen una validación fuerte. El siguiente paso es un **try-10** que una formato y composición (`docs/hallazgos.md` §8).
+- **Consenso** (`scripts/consenso.py`): QU0136, QU0118, QU0269 y QU0434 tienen 3 apoyos, cuando por azar se esperarían 0,41. Otros candidatos son QU0131 (reparto proporcional) y QU0492 (Incahuasi, unidad 40).
+- **Pregunta recomendada:** principal 3 (evidencia) y secundaria 1. Está por confirmar en el `README.md`.
+- **try-3 (el oficial)** debe quitar R4 (el cierre 500/500 no se espera en la costa) y usar el conjunto de Puruchuco correcto.
+
 Hay nueve intentos, y la tabla con el resultado de cada uno está en el `README.md` raíz («Uso del corpus»):
 - try-3 es el oficial (árbol de sumas).
 - try-4, try-5 y try-6 se hicieron en este repo: TDA, grupos y color, y la firma 2 + 4.
