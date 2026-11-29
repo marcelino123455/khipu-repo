@@ -2,6 +2,7 @@
 
 > Charla de Alejo Rojas, con preguntas del público al final (video de YouTube `lzOsmjBCZ-4`).
 > La transcripción ordenada está en [transcripcion-limpia.md](transcripcion-limpia.md) y la original en `trans-etohistoria-quipu-huanuco.txt`.
+> Hay capturas del video en [capturas/](capturas/), explicadas en §7.
 > Complementa la guía de la inauguración ([../facebook-vid/README.md](../facebook-vid/README.md)). Esta charla **responde varias dudas de diseño** que teníamos abiertas.
 
 ---
@@ -85,3 +86,72 @@ En un quipu de Lima o Ica, sin cierre 500 / 500:
 - "El criterio general sería el espaciado."
 - "No deberíamos esperar que exista un quipu arqueológico con estos valores."
 - "Lo que deberíamos esperar son quipus de ejecución o de rendimiento: el formato se mantendría, sobre todo el nivel local."
+
+## 7. Capturas de la charla
+
+Capturas del video `yt-vid/Modelo Huánuco.mp4` (copia local en 144p). Para que el texto se pueda leer, las imágenes se sacaron de la versión de 720p. Junto a cada una va el minuto aproximado del video.
+
+### 7.1 Contexto: los chupaychos (0:30)
+![Contexto](capturas/01-contexto-chupaychos.jpg)
+
+La primera diapositiva resume el caso: 1549, provincia inca, grupo étnico chupaycho y 4 *huarangas*. La pregunta de la visita es **"lo que daban al inca"**. El mapa ubica a Huánuco Pampa en la sierra; en el mismo mapa aparecen marcados Lima y Pachacamac, en la costa, que es de donde viene casi todo el corpus.
+
+### 7.2 El documento: cuerdas 1 a 12 (5:00)
+![Documento, cuerdas 1-12](capturas/02-documento-cuerdas-1-12.jpg)
+
+Es el texto de 1549 dividido en "cuerdas":
+
+| Cuerdas | Contenido |
+| --- | --- |
+| 1–6 | La parte estatal: paredes, chácaras, yanaconas y mitmas |
+| 7–8 | Oro y plata. Están **en rojo** porque Alejo las tomó de otra pregunta del documento y las ubicó ahí (ver §3) |
+| 9–10 | Plumas y miel |
+| 11–12 | Cumbicos y tinturas |
+
+### 7.3 El documento: cuerdas 13 a 23 (21:00)
+![Documento, cuerdas 13-23](capturas/03-documento-cuerdas-13-23.jpg)
+
+| Cuerda | Contenido | Valor |
+| --- | --- | --- |
+| 13 | Ovejas (pastores) | 240 |
+| 14–17 | Maíz, ají, sal y coca | 40 |
+| 18 | Venados (cazadores) | 40 |
+| 19–21 | Suelas, carpinteros y olleros | 40 |
+| 22 | Guerra y hamacas | 500 |
+| 23 | Sembrar "sin salir de sus tierras" | 500 |
+
+Las cuerdas 16 y 17 traen variantes: **"unas veces sesenta… y otras cuarenta e cinquenta"**. De ahí sale la idea de un valor central de 40 con variantes estacionales.
+
+### 7.4 El protocolo y el quipu físico (26:40)
+![Protocolo y quipu](capturas/04-protocolo-y-quipu.jpg)
+
+La tabla "Protocolo del quipu de Huánuco (1549)" muestra, para cada servicio, su categoría, su valor, la suma por categoría y el total. Junto a ella está la réplica física del quipu.
+
+- **En azul** aparecen las cuerdas añadidas en otro momento: los yanaconas de 10 y 20 y los guardas de tambo de 68.
+- **En verde** están los cargadores de tambo (80) y las guardas de las vírgenes del Inca (40).
+- Ninguna de estas cuerdas forma parte del modelo básico.
+
+### 7.5 El modelo, con y sin las cuerdas añadidas (29:40)
+![Modelo con y sin añadidas](capturas/05-modelo-con-y-sin-anadidas.jpg)
+
+- **Arriba, el modelo completo.** Incluye las subsidiarias azules (10 y 20) y las cuerdas 68, 40 y 40 en azul y verde.
+- **Abajo, el modelo básico**, que es el que hay que buscar. Tiene 23 cuerdas en 3 bloques separados por espacio:
+
+```
+[400 400 150 150 200 200]   [120 60 120 60 400 40 240 40 40 40 60 40 40 40 40]        [500 500]
+        ESTATAL                          LOCAL: 6 categorías                       espacio mayor · CIERRE
+```
+
+**Esto cambia lo que asumíamos.** En el modelo básico, las 6 categorías locales forman **un solo bloque**, sin espacios entre ellas. Lo único que las separa es el color, que alterna entre blanco y marrón. La división G3 / G4 que trae `model_group_spacing.csv` es propia de la ficha QU1001, no del modelo básico. Por eso la búsqueda debería aceptar también **6 tramos de color dentro de un solo grupo**, además del caso 2 + 4 de try-6.
+
+### 7.6 El árbol de sumas hasta 4.000 (32:30)
+![Árbol de sumas](capturas/06-arbol-de-sumas-4000.jpg)
+
+| Nivel | Estatal | Local |
+| --- | --- | --- |
+| Categorías | 800 · 300 · 400 | 360 · 440 · 240 · 180 · 40 · 120 |
+| Bloques | **1.500** | 800 (las 2 primeras categorías) + 700 (las 4 siguientes) = **1.500** |
+| Con su cuerda de cierre de 500 | **2.000** | **2.000** |
+| Total | **4.000** | |
+
+En la ficha, las 4 últimas categorías locales suman **580**, no 700 (240 + 180 + 40 + 120). Es la misma asimetría que ya estaba anotada en `docs/README.md`: la tabla de la charla muestra el total **esperado** (1.500), no la suma exacta de las cuerdas.
